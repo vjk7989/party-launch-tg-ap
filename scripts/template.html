@@ -125,6 +125,16 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 .reg-ctl input{min-height:44px;padding:0 12px;border:1.5px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;width:min(360px,100%)}
 #sources td a{overflow-wrap:anywhere}
 
+/* generated chapters */
+.callout{border:1.5px solid var(--accent);background:var(--soft);border-radius:8px;padding:12px 16px;margin:16px 0;max-width:70ch}
+.callout p{margin:6px 0 0}
+.tree,.tree ul{list-style:none;padding-left:1.4em;border-left:2px solid var(--rule);max-width:none}
+.tree{border-left:0;padding-left:0}
+.tree li{margin:8px 0}
+.tree .resp{list-style:disc;border-left:0;padding-left:1.3em;font-size:15px;color:var(--grey);margin:2px 0}
+.tree .resp li{margin:0}
+table.ctab{font-size:14px}
+
 /* print */
 .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .pfield{min-width:0}
@@ -145,6 +155,8 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
  .band{break-before:page;padding:0;border:0}
  .tw{overflow:visible}
  table{font-size:9pt;table-layout:auto}
+ table.ctab{font-size:7.5pt}
+ .callout,.tree li{break-inside:avoid}
  .tw table{min-width:0}
  th,td{padding:4pt 6pt;overflow-wrap:break-word}
  tr,.step,li{break-inside:avoid}
@@ -168,11 +180,11 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 <div class="wrap hero-grid">
 <div>
 <h1>Starting a party in Telangana and Andhra Pradesh</h1>
-<p class="lede">Registration costs about Rs 10,000 and 100 members; recognition needs 1 MP or 2 MLAs with 6% votes; power needs 60 (TG) or 88 (AP) MLAs.</p>
+<p class="lede">Registration costs about Rs 10,000 and 100 members; recognition needs 1 MP or 2 MLAs with 6% votes; power needs __MAJ_TG__ (TG) or __MAJ_AP__ (AP) MLAs.</p>
 <p class="meta">Research dossier as of 20 December 2026. __NF__ facts from __NS__ sources, each one linked.</p>
 <dl class="figs">
 <div><dt>Rs 10,000</dt><dd>ECI registration fee, 100 member affidavits <button class="chip" type="button" data-id="WS1-010">WS1-010</button></dd></div>
-<div><dt>6–12 months</dt><dd>Realistic registration time <button class="chip" type="button" data-id="WS1-028">WS1-028</button></dd></div>
+<div><dt>__REG_TIME__</dt><dd>Realistic registration time <button class="chip" type="button" data-id="WS1-028">WS1-028</button></dd></div>
 <div><dt>808</dt><dd>Unrecognised parties ECI delisted in 2025 <button class="chip" type="button" data-id="WS1-032">WS1-032</button></dd></div>
 </dl>
 </div>
@@ -209,15 +221,16 @@ const NS="http://www.w3.org/2000/svg";
 const sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const n in a||{})e.setAttribute(n,a[n]);return e};
 
 /* ---- seat field ---- */
+const HERO=__HERO__;
 const ST={
- TG:{name:"Telangana",n:119,two:2,rec:4,contest:6,lop:12,maj:60,rows:6},
- AP:{name:"Andhra Pradesh",n:175,two:2,rec:5,contest:9,lop:18,maj:88,rows:8}};
-const LAD=s=>{const t=ST[s];return[
- {n:"Register",w:20,seats:"No elected people needed",money:"Rs 1\u20135 lakh",time:"6\u201312 months"},
- {n:"Common symbol",w:40,seats:"Contest "+t.contest+" seats (5%) or 2 Lok Sabha seats",money:"Rs 5\u201325 crore a year",time:"1\u20133 years"},
- {n:"Recognition",w:60,seats:"1 MP, or 2 MLAs with 6% votes, or "+t.rec+" MLAs",money:"Rs 20\u201390 crore plus candidates",time:"First general election"},
- {n:"Opposition",w:80,seats:t.lop+" MLAs (10% of the House)",money:"Not estimated",time:"1\u20132 elections"},
- {n:"Power",w:100,seats:t.maj+" of "+t.n+" MLAs",money:"Rs 900\u20134,400 crore reported",time:"8\u201313 years typical"}]};
+ TG:{name:"Telangana",rows:6,...HERO.TG},
+ AP:{name:"Andhra Pradesh",rows:8,...HERO.AP}};
+const LAD=s=>{const t=ST[s],p=HERO.phases;return[
+ {n:"Register",w:20,seats:"No elected people needed",money:p.register.money,time:p.register.time},
+ {n:"Common symbol",w:40,seats:"Contest "+t.contest+" seats (5%) or 2 Lok Sabha seats",money:p.symbol.money,time:p.symbol.time},
+ {n:"Recognition",w:60,seats:"1 MP, or 2 MLAs with 6% votes, or "+t.rec+" MLAs",money:p.recognition.money,time:p.recognition.time},
+ {n:"Opposition",w:80,seats:t.lop+" MLAs (10% of the House)",money:p.opposition.money,time:p.opposition.time},
+ {n:"Power",w:100,seats:t.maj+" of "+t.n+" MLAs",money:p.power.money,time:p.power.time}]};
 function seats(t,w){
  const R=w/2-30,rin=R*.42,rows=t.rows,cx=w/2,cy=R+40;
  const rad=i=>rin+(R-rin)*i/(rows-1),sum=[...Array(rows)].reduce((a,_,i)=>a+rad(i),0);
@@ -284,7 +297,7 @@ function openFact(id){
   const v=[f.value,f.unit&&f.unit!=="text"?f.unit:""].filter(x=>x!==""&&x!=null).join(" ");
   if(v)box.append(el("div",{class:"v"},v));
   const dl=el("dl");const add=(k,x)=>{if(x)dl.append(el("dt",{},k),el("dd",{},String(x)))};
-  add("Source",f.source_title);add("Publisher",f.publisher);add("Type",f.source_type);add("Year",f.year);add("Notes",f.notes);
+  add("Trust tier",f.trust_tier);add("Source",f.source_title);add("Publisher",f.publisher);add("Type",f.source_type);add("Year",f.year);add("Notes",f.notes);
   box.append(dl);
   if(/^https?:\/\//i.test(f.source_url||"")){const a=el("a",{href:f.source_url,target:"_blank",rel:"noopener"},"Open the source");box.append(a)}
  }

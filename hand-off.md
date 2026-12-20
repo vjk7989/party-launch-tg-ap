@@ -35,3 +35,9 @@
 - Redeploy: `cd /g/kparty && PATH=/g/npm-global:$PATH vercel deploy --prod --yes` after `git commit` + `git push`.
 - In flight: corroboration workflow (research/ws13-corroboration-*.json, verify-ws13.md). Then: rebuild KG, run kg tests, fix stale requirement fields, rebuild site, redeploy.
 - Site build gotcha: never build while build_kg.py is writing exports (check-data fails on half-written JSON).
+
+## State 2026-12-20 (end of KG/site phase)
+- All green: KG 79/79 (`python -I -m pytest kg/tests/test_kg.py -q -p no:cacheprovider`), site 130/130 (`cd site && npm test`), dossier 34/34 (`python -I -m pytest scripts/tests -q -p no:cacheprovider`).
+- Live site redeployed; artifact https://claude.ai/artifact/TLsaAi5DDnGHzWzzEqwakT updated (version 1797755074-b67e); PDF dossier/Party-Dossier-TG-AP.pdf 63 pages, built by `python -I scripts/build.py` from kg/exports.
+- Corrections live in kg/curated/overrides.json (each with fact_ids). New facts go in research/*.json; corroboration facts use `supports: [node ids]`.
+- Open: 8 weak nodes (kg/weak-nodes.json); 2 requirements skipped (AP Shops & Establishments, domain/IT-rules) for lack of any opened source.

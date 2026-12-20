@@ -62,17 +62,18 @@ def test_ac1_research_files_present_and_parse():
         assert isinstance(v, list) and v, f"{f}: not a non-empty list"
 
 def test_ac1_fact_fields_and_enums():
+    # facts now come from kg/exports/facts.json (via data.json), not the research files
     bad, gaps = [], []
-    for f, facts in research().items():
+    for f, facts in {"kg/exports/facts.json": data()["facts"]}.items():
         for x in facts:
             for k in ("id", "claim"):
                 if not isinstance(x.get(k), str) or not x[k].strip(): bad.append((f, x.get("id"), k))
             if not isinstance(x.get("value"), str): bad.append((f, x.get("id"), "value not str"))
-            if not (x.get("source_url") or "").strip(): gaps.append(x.get("id"))
+            if not (x.get("source_url") or "").strip() and not (x.get("is_estimate") or "is_estimate:true" in x.get("notes", "")): gaps.append(x.get("id"))
             if x.get("source_type") not in TYPES: bad.append((f, x.get("id"), "source_type", x.get("source_type")))
             if x.get("confidence") not in CONF: bad.append((f, x.get("id"), "confidence", x.get("confidence")))
     assert not bad, bad[:20]
-    assert len(gaps) <= 1, f"too many empty source_url: {gaps}"
+    assert not gaps, f"no source_url and not an estimate (KG rule): {gaps}"
 
 def test_ac1_source_urls_are_http():
     bad = [x["id"] for v in research().values() for x in v
@@ -94,8 +95,9 @@ def test_ac1_id_prefix_matches_file_workstream():
     assert not bad, bad
 
 # ---------- AC2: data.json ----------
-def test_ac2_fact_count_matches_research():
-    assert len(data()["facts"]) == sum(len(v) for v in research().values())
+def test_ac2_fact_count_matches_exports():
+    exp = json.loads((ROOT / "kg" / "exports" / "facts.json").read_text(encoding="utf-8"))
+    assert [f["id"] for f in data()["facts"]] == [f["id"] for f in exp]
 
 def test_ac2_workstream_assigned():
     bad = [f["id"] for f in data()["facts"] if f.get("workstream") != f["id"].split("-")[0]]
@@ -114,9 +116,11 @@ def test_ac2_sid_links_both_ways():
     wrong = [f["id"] for f in d["facts"] if f.get("sid") in by and f["id"] not in by[f["sid"]]["facts"]]
     assert not wrong, wrong
 
-def test_ac2_sids_sequential_and_unique():
+def test_ac2_sids_match_exports_and_unique():
+    # sids are the stable KG ids (S + hash), no longer renumbered S001..
+    exp = json.loads((ROOT / "kg" / "exports" / "sources.json").read_text(encoding="utf-8"))
     sids = [s["sid"] for s in data()["sources"]]
-    assert sids == [f"S{i:03d}" for i in range(1, len(sids) + 1)]
+    assert len(sids) == len(set(sids)) and set(sids) == {s["sid"] for s in exp}
 
 def test_ac2_sources_sorted_by_type_order():
     order = [TYPES.index(s["type"]) if s["type"] in TYPES else 99 for s in data()["sources"]]
@@ -124,13 +128,14 @@ def test_ac2_sources_sorted_by_type_order():
     assert order == sorted(order)
 
 def test_ac2_no_duplicate_urls():
-    urls = [s["url"].strip() for s in data()["sources"]]
-    assert all(urls), "empty source url in sources"
+    # KG keeps a few url-less sources for researcher estimates; they must be tier C
+    assert all(s["trust_tier"] == "C" for s in data()["sources"] if not s["url"].strip())
+    urls = [s["url"].strip() for s in data()["sources"] if s["url"].strip()]
     assert len(urls) == len(set(urls)), [u for u, c in Counter(urls).items() if c > 1]
 
 def test_ac2_no_near_duplicate_urls():
     norm = lambda u: re.sub(r"^https?://(www\.)?", "", u.strip()).rstrip("/").lower()
-    c = Counter(norm(s["url"]) for s in data()["sources"])
+    c = Counter(norm(s["url"]) for s in data()["sources"] if s["url"].strip())
     near = [u for u, n in c.items() if n > 1]
     if near: warnings.warn(f"near-duplicate source URLs (scheme/www/trailing slash): {near}")
 
@@ -155,7 +160,7 @@ def test_ac4_head():
 
 def test_ac4_chapter_sections():
     ids = re.findall(r'<section[^>]*\bid="(ch-\d+)"', page())
-    assert ids == [f"ch-{i}" for i in range(1, 13)], ids
+    assert ids == [f"ch-{i}" for i in range(1, 16)], ids   # 12 prose chapters + 3 generated before methods
 
 def test_ac4_chip_ids_exist():
     missing = sorted(chips() - fact_ids())

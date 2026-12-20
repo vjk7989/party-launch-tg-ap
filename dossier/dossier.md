@@ -1,6 +1,6 @@
 # Starting a regional political party in Telangana and Andhra Pradesh: what it takes
 
-*Research dossier, as of 20 December 2026. Prepared for client presentation. Every figure carries a fact ID in square brackets, for example [WS1-010]. Each ID maps to a source in `data.json` and in the source register (Chapter 12). Labels: **estimate** means our own arithmetic or judgement; **reported** means a press or pundit claim that is not audited; **allegation** means a claim by a party or person, not a finding.*
+*Research dossier, as of 20 December 2026. Prepared for client presentation. Every figure carries a fact ID in square brackets, for example [WS1-010]. Each ID maps to a source in `data.json` and in the source register (Chapter {{METHODS_CH}}). Labels: **estimate** means our own arithmetic or judgement; **reported** means a press or pundit claim that is not audited; **allegation** means a claim by a party or person, not a finding.*
 
 ---
 
@@ -218,7 +218,6 @@ The 2019 guidelines expect a **President, General Secretary/Secretary and Treasu
   - **15–18-member booth teams** [WS4-015];
   - village committees with youth, women, student and booth units [WS4-016].
 - **Jana Sena:**
-  - **5-member village committees** [WS4-018];
   - wings: legal, IT and data, media, women (Veera Mahila), youth [WS4-017];
   - still running committee-selection drives in 2026, 12 years after founding.
 - **BRS:** 61 lakh members on paper, but no district or state executive and no wings for about 4 years [WS4-013, WS4-014].
@@ -311,7 +310,7 @@ Corporate salary bands are from AmbitionBox, Dec 2026, converted to monthly figu
 | **YSR Telangana** | 8 Jul 2021 [WS6-031] | — | Fielded 0 in 2023 [WS6-032] | Merged into Congress Jan 2024 [WS6-033] | never |
 | **AAP** (Delhi) | 26 Nov 2012 [WS6-035] | Dec 2013 | 28/70, 29.5% [WS6-036] | 67/70 in 2015 [WS6-037]; lost Delhi 2025 [WS6-039] | 13 months |
 | **Jan Suraaj** (Bihar) | 2 Oct 2024 [WS6-040] | 2025 | **0 of 238**, 3.4% [WS6-042] | First seat via a 2026 bypoll [WS6-043] | — |
-| **TVK** (Tamil Nadu) | 2 Feb 2024 [WS6-047] | Apr 2026 | **108 of 234, 34.92%** [WS6-048] | Recognised Sep 2026 [WS6-051]; reported to lead government (verify) [WS6-049] | about 27 months |
+| **TVK** (Tamil Nadu) | 2 Feb 2024 (announced) [WS13-120] | Apr 2026 | **108 of 234, 34.92%** [WS6-048, WS13-121] | Vijay sworn in as Chief Minister on 10 May 2026 with Congress and Left/VCK support [WS13-121, WS13-122]; recognised Sep 2026 [WS6-051] | about 27 months |
 
 **New AP/TG entrants, 2025–26, none yet tested at the polls:**
 - Teenmar Mallanna's Telangana Rajyadhikara Party, a BC platform, Sep 2025 [WS6-054].
@@ -382,7 +381,9 @@ News commentary in 2026 argues there is little room for new entrants in AP/TG an
 ---
 
 ## 12. Source register and method
-- **Sources:** 413 facts from 239 sources (33 official, 21 legal, 33 research, 128 news, 24 social) are listed in `dossier/data.json` → `sources`. The 24 social sources are YouTube signals (WS8).
+- **Sources:** {{KG_SOURCES}}
+- **Trust tiers:** {{KG_TIERS}}
+- **Weak nodes:** {{KG_WEAK}}
 - **Method:** a Fable-written research plan; 7 parallel Sonnet researchers; 2 Sonnet verifiers.
 - **Verification:** the verifiers re-opened the source behind 134 high-impact facts and confirmed 120. They corrected 4: one wrong date, one polling-station range and two sources that disagreed. 10 more could not be re-checked because the page was blocked or not found. Confidence levels were adjusted throughout. See `research/verify-*.md`.
 - **Open conflicts:**
@@ -391,8 +392,6 @@ News commentary in 2026 argues there is little room for new entrants in AP/TG an
   - Jan Suraaj vote share: 3.34–3.44%.
   - Whether GHMC was split into 3 corporations.
   - Companies Act s.182 cap status.
-  - TVK government formation date.
 - **Not verified from primary text:**
-  - the Para 6A text (taken from an Indian Kanoon copy);
   - the Rule 90 gazette;
   - Income-tax Act 2025 sections 12 and 137 (commercial mirrors were used).

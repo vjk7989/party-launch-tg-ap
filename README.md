@@ -16,3 +16,8 @@ python -I kg/build_kg.py                         # rebuild the graph
 python -I -m pytest kg/tests/test_kg.py -q        # graph tests
 cd site && npm ci && npm run build                # single-file site in site/dist
 ```
+
+## Hosting
+
+The site is on GitHub Pages: https://vjk7989.github.io/party-launch-tg-ap/
+Every push to `main` runs `.github/workflows/pages.yml`, which runs the site tests, builds `site/` and deploys `site/dist`.

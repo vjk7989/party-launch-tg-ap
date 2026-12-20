@@ -6,6 +6,15 @@ import { SourcePopover } from '@/components/SourcePopover'
 import { expandIds, getFact } from '@/lib/data'
 import { setOpenFact, useOpenFact } from '@/hooks/useHashTarget'
 
+/** Open on keyboard focus only: a programmatic focus (dialog autofocus, focus return) must not pop the popover. */
+function keyboardFocus(el: EventTarget) {
+  try {
+    return (el as Element).matches(':focus-visible')
+  } catch {
+    return true
+  }
+}
+
 /**
  * Mono pill with source popover. `ids` accepts one id, an array, or ranges ("WS1-049..051").
  * Several ids collapse to "WS1-049 +2". Hover/focus previews; click, tap or Enter pins.
@@ -24,7 +33,7 @@ export function FactChip({ ids }: { ids: string | string[] }) {
   return (
     <Popover open={hover || pinned} onOpenChange={(o) => { setPinned(o); if (!o) setHover(false) }}>
       <PopoverAnchor asChild>
-        <span onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)} onFocus={() => setHover(true)} onBlur={() => setHover(false)} className="inline-flex align-baseline">
+        <span onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)} onFocus={(e) => { if (keyboardFocus(e.target)) setHover(true) }} onBlur={() => setHover(false)} className="inline-flex align-baseline">
           <PopoverTrigger asChild>
             <button
               type="button"

@@ -1,0 +1,108 @@
+{
+ "_note": "Per-state counts of party-organisation units, used by roles with a headcount_rule in curated/roles.json. n is the count of units; fact_ids are the supporting research facts. AP households and counting tables are not sourced and are omitted (rules that need them give null for AP).",
+ "units": {
+  "pc": {
+   "label": "Lok Sabha (parliamentary) constituencies",
+   "TG": {
+    "n": 17,
+    "fact_ids": [
+     "WS3-003"
+    ]
+   },
+   "AP": {
+    "n": 25,
+    "fact_ids": [
+     "WS3-005"
+    ]
+   }
+  },
+  "ac": {
+   "label": "Assembly constituencies",
+   "TG": {
+    "n": 119,
+    "fact_ids": [
+     "WS3-001"
+    ]
+   },
+   "AP": {
+    "n": 175,
+    "fact_ids": [
+     "WS3-002"
+    ]
+   }
+  },
+  "district": {
+   "label": "Districts",
+   "TG": {
+    "n": 33,
+    "fact_ids": [
+     "WS16-001"
+    ]
+   },
+   "AP": {
+    "n": 28,
+    "fact_ids": [
+     "WS3-051"
+    ],
+    "note": "Approximate: the Zilla Praja Parishad count (28, WS3-051) is used; the 2025 restructuring is not reflected"
+   }
+  },
+  "mandal": {
+   "label": "Mandals",
+   "TG": {
+    "n": 612,
+    "fact_ids": [
+     "WS16-001"
+    ]
+   },
+   "AP": {
+    "n": 659,
+    "fact_ids": [
+     "WS3-051"
+    ],
+    "note": "Approximate: the Mandal Praja Parishad count (659, WS3-051) is used; the 2025 restructuring is not reflected"
+   }
+  },
+  "gram_panchayat": {
+   "label": "Gram panchayats",
+   "TG": {
+    "n": 12769,
+    "fact_ids": [
+     "WS16-001",
+     "WS3-044"
+    ]
+   },
+   "AP": {
+    "n": 13143,
+    "fact_ids": [
+     "WS3-050"
+    ]
+   }
+  },
+  "booth": {
+   "label": "Polling stations (booths)",
+   "TG": {
+    "n": 35655,
+    "fact_ids": [
+     "WS3-011"
+    ]
+   },
+   "AP": {
+    "n": 46389,
+    "fact_ids": [
+     "WS3-014"
+    ]
+   }
+  },
+  "household": {
+   "label": "Households",
+   "TG": {
+    "n": 8304000,
+    "fact_ids": [
+     "WS16-001"
+    ]
+   },
+   "AP": null
+  }
+ }
+}

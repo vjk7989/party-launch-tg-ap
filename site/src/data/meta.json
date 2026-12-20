@@ -1,16 +1,16 @@
 {
-  "pdf_bytes": 2423056,
+  "pdf_bytes": 2818809,
   "as_of": "2026-12-20",
-  "facts": 751,
-  "sources": 378,
+  "facts": 797,
+  "sources": 418,
   "requirements": 34,
   "tiers": {
-    "A": 142,
-    "B": 114,
-    "C": 122
+    "A": 152,
+    "B": 140,
+    "C": 126
   },
   "link_status": {
-    "ok": 349,
+    "ok": 389,
     "blocked": 15,
     "redirect": 0,
     "error": 10,

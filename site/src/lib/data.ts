@@ -10,8 +10,9 @@ import casesJson from '@/data/cases.json'
 import lessonsJson from '@/data/lessons.json'
 import costsJson from '@/data/costs.json'
 import risksJson from '@/data/risks.json'
+import teamsJson from '@/data/teams.json'
 import type {
-  Body, CaseStudy, Cost, Fact, FactId, Lesson, Money, Phase, Requirement, Risk, Role, RoleNodeTree,
+  Body, CaseStudy, Cost, CostKind, ReqStatus, Fact, FactId, Lesson, Money, Phase, Requirement, Risk, Role, RoleNodeTree,
   Source, StateCode, Threshold, Tier,
 } from '@/data/types'
 
@@ -186,4 +187,164 @@ export function formatFactValue(f: { value: string; unit?: string }): string {
   if (pct) return `${numOrRange(v)}%${pct[1] ? ` ${pct[1]}` : ''}`
   if (!unit || ['text', 'rule', 'condition', 'date', 'dates'].includes(unit)) return numOrRange(v)
   return `${numOrRange(v)} ${unit}`
+}
+
+// ---- teams ----
+export interface Team {
+  id: string
+  label: string
+  description: string
+  fact_ids: FactId[]
+  role_ids: string[]
+}
+export type Stage = 'lean' | 'launch' | 'election'
+export const STAGES: { id: Stage; label: string }[] = [
+  { id: 'lean', label: 'Lean' },
+  { id: 'launch', label: 'Launch' },
+  { id: 'election', label: 'Election' },
+]
+const TEAM_ORDER = ['front-end', 'back-end', 'technical', 'marketing', 'sales-growth', 'analysis', 'legal', 'finance']
+/** The eight teams in display order. */
+export const teams = (teamsJson as unknown as Team[]).slice().sort((a, b) => TEAM_ORDER.indexOf(teamSlug(a.id)) - TEAM_ORDER.indexOf(teamSlug(b.id)))
+/** "team:sales-growth" -> "sales-growth" (the --team-* token suffix). */
+export function teamSlug(id: string) {
+  return id.replace(/^team:/, '')
+}
+/** "Front end - public face and field cadre" -> "Front end". */
+export const teamShort = (label: string) => label.split(' - ')[0]
+export const teamOfRole = (r: Role) => (r as Role & { team: string }).team
+export const getTeam = (id: string) => teams.find((t) => t.id === id)
+const roleDepth = (r: Role) => rolePath(r.id).length
+/** Roles of a team, by reporting depth then name. */
+export const rolesOfTeam = (teamId: string) =>
+  roles.filter((r) => teamOfRole(r) === teamId).sort((a, b) => roleDepth(a) - roleDepth(b) || a.name.localeCompare(b.name))
+
+export type Range = { min: number; max: number }
+/** "10-20", "3", "11885", "300-1000 (part-time ...)" -> range; anything else null. */
+export function parseCount(v: string | undefined): Range | null {
+  const m = /^\s*(\d+)(?:\s*-\s*(\d+))?/.exec(v ?? '')
+  return m ? { min: Number(m[1]), max: Number(m[2] ?? m[1]) } : null
+}
+const grp = (n: number) => n.toLocaleString('en-IN')
+/** en-IN grouping: "1,20,601"; ranges "28,334\u201328,368". */
+export const formatCount = (r: Range) => (r.min === r.max ? grp(r.min) : `${grp(r.min)}\u2013${grp(r.max)}`)
+/** Raw headcount string for a stage and state: per-state table first, then the fixed one. */
+export function rawHeadcount(r: Role, stage: Stage, state: StateCode): string | null {
+  const bs = r.headcount_by_state?.[state]
+  if (bs) return bs[stage] || null
+  const h = r.headcount
+  return h && !('raw' in h) ? h[stage] || null : null
+}
+export const roleHeadcount = (r: Role, stage: Stage, state: StateCode): Range | null => parseCount(rawHeadcount(r, stage, state) ?? undefined)
+export function roleCost(r: Role, stage: Stage): Range | null {
+  const c = r.monthly_cost_inr
+  const m = c && !('raw' in c) ? c[stage] : null
+  return m ? { min: m.min, max: m.max } : null
+}
+export const costKind = (r: Role): CostKind => r.cost_kind ?? 'paid'
+export const COST_KIND_LABEL: Record<CostKind, string> = {
+  paid: 'Paid',
+  volunteer: 'Volunteer (unpaid)',
+  'office-bearer': 'Party office-bearer (unpaid)',
+  outsourced: 'Outsourced',
+}
+/** Roles with a salary or fee line: paid and outsourced. */
+export const isPaidKind = (r: Role) => costKind(r) === 'paid' || costKind(r) === 'outsourced'
+const addRange = (a: Range, b: Range): Range => ({ min: a.min + b.min, max: a.max + b.max })
+const frac = (c: number) => (c === 0 ? 'none' : c === 1 ? 'all' : Math.abs(c - 1 / 3) < 0.01 ? '1/3' : Math.abs(c - 0.5) < 0.01 ? 'half' : `${Math.round(c * 100)}%`)
+const UNIT_LABEL: Record<string, { one: string; many: string; short: string }> = {
+  pc: { one: 'Lok Sabha constituency', many: 'Lok Sabha constituencies', short: 'constituencies' },
+  ac: { one: 'assembly constituency', many: 'assembly constituencies', short: 'constituencies' },
+  district: { one: 'district', many: 'districts', short: 'districts' },
+  mandal: { one: 'mandal', many: 'mandals', short: 'mandals' },
+  gram_panchayat: { one: 'gram panchayat', many: 'gram panchayats', short: 'gram panchayats' },
+  booth: { one: 'booth', many: 'booths', short: 'booths' },
+  household: { one: 'household', many: 'households', short: 'households' },
+}
+const unitLabel = (u: string) => UNIT_LABEL[u] ?? { one: u.replace(/_/g, ' '), many: `${u.replace(/_/g, ' ')}s`, short: `${u.replace(/_/g, ' ')}s` }
+/** "1 per assembly constituency x 1/3 of constituencies at launch" from a headcount rule; null for fixed headcounts. */
+export function describeRule(r: Role, stage: Stage): string | null {
+  const rule = r.headcount_rule
+  if (!rule) return null
+  const u = unitLabel(rule.unit)
+  const [a, b] = rule.per_unit
+  const per = a < 1 && a === b ? `1 per ${Math.round(1 / a)} ${u.many}` : `${a === b ? a : `${a}-${b}`} per ${u.one}`
+  const cov = rule.coverage
+  const c = cov[stage]
+  if (c === 0) return `${per}: none at ${stage}${cov.election === 1 && stage !== 'election' ? ' (election only)' : ''}`
+  if (c === 1 && cov.lean === 0 && cov.launch === 0) return `${per} at election only`
+  return `${per} \u00d7 ${c === 1 ? `all ${u.short}` : `${frac(c)} of ${u.short}`} at ${stage}`
+}
+
+export interface StageSummary {
+  roles: number
+  headcount: Range | null // sum over roles with a headcount; null when none has one
+  headcountRoles: number
+  noHeadcount: number // roles excluded from the headcount total
+  byKind: Record<CostKind, Range | null> // headcount split by cost kind
+  payroll: Range | null // sum of non-null monthly costs of paid roles; null = not sourced
+  paidRoles: number // paid + outsourced roles
+  costedRoles: number // of those, with a cost for this stage
+}
+export function summarise(list: Role[], stage: Stage, state: StateCode): StageSummary {
+  let headcount: Range | null = null
+  let payroll: Range | null = null
+  let headcountRoles = 0
+  let costedRoles = 0
+  let paidRoles = 0
+  const byKind: Record<CostKind, Range | null> = { paid: null, volunteer: null, 'office-bearer': null, outsourced: null }
+  for (const r of list) {
+    const h = roleHeadcount(r, stage, state)
+    if (h) {
+      headcount = headcount ? addRange(headcount, h) : h
+      byKind[costKind(r)] = byKind[costKind(r)] ? addRange(byKind[costKind(r)] as Range, h) : h
+      headcountRoles++
+    }
+    if (isPaidKind(r)) {
+      paidRoles++
+      const c = roleCost(r, stage)
+      if (c) {
+        payroll = payroll ? addRange(payroll, c) : c
+        costedRoles++
+      }
+    }
+  }
+  return { roles: list.length, headcount, headcountRoles, noHeadcount: list.length - headcountRoles, byKind, payroll, paidRoles, costedRoles }
+}
+export const summariseTeam = (teamId: string, stage: Stage, state: StateCode) => summarise(rolesOfTeam(teamId), stage, state)
+export const summariseAll = (stage: Stage, state: StateCode) => summarise(roles, stage, state)
+export const STATE_NAME: Record<StateCode, string> = { TG: 'Telangana', AP: 'Andhra Pradesh' }
+
+/** AI share of one role as a midpoint, or null. */
+export const roleAiMid = (r: Role) => (r.ai ? (r.ai.share_min + r.ai.share_max) / 2 : null)
+/** Team average of the role min / max (roles with an estimate only); null if none. */
+export function teamAi(teamId: string): { min: number; max: number; n: number } | null {
+  const xs = rolesOfTeam(teamId).filter((r) => r.ai)
+  if (!xs.length) return null
+  const avg = (k: 'share_min' | 'share_max') => xs.reduce((s, r) => s + (r.ai as NonNullable<Role['ai']>)[k], 0) / xs.length
+  return { min: avg('share_min'), max: avg('share_max'), n: xs.length }
+}
+/** The n most frequent `ai.automate` strings across a team's roles. */
+export function topAutomatable(teamId: string, n = 3): string[] {
+  const count = new Map<string, number>()
+  for (const r of rolesOfTeam(teamId)) for (const a of r.ai?.automate ?? []) count.set(a, (count.get(a) ?? 0) + 1)
+  return [...count.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n).map(([a]) => a)
+}
+
+// ---- requirement verification ----
+/** Verification status of a requirement; falls back to the boolean `verified` when `status` is absent. */
+export const reqStatus = (q: Pick<Requirement, 'verified' | 'status'>): ReqStatus => q.status ?? (q.verified === false ? 'unverified' : 'verified')
+export const REQ_STATUS_LABEL: Record<ReqStatus, string> = {
+  verified: 'Verified',
+  'verified-open': 'Verified, open questions',
+  unverified: 'Unverified',
+}
+
+/** location.hash without "#", percent-decoded; null when the escape is malformed. */
+export function safeDecodeHash(hash: string = typeof location === 'undefined' ? '' : location.hash): string | null {
+  try {
+    return decodeURIComponent(hash.replace(/^#/, ''))
+  } catch {
+    return null
+  }
 }

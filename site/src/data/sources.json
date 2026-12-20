@@ -18,6 +18,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S01054c",
+  "url": "https://www.onetonline.org/link/summary/15-2051.00",
+  "title": "O*NET OnLine summary reports: Data Scientists, Market Research Analysts and Marketing Specialists, GIS Technologists and Technicians, Political Scientists",
+  "publisher": "O*NET Resource Center, US Department of Labor / NCRC",
+  "type": "official",
+  "domain": "onetonline.org",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-030"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S029beb",
   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2192463&lang=2&reg=3",
   "title": "Government Makes the Four Labour Codes effective (PIB, 21 Nov 2025) and OSH Code explainer (PIB, 22 Nov 2025)",
@@ -523,6 +539,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S12f744",
+  "url": "https://www.thehindu.com/news/cities/Visakhapatnam/telegram-bot-attendance-system-to-help-tdp-leadership-track-activities-of-party-workers-in-andhra-pradesh/article66702971.ece",
+  "title": "'Telegram Bot' attendance system to help TDP leadership track activities of party workers in Andhra Pradesh",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS15-010"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S12fdd4",
   "url": "https://www.onmanorama.com/news/india/2019/04/16/vellore-elections-cancelled-after-it-raid-money-haul.html",
   "title": "Vellore elections cancelled after IT raid money haul",
@@ -588,6 +620,22 @@
   ],
   "archive_url": "",
   "link_status": "blocked"
+ },
+ {
+  "sid": "S14815c",
+  "url": "https://thefederal.com/states/south/andhra-pradesh/i-pac-the-real-architect-behind-jagans-stupendous-victory-in-andhra",
+  "title": "I-PAC: The real architect behind Jagan's stupendous victory in Andhra",
+  "publisher": "The Federal",
+  "type": "news",
+  "domain": "thefederal.com",
+  "trust_tier": "C",
+  "trust_reason": "The advocate wins: it is a young digital outlet that is not in the rubric's B list, and the sample claims are a candidate anecdote and a partisan quote, which are C-grade evidence whatever the outlet.",
+  "trust_condition": "B possible for reports of verifiable documents; attribute politicians' quotes.",
+  "facts": [
+   "WS15-002"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
  },
  {
   "sid": "S14db9e",
@@ -670,6 +718,22 @@
   "facts": [
    "WS13-410",
    "WS9-422"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S18881f",
+  "url": "https://www.ambitionbox.com/profile/administration-manager-salary",
+  "title": "Administration Manager salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-045"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -991,6 +1055,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S278402",
+  "url": "https://www.thehindu.com/elections/telangana-assembly/fighting-poll-battle-through-war-rooms-in-telangana/article67452928.ece",
+  "title": "Telangana election war rooms get cracking in poll battle between Congress and BRS",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS15-007"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S27a109",
   "url": "https://www.adrindia.org/sites/default/files/Updated_Eng_Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25_0.pdf",
   "title": "ADR: Analysis of Contribution Reports of Electoral Trusts FY 2024-25 (13 Feb 2026)",
@@ -1037,6 +1117,22 @@
   "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
   "facts": [
    "WS2-022"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S29be1a",
+  "url": "https://www.onetonline.org/link/summary/15-1212.00",
+  "title": "O*NET OnLine summary reports: Information Security Analysts, Network and Computer Systems Administrators",
+  "publisher": "O*NET Resource Center, US Department of Labor / NCRC",
+  "type": "official",
+  "domain": "onetonline.org",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-028"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -1101,6 +1197,27 @@
   "trust_condition": "Pointer; verify against ECI statistical reports or TCPD LokDhaba.",
   "facts": [
    "WS6-042"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S2d7053",
+  "url": "https://github.com/microsoft/working-with-ai",
+  "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations (ai_applicability_scores.csv, v1.1)",
+  "publisher": "Microsoft Research (Tomlinson, Jaffe, Wang, Counts, Suri); GitHub results repo",
+  "type": "research",
+  "domain": "github.com",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-020",
+   "WS15-021",
+   "WS15-022",
+   "WS15-023",
+   "WS15-024",
+   "WS15-025"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -1570,6 +1687,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S3f8d5f",
+  "url": "https://www.ambitionbox.com/profile/influencer-marketing-manager-salary",
+  "title": "Influencer Marketing Manager salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-039"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S402e2b",
   "url": "https://indiankanoon.org/doc/167836723/",
   "title": "Election Symbols (Reservation and Allotment) Order 1968, paras 6A-6C (Indian Kanoon copy)",
@@ -1701,6 +1834,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S44ca8d",
+  "url": "https://www.indianpac.com/careers/jobs",
+  "title": "I-PAC Careers | Career Portal (jobs listing)",
+  "publisher": "I-PAC (Indian Political Action Committee) career portal",
+  "type": "official",
+  "domain": "indianpac.com",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-006"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S45af38",
   "url": "https://www.ambitionbox.com/profile/chartered-accountant-salary",
   "title": "Accountant / Chartered Accountant salaries in India (Updated 2026)",
@@ -1712,6 +1861,38 @@
   "trust_condition": "Salary bands only; not precise per-employer figures.",
   "facts": [
    "WS4-041"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S463114",
+  "url": "https://theprint.in/politics/bjp-hints-at-opposition-hand-in-party-website-hack/202199/",
+  "title": "BJP hints at opposition hand in party website hack",
+  "publisher": "ThePrint",
+  "type": "news",
+  "domain": "theprint.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it and it publishes an ethics policy; for ADR-based analysis, the original ADR report should be pulled.",
+  "trust_condition": "B for reports; C for opinion.",
+  "facts": [
+   "WS15-016"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S47c6db",
+  "url": "https://www.ambitionbox.com/profile/information-security-analyst-salary",
+  "title": "Information Security Analyst salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-035"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -1825,6 +2006,22 @@
   "trust_condition": "Check database entry dates, and note that India has no direct public funding.",
   "facts": [
    "WS11-042"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S4ca3c3",
+  "url": "https://www.ambitionbox.com/profile/devops-engineer-salary",
+  "title": "Devops Engineer salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-034"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -2072,6 +2269,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S53e336",
+  "url": "https://www.ambitionbox.com/profile/logistics-manager-salary",
+  "title": "Logistics Manager salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-044"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S5440a9",
   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/telangana-hc-nod-to-brs-rythu-maha-dharna-in-nalgonda-1855900",
   "title": "Telangana HC nod to BRS Rythu Maha Dharna in Nalgonda",
@@ -2121,6 +2334,22 @@
    "WS6-051",
    "WS6-052",
    "WS6-053"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S55e7fa",
+  "url": "https://www.ambitionbox.com/profile/data-engineer-salary",
+  "title": "Data Engineer salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-036"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -2366,6 +2595,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S5e789f",
+  "url": "https://www.forbesindia.com/article/poll-vault/hashtag-battle-inside-the-bjp-and-congress-social-media-war-rooms/52881/1",
+  "title": "Hashtag battle: Inside the BJP and Congress social media war rooms",
+  "publisher": "Forbes India",
+  "type": "news",
+  "domain": "forbesindia.com",
+  "trust_tier": "B",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-013"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S5fd98d",
   "url": "https://arxiv.org/html/2407.08172v1",
   "title": "Deciphering Viral Trends in WhatsApp: A Case Study From a Village in Rural India (arXiv 2407.08172 v1; later retitled Global Patterns of Viral Content on WhatsApp)",
@@ -2538,7 +2783,8 @@
    "WS10-055",
    "WS10-060",
    "WS10-061",
-   "WS10-062"
+   "WS10-062",
+   "WS15-026"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -2702,6 +2948,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S67b135",
+  "url": "https://www.onetonline.org/link/summary/13-1071.00",
+  "title": "O*NET OnLine summary reports: Human Resources Specialists, Administrative Services Managers, Project Management Specialists",
+  "publisher": "O*NET Resource Center, US Department of Labor / NCRC",
+  "type": "official",
+  "domain": "onetonline.org",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-033"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S686151",
   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/js-starts-exercise-for-building-stronger-grassroots-leadership-for-party-1968653",
   "title": "Jana Sena Starts Exercise for Building Stronger Grassroots' Leadership for Party",
@@ -2825,6 +3087,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S6c677c",
+  "url": "https://www.onetonline.org/link/summary/15-1252.00",
+  "title": "O*NET OnLine summary reports: Software Developers, Database Administrators, Database Architects",
+  "publisher": "O*NET Resource Center, US Department of Labor / NCRC",
+  "type": "official",
+  "domain": "onetonline.org",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-029"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S6c6a13",
   "url": "https://www.siasat.com/prior-permission-must-for-election-meetings-rallies-hyderabad-deo-2788483/",
   "title": "Prior permission must for election meetings, rallies: Hyderabad DEO (Siasat, 1 Nov 2023)",
@@ -2836,6 +3114,22 @@
   "trust_condition": "",
   "facts": [
    "WS14-216"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S6d33ca",
+  "url": "https://restofworld.org/2024/bjp-whatsapp-modi/",
+  "title": "In India, the BJP's WhatsApp strategy powers the political party",
+  "publisher": "Rest of World",
+  "type": "news",
+  "domain": "restofworld.org",
+  "trust_tier": "B",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-014"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -2868,6 +3162,22 @@
   "trust_condition": "B for news reports, C for opinion, blogs and Brand Connect/advertorials.",
   "facts": [
    "WS5-026"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S6ddedb",
+  "url": "https://www.ambitionbox.com/profile/database-administrator-salary",
+  "title": "Database Administrator salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-037"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -3119,6 +3429,38 @@
   ],
   "archive_url": "http://web.archive.org/web/20260117122554/http://cpc.parivesh.nic.in/writereaddata/ENV/noisepollution/noise5.pdf",
   "link_status": "error"
+ },
+ {
+  "sid": "S7567ff",
+  "url": "https://www.thenewsminute.com/telangana/how-the-brs-is-using-social-media-influencers-to-endorse-the-government",
+  "title": "How the BRS is using social media influencers to endorse the government",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS15-009"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S757d10",
+  "url": "https://www.ambitionbox.com/profile/business-development-executive-salary",
+  "title": "Business Development Executive salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-041"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
  },
  {
   "sid": "S75cdc3",
@@ -3427,6 +3769,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S805add",
+  "url": "https://www.ambitionbox.com/profile/crm-executive-salary",
+  "title": "CRM Executive salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-038"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S80fc7a",
   "url": "https://sec.ap.gov.in/Uploads/Doc26/Election_Schedule_N_2026.pdf",
   "title": "APSEC Election Schedule 2026",
@@ -3687,6 +4045,22 @@
   "trust_condition": "B for news and PTI reports; C for analyst-view and opinion pieces.",
   "facts": [
    "WS6-034"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S8adecb",
+  "url": "https://theprint.in/politics/influencers-memes-whatsapp-social-media-war-rooms-are-frontline-in-battle-for-telangana/1863808/",
+  "title": "Influencers, memes & WhatsApp - social media war rooms are frontline in battle for Telangana",
+  "publisher": "ThePrint",
+  "type": "news",
+  "domain": "theprint.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it and it publishes an ethics policy; for ADR-based analysis, the original ADR report should be pulled.",
+  "trust_condition": "B for reports; C for opinion.",
+  "facts": [
+   "WS15-008"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -4019,6 +4393,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "S99af5e",
+  "url": "https://theprint.in/politics/didnt-want-to-be-armchair-critic-why-these-youngsters-helped-frame-congress-manifesto/217374/",
+  "title": "Meet the young women and men who drafted Congress manifesto for Lok Sabha elections",
+  "publisher": "ThePrint",
+  "type": "news",
+  "domain": "theprint.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it and it publishes an ethics policy; for ADR-based analysis, the original ADR report should be pulled.",
+  "trust_condition": "B for reports; C for opinion.",
+  "facts": [
+   "WS15-017"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "S9a0b05",
   "url": "https://www.outlookindia.com/elections/the-rise-of-ai-deception-in-elections-deepfakes-voice-cloning-and-robocalls-pose-new-challenges",
   "title": "The rise of AI deception in elections",
@@ -4069,6 +4459,38 @@
   "trust_condition": "Use India Code/ECI for binding text.",
   "facts": [
    "WS13-322"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S9c0628",
+  "url": "https://www.telangana.gov.in/about/state-profile/",
+  "title": "State Profile - Telangana State Portal",
+  "publisher": "Government of Telangana",
+  "type": "official",
+  "domain": "telangana.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS16-001"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "S9dfc72",
+  "url": "https://www.ambitionbox.com/profile/policy-analyst-salary",
+  "title": "Policy Analyst salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-043"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -4419,6 +4841,54 @@
   "link_status": "ok"
  },
  {
+  "sid": "Saaba6e",
+  "url": "https://www.ambitionbox.com/profile/technical-lead-salary",
+  "title": "Technical Lead salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-042"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "Sae0837",
+  "url": "https://www.newindianexpress.com/states/andhra-pradesh/2022/Apr/22/tdp-launches-digital-membership-drive-claims-8768-hits-in-one-second-2445060.html",
+  "title": "TDP launches digital membership drive, claims 8,768 hits in one second",
+  "publisher": "The New Indian Express",
+  "type": "news",
+  "domain": "newindianexpress.com",
+  "trust_tier": "B",
+  "trust_reason": "Both sides agree it is a major daily; the police figures it carries are attributed DGP claims and should be labelled as such.",
+  "trust_condition": "Attribute DGP and police figures as official claims, not audited data.",
+  "facts": [
+   "WS15-012"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "Saf2ee9",
+  "url": "https://thesouthfirst.com/telangana/overseas-telugus-the-assets-that-play-a-role-in-the-politics-of-andhra-and-telangana/",
+  "title": "Overseas Telugus: the 'assets' that play a role in the politics of Andhra and Telangana",
+  "publisher": "South First",
+  "type": "news",
+  "domain": "thesouthfirst.com",
+  "trust_tier": "C",
+  "trust_reason": "Small regional digital outlet not named in the rubric; data-led pieces are only as good as the ECI/SBI/CEO disclosures they cite.",
+  "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
+  "facts": [
+   "WS15-019"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "Saf405f",
   "url": "https://www.thehansindia.com/pdf_upload/gomsno292-zones-circles-ghmc-2220-1611869.pdf",
   "title": "G.O.Ms.No.292 dt 24.12.2025 - GHMC into 12 Zones and 60 Circles",
@@ -4717,6 +5187,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "Sc087a6",
+  "url": "https://www.thenewsminute.com/andhra-pradesh/inside-i-pacs-war-room-jagan-mohan-reddys-chief-ministerial-campaign-98878",
+  "title": "Inside I-PAC's war room for Jagan Mohan Reddy's Chief Ministerial campaign",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS15-001"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "Sc0de75",
   "url": "https://www.hindustantimes.com/india-news/andhra-pradesh-local-body-polls-tdp-led-nda-wins-115-of-123-mayor-municipal-chairman-posts-101796303591031.html",
   "title": "AP local body polls: TDP-led NDA wins 115 of 123 posts (HT)",
@@ -4797,6 +5283,22 @@
   "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
   "facts": [
    "WS6-032"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "Sc308eb",
+  "url": "https://www.onetonline.org/link/summary/13-1131.00",
+  "title": "O*NET OnLine summary reports: Fundraisers, Telemarketers, Social and Community Service Managers",
+  "publisher": "O*NET Resource Center, US Department of Labor / NCRC",
+  "type": "official",
+  "domain": "onetonline.org",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-031"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -4979,6 +5481,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "Sc96dea",
+  "url": "https://www.livemint.com/politics/news/inside-ys-jagan-mohan-reddys-i-pac-driven-lok-sabha-and-assembly-election-campaign-in-andhra-pradesh-5-points-11713173695548.html",
+  "title": "Grassroots focus, cinematic posters: How I-PAC powers Jagan Mohan Reddy's poll campaign in movie-loving Andhra - 5 points",
+  "publisher": "Mint",
+  "type": "news",
+  "domain": "livemint.com",
+  "trust_tier": "B",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-004"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "Sca581f",
   "url": "https://www.news18.com/elections/local-body/telangana/municipal-election-result/",
   "title": "Telangana Municipal Election Results 2026 (News18 / India TV via search)",
@@ -5028,6 +5546,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "Scb256a",
+  "url": "https://arxiv.org/abs/2303.10130",
+  "title": "GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models",
+  "publisher": "arXiv (Eloundou, Manning, Mishkin, Rock; published in Science 2024)",
+  "type": "research",
+  "domain": "arxiv.org",
+  "trust_tier": "C",
+  "trust_reason": "The skeptic wins: preprints are not peer-reviewed, and corporate authorship from Microsoft Research does not substitute for review, especially where the lab has a commercial stake in the AI claims.",
+  "trust_condition": "Upgrade to A only when the peer-reviewed published version is cited.",
+  "facts": [
+   "WS15-027"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "Scb2b37",
   "url": "https://www.legislative.gov.in/static/uploads/2025/07/bc1af8cb87510787b60a5801af2c36a8.pdf",
   "title": "The Representation of the People Act, 1951, s.8(1)-(3) (consolidated PDF)",
@@ -5057,6 +5591,22 @@
   "trust_condition": "",
   "facts": [
    "WS14-301"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "Scbc37a",
+  "url": "https://timesofindia.indiatimes.com/city/hyderabad/lok-sabha-elections-2019-iit-iim-grads-of-ipac-power-ysrc-war-room-for-high-octane-election-campaign/articleshow/68555578.cms",
+  "title": "Lok Sabha elections 2019: IIT, IIM grads of IPAC power YSRC war room for high octane election campaign",
+  "publisher": "The Times of India",
+  "type": "news",
+  "domain": "timesofindia.indiatimes.com",
+  "trust_tier": "B",
+  "trust_reason": "Rubric-named national daily with corrections practice; party-supplied membership numbers must be attributed.",
+  "trust_condition": "B for news reports, C for opinion, blogs and Brand Connect/advertorials.",
+  "facts": [
+   "WS15-003"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -5218,6 +5768,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "Sd069ef",
+  "url": "https://indianexpress.com/article/india/it-firm-working-on-app-for-tdp-stole-data-of-andhra-voters-say-cops-5611073/",
+  "title": "IT firm working on app for TDP 'stole' data of Andhra voters, say cops",
+  "publisher": "The Indian Express",
+  "type": "news",
+  "domain": "indianexpress.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: a rubric-listed major national daily with a readers' editor and corrections policy.",
+  "trust_condition": "B for news; C for opinion; tallies are provisional, so verify ward counts and symbol rules against SEC/ECI.",
+  "facts": [
+   "WS15-015"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "Sd07d3f",
   "url": "https://en.wikipedia.org/wiki/Praja_Rajyam_Party",
   "title": "Praja Rajyam Party",
@@ -5281,6 +5847,22 @@
    "WS2-032",
    "WS2-033",
    "WS2-036"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "Sd27066",
+  "url": "https://www.cnbctv18.com/india/politics/can-tech-change-how-political-parties-reward-their-grassroots-workers-nara-lokeshs-mytdp-experiment-20041842.htm",
+  "title": "Can tech change how political parties reward their grassroots workers? Nara Lokesh's MyTDP experiment",
+  "publisher": "CNBC-TV18",
+  "type": "news",
+  "domain": "cnbctv18.com",
+  "trust_tier": "B",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-011"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -5887,6 +6469,22 @@
   "link_status": "ok"
  },
  {
+  "sid": "Sed6898",
+  "url": "https://www.thehansindia.com/telangana/congress-to-launch-talent-hunt-to-pick-tpcc-media-team-1041319",
+  "title": "Congress to launch 'Talent Hunt' to pick TPCC media team",
+  "publisher": "The Hans India",
+  "type": "news",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS15-018"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
   "sid": "Sedfe33",
   "url": "https://rgupta.substack.com/p/how-to-remake-a-political-party",
   "title": "How to Remake a Political Party",
@@ -5931,6 +6529,22 @@
   "trust_condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
   "facts": [
    "WS2-031"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "See4baa",
+  "url": "https://www.ambitionbox.com/profile/hr-executive-salary",
+  "title": "HR Executive salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS15-040"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -6103,6 +6717,22 @@
   "trust_condition": "Pointer only; take MPTC/ZPTC counts from the Telangana SEC.",
   "facts": [
    "WS3-046"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "Sf1b491",
+  "url": "https://www.indianpac.com/careers/view-job/cDJG3eAi9toGLMH",
+  "title": "I-PAC Careers - Digital Communication (Hyderabad)",
+  "publisher": "I-PAC (Indian Political Action Committee) career portal",
+  "type": "official",
+  "domain": "indianpac.com",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-005"
   ],
   "archive_url": "",
   "link_status": "ok"
@@ -6416,6 +7046,22 @@
   "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
   "facts": [
    "WS2-042"
+  ],
+  "archive_url": "",
+  "link_status": "ok"
+ },
+ {
+  "sid": "Sff7b7e",
+  "url": "https://www.onetonline.org/link/summary/27-3031.00",
+  "title": "O*NET OnLine summary reports: Public Relations Specialists, Marketing Managers, Advertising and Promotions Managers, News Analysts, Reporters, and Journalists",
+  "publisher": "O*NET Resource Center, US Department of Labor / NCRC",
+  "type": "official",
+  "domain": "onetonline.org",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS15-032"
   ],
   "archive_url": "",
   "link_status": "ok"

@@ -32,3 +32,11 @@ Why: the site build needs kg/exports outside site/, so the project root must be 
 ## ADR-008 — Hosting moves to GitHub Pages (2026-12-20)
 Decision: supersedes ADR-007. Host on GitHub Pages via .github/workflows/pages.yml (push to main → npm ci, npm test, npm run build in site/ → deploy site/dist). vercel.json and .vercelignore removed.
 Why: user asked for GitHub Pages instead of Vercel. The single-file build with base './' works under the /party-launch-tg-ap/ subpath unchanged; kg/exports is committed, so CI can run the prebuild sync.
+
+## ADR-009 — Teams as first-class KG nodes; AI-share corrections (2026-12-20)
+Decision: add 8 Team nodes (front-end/public-facing, back-end/operations, technical, marketing & comms, sales & growth, analysis & research, legal, finance) and a `team` on every role; add 19 sourced staff roles from WS15 (tech lead, app developer, CRM admin, data engineer, cybersecurity, devops, brand, digital ads, creator outreach, fact-check, membership drive, alliances, policy research, opposition research, GIS, sentiment, office manager, HR/people ops, candidate coordinator); web-dev and ux-designer report to tech-lead. Correct three AI shares using Microsoft Research occupation-level applicability scores: fundraising 10–25, accountant 40–60, IT-cell 25–45. Leave video-editor, graphic-designer and strategist unchanged with a note (text-chat dataset under-measures image/video generation).
+Why: user asked for a team-by-team chart (front end, back end, technical, marketing, sales, analysis) with responsibilities and AI share. Unsourced salaries stay null and show as "not sourced" rather than being invented.
+
+## ADR-010 — Source repair policy (2026-12-20)
+Decision: kg/check_links.py checks every source; kg/curated/source-fixes.json corrects URLs, adds Wayback archive links, and drops sources that can't be verified. A fact whose source is dropped is re-sourced (research fact with `replaces`) or removed. A corrected URL equal to an existing source merges into it. link_status and archive_url are exported and shown on the site.
+Why: user asked for sources "added perfectly, completely, in a verified way".

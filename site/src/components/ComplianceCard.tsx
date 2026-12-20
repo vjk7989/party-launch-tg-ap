@@ -5,7 +5,7 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/component
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
 import { FactChip } from '@/components/FactChip'
 import { TrustBadge } from '@/components/TrustBadge'
-import { formatMoney, getPhase, getRole, slug, type Requirement } from '@/lib/data'
+import { formatMoney, getPhase, getRole, REQ_STATUS_LABEL, reqStatus, slug, type Requirement } from '@/lib/data'
 import { SEVERITY_LABEL, authorityGroup, categoryOf, hasPenalty, portalHref } from '@/lib/compliance'
 import { cn } from '@/lib/utils'
 
@@ -31,6 +31,8 @@ export function ComplianceCard({ req }: { req: Requirement }) {
   const allNotes = (req.notes ?? []).map((s) => s?.trim()).filter(Boolean)
   const notes = allNotes.filter((s) => s.length >= 25 && !JUNK_NOTE.test(s))
   const research = allNotes.filter((s) => !notes.includes(s))
+  const status = reqStatus(req)
+  const openQs = (req.open_questions ?? []).filter((s) => s?.trim())
   const unverified = (req.unverified_notes ?? []).filter((s) => s?.trim())
   const filers = (req.filed_by ?? []).map((id) => ({ id, role: getRole(id) }))
   const id = slug(req.id)
@@ -52,7 +54,7 @@ export function ComplianceCard({ req }: { req: Requirement }) {
       <header className="space-y-2">
         <div className="flex flex-wrap items-center gap-1.5">
           <Badge variant="secondary" className="rounded-full">{categoryOf(req)}</Badge>
-          {req.verified === false && <Badge variant="secondary" className="rounded-full border-warn/50 text-warn">Unverified</Badge>}
+          <Badge variant="outline" className={cn('rounded-full', status === 'verified' ? 'border-ok/50 text-ok' : 'border-warn/50 text-warn')}>{REQ_STATUS_LABEL[status]}</Badge>
           {hasPenalty(req) && <SeverityBadge severity={req.penalty!.severity} />}
         </div>
         <h3 className="text-lg font-semibold leading-snug">
@@ -115,6 +117,13 @@ export function ComplianceCard({ req }: { req: Requirement }) {
         <div role="note" className="rounded-xl border border-warn/40 bg-warn/10 p-3 text-sm text-warn">
           <p className="font-semibold">Unverified</p>
           <ul className="list-disc space-y-1 pl-4">{unverified.map((n, i) => <li key={i}>{n}</li>)}</ul>
+        </div>
+      )}
+
+      {openQs.length > 0 && (
+        <div role="note" className="rounded-xl border border-warn/40 bg-warn/10 p-3 text-sm text-warn">
+          <p className="font-semibold">Still open</p>
+          <ul className="list-disc space-y-1 pl-4">{openQs.map((n, i) => <li key={i}>{n}</li>)}</ul>
         </div>
       )}
 

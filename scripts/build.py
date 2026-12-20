@@ -131,7 +131,7 @@ SEV = {"disqualification": "disqualification", "criminal": "criminal", "loss-of-
 
 def ch_compliance(n):
     out = [f"<h2>{n}. Compliance by phase</h2>",
-           "<p>Generated from the knowledge graph. Each table lists what the party or its candidates must file, with the official fee, our estimate of the professional cost, and the penalty for default. Items marked <span class=\"badge low\">Unverified</span> rest on sources that could not be opened; treat them as leads, not as law.</p>"]
+           "<p>Generated from the knowledge graph. Each table lists what the party or its candidates must file, with the official fee, our estimate of the professional cost, and the penalty for default. Items marked <span class=\"badge low\">Unverified</span> rest on sources that could not be opened; treat them as leads, not as law. Items marked Verified, open questions rest on opened sources, with the open questions listed under the item.</p>"]
     for t in THR:
         if t.get("caveat"):
             out.append(f'<aside class="callout"><b>Caveat: {esc(t["label"])}</b> ({esc(t["rule"])}; TG {esc(t["value"]["TG"])}, AP {esc(t["value"]["AP"])} {esc(t["unit"])})<p>{esc(t["caveat"])} {chips(t["fact_ids"])}</p></aside>')
@@ -140,12 +140,18 @@ def ch_compliance(n):
         rs = [r for r in REQS if r["phase"] == ph["id"]]
         rows = []
         for r in rs:
-            flag = "" if r["verified"] else ' <span class="badge low">Unverified</span>'
+            st = r.get("status") or ("verified" if r["verified"] else "unverified")
+            flag = ' <span class="badge low">Unverified</span>' if st == "unverified" else ""
+            status = ""
+            if st == "verified-open":
+                status = ' <span class="badge medium">Verified, open questions</span>'
+            if r.get("open_questions"):
+                status += '<ul class="resp">' + "".join(f"<li>Open: {esc(re.sub(r"^WS9-\d+ ", "", q))}</li>" for q in r["open_questions"]) + "</ul>"
             pen = r["penalty"] or {}
             rows.append([f'{esc(r["name"])}{flag}', esc(r["form"]) or "&ndash;", esc(r["authority"]) or "&ndash;", esc(r["due"]) or "&ndash;",
                          money(r["fee_text"]), money(r["pro_cost_text"]),
-                         f'{esc(pen.get("text"))} ({esc(SEV.get(pen.get("severity"), pen.get("severity")))})' if pen else "&ndash;", chips(r["fact_ids"])])
-        out.append(f'<h3>{esc(ph["name"])}</h3><p class="grey">{esc(ph["goal"])}. {len(rs)} requirements, {sum(1 for r in rs if not r["verified"])} unverified.</p>' + table(heads, rows, "ctab"))
+                         f'{esc(pen.get("text"))} ({esc(SEV.get(pen.get("severity"), pen.get("severity")))})' if pen else "&ndash;", chips(r["fact_ids"]) + status])
+        out.append(f'<h3>{esc(ph["name"])}</h3><p class="grey">{esc(ph["goal"])}. {len(rs)} requirements, {sum(1 for r in rs if (r.get("status") or "verified") == "verified-open")} verified with open questions, {sum(1 for r in rs if not r["verified"])} unverified.</p>' + table(heads, rows, "ctab"))
     sums = lambda key, pid: [sum((r[key] or {}).get(k) or 0 for r in REQS if r["phase"] == pid) for k in ("min", "max")]
     cost = {c["phase"]: c for c in COSTS}
     rows = []
@@ -156,17 +162,71 @@ def ch_compliance(n):
                + table(["Phase", "Official fees, sum of items", "Professional cost, sum of items", "Phase total estimate"], rows))
     return "".join(out)
 
+TEAMS = EX("teams")
+HC = re.compile(r"^(\d+)(?:-(\d+))?")
+def hc_parse(v):
+    m = HC.match(v or "")
+    if not m: return None
+    lo = int(m[1]); hi = int(m[2] or m[1])
+    return lo, hi, bool(re.search(r"\+|outsourced|\(", v[m.end():]))
+def hc_fmt(lo, hi, plus=False):
+    return (f"{lo:,}" if lo == hi else f"{lo:,}-{hi:,}") + ("+" if plus else "")
+def role_hc(r):
+    """Return {state: {stage: str}} or None, plus a text for the table cell."""
+    by = r.get("headcount_by_state")
+    if by:
+        cell = "<br>".join(f'<b>{st}</b> ' + " / ".join(esc(by[st][g]) if by[st] and by[st].get(g) is not None else "&ndash;" for g in STAGES) if by.get(st) else f"<b>{st}</b> not sourced" for st in ("TG", "AP"))
+        return by, cell
+    h = r.get("headcount")
+    if h:
+        return {st: h for st in ("TG", "AP")}, "both states: " + " / ".join(esc(h[g]) for g in STAGES)
+    return None, esc(r.get("headcount_note")) or "&ndash;"
+STAGES = ("lean", "launch", "election")
+def role_cost(r):
+    if r["cost_kind"] in ("volunteer", "office-bearer"): return "unpaid (" + ("volunteer" if r["cost_kind"] == "volunteer" else "office-bearer") + ")"
+    m = r.get("monthly_cost_inr")
+    if not m: return "not sourced"
+    return " / ".join(f"Rs {m[g]['min']:,.0f}&ndash;{m[g]['max']:,.0f}" if m.get(g) else "&ndash;" for g in STAGES) + " per month"
+
+def team_totals(t, rid):
+    tot = {st: {g: [0, 0, False] for g in STAGES} for st in ("TG", "AP")}
+    for r in (rid[i] for i in t["role_ids"] if i in rid):
+        by, _ = role_hc(r)
+        for st in ("TG", "AP"):
+            for g in STAGES:
+                v = hc_parse(((by or {}).get(st) or {}).get(g)) if by else None
+                if v: tot[st][g][0] += v[0]; tot[st][g][1] += v[1]; tot[st][g][2] |= v[2]
+                elif by is None or (by.get(st) or {}).get(g) is None: tot[st][g][2] = True
+    return tot
+def ch_staffing():
+    rid = {r["id"]: r for r in ROLES}
+    rows = []
+    for t in TEAMS:
+        tot = team_totals(t, rid)
+        rows.append([esc(t["label"])] + [" / ".join(hc_fmt(*tot[st][g]) for g in STAGES) for st in ("TG", "AP")])
+    return table(["Team", "TG: lean / launch / election", "AP: lean / launch / election"], rows)
+
 def ch_org(n):
-    kids = {}
-    for r in ROLES: kids.setdefault(r["reports_to"], []).append(r)
-    def node(r):
-        resp = "".join(f"<li>{esc(x)}</li>" for x in r["responsibilities"] or [])
-        sub = "".join(node(k) for k in kids.get(r["id"], []))
-        return f'<li><b>{esc(r["name"])}</b> <span class="grey">{esc(GROUP.get(r["group"], ""))}</span> {chips(r["fact_ids"])}' + (f'<ul class="resp">{resp}</ul>' if resp else "") + (f"<ul>{sub}</ul>" if sub else "") + "</li>"
-    roots = [r for r in ROLES if not r["reports_to"]]
-    out = [f"<h2>{n}. Organisation and AI share</h2>", "<h3>Role tree</h3><p>The tree runs from the president down. Each role reports to the one above it.</p>",
-           '<ul class="tree">' + "".join(node(r) for r in roots) + "</ul>", "<h3>AI share by role</h3>",
-           "<p>Share is the portion of the role's work that AI tools could take over. <b>Estimate</b> marks an illustrative expert judgement, not a measurement.</p>"]
+    rid = {r["id"]: r for r in ROLES}
+    out = [f"<h2>{n}. Organisation and AI share</h2>",
+           f"<p>The party is organised into {len(TEAMS)} teams. Each team below has a description, a table of its roles, and a summary of how many people it needs at each stage of growth in Telangana (TG) and Andhra Pradesh (AP). Headcount is shown as <b>lean / launch / election</b>: lean is the pre-registration core, launch is the first year after registration, election is the campaign. The president is the root of the reporting tree; each role names the role it reports to.</p>",
+           "<p><b>Method for AI share.</b> The share is the portion of a role's tasks that AI tools could automate or speed up. It starts from occupation-level applicability scores in Microsoft Research's study of generative-AI use (WS15-002) and from our workstream-10 method (WS10 role analysis). Role mapping and the percentage ranges are <b>estimates</b>, not measurements: no study measures AI share for Indian party roles. Headcount ranges for field roles multiply per-unit staffing by the number of constituencies, mandals or booths, with a stated share of units covered at each stage (also an estimate). Monthly cost is per-person market pay times headcount, and unpaid posts show no cost.</p>"]
+    for t in TEAMS:
+        rs = [rid[i] for i in t["role_ids"] if i in rid]
+        rows, tot = [], team_totals(t, rid)
+        for r in rs:
+            by, cell = role_hc(r)
+            a = r["ai"]
+            ai = f'{a["share_min"]:g}&ndash;{a["share_max"]:g}% ' + ("(estimate)" if a.get("is_estimate") else "(sourced)") if a else "&ndash;"
+            parent = rid.get(r["reports_to"])
+            rows.append([f'<b>{esc(r["name"])}</b>', esc(parent["name"]) if parent else "&ndash; (top of tree)", cell, esc(r["cost_kind"]), role_cost(r), ai, chips((r["fact_ids"] or []) + ((a or {}).get("fact_ids") or []))])
+        stage = "".join(
+            f'<tr><th scope="row">{st}</th>' + "".join(f"<td>{hc_fmt(tot[st][g][0], tot[st][g][1], tot[st][g][2])}</td>" for g in STAGES) + "</tr>" for st in ("TG", "AP"))
+        out.append(f'<h3>{esc(t["label"])}</h3><p>{esc(t["description"])} {chips(t["fact_ids"])}</p>'
+                   + table(["Role", "Reports to", "Headcount, lean / launch / election", "Cost kind", "Monthly cost, lean / launch / election", "AI share", "Facts"], rows, "ctab")
+                   + f'<p><b>Staffing by stage ({len(rs)} roles).</b> A "+" means at least that many (open-ended or unsourced counts are not added).</p>'
+                   + f'<div class="tw"><table class="stack"><thead><tr><th>State</th><th>Lean</th><th>Launch</th><th>Election</th></tr></thead><tbody>{stage}</tbody></table></div>')
+    out.append("<h3>What AI can and cannot take over, by role</h3><p>Tasks per role, grouped by how AI would be used.</p>")
     rows = []
     for r in ROLES:
         a = r["ai"]
@@ -187,17 +247,19 @@ def ch_lessons(n):
         out.append(f"<h3>{title}</h3>" + table(["Lesson", "Evidence", "Implication", "Facts"], rows, "ctab"))
     return "".join(out)
 
-GROUP = {"grp:leadership": "Leadership", "grp:state": "State org and wings", "grp:field": "Field", "grp:backend": "Backend"}
 by_tier = lambda xs: Counter(x["trust_tier"] for x in xs)
 def tiers(c): return ", ".join(f"{c[k]} tier {k}" for k in "ABCX" if c.get(k))
 stype = Counter(s["type"] for s in data["sources"])
+LS = Counter(s.get("link_status") for s in data["sources"])
 KG_TEXT = {
     "{{METHODS_CH}}": str(METHODS_CH),
     "{{KG_SOURCES}}": f'{len(data["facts"])} facts from {len(data["sources"])} sources ({", ".join(f"{stype[k]} {k}" for k in ("official", "legal", "research", "news", "social") if stype[k])}) are listed in `dossier/data.json` and in the source register below. Facts the knowledge graph excludes (superseded, tier X or refuted) are not counted or cited.',
     "{{KG_TIERS}}": f'facts: {tiers(by_tier(data["facts"]))}; sources: {tiers(by_tier(data["sources"]))}. Tier A is official, legal or peer-reviewed; B is a major outlet or think tank; C is regional, social or aggregator material and counts as "reported" only.',
-    "{{KG_WEAK}}": f'{len(WEAK)} laws or requirements have no opened tier A or B fact behind them: ' + "; ".join(w["label"] for w in WEAK) + ".",
+    "{{KG_WEAK}}": (f'{len(WEAK)} laws or requirements have no opened tier A or B fact behind them: ' + "; ".join(w["label"] for w in WEAK) + ".") if WEAK else "0. Every law, requirement and threshold in the knowledge graph has at least one opened tier A or B fact behind it.",
+    "{{KG_LINKS}}": f'all {len(data["sources"])} sources were link-checked: {LS["ok"]} opened (ok), {LS["blocked"]} blocked automated access (bot-blocked; shown as "blocked" in the register), {LS["error"]} returned an error, {LS["dead"]} are dead links, and {LS["none"]} have no URL (our own estimates). {sum(1 for s in data["sources"] if s.get("archive_url"))} sources also have an archive copy, linked in the register.' + "".join(f' {k}: {v}.' for k, v in LS.items() if k not in ("ok", "blocked", "error", "dead", "none")),
 }
 sections = []
+STAFF = ch_staffing()
 def add_section(n, h):
     extra = REGISTER if n == METHODS_CH else ""
     sections.append(f'<section class="band" id="ch-{n}"><div class="wrap prose">{h}{extra}</div></section>')
@@ -205,7 +267,7 @@ for n, c in enumerate(chap_md[:11], 1):
     h = conv(c)
     if n == 10:
         h = h.replace("<p><em>", '<p class="note"><em>', 1)
-    add_section(n, h)
+    add_section(n, h.replace("<p>@@STAFF@@</p>", STAFF))
 for n, f in ((12, ch_compliance), (13, ch_org), (14, ch_lessons)):
     add_section(n, bare(f(n)))
 _m = chap_md[11]
@@ -213,7 +275,7 @@ for k, v in KG_TEXT.items(): _m = _m.replace(k, v)
 add_section(METHODS_CH, conv(re.sub(r"(?m)^## 12\.", f"## {METHODS_CH}.", _m)))
 
 reg_items = "".join(
-    f'<li><b>{esc(s["sid"])}</b> {esc(s["title"])} <span class="pub">({esc(s["publisher"])}; {esc(s["type"])}; tier {esc(s["trust_tier"])})</span><br><span class="u">{esc(s["url"])}</span></li>'
+    f'<li><b>{esc(s["sid"])}</b> {esc(s["title"])} <span class="pub">({esc(s["publisher"])}; {esc(s["type"])}; tier {esc(s["trust_tier"])})</span><br><span class="u">{esc(s["url"])}</span>{(' <span class="pub">Archive: </span><span class="u">' + esc(s["archive_url"]) + "</span>") if s.get("archive_url") else ""}{(' <span class="pub">[' + ("bot-blocked" if s["link_status"] == "blocked" else s["link_status"]) + "]</span>") if s.get("link_status") in ("blocked", "dead", "error") else ""}</li>'
     for s in data["sources"])
 print_reg = f'<section class="band print-only" id="register-print"><div class="wrap"><h2>Source register: full listing</h2><p>{len(data["sources"])} sources. Fact IDs are listed in data.json.</p><ol class="regl">{reg_items}</ol></div></section>'
 

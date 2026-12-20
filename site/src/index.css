@@ -98,11 +98,19 @@
     --chart-4: var(--ok);
     --chart-5: var(--warn);
     --radius: 1rem;
-    --ai-1: color-mix(in oklab, var(--primary) 12%, transparent);
-    --ai-2: color-mix(in oklab, var(--primary) 28%, transparent);
-    --ai-3: color-mix(in oklab, var(--primary) 48%, transparent);
-    --ai-4: color-mix(in oklab, var(--primary) 70%, transparent);
+    --ai-1: color-mix(in oklab, var(--primary) 12%, var(--card));
+    --ai-2: color-mix(in oklab, var(--primary) 28%, var(--card));
+    --ai-3: color-mix(in oklab, var(--primary) 48%, var(--card));
+    --ai-4: color-mix(in oklab, var(--primary) 70%, var(--card));
     --ai-5: var(--primary);
+    --team-front-end: hsl(259 60% 38%);
+    --team-back-end: hsl(190 60% 38%);
+    --team-technical: hsl(215 60% 38%);
+    --team-marketing: hsl(325 60% 38%);
+    --team-sales-growth: hsl(32 60% 38%);
+    --team-analysis: hsl(158 60% 38%);
+    --team-legal: hsl(4 60% 38%);
+    --team-finance: hsl(85 60% 38%);
 }
 
 .dark, :root[data-theme=dark] {
@@ -140,6 +148,19 @@
     --sidebar-ring: hsl(259 80% 74%);
     --chart-2: hsl(259 65% 62%);
     --chart-3: hsl(259 75% 80%);
+    --ai-1: color-mix(in oklab, var(--primary) 12%, var(--card));
+    --ai-2: color-mix(in oklab, var(--primary) 28%, var(--card));
+    --ai-3: color-mix(in oklab, var(--primary) 48%, var(--card));
+    --ai-4: color-mix(in oklab, var(--primary) 70%, var(--card));
+    --ai-5: var(--primary);
+    --team-front-end: hsl(259 60% 68%);
+    --team-back-end: hsl(190 60% 68%);
+    --team-technical: hsl(215 60% 68%);
+    --team-marketing: hsl(325 60% 68%);
+    --team-sales-growth: hsl(32 60% 68%);
+    --team-analysis: hsl(158 60% 68%);
+    --team-legal: hsl(4 60% 68%);
+    --team-finance: hsl(85 60% 68%);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -178,6 +199,19 @@
     --sidebar-ring: hsl(259 80% 74%);
     --chart-2: hsl(259 65% 62%);
     --chart-3: hsl(259 75% 80%);
+    --ai-1: color-mix(in oklab, var(--primary) 12%, var(--card));
+    --ai-2: color-mix(in oklab, var(--primary) 28%, var(--card));
+    --ai-3: color-mix(in oklab, var(--primary) 48%, var(--card));
+    --ai-4: color-mix(in oklab, var(--primary) 70%, var(--card));
+    --ai-5: var(--primary);
+    --team-front-end: hsl(259 60% 68%);
+    --team-back-end: hsl(190 60% 68%);
+    --team-technical: hsl(215 60% 68%);
+    --team-marketing: hsl(325 60% 68%);
+    --team-sales-growth: hsl(32 60% 68%);
+    --team-analysis: hsl(158 60% 68%);
+    --team-legal: hsl(4 60% 68%);
+    --team-finance: hsl(85 60% 68%);
   }
 }
 

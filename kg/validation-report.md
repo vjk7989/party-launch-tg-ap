@@ -9,33 +9,35 @@ Generated 2026-12-20 by kg/build_kg.py.
 | Authority | 27 |
 | Body | 8 |
 | CostItem | 7 |
-| Fact | 751 |
+| Fact | 797 |
 | LegalProvision | 62 |
 | Lesson | 65 |
 | Party | 12 |
 | Phase | 10 |
 | Requirement | 34 |
 | Risk | 4 |
-| Role | 47 |
+| Role | 66 |
 | RoleGroup | 4 |
-| Source | 378 |
+| Source | 418 |
+| Team | 8 |
 | Threshold | 9 |
 
 | Edge type | n |
 |---|---|
 | APPLIES_TO | 11 |
 | BASED_ON | 66 |
-| CITES | 751 |
+| CITES | 797 |
 | FILED_WITH | 34 |
 | ILLUSTRATES | 21 |
 | IN_PHASE | 41 |
-| MEMBER_OF | 47 |
-| REPORTS_TO | 46 |
+| IN_TEAM | 66 |
+| MEMBER_OF | 66 |
+| REPORTS_TO | 65 |
 | RESPONSIBLE_FOR | 36 |
-| SUPPORTED_BY | 1114 |
+| SUPPORTED_BY | 1496 |
 | UNLOCKS | 9 |
 
-Trust verdicts applied to 334 sources; 4 on default tier.
+Trust verdicts applied to 360 sources; 17 on default tier.
 
 ## Checks
 
@@ -49,16 +51,18 @@ Trust verdicts applied to 334 sources; 4 on default tier.
 | Rule 4: tier-C-only support on legal/fee/threshold/count nodes | pass | 0 |
 | Rule 4b: unopened-only support on requirement/threshold/body/law nodes | pass | 0 |
 | Rule 5: no node relies on a tier X source | pass | 0 |
+| Rule 6c: every role has cost_kind and a headcount, headcount_rule or headcount_note | pass | 0 |
+| Rule 6b: every role in exactly one team; every team has a role and a fact | pass | 0 |
 | Rule 6: role tree: one root role:president, no cycles, group set | pass | 0 |
 | Rule 7: ids stable vs previous graph.json | pass | 0 |
 | Facts excluded (no URL and not estimate / superseded / tier X) | info | 164 |
 | Facts superseded by hardening facts | info | 126 |
-| Facts marked opened=false | info | 112 |
-| Sources on default tier (no trust verdict yet) | info | 4 |
-| Sources tiered by government-domain rule (no debate verdict) | info | 40 |
+| Facts marked opened=false | info | 114 |
+| Sources on default tier (no trust verdict yet) | info | 17 |
+| Sources tiered by government-domain rule (no debate verdict) | info | 41 |
 | Roles without matching WS10 ROLE fact | info | 0 |
 | WS10 ROLE facts without matching role | info | 0 |
-| Requirements marked verified=false | info | 6 |
+| Requirements marked verified=false | info | 0 |
 | Requirements without a filed_by role | info | 11 |
 | Requirements with unparseable fee or pro cost (raw text kept) | info | 5 |
 
@@ -358,14 +362,27 @@ Trust verdicts applied to 334 sources; 4 on default tier.
 - WS9-197
 - WS9-198
 
-### Sources on default tier (no trust verdict yet) (4)
+### Sources on default tier (no trust verdict yet) (17)
 
+- cnbctv18.com
+- forbesindia.com
+- github.com
+- indianpac.com
+- indianpac.com
 - indiatoday.in
 - khaitanco.com
+- livemint.com
+- onetonline.org
+- onetonline.org
+- onetonline.org
+- onetonline.org
+- onetonline.org
+- onetonline.org
 - rbi.org.in
 - registry.in
+- restofworld.org
 
-### Sources tiered by government-domain rule (no debate verdict) (40)
+### Sources tiered by government-domain rule (no debate verdict) (41)
 
 - aphc.gov.in
 - api.sci.gov.in
@@ -398,6 +415,7 @@ Trust verdicts applied to 334 sources; 4 on default tier.
 - ptax.tgct.gov.in
 - roharyana.esic.gov.in
 - srosalem.esic.gov.in
+- telangana.gov.in
 - tgct.gov.in
 - tgct.gov.in
 - tgct.gov.in
@@ -407,15 +425,6 @@ Trust verdicts applied to 334 sources; 4 on default tier.
 - tsec.gov.in
 - vijayawadapolice.ap.gov.in
 - zpananthapuramu.ap.gov.in
-
-### Requirements marked verified=false (6)
-
-- req:sec-29a-registration-application-annexures-public-
-- req:party-pan-entity-pan-form-49a-is-for-individuals-e
-- req:itr-7-political-party-return
-- req:candidate-bank-account-expenditure-register-accoun
-- req:professional-tax-registration-and-deduction-tg-ap
-- req:gst-registration-if-applicable
 
 ### Requirements without a filed_by role (11)
 

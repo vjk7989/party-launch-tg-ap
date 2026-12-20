@@ -1,8 +1,11 @@
 import { ChevronRight } from 'lucide-react'
-import { Badge } from '@/components/ui/badge'
+import { AIShareMeter } from '@/components/AIShareMeter'
 import { HoverCard, HoverCardContent, HoverCardTrigger } from '@/components/ui/hover-card'
 import { cn } from '@/lib/utils'
-import { slug, type Role, type RoleGroup } from '@/lib/data'
+import { useAppState } from '@/hooks/useAppState'
+import { formatCount, roleHeadcount, slug, type Role, type RoleGroup, type StateCode } from '@/lib/data'
+
+export type Stage = 'lean' | 'launch' | 'election'
 
 export const GROUP_META: Record<RoleGroup, { label: string; color: string; dashed: boolean }> = {
   'grp:leadership': { label: 'Leadership', color: 'var(--primary)', dashed: false },
@@ -10,6 +13,13 @@ export const GROUP_META: Record<RoleGroup, { label: string; color: string; dashe
   'grp:field': { label: 'Field hierarchy', color: 'var(--warn)', dashed: false },
   'grp:backend': { label: 'Backend and war room', color: 'var(--ap)', dashed: true },
 }
+
+export const teamId = (r: Role) => r.team ?? ''
+export const teamSlug = (id: string) => id.replace(/^team:/, '')
+export const teamColor = (id: string) => `var(--team-${teamSlug(id)}, var(--primary))`
+/** Short label: text before " - ". */
+export const teamShort = (label: string) => label.split(' - ')[0]
+export const roleTeamLabel = (r: Role) => teamShort(r.team_label ?? '')
 
 export const aiMid = (r: Role) => (r.ai ? (r.ai.share_min + r.ai.share_max) / 2 : null)
 /** Heat bin 1..5 by midpoint in 20-point bins. */
@@ -19,18 +29,26 @@ export const heatBin = (r: Role) => {
 }
 export const aiRange = (r: Role) => (r.ai ? `${Number(r.ai.share_min.toFixed(1))}-${Number(r.ai.share_max.toFixed(1))}%` : null)
 
-function headcountLabel(r: Role): string | null {
+/** Headcount for a stage and state, en-IN formatted; null when not sourced. */
+export function stageHeadcount(r: Role, stage: Stage, state: StateCode): string | null {
   const h = r.headcount
-  if (!h) return null
-  if ('raw' in h) return null
-  return `${h.lean} lean`
+  if (h && 'raw' in h && !r.headcount_by_state) return h.raw
+  const c = roleHeadcount(r, stage, state)
+  return c ? formatCount(c) : null
+}
+
+export function TeamDot({ id }: { id: string }) {
+  return <span className="size-2.5 shrink-0 rounded-full" style={{ background: teamColor(id) }} aria-hidden />
 }
 
 export function RolePreview({ role }: { role: Role }) {
   return (
     <div className="space-y-2">
       <p className="font-semibold">{role.name}</p>
-      <p className="text-xs text-muted-foreground">{GROUP_META[role.group].label}</p>
+      <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
+        <TeamDot id={teamId(role)} />
+        {roleTeamLabel(role) || GROUP_META[role.group].label}
+      </p>
       <ul className="list-disc space-y-1 pl-4 text-sm">
         {role.responsibilities.slice(0, 3).map((x) => (
           <li key={x}>{x}</li>
@@ -45,7 +63,7 @@ export function RolePreview({ role }: { role: Role }) {
           <span className="text-muted-foreground">No AI estimate yet</span>
         )}
       </p>
-      <p className="text-xs text-muted-foreground">Click or press Enter for full details.</p>
+      <p className="text-xs text-muted-foreground">Click or press Enter to pin full details.</p>
     </div>
   )
 }
@@ -53,87 +71,72 @@ export function RolePreview({ role }: { role: Role }) {
 export interface RoleNodeProps {
   role: Role
   level: number
-  heat: boolean
+  stage: Stage
   selected: boolean
   tabbable: boolean
   expanded?: boolean // undefined = leaf
-  desktop: boolean
   dimmed?: boolean
   onSelect: (id: string) => void
   onToggle: (id: string) => void
   onFocusItem: (id: string) => void
 }
 
-/** One tree item: 200x72 rounded card with group edge, name, headcount, AI pill. */
-export function RoleNode({ role, level, heat, selected, tabbable, expanded, desktop, dimmed, onSelect, onToggle, onFocusItem }: RoleNodeProps) {
-  const meta = GROUP_META[role.group]
-  const bin = heatBin(role)
-  const hc = headcountLabel(role)
-  const dark = heat && bin !== null && bin >= 4
-  const body = (
-    <button
-      type="button"
-      role="treeitem"
-      id={slug(role.id)}
-      aria-level={level}
-      aria-expanded={expanded}
-      aria-selected={selected}
-      aria-label={`${role.name}${role.ai ? `, AI share ${aiRange(role)}, estimate` : ', no AI estimate yet'}`}
-      tabIndex={tabbable ? 0 : -1}
-      data-role-id={role.id}
-      onClick={() => onSelect(role.id)}
-      onFocus={() => onFocusItem(role.id)}
-      style={{
-        borderLeftColor: meta.color,
-        backgroundColor: heat && bin ? `var(--ai-${bin})` : undefined,
-      }}
-      className={cn(
-        'flex min-h-[72px] flex-1 cursor-pointer flex-col justify-between gap-1 rounded-2xl border border-l-[3px] bg-card p-2.5 text-left shadow-card transition-shadow duration-150 ease-out hover:shadow-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring motion-reduce:transition-none dark:shadow-none',
-        desktop ? 'w-[200px]' : 'w-full',
-        selected && 'ring-2 ring-primary',
-        dark && 'text-primary-foreground',
-        dimmed && 'opacity-45',
-      )}
-    >
-      <span className="line-clamp-2 text-sm font-semibold leading-tight">{role.name}</span>
-      <span className="flex flex-wrap items-center gap-1">
-        <Badge variant="outline" className={cn('rounded-full px-1.5 py-0 text-[0.7rem] tabular-nums', dark && 'border-current text-current')}>
-          {role.ai ? `AI ${aiRange(role)}` : 'AI: n/a'}
-        </Badge>
-        {hc && (
-          <Badge variant="secondary" className="rounded-full px-1.5 py-0 text-[0.7rem] tabular-nums">
-            {hc}
-          </Badge>
-        )}
-      </span>
-    </button>
-  )
+/** One outline row: chevron, wrapped name, team dot + label, headcount, AI mini-bar + range. */
+export function RoleNode({ role, level, stage, selected, tabbable, expanded, dimmed, onSelect, onToggle, onFocusItem }: RoleNodeProps) {
+  const [state] = useAppState()
+  const hc = stageHeadcount(role, stage, state)
+  const range = aiRange(role)
+  const team = teamId(role)
+  const teamLabel = roleTeamLabel(role)
   return (
-    <div className={cn('flex items-stretch gap-1', desktop && 'relative')}>
-      {desktop ? (
-        <HoverCard openDelay={250} closeDelay={80}>
-          <HoverCardTrigger asChild>{body}</HoverCardTrigger>
-          <HoverCardContent className="w-80 rounded-2xl" side="bottom">
-            <RolePreview role={role} />
-          </HoverCardContent>
-        </HoverCard>
-      ) : (
-        body
-      )}
-      {expanded !== undefined && (
+    <div className={cn('flex items-stretch gap-1 transition-opacity duration-150 motion-reduce:transition-none', dimmed && 'opacity-55')}>
+      {expanded !== undefined ? (
         <button
           type="button"
           tabIndex={-1}
           aria-label={`${expanded ? 'Collapse' : 'Expand'} ${role.name}`}
           onClick={() => onToggle(role.id)}
-          className={cn(
-            'inline-flex shrink-0 items-center justify-center rounded-xl text-muted-foreground hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring',
-            desktop ? 'absolute -bottom-3 left-1/2 z-10 size-6 -translate-x-1/2 border bg-card' : 'size-11',
-          )}
+          className="inline-flex size-11 shrink-0 items-center justify-center rounded-xl text-muted-foreground hover:bg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
-          <ChevronRight className={cn('size-4 transition-transform motion-reduce:transition-none', expanded && 'rotate-90')} aria-hidden />
+          <ChevronRight className={cn('size-4 transition-transform duration-150 ease-out motion-reduce:transition-none', expanded && 'rotate-90')} aria-hidden />
         </button>
+      ) : (
+        <span className="size-11 shrink-0" aria-hidden />
       )}
+      <HoverCard openDelay={250} closeDelay={80}>
+        <HoverCardTrigger asChild>
+          <button
+            type="button"
+            role="treeitem"
+            id={slug(role.id)}
+            aria-level={level}
+            aria-expanded={expanded}
+            aria-selected={selected}
+            aria-label={`${role.name}, ${teamLabel}${range ? `, AI share ${range}, estimate` : ', no AI estimate yet'}`}
+            tabIndex={tabbable ? 0 : -1}
+            data-role-id={role.id}
+            onClick={() => onSelect(role.id)}
+            onFocus={() => onFocusItem(role.id)}
+            className={cn(
+              'flex min-h-11 min-w-0 flex-1 cursor-pointer flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border bg-card px-3 py-1.5 text-left transition-shadow duration-150 ease-out hover:shadow-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring motion-reduce:transition-none dark:shadow-none',
+              selected && 'border-primary ring-2 ring-primary',
+            )}
+          >
+            <span className="min-w-0 flex-1 basis-44 break-words text-sm font-semibold leading-snug">{role.name}</span>
+            <span className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
+              <TeamDot id={team} />
+              {teamLabel}
+            </span>
+            <span className={cn('text-xs tabular-nums', hc ? 'font-medium' : 'text-muted-foreground')}>{hc ? `${hc} staff` : 'Headcount not set'}</span>
+            <span className="ml-auto w-44 text-xs tabular-nums">
+              {role.ai ? <AIShareMeter variant="compact" min={role.ai.share_min} max={role.ai.share_max} /> : <span className="block text-right text-muted-foreground">No estimate</span>}
+            </span>
+          </button>
+        </HoverCardTrigger>
+        <HoverCardContent className="w-80 max-w-[calc(100vw-2rem)] rounded-2xl" side="bottom">
+          <RolePreview role={role} />
+        </HoverCardContent>
+      </HoverCard>
     </div>
   )
 }

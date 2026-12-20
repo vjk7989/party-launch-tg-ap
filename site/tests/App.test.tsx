@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { act, render, waitFor } from '@testing-library/react'
+import { act, fireEvent, render, waitFor, within } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import App from '@/App'
 import { setAppState } from '@/hooks/useAppState'
@@ -46,7 +46,17 @@ describe('App render smoke', () => {
 
   it('org chart has role=tree and one node per role with id=slug(role.id)', async () => {
     await renderApp()
+    // Teams is the default view; the outline lives behind the Hierarchy tab and opens to depth 2.
+    const org = document.getElementById('organisation')!
+    await act(async () => {
+      fireEvent.mouseDown(within(org).getByRole('tab', { name: 'Hierarchy' }), { button: 0 })
+    })
+    await act(async () => {
+      fireEvent.click(within(org).getByRole('button', { name: 'Expand all' }))
+    })
     expect(document.querySelectorAll('[role="tree"]').length).toBeGreaterThanOrEqual(1)
+    expect(org.querySelectorAll('[role="treeitem"]')).toHaveLength(roles.length)
+    expect(roles).toHaveLength(66)
     const missing = roles.filter((r) => !document.getElementById(slug(r.id))).map((r) => r.id)
     expect(missing).toEqual([])
     for (const r of roles) {

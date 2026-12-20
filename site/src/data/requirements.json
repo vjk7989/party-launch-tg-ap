@@ -51,6 +51,8 @@
    "WS9-326"
   ],
   "notes": [],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "ECI",
   "authority_id": "auth:eci",
@@ -117,16 +119,18 @@
    "WS9-309"
   ],
   "notes": [],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "CEO/ECI + IT Dept",
   "authority_id": "auth:ceo-eci-it-dept",
   "legal_basis": [
-   "ECI guideline 2014 on accounts",
-   "IT Act"
+   "IT Act",
+   "ECI guideline 2014 on accounts"
   ],
   "legal_basis_ids": [
-   "law:eci-guideline-2014-on-accounts",
-   "law:it-act"
+   "law:it-act",
+   "law:eci-guideline-2014-on-accounts"
   ],
   "filed_by": [
    "role:compliance-ca",
@@ -184,6 +188,8 @@
    "Unrecognised parties may still observe rolls",
    "not confirmed"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-polling",
   "authority": "CEO/DEO/ERO",
   "authority_id": "auth:ceo-deo-ero",
@@ -238,7 +244,7 @@
    "TG",
    "AP"
   ],
-  "verified": false,
+  "verified": true,
   "unverified_notes": [
    "WS9-322 Separate candidate bank account to be opened before nomination (ECI expenditure instructions): Tried: RP Act PDF, CE Rules PDF (no bank-account requirement in either), Manual of Election Law Vol II (only Form 26 asset 'bank account' hits). The separate-account rule sits in ECI expenditure-monitoring instructions/handbook, which could not be opened. Do not cite as statutory."
   ],
@@ -253,6 +259,10 @@
    "WS9-321"
   ],
   "notes": [],
+  "open_questions": [
+   "WS9-322 Separate candidate bank account to be opened before nomination (ECI expenditure instructions)"
+  ],
+  "status": "verified-open",
   "phase": "phase:c-election",
   "authority": "DEO",
   "authority_id": "auth:deo",
@@ -328,6 +338,8 @@
   "notes": [
    "Deposit amounts search snippet"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "Returning Officer",
   "authority_id": "auth:returning-officer",
@@ -396,18 +408,20 @@
   "notes": [
    "sources word it slightly differently"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-polling",
   "authority": "ECI/CEO",
   "authority_id": "auth:eci-ceo",
   "legal_basis": [
+   "SC Lok Prahari 2018",
    "PIF 2018",
-   "RK 2020 order",
-   "SC Lok Prahari 2018"
+   "RK 2020 order"
   ],
   "legal_basis_ids": [
+   "law:sc-lok-prahari-2018",
    "law:pif-2018",
-   "law:rk-2020-order",
-   "law:sc-lok-prahari-2018"
+   "law:rk-2020-order"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -463,6 +477,8 @@
   "notes": [
    "A purely publishing site is not an intermediary; the grievance timings (7 days, 36 hours) apply from 10 Feb 2026 (G.S.R. 120(E)). Registry tariff page is dated 15 Jul 2021; the KYC rule is a site label and the eKYC page was not read (WS14-227)."
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "MeitY",
   "authority_id": "auth:meity",
@@ -535,6 +551,8 @@
    "Exemption for electoral rolls not assumed",
    "Notice and consent duties (ss.3-5, s.6) and the penalty provisions (ss.27-34) come into force 18 months after the Nov 2025 Gazette, about 13-14 May 2027 (G.S.R. 843(E), WS14-224); exact date to confirm. s.17 exemptions were not read for party applicability."
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "Data Protection Board of India",
   "authority_id": "auth:data-protection-board-of-india",
@@ -602,6 +620,8 @@
    "Form numbers per task list",
    "not opened"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-polling",
   "authority": "Returning Officer / Presiding Officer",
   "authority_id": "auth:returning-officer-presiding-officer",
@@ -670,6 +690,8 @@
    "Threshold not confirmed from page",
    "Code s.16(1)(a) default 10%; 12% where notified (S.O. 3582(E) not verified)"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "EPFO",
   "authority_id": "auth:epfo",
@@ -730,6 +752,8 @@
    "Threshold unconfirmed",
    "applies to a party office only if the State notifies its class of establishment"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "ESIC",
   "authority_id": "auth:esic",
@@ -798,6 +822,8 @@
   "notes": [
    "Income-tax exemption conditions"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "CEO of HQ state / ECI",
   "authority_id": "auth:ceo-of-hq-state-eci",
@@ -877,18 +903,20 @@
    "2016 ECI view that omission not a ground to reject (snippet) - check current",
    "The 2016 ECI view (omission not a ground to reject) is outdated: current ECI guidance says a column left blank after notice means the nomination is rejected"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "Returning Officer",
   "authority_id": "auth:returning-officer",
   "legal_basis": [
+   "CE Rules 1961 Rule 4A",
    "SC PUCL/PIF",
-   "RP Act s.33A/125A",
-   "CE Rules 1961 Rule 4A"
+   "RP Act s.33A/125A"
   ],
   "legal_basis_ids": [
+   "law:ce-rules-1961-rule-4a",
    "law:sc-pucl-pif",
-   "law:rp-act-s-33a-125a",
-   "law:ce-rules-1961-rule-4a"
+   "law:rp-act-s-33a-125a"
   ],
   "filed_by": [
    "role:election-agent"
@@ -947,6 +975,8 @@
    "General knowledge",
    "verify"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "Returning Officer",
   "authority_id": "auth:returning-officer",
@@ -1000,7 +1030,7 @@
    "TG",
    "AP"
   ],
-  "verified": false,
+  "verified": true,
   "unverified_notes": [
    "WS9-417 GST applicability to political-party donations and membership fees (circular/ruling): Tried: CBIC FAQ/search, cbic-gst.gov.in notification pages (JS), AAR rulings only on clubs. No CBIC circular or AAR on political parties found on an opened page. Take a CA opinion before registering or not."
   ],
@@ -1020,20 +1050,24 @@
    "later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement)",
    "Rs 20 lakh threshold; s.24 exceptions; no official ruling on political parties; donations are not consideration for a supply, membership subscriptions for member benefits could be argued as business under s.2(17)(e)"
   ],
+  "open_questions": [
+   "WS9-417 GST applicability to political-party donations and membership fees (circular/ruling)"
+  ],
+  "status": "verified-open",
   "phase": "phase:c-annual",
   "authority": "GST Council/State GST",
   "authority_id": "auth:gst-council-state-gst",
   "legal_basis": [
    "CGST Act s.2(17)(e)",
-   "CGST Act s.22",
    "CGST Act s.24",
-   "CGST Act s.23"
+   "CGST Act s.23",
+   "CGST Act s.22"
   ],
   "legal_basis_ids": [
    "law:cgst-act-s-2-17-e",
-   "law:cgst-act-s-22",
    "law:cgst-act-s-24",
-   "law:cgst-act-s-23"
+   "law:cgst-act-s-23",
+   "law:cgst-act-s-22"
   ],
   "filed_by": [
    "role:compliance-ca",
@@ -1085,7 +1119,7 @@
    "TG",
    "AP"
   ],
-  "verified": false,
+  "verified": true,
   "unverified_notes": [
    "WS9-310 ITR-7 form applicability/number for political party under Income-tax Rules 2026: Tried: incometaxindia.gov.in ITR-7 2026 PDF (403 via WebFetch; curl returned 453-byte error page); incometax.gov.in forms FAQ has no ITR-7 entry. Statutory filing duty is verified (see s.263 fact); only the form label is unconfirmed."
   ],
@@ -1101,6 +1135,10 @@
    "WS9-308"
   ],
   "notes": [],
+  "open_questions": [
+   "WS9-310 ITR-7 form applicability/number for political party under Income-tax Rules 2026"
+  ],
+  "status": "verified-open",
   "phase": "phase:c-annual",
   "authority": "Income Tax Dept",
   "authority_id": "auth:income-tax-dept",
@@ -1165,6 +1203,8 @@
   "notes": [
    "general knowledge"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "police / authority concerned under local law",
   "authority_id": "auth:police-authority-concerned-under-local-law",
@@ -1235,6 +1275,8 @@
   "notes": [
    "Print ads covered by separate Apr 2026 directive (snippet)"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "State-level MCMC",
   "authority_id": "auth:state-level-mcmc",
@@ -1309,6 +1351,8 @@
    "WS9-314"
   ],
   "notes": [],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-formation",
   "authority": "ECI",
   "authority_id": "auth:eci",
@@ -1374,6 +1418,8 @@
    "WS9-313"
   ],
   "notes": [],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "ECI/CEO",
   "authority_id": "auth:eci-ceo",
@@ -1403,7 +1449,10 @@
    "WS9-010",
    "WS9-011",
    "WS9-012",
-   "WS13-313"
+   "WS13-313",
+   "WS14-106",
+   "WS14-107",
+   "WS14-108"
   ],
   "name": "Party PAN (Form 94 from 1 Apr 2026) and party bank account",
   "category": "Formation",
@@ -1435,7 +1484,7 @@
    "TG",
    "AP"
   ],
-  "verified": false,
+  "verified": true,
   "unverified_notes": [
    "WS9-306 PAN application fee for party (about Rs 91-110 + GST per vendors): Tried: incometaxindia/incometax.gov.in pages (403 or no fee text); taxguru (secondary) quotes Rs 66-107 incl. taxes depending on mode but no official rule page opened. Do not use vendor figures as official."
   ],
@@ -1454,8 +1503,12 @@
    "RBI KYC",
    "Form number to be confirmed on IT dept portal",
    "flagged conflict",
-   "form mapping not confirmed on incometaxindia.gov.in (403)"
+   "Form 94 is the PAN application for non-individual Indian entities including an association of persons or body of individuals (non-trust); Form 93 replaced Form 49A and Form 94 replaced Form 49AA (Income-tax Rules 2026 rule 158, in force 1 Apr 2026; WS14-106..108). The PAN application fee (vendor-reported about Rs 91-110 plus GST) is still unconfirmed."
   ],
+  "open_questions": [
+   "WS9-306 PAN application fee for party (about Rs 91-110 + GST per vendors)"
+  ],
+  "status": "verified-open",
   "phase": "phase:c-formation",
   "authority": "Income Tax Dept via Protean/UTIITSL",
   "authority_id": "auth:income-tax-dept-via-protean-utiitsl",
@@ -1528,6 +1581,8 @@
   "notes": [
    "Outside election period apply at local police"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "local police / district authority",
   "authority_id": "auth:local-police-district-authority",
@@ -1597,6 +1652,8 @@
    "Not re-opened",
    "indiacode.gov.in redirect"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "Printer, publisher",
   "authority_id": "auth:printer-publisher",
@@ -1615,25 +1672,25 @@
   "label": "Professional tax registration and deduction (TG/AP)",
   "fact_ids": [
    "WS9-412",
-   "WS13-320",
-   "WS13-321",
-   "WS13-322",
    "WS14-208",
    "WS14-209",
    "WS14-210",
    "WS14-211",
-   "WS14-212"
+   "WS14-212",
+   "WS13-320",
+   "WS13-321",
+   "WS13-322"
   ],
   "name": "Professional tax registration and deduction (TG/AP)",
   "category": "Office & staff",
   "form": null,
-  "due": "enrolled assessees pay before 30 June (or within 1 month of enrolment if enrolled after 31 May); employer as collecting agent credits tax to treasury by 10th of next month",
+  "due": "Employer registers (Form I) or enrols (Form II) within 30 days; deducts monthly and remits by the 10th of each month; AP: online registration and monthly return mandatory from 1 Apr 2025",
   "fee_inr": {
-   "min": 0.0,
-   "max": 15000.0,
-   "note": "Slab: nil to Rs 15,000; Rs 150 for 15,001-20,000; Rs 200/month above (vendor)"
+   "min": 0,
+   "max": 2500,
+   "note": "Slab: nil to Rs 15,000 a month; Rs 150 for 15,001-20,000; Rs 200 above 20,000; at most Rs 2,500 a year per person (Telangana WS14-208, Andhra Pradesh WS14-211; vendor wording replaced by official schedules)"
   },
-  "fee_text": "Slab: nil to Rs 15,000; Rs 150 for 15,001-20,000; Rs 200/month above (vendor)",
+  "fee_text": "Slab: nil to Rs 15,000 a month; Rs 150 for 15,001-20,000; Rs 200 above 20,000; at most Rs 2,500 a year per person (Telangana WS14-208, Andhra Pradesh WS14-211; vendor wording replaced by official schedules)",
   "pro_cost_inr": {
    "min": 5000.0,
    "max": 15000.0,
@@ -1644,18 +1701,16 @@
    "State CTD portals"
   ],
   "penalty": {
-   "text": "interest and penalty on late payment under assessing authority (rate not extracted)",
-   "severity": "delay"
+   "text": "Penalty Rs 10-20 per day for an employer's wilful failure to register (up to Rs 5 a day for others); Rs 100-1,000 for false information; interest Rs 2 per Rs 100 per month on late payment (Telangana Act s.6, Rule 24; WS14-209)",
+   "severity": "fine"
   },
   "applies_to": "office",
   "states": [
    "TG",
    "AP"
   ],
-  "verified": false,
-  "unverified_notes": [
-   "WS9-413 Professional tax slab - Andhra Pradesh (employee salary): Tried: apct.gov.in AP Professional Tax portal pages (Act/Schedule pages are JS shells with only site metadata), indiacode AP Act PDF (blocked). AP slab figures not read from an opened official page; do not use Zoho vendor slab without checking apct.gov.in schedule."
-  ],
+  "verified": true,
+  "unverified_notes": [],
   "updates": [
    "WS9-412 Professional tax - Telangana enrolment and salary deduction: Rs 150/month for salary Rs 15,001-20,000; Rs 200/month above Rs 20,000 (nil up to Rs 15,000); collecting-agent remits by 10th of each month"
   ],
@@ -1667,7 +1722,9 @@
    "WS9-412"
   ],
   "notes": [],
-  "phase": "phase:c-annual",
+  "open_questions": [],
+  "status": "verified",
+  "phase": "phase:c-formation",
   "authority": "Commercial Taxes Dept Telangana",
   "authority_id": "auth:commercial-taxes-dept-telangana",
   "legal_basis": [
@@ -1750,7 +1807,7 @@
    "TG",
    "AP"
   ],
-  "verified": false,
+  "verified": true,
   "unverified_notes": [
    "WS9-303 Sec 29A registration fee Rs 10,000 by demand draft (ECI): Tried: WebSearch (snippets repeat Rs 10,000 DD, payee wording conflicts: 'Under Secretary' vs 'Secretary'); ECI guidelines PDF 404; PIB pages 403; eci.gov.in new-site pages return only heading; ceoharyana PDF failed SSL. No opened trusted page states the fee. Keep WS1 figure as unverified until ECI "
   ],
@@ -1766,6 +1823,10 @@
    "WS9-301"
   ],
   "notes": [],
+  "open_questions": [
+   "WS9-303 Sec 29A registration fee Rs 10,000 by demand draft (ECI)"
+  ],
+  "status": "verified-open",
   "phase": "phase:c-formation",
   "authority": "ECI",
   "authority_id": "auth:eci",
@@ -1833,6 +1894,8 @@
   "notes": [
    "The penalty rests only on WS14-221 (Indian Kanoon, tier C mirror); the indiacode.nic.in text was not readable, so confirm the penalty on an official copy. The four Labour Codes took effect on 21 Nov 2025; how AP maps registration under the OSH Code is unconfirmed (WS14-222), and the AP portal page still lists the AP S&E Act route."
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-formation",
   "authority": "Commissioner of Labour",
   "authority_id": "auth:commissioner-of-labour",
@@ -1902,6 +1965,8 @@
   "notes": [
    "Applicability to a party office not confirmed (non-commercial)"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "Telangana Labour Dept",
   "authority_id": "auth:telangana-labour-dept",
@@ -1950,6 +2015,8 @@
   "method": null,
   "input_fact_ids": null,
   "notes": [],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "Unspecified",
   "authority_id": "auth:unspecified",
@@ -2010,6 +2077,8 @@
   "method": null,
   "input_fact_ids": null,
   "notes": [],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "ECI/CEO",
   "authority_id": "auth:eci-ceo",
@@ -2077,18 +2146,20 @@
    "SEC orders not opened",
    "GAP"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-local",
   "authority": "Telangana SEC",
   "authority_id": "auth:telangana-sec",
   "legal_basis": [
-   "TG Panchayat Raj Act 2018",
    "TG Municipalities Act 2019",
-   "AP Panchayat Raj Act 1994"
+   "AP Panchayat Raj Act 1994",
+   "TG Panchayat Raj Act 2018"
   ],
   "legal_basis_ids": [
-   "law:tg-panchayat-raj-act-2018",
    "law:tg-municipalities-act-2019",
-   "law:ap-panchayat-raj-act-1994"
+   "law:ap-panchayat-raj-act-1994",
+   "law:tg-panchayat-raj-act-2018"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -2145,18 +2216,20 @@
    "Helipad not named",
    "helicopter permission is the category"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "DEO/RO",
   "authority_id": "auth:deo-ro",
   "legal_basis": [
    "ECI instructions",
-   "Loudspeaker rules",
-   "Police Acts"
+   "Police Acts",
+   "Loudspeaker rules"
   ],
   "legal_basis_ids": [
    "law:eci-instructions",
-   "law:loudspeaker-rules",
-   "law:police-acts"
+   "law:police-acts",
+   "law:loudspeaker-rules"
   ],
   "filed_by": [
    "role:event-manager"
@@ -2212,6 +2285,8 @@
    "WS9-307"
   ],
   "notes": [],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-annual",
   "authority": "Income Tax Dept",
   "authority_id": "auth:income-tax-dept",
@@ -2279,6 +2354,8 @@
   "notes": [
    "Optional"
   ],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-formation",
   "authority": "Trade Marks Registry",
   "authority_id": "auth:trade-marks-registry",
@@ -2339,6 +2416,8 @@
   "method": null,
   "input_fact_ids": null,
   "notes": [],
+  "open_questions": [],
+  "status": "verified",
   "phase": "phase:c-election",
   "authority": "RO/DEO",
   "authority_id": "auth:ro-deo",

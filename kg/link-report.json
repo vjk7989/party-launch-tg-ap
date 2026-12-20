@@ -11,6 +11,16 @@
    "class": "ok"
   },
   {
+   "sid": "S01054c",
+   "url": "https://www.onetonline.org/link/summary/15-2051.00",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.onetonline.org/link/summary/15-2051.00",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S029beb",
    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2192463&lang=2&reg=3",
    "tier": "A",
@@ -311,6 +321,16 @@
    "class": "ok"
   },
   {
+   "sid": "S12f744",
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/telegram-bot-attendance-system-to-help-tdp-leadership-track-activities-of-party-workers-in-andhra-pradesh/article66702971.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/cities/Visakhapatnam/telegram-bot-attendance-system-to-help-tdp-leadership-track-activities-of-party-workers-in-andhra-pradesh/article66702971.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S12fdd4",
    "url": "https://www.onmanorama.com/news/india/2019/04/16/vellore-elections-cancelled-after-it-raid-money-haul.html",
    "tier": "B",
@@ -350,6 +370,16 @@
    "content_type": "text/plain",
    "error": null,
    "class": "blocked"
+  },
+  {
+   "sid": "S14815c",
+   "url": "https://thefederal.com/states/south/andhra-pradesh/i-pac-the-real-architect-behind-jagans-stupendous-victory-in-andhra",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thefederal.com/states/south/andhra-pradesh/i-pac-the-real-architect-behind-jagans-stupendous-victory-in-andhra",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
   },
   {
    "sid": "S14db9e",
@@ -398,6 +428,16 @@
    "status": 200,
    "final_url": "https://tsec.gov.in/download.do?fileName=L1VwbG9hZHMvVFNFQy9wZGYvYXBwbGljYXRpb25fZm9ybV9mb3JfcmVnaXN0cmF0aW9uX29mX3BvbGl0aWNhbF9wYXJ0eV8yNDcucGRm",
    "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S18881f",
+   "url": "https://www.ambitionbox.com/profile/administration-manager-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/administration-manager-salary",
+   "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
   },
@@ -596,6 +636,16 @@
    "class": "ok"
   },
   {
+   "sid": "S278402",
+   "url": "https://www.thehindu.com/elections/telangana-assembly/fighting-poll-battle-through-war-rooms-in-telangana/article67452928.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/elections/telangana-assembly/fighting-poll-battle-through-war-rooms-in-telangana/article67452928.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S27a109",
    "url": "https://www.adrindia.org/sites/default/files/Updated_Eng_Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25_0.pdf",
    "tier": "A",
@@ -622,6 +672,16 @@
    "status": 200,
    "final_url": "https://www.deccanchronicle.com/southern-states/telangana/ec-announces-poll-expenditure-limits-for-local-body-candidates-in-telangana-1907550",
    "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S29be1a",
+   "url": "https://www.onetonline.org/link/summary/15-1212.00",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.onetonline.org/link/summary/15-1212.00",
+   "content_type": "text/html; charset=UTF-8",
    "error": null,
    "class": "ok"
   },
@@ -662,6 +722,16 @@
    "status": 200,
    "final_url": "https://www.indiavotes.com/vidhan-sabha/bihar/2025/party/jan-suraaj-party/",
    "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S2d7053",
+   "url": "https://github.com/microsoft/working-with-ai",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://github.com/microsoft/working-with-ai",
+   "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
   },
@@ -936,6 +1006,16 @@
    "class": "ok"
   },
   {
+   "sid": "S3f8d5f",
+   "url": "https://www.ambitionbox.com/profile/influencer-marketing-manager-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/influencer-marketing-manager-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S402e2b",
    "url": "https://indiankanoon.org/doc/167836723/",
    "tier": "C",
@@ -1016,11 +1096,41 @@
    "class": "ok"
   },
   {
+   "sid": "S44ca8d",
+   "url": "https://www.indianpac.com/careers/jobs",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.indianpac.com/careers/jobs",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S45af38",
    "url": "https://www.ambitionbox.com/profile/chartered-accountant-salary",
    "tier": "B",
    "status": 200,
    "final_url": "https://www.ambitionbox.com/profile/chartered-accountant-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S463114",
+   "url": "https://theprint.in/politics/bjp-hints-at-opposition-hand-in-party-website-hack/202199/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://theprint.in/politics/bjp-hints-at-opposition-hand-in-party-website-hack/202199/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S47c6db",
+   "url": "https://www.ambitionbox.com/profile/information-security-analyst-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/information-security-analyst-salary",
    "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
@@ -1091,6 +1201,16 @@
    "tier": "A",
    "status": 200,
    "final_url": "https://www.idea.int/data-tools/data/question?question_id=9213&database_theme=302",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4ca3c3",
+   "url": "https://www.ambitionbox.com/profile/devops-engineer-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/devops-engineer-salary",
    "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
@@ -1236,6 +1356,16 @@
    "class": "ok"
   },
   {
+   "sid": "S53e336",
+   "url": "https://www.ambitionbox.com/profile/logistics-manager-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/logistics-manager-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S5440a9",
    "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/telangana-hc-nod-to-brs-rythu-maha-dharna-in-nalgonda-1855900",
    "tier": "B",
@@ -1262,6 +1392,16 @@
    "status": 200,
    "final_url": "https://en.wikipedia.org/wiki/Tamilaga_Vettri_Kazhagam",
    "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S55e7fa",
+   "url": "https://www.ambitionbox.com/profile/data-engineer-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/data-engineer-salary",
+   "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
   },
@@ -1382,6 +1522,16 @@
    "status": 200,
    "final_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
    "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S5e789f",
+   "url": "https://www.forbesindia.com/article/poll-vault/hashtag-battle-inside-the-bjp-and-congress-social-media-war-rooms/52881/1",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.forbesindia.com/article/poll-vault/hashtag-battle-inside-the-bjp-and-congress-social-media-war-rooms/52881/1",
+   "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
   },
@@ -1568,6 +1718,16 @@
    "class": "ok"
   },
   {
+   "sid": "S67b135",
+   "url": "https://www.onetonline.org/link/summary/13-1071.00",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.onetonline.org/link/summary/13-1071.00",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S686151",
    "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/js-starts-exercise-for-building-stronger-grassroots-leadership-for-party-1968653",
    "tier": "B",
@@ -1638,11 +1798,31 @@
    "class": "ok"
   },
   {
+   "sid": "S6c677c",
+   "url": "https://www.onetonline.org/link/summary/15-1252.00",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.onetonline.org/link/summary/15-1252.00",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S6c6a13",
    "url": "https://www.siasat.com/prior-permission-must-for-election-meetings-rallies-hyderabad-deo-2788483/",
    "tier": "C",
    "status": 200,
    "final_url": "https://www.siasat.com/prior-permission-must-for-election-meetings-rallies-hyderabad-deo-2788483/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6d33ca",
+   "url": "https://restofworld.org/2024/bjp-whatsapp-modi/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://restofworld.org/2024/bjp-whatsapp-modi/",
    "content_type": "text/html; charset=UTF-8",
    "error": null,
    "class": "ok"
@@ -1664,6 +1844,16 @@
    "status": 200,
    "final_url": "https://timesofindia.indiatimes.com/city/hyderabad/2023-assembly-polls-tall-leaders-but-poll-expenditure-still-humble/articleshow/108956115.cms",
    "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6ddedb",
+   "url": "https://www.ambitionbox.com/profile/database-administrator-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/database-administrator-salary",
+   "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
   },
@@ -1817,6 +2007,26 @@
    "error": "SSLError: HTTPSConnectionPool(host='cpc.parivesh.nic.in', port=443): Max retries exceeded with url: /writereaddata/ENV/noisepollution/noise5.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
    "class": "error",
    "archive": "http://web.archive.org/web/20260117122554/http://cpc.parivesh.nic.in/writereaddata/ENV/noisepollution/noise5.pdf"
+  },
+  {
+   "sid": "S7567ff",
+   "url": "https://www.thenewsminute.com/telangana/how-the-brs-is-using-social-media-influencers-to-endorse-the-government",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/telangana/how-the-brs-is-using-social-media-influencers-to-endorse-the-government",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S757d10",
+   "url": "https://www.ambitionbox.com/profile/business-development-executive-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/business-development-executive-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
   },
   {
    "sid": "S75cdc3",
@@ -2000,6 +2210,16 @@
    "class": "ok"
   },
   {
+   "sid": "S805add",
+   "url": "https://www.ambitionbox.com/profile/crm-executive-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/crm-executive-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S80fc7a",
    "url": "https://sec.ap.gov.in/Uploads/Doc26/Election_Schedule_N_2026.pdf",
    "tier": "A",
@@ -2156,6 +2376,16 @@
    "status": 200,
    "final_url": "https://www.deccanherald.com/india/andhra-pradesh/congress-hopes-of-revival-in-andhra-pradesh-falters-3065775",
    "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8adecb",
+   "url": "https://theprint.in/politics/influencers-memes-whatsapp-social-media-war-rooms-are-frontline-in-battle-for-telangana/1863808/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://theprint.in/politics/influencers-memes-whatsapp-social-media-war-rooms-are-frontline-in-battle-for-telangana/1863808/",
+   "content_type": "text/html; charset=UTF-8",
    "error": null,
    "class": "ok"
   },
@@ -2353,6 +2583,16 @@
    "class": "ok"
   },
   {
+   "sid": "S99af5e",
+   "url": "https://theprint.in/politics/didnt-want-to-be-armchair-critic-why-these-youngsters-helped-frame-congress-manifesto/217374/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://theprint.in/politics/didnt-want-to-be-armchair-critic-why-these-youngsters-helped-frame-congress-manifesto/217374/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "S9a0b05",
    "url": "https://www.outlookindia.com/elections/the-rise-of-ai-deception-in-elections-deepfakes-voice-cloning-and-robocalls-pose-new-challenges",
    "tier": "B",
@@ -2379,6 +2619,26 @@
    "status": 200,
    "final_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1987/1987AP22.pdf",
    "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S9c0628",
+   "url": "https://www.telangana.gov.in/about/state-profile/",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.telangana.gov.in/about/state-profile/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S9dfc72",
+   "url": "https://www.ambitionbox.com/profile/policy-analyst-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/policy-analyst-salary",
+   "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
   },
@@ -2595,6 +2855,36 @@
    "class": "ok"
   },
   {
+   "sid": "Saaba6e",
+   "url": "https://www.ambitionbox.com/profile/technical-lead-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/technical-lead-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sae0837",
+   "url": "https://www.newindianexpress.com/states/andhra-pradesh/2022/Apr/22/tdp-launches-digital-membership-drive-claims-8768-hits-in-one-second-2445060.html",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.newindianexpress.com/states/andhra-pradesh/2022/Apr/22/tdp-launches-digital-membership-drive-claims-8768-hits-in-one-second-2445060.html",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Saf2ee9",
+   "url": "https://thesouthfirst.com/telangana/overseas-telugus-the-assets-that-play-a-role-in-the-politics-of-andhra-and-telangana/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thesouthfirst.com/telangana/overseas-telugus-the-assets-that-play-a-role-in-the-politics-of-andhra-and-telangana/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "Saf405f",
    "url": "https://www.thehansindia.com/pdf_upload/gomsno292-zones-circles-ghmc-2220-1611869.pdf",
    "tier": "C",
@@ -2775,6 +3065,16 @@
    "class": "ok"
   },
   {
+   "sid": "Sc087a6",
+   "url": "https://www.thenewsminute.com/andhra-pradesh/inside-i-pacs-war-room-jagan-mohan-reddys-chief-ministerial-campaign-98878",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/andhra-pradesh/inside-i-pacs-war-room-jagan-mohan-reddys-chief-ministerial-campaign-98878",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "Sc0de75",
    "url": "https://www.hindustantimes.com/india-news/andhra-pradesh-local-body-polls-tdp-led-nda-wins-115-of-123-mayor-municipal-chairman-posts-101796303591031.html",
    "tier": "B",
@@ -2821,6 +3121,16 @@
    "status": 200,
    "final_url": "https://thesouthfirst.com/telangana/ys-sharmila-led-ysrtp-opts-out-of-telangana-assembly-polls-extends-support-to-congress/",
    "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc308eb",
+   "url": "https://www.onetonline.org/link/summary/13-1131.00",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.onetonline.org/link/summary/13-1131.00",
+   "content_type": "text/html; charset=UTF-8",
    "error": null,
    "class": "ok"
   },
@@ -2935,6 +3245,16 @@
    "class": "ok"
   },
   {
+   "sid": "Sc96dea",
+   "url": "https://www.livemint.com/politics/news/inside-ys-jagan-mohan-reddys-i-pac-driven-lok-sabha-and-assembly-election-campaign-in-andhra-pradesh-5-points-11713173695548.html",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.livemint.com/politics/news/inside-ys-jagan-mohan-reddys-i-pac-driven-lok-sabha-and-assembly-election-campaign-in-andhra-pradesh-5-points-11713173695548.html",
+   "content_type": "text/html;charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "Sca581f",
    "url": "https://www.news18.com/elections/local-body/telangana/municipal-election-result/",
    "tier": "B",
@@ -2965,6 +3285,16 @@
    "class": "ok"
   },
   {
+   "sid": "Scb256a",
+   "url": "https://arxiv.org/abs/2303.10130",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://arxiv.org/abs/2303.10130",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "Scb2b37",
    "url": "https://www.legislative.gov.in/static/uploads/2025/07/bc1af8cb87510787b60a5801af2c36a8.pdf",
    "tier": "A",
@@ -2981,6 +3311,16 @@
    "status": 200,
    "final_url": "https://www.indiatoday.in/elections/story/arvind-kejriwal-says-aap-has-collected-rs-20-crore-to-fight-delhi-polls-217791-2013-11-17",
    "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scbc37a",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/lok-sabha-elections-2019-iit-iim-grads-of-ipac-power-ysrc-war-room-for-high-octane-election-campaign/articleshow/68555578.cms",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://timesofindia.indiatimes.com/city/hyderabad/lok-sabha-elections-2019-iit-iim-grads-of-ipac-power-ysrc-war-room-for-high-octane-election-campaign/articleshow/68555578.cms",
+   "content_type": "text/html",
    "error": null,
    "class": "ok"
   },
@@ -3075,6 +3415,16 @@
    "class": "ok"
   },
   {
+   "sid": "Sd069ef",
+   "url": "https://indianexpress.com/article/india/it-firm-working-on-app-for-tdp-stole-data-of-andhra-voters-say-cops-5611073/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://indianexpress.com/article/india/it-firm-working-on-app-for-tdp-stole-data-of-andhra-voters-say-cops-5611073/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "Sd07d3f",
    "url": "https://en.wikipedia.org/wiki/Praja_Rajyam_Party",
    "tier": "C",
@@ -3111,6 +3461,16 @@
    "status": 200,
    "final_url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/2014-Guidelines%20on%20transparency%20and%20accountability%20in%20party%20funds%20and%20election%20expenditure.pdf",
    "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd27066",
+   "url": "https://www.cnbctv18.com/india/politics/can-tech-change-how-political-parties-reward-their-grassroots-workers-nara-lokeshs-mytdp-experiment-20041842.htm",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.cnbctv18.com/india/politics/can-tech-change-how-political-parties-reward-their-grassroots-workers-nara-lokeshs-mytdp-experiment-20041842.htm",
+   "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
   },
@@ -3477,6 +3837,16 @@
    "class": "ok"
   },
   {
+   "sid": "Sed6898",
+   "url": "https://www.thehansindia.com/telangana/congress-to-launch-talent-hunt-to-pick-tpcc-media-team-1041319",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/telangana/congress-to-launch-talent-hunt-to-pick-tpcc-media-team-1041319",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
    "sid": "Sedfe33",
    "url": "https://rgupta.substack.com/p/how-to-remake-a-political-party",
    "tier": "C",
@@ -3502,6 +3872,16 @@
    "tier": "B",
    "status": 200,
    "final_url": "https://www.businesstoday.in/amp/personal-finance/tax/story/itr-5-itr-7-forms-available-for-online-filing-check-eligibility-deadlines-and-key-details-495146-2025-09-22",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "See4baa",
+   "url": "https://www.ambitionbox.com/profile/hr-executive-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/hr-executive-salary",
    "content_type": "text/html; charset=utf-8",
    "error": null,
    "class": "ok"
@@ -3603,6 +3983,16 @@
    "status": 200,
    "final_url": "https://telugurise.com/en/telangana-local-body-polls",
    "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf1b491",
+   "url": "https://www.indianpac.com/careers/view-job/cDJG3eAi9toGLMH",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.indianpac.com/careers/view-job/cDJG3eAi9toGLMH",
+   "content_type": "text/html",
    "error": null,
    "class": "ok"
   },
@@ -3794,6 +4184,16 @@
    "status": 200,
    "final_url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Reorts%20and%20Accounts%20of%20political%20parties.html",
    "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sff7b7e",
+   "url": "https://www.onetonline.org/link/summary/27-3031.00",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.onetonline.org/link/summary/27-3031.00",
+   "content_type": "text/html; charset=UTF-8",
    "error": null,
    "class": "ok"
   }

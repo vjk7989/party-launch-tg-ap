@@ -2,10 +2,13 @@
  "req:party-pan-entity-pan-form-49a-is-for-individuals-e": {
   "name": "Party PAN (Form 94 from 1 Apr 2026) and party bank account",
   "form": "Form 94",
-  "note": "form mapping not confirmed on incometaxindia.gov.in (403)",
+  "note": "Form 94 is the PAN application for non-individual Indian entities including an association of persons or body of individuals (non-trust); Form 93 replaced Form 49A and Form 94 replaced Form 49AA (Income-tax Rules 2026 rule 158, in force 1 Apr 2026; WS14-106..108). The PAN application fee (vendor-reported about Rs 91-110 plus GST) is still unconfirmed.",
   "fact_ids": [
    "WS9-304",
-   "WS13-313"
+   "WS13-313",
+   "WS14-106",
+   "WS14-107",
+   "WS14-108"
   ]
  },
  "req:form-a-b-party-authorisation-of-candidate-to-ro": {
@@ -180,5 +183,29 @@
    "severity": "fine"
   },
   "note": "Notice and consent duties (ss.3-5, s.6) and the penalty provisions (ss.27-34) come into force 18 months after the Nov 2025 Gazette, about 13-14 May 2027 (G.S.R. 843(E), WS14-224); exact date to confirm. s.17 exemptions were not read for party applicability."
+ },
+ "req:professional-tax-registration-and-deduction-tg-ap": {
+  "kv": {
+   "due": "Employer registers (Form I) or enrols (Form II) within 30 days; deducts monthly and remits by the 10th of each month; AP: online registration and monthly return mandatory from 1 Apr 2025",
+   "penalty": "Penalty Rs 10-20 per day for an employer's wilful failure to register (up to Rs 5 a day for others); Rs 100-1,000 for false information; interest Rs 2 per Rs 100 per month on late payment (Telangana Act s.6, Rule 24; WS14-209)",
+   "fee": "Slab: nil to Rs 15,000 a month; Rs 150 for 15,001-20,000; Rs 200 above 20,000; at most Rs 2,500 a year per person (Telangana WS14-208, Andhra Pradesh WS14-211; vendor wording replaced by official schedules)"
+  },
+  "fact_ids": [
+   "WS14-208",
+   "WS14-209",
+   "WS14-210",
+   "WS14-211",
+   "WS14-212"
+  ],
+  "resolved_by": {
+   "WS9-413": [
+    "WS14-211"
+   ]
+  },
+  "fee_inr": {
+   "min": 0,
+   "max": 2500,
+   "note": "Slab: nil to Rs 15,000 a month; Rs 150 for 15,001-20,000; Rs 200 above 20,000; at most Rs 2,500 a year per person (Telangana WS14-208, Andhra Pradesh WS14-211; vendor wording replaced by official schedules)"
+  }
  }
 }

@@ -14,7 +14,7 @@ Registration is the easy part. Each later phase costs one to three orders of mag
 |---|---|---|---|---|
 | 1. Register (ECI, Sec 29A) | 100 member affidavits, constitution, office, Rs 10,000 DD, newspaper notice | 0 | Rs 1–5 lakh (estimate) [WS5-041] | 6–12 months [WS1-028] |
 | 2. Build and get a common symbol | Contest at least 5% of Assembly seats (TG about 6, AP about 9) or 2 LS seats [WS1-049..051]; file accounts every year | 0 (contesting is enough) | Rs 5–25 crore a year to run a state organisation (estimate) [WS5-042] | 1–3 years |
-| 3. State-party recognition (Para 6A) | Any one of: 1 Lok Sabha MP; or 2 MLAs plus 6% of votes; or 3% of Assembly seats (TG 4, AP 5); or 8% of votes [WS3-028..038] | **1 MP**, or **2 MLAs** with 6% votes (TG about 14 lakh votes, AP about 20 lakh), or **4 MLAs (TG) / 5 MLAs (AP)** | First election: party central spend Rs 20–90 crore plus candidates (estimate) [WS5-043] | First general election after registration |
+| 3. State-party recognition (Para 6A) | Any one of: 1 Lok Sabha MP; or 2 MLAs plus 6% of votes; or 3% of Assembly seats (TG 4, AP 5); or 8% of votes [WS3-028..038, WS14-218, WS14-219] | **1 MP**, or **2 MLAs** with 6% votes (TG about 14 lakh votes, AP about 20 lakh), or **4 MLAs (TG) / 5 MLAs (AP)** | First election: party central spend Rs 20–90 crore plus candidates (estimate) [WS5-043] | First general election after registration |
 | 4. Opposition relevance | Leader of Opposition by convention needs 10% of the House [WS3-026] | **12 MLAs (TG), 18 MLAs (AP)** | — | 1–2 elections |
 | 5. Power | Majority [WS3-024, WS3-025] | **60 of 119 MLAs (TG), 88 of 175 MLAs (AP)** | Reported all-in spend of Rs 900–4,400 crore across competitive seats (estimate built on press figures) [WS5-044] | 8–13 years for most regional parties; 13–27 months for outliers [WS6-059] |
 
@@ -82,7 +82,7 @@ It gives the party the right to accept contributions (Sec 29B), income-tax exemp
 |---|---|---|---|
 | (i) | 6% of valid votes in the Assembly election **plus 2 MLAs** | about 13.96 lakh votes + 2 MLAs [WS3-036] | about 20.02 lakh votes + 2 MLAs [WS3-037] |
 | (ii) | 6% of valid votes in the Lok Sabha election **plus 1 MP** | 6% + 1 MP | 6% + 1 MP |
-| (iii) | 3% of Assembly seats or 3 seats, whichever is more | **4 MLAs** [WS1-041, WS3-034] | **5 MLAs** [WS1-042, WS3-035] |
+| (iii) | 3% of Assembly seats or 3 seats, whichever is more | **4 MLAs** [WS14-218] | **5 MLAs** [WS14-219] |
 | (iv) | 1 Lok Sabha seat per 25 allotted, or any fraction | **1 MP** | **1 MP** |
 | (v) | 8% of valid votes, with no seat needed | about 18.61 lakh votes | about 26.70 lakh votes |
 
@@ -241,20 +241,11 @@ Youth, women, students, SC, ST, BC and minority cells, kisan (farmers), labour, 
 
 Corporate salary bands are from AmbitionBox, Dec 2026, converted to monthly figures [WS4-030..042]. Headcounts at three scales are **estimates** [WS4-043..052].
 
-| Role | Responsibilities | Lean (pre-launch) | State launch | Election year | Monthly cost / person (corporate band) |
-|---|---|---|---|---|---|
-| Campaign manager / strategy head | Overall plan, seat selection, alliances, message, daily war-room cadence | 1 | 2–3 | 5–8 | Rs 1.4–3 lakh (project-manager band and above) [WS4-042, WS4-043] |
-| Website / app developer + designer | Party website, membership and donation portal (compliant donor records > Rs 20k), volunteer app, booth dashboards | 1 | 3 | 6 | Rs 37–61k [WS4-036, WS4-037, WS4-044] |
-| Social media handlers | Telugu + English handles, X, Instagram, YouTube, WhatsApp channels, rapid response; at election scale 1 per district | 2 | 6–10 | 30–60 | Rs 47–52k [WS4-030, WS4-045] |
-| Content, video and design | Speeches, reels, songs, posters, manifesto design | 2 | 6 | 15–25 | Rs 32–39k [WS4-033..035, WS4-046] |
-| Data analytics and war room | Booth-level vote history, voter segmentation, candidate selection data, survey modelling | 1–2 | 5–8 | 25–60 | Rs 54k–1.4 lakh [WS4-031, WS4-032, WS4-047] |
-| Survey and field team | Opinion and candidate surveys, ground reports (part-time surveyors at election scale) | 0 | 20–60 | 300–1,000 | estimate [WS4-048] |
-| Call centre / IVR | Member verification (ECI samples affidavits!), volunteer mobilisation, grievance line | 0 | 10–20 seats | 100–300 seats | Rs 17–18k per seat [WS4-038, WS4-049] |
-| PR and media | Press relations, spokesperson training, TV debates | 1 | 3 | 8–12 | Rs 62–68k [WS4-039, WS4-050] |
-| Legal cell | Registration, objections, MCC notices, election petitions, criminal-antecedent filings | 1 | 3 | 10+ | Rs 42–46k (associate) [WS4-040, WS4-051] |
-| CA / accounts | Books, Form 24A, audit by 31 Oct, ITR-7, candidate expense tracking | 1 (part-time) | 2 | 5+ | Rs 28k (accountant) to Rs 1 lakh (CA) [WS4-041, WS4-051] |
-| Volunteer management | District coordinators, membership drives, booth-committee formation | 1 | 4–6 | 30–60 | estimate [WS4-052] |
-| **In-house payroll total (estimate)** | | **Rs 4–6 lakh/month** | **Rs 20–30 lakh/month** | **Rs 1.5–4 crore/month** | [WS4-053] |
+Roles in this team group: campaign manager, website and app developer, social media, content and design, data analytics and war room, survey team, call centre, PR, legal, CA and accounts, volunteer management. Estimated headcount by team and stage, generated from the knowledge graph (lean = pre-launch core, launch = first year after registration, election = campaign year) [WS4-043..052]:
+
+@@STAFF@@
+
+Role-by-role headcount, cost and AI share are in Chapter 13. The whole in-house payroll is an **estimate** of about Rs 4–6 lakh a month at lean scale, Rs 20–30 lakh at state launch and Rs 1.5–4 crore at election scale [WS4-053]. Individual bands: campaign manager Rs 1.4–3 lakh [WS4-042]; developer Rs 37–61k [WS4-036, WS4-037]; social media Rs 47–52k [WS4-030]; content Rs 32–39k [WS4-033..035]; data Rs 54k–1.4 lakh [WS4-031, WS4-032]; PR Rs 62–68k [WS4-039]; legal Rs 42–46k [WS4-040]; accountant Rs 28k to CA Rs 1 lakh [WS4-041]; call centre Rs 17–18k per seat [WS4-038].
 
 **Political consultancy (reported):**
 - YSRCP declared **Rs 37.57 crore** paid to I-PAC for 2019, 44% of its declared campaign spend [WS4-022, WS4-023]. ADR's audit read shows Rs 41.49 crore under consultancy [WS4-022v].
@@ -386,12 +377,17 @@ News commentary in 2026 argues there is little room for new entrants in AP/TG an
 - **Weak nodes:** {{KG_WEAK}}
 - **Method:** a Fable-written research plan; 7 parallel Sonnet researchers; 2 Sonnet verifiers.
 - **Verification:** the verifiers re-opened the source behind 134 high-impact facts and confirmed 120. They corrected 4: one wrong date, one polling-station range and two sources that disagreed. 10 more could not be re-checked because the page was blocked or not found. Confidence levels were adjusted throughout. See `research/verify-*.md`.
+- **Link check:** {{KG_LINKS}}
 - **Open conflicts:**
   - TG polling stations: 35,655 vs 35,356.
   - BRS 2024 spend: Rs 103 crore vs Rs 120 crore.
   - Jan Suraaj vote share: 3.34–3.44%.
   - Whether GHMC was split into 3 corporations.
   - Companies Act s.182 cap status.
-- **Not verified from primary text:**
+- **Not verified from primary text (still open):**
   - the Rule 90 gazette;
-  - Income-tax Act 2025 sections 12 and 137 (commercial mirrors were used).
+  - Income-tax Act 2025 sections 12 and 137 (commercial mirrors were used);
+  - IT Act s.79 (intermediary safe harbour): the statute text was not opened;
+  - candidate bank account before nomination, GST on party donations and membership fees, the ITR-7 form number under the Income-tax Rules 2026, the application fee for a party's permanent account number, and the Sec 29A fee and payee: each is marked "Verified, open questions" in Chapter 12;
+  - the number of households in Andhra Pradesh: no sourced count (the household-leader headcount is shown for Telangana only).
+- **Resolved since the first edition:** the ESI registration rule, the PAN application form, the Noise Rules, RP Act s.33A and s.125A, the state police acts, professional tax, loudspeaker permissions, the AP Shops and Establishments registration, and the IT Rules and .IN domain requirement for the party website now rest on opened sources and appear in Chapter 12 as verified.

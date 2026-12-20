@@ -1,0 +1,209 @@
+[
+ {
+  "id": "team:analysis",
+  "label": "Analysis and research",
+  "fact_ids": [
+   "WS15-002",
+   "WS15-007",
+   "WS15-017",
+   "WS15-030",
+   "WS4-028",
+   "WS4-029"
+  ],
+  "description": "Data analytics, surveys and polling, booth-level GIS, policy and manifesto research, opposition research and sentiment analysis.",
+  "role_ids": [
+   "role:data-analyst",
+   "role:gis-analyst",
+   "role:opposition-researcher",
+   "role:policy-researcher",
+   "role:sentiment-analyst",
+   "role:surveyor",
+   "role:war-room-lead"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "team:back-end",
+  "label": "Back end - campaign operations and people",
+  "fact_ids": [
+   "WS15-001",
+   "WS15-002",
+   "WS15-004",
+   "WS15-006",
+   "WS15-033"
+  ],
+  "description": "Campaign command, political strategy, volunteer and staff operations, office and logistics: the unseen machinery of the war room.",
+  "role_ids": [
+   "role:campaign-manager",
+   "role:hr-people-ops",
+   "role:office-manager",
+   "role:strategist",
+   "role:volunteer-coordinator"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "team:finance",
+  "label": "Finance and accounts",
+  "fact_ids": [
+   "WS15-006",
+   "WS2-024",
+   "WS2-025",
+   "WS2-032",
+   "WS4-041",
+   "WS4-051"
+  ],
+  "description": "Treasury, books of account, donation record-keeping, audit and election expenditure returns.",
+  "role_ids": [
+   "role:accountant",
+   "role:compliance-ca",
+   "role:treasurer"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "team:front-end",
+  "label": "Front end - public face and field cadre",
+  "fact_ids": [
+   "WS15-001",
+   "WS15-003",
+   "WS15-007",
+   "WS15-018",
+   "WS4-019",
+   "WS4-009",
+   "WS4-020"
+  ],
+  "description": "Leaders, spokespeople, wings and the booth-to-state cadre that voters see: rallies, door-to-door contact, polling and counting day.",
+  "role_ids": [
+   "role:ac-incharge",
+   "role:bla2",
+   "role:booth-president",
+   "role:candidate-coordinator",
+   "role:cluster-incharge",
+   "role:core-member",
+   "role:counting-agent",
+   "role:election-agent",
+   "role:event-manager",
+   "role:general-secretary",
+   "role:household-leader",
+   "role:kisan-cell",
+   "role:mandal-president",
+   "role:pc-incharge",
+   "role:polling-agent",
+   "role:president",
+   "role:sc-st-bc-cell",
+   "role:spokesperson",
+   "role:state-exec",
+   "role:students-wing",
+   "role:village-president",
+   "role:women-wing",
+   "role:working-president",
+   "role:youth-wing"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "team:legal",
+  "label": "Legal and compliance",
+  "fact_ids": [
+   "WS15-006",
+   "WS1-006",
+   "WS1-020",
+   "WS4-040",
+   "WS4-051",
+   "WS9-421"
+  ],
+  "description": "Registration, candidate paperwork, ECI and MCC compliance, defamation and election-petition defence, data-protection law.",
+  "role_ids": [
+   "role:legal-cell",
+   "role:legal-counsel"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "team:marketing",
+  "label": "Marketing and communications",
+  "fact_ids": [
+   "WS15-005",
+   "WS15-008",
+   "WS15-009",
+   "WS15-013",
+   "WS15-014",
+   "WS15-032",
+   "WS10-014"
+  ],
+  "description": "Brand, social media, paid digital, content, video, design, creator outreach, speeches, press and fact-check / media monitoring.",
+  "role_ids": [
+   "role:brand-manager",
+   "role:content-writer",
+   "role:creator-outreach-lead",
+   "role:digital-ads-manager",
+   "role:district-handler",
+   "role:fact-check-lead",
+   "role:graphic-designer",
+   "role:it-cell",
+   "role:pr-manager",
+   "role:social-media-manager",
+   "role:speechwriter",
+   "role:video-editor"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "team:sales-growth",
+  "label": "Sales, outreach and growth",
+  "fact_ids": [
+   "WS15-011",
+   "WS15-012",
+   "WS15-019",
+   "WS15-031",
+   "WS2-024",
+   "WS2-056",
+   "WS2-057"
+  ],
+  "description": "Membership drive, telecalling, fundraising and donor relations, community and alliance outreach and NRI outreach.",
+  "role_ids": [
+   "role:alliances-lead",
+   "role:call-centre",
+   "role:fundraising",
+   "role:membership-drive-lead",
+   "role:nri-cell"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "team:technical",
+  "label": "Technical - software, data platform and security",
+  "fact_ids": [
+   "WS15-002",
+   "WS15-010",
+   "WS15-011",
+   "WS15-012",
+   "WS15-015",
+   "WS15-016",
+   "WS15-028",
+   "WS15-029",
+   "WS9-421"
+  ],
+  "description": "Product and engineering for the web site, cadre/member app, CRM, data pipelines, infrastructure and cyber-security.",
+  "role_ids": [
+   "role:app-developer",
+   "role:crm-admin",
+   "role:cybersecurity-lead",
+   "role:data-engineer",
+   "role:devops-engineer",
+   "role:tech-lead",
+   "role:ux-designer",
+   "role:web-dev"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ }
+]

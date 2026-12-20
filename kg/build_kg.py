@@ -11,6 +11,7 @@ GROWTH_COST = {'WS5-041': 'phase:register', 'WS5-042': 'phase:symbol', 'WS5-043'
 COMPLIANCE_COST = {'WS9-199': 'phase:c-formation', 'WS9-200': 'phase:c-annual', 'WS9-201': 'phase:c-election'}
 PHASE_OF = {'Formation': 'c-formation', 'Party finance': 'c-annual', 'Office & staff': 'c-annual', 'Election campaign': 'c-election',
             'Candidate': 'c-election', 'Polling & counting': 'c-polling', 'Local body': 'c-local'}
+WS4_SEGMENT = {'role:legal-counsel': 'Legal', 'role:compliance-ca': 'Accounts/CA'}
 WS4_ROLE = {'role:campaign-manager': '043', 'role:web-dev': '044', 'role:ux-designer': '044', 'role:social-media-manager': '045',
             'role:district-handler': '045', 'role:content-writer': '046', 'role:video-editor': '046', 'role:graphic-designer': '046',
             'role:data-analyst': '047', 'role:war-room-lead': '047', 'role:surveyor': '048', 'role:call-centre': '049',
@@ -126,7 +127,9 @@ class Build:
     # -- facts and sources
     def load_facts(self):
         raw = []
-        for p in sorted(glob.glob(os.path.join(ROOT, 'research', 'ws*.json'))): raw += jload(p)
+        for p in sorted(glob.glob(os.path.join(ROOT, 'research', 'ws*.json'))):
+            d = jload(p)
+            if isinstance(d, list): raw += d   # *-proposal.json files are dicts, not fact lists
         self.raw = {f['id']: f for f in raw}
         self.base_ids = {f['id'] for f in jload(os.path.join(ROOT, 'research', 'ws9-compliance.json'))}
         eligible = lambda f: (f.get('source_url') or f.get('is_estimate') or 'is_estimate:true' in f.get('notes', '')) and not f['claim'].startswith('UNVERIFIED:') and 'adv-refuted' not in f.get('notes', '')
@@ -194,10 +197,21 @@ class Build:
 
     def tier_of(self, fid): return self.src[self.fsid[fid]]['trust_tier']
 
+    def by_state(self, rule):
+        """headcount_rule {unit, per_unit:[min,max], coverage:{stage: share of units}} -> {state: {stage: 'min-max'}}; null for a state with no unit count."""
+        out = {}
+        if not all(self.units.get(rule['unit'], {}).get(st) for st in ('TG', 'AP')): return None   # a unit count missing for one state: compute for neither, so totals stay comparable
+        for st in ('TG', 'AP'):
+            u = self.units.get(rule['unit'], {}).get(st)
+            out[st] = {stage: (lambda lo, hi: str(lo) if lo == hi else f'{lo}-{hi}')(*(round(u['n'] * cov * p) for p in rule['per_unit'])) for stage, cov in rule['coverage'].items()} if u else None
+        return out
+
     # -- roles (+ WS4 headcount/cost, WS10 AI share)
     def roles(self):
+        self.units = jload(os.path.join(KG, 'curated', 'units.json'), {}).get('units', {})
         d = jload(os.path.join(KG, 'curated', 'roles.json'))
         for g in d['groups']: self.node(g['id'], 'RoleGroup', g['label'])
+        for t in d['teams']: self.node(t['id'], 'Team', t['label'], t['fact_ids'], description=t['description'])
         ai = {norm(f['claim'][5:]): f for f in self.F.values() if f['claim'].startswith('ROLE:')}
         strip = lambda s: norm(re.sub(r'\(.*?\)', '', s)); used, unmatched = set(), []
         lst = lambda s: [x.strip() for x in re.split(r'[;,]', s) if x.strip()]
@@ -205,14 +219,34 @@ class Build:
             extra, hc, cost, band = [], None, None, None
             f = self.F.get('WS4-' + WS4_ROLE.get(r['id'], ''))
             if f:
-                extra.append(f['id']); m = re.match(r'(?:.*?headcount|seats)\s*(.*?);\s*monthly\s*(.*)$', f['value'], re.S)
+                extra.append(f['id']); val = f['value']
+                seg = WS4_SEGMENT.get(r['id'])   # one WS4 fact can hold several roles: 'Legal headcount ...; Rs ... . Accounts/CA headcount ...; Rs ...'
+                if seg: val = next((x for x in re.split(r'\.\s+(?=[A-Z])', val) if x.startswith(seg)), val)
+                m = re.match(r'(?:.*?headcount|seats)\s*(.*?);\s*(?:monthly\s*)?(.*)$', val, re.S)
                 hp, cp = (m.group(1).split('/'), m.group(2).split('/')) if m else ([], [])
                 if len(hp) == 3 and len(cp) == 3:
                     keys = ('lean', 'launch', 'election'); hc = {k: v.strip() for k, v in zip(keys, hp)}; band = m.group(2).strip()
-                    cost = {k: money(v if 'Rs' in v else 'Rs ' + v.strip()) or {'raw': v.strip()} for k, v in zip(keys, cp)}
-                else: hc = cost = {'raw': f['value']}; band = f['value']
+                    cost = {k: money((v if 'Rs' in v else 'Rs ' + v).strip()) or {'raw': v.strip()} for k, v in zip(keys, cp)}
+                else: hc = cost = {'raw': val}; band = val
+            elif r.get('headcount') and r.get('monthly_cost_per_person'):   # stage cost = headcount range x per-person band
+                pp = r['monthly_cost_per_person']; hc = r['headcount']; extra += pp['fact_ids']; cost = {}
+                for k, v in hc.items():
+                    a = [int(x) for x in re.findall(r'\d+', v)[:2]] or [0]; lo, hi = a[0], a[-1]
+                    cost[k] = {'min': lo * pp['min'], 'max': hi * pp['max'], 'note': f"{v} x Rs {pp['min']:,}-{pp['max']:,} per month"}
+                band = cost['launch']['note'] + f" ({pp['note']})"
+            elif r.get('headcount'):   # new roles carry their own (estimated) headcount and cost; null cost stays null
+                hc, cost = r['headcount'], r.get('monthly_cost_inr'); band = (cost or {}).get('launch', {}).get('note') if cost else None
             n = self.node(r['id'], 'Role', r['name'], r['fact_ids'] + extra, name=r['name'], group=r['group'], reports_to=r['reports_to'],
-                          responsibilities=r['responsibilities'], headcount=hc, monthly_cost_inr=cost, salary_band=band)
+                          responsibilities=r['responsibilities'], headcount=hc, monthly_cost_inr=cost, salary_band=band,
+                          team=r['team'], team_label=self.nodes[r['team']]['label'] if r['team'] in self.nodes else None,
+                          cost_kind=r.get('cost_kind'), **{k: r[k] for k in ('headcount_is_estimate', 'headcount_basis', 'cost_basis', 'cost_note', 'headcount_note', 'headcount_rule') if k in r})
+            if r.get('headcount_rule'):
+                ns = [u['note'] for u in self.units.get(r['headcount_rule']['unit'], {}).values() if isinstance(u, dict) and u.get('note')]
+                if ns: n['units_note'] = '; '.join(ns)
+                n['headcount_by_state'] = self.by_state(r['headcount_rule']); self.support(n, [x for st in self.units.get(r['headcount_rule']['unit'], {}).values() if isinstance(st, dict) for x in st['fact_ids']])
+            if r['team'] not in self.nodes: self.err.append(f"role {r['id']} has unknown team {r['team']}")
+            else: self.edge(r['id'], r['team'], 'IN_TEAM')
+            if r.get('ai'): n['ai'] = {**r['ai'], 'is_estimate': True}; self.support(n, r['ai']['fact_ids']); self.edge(r['id'], r['group'], 'MEMBER_OF'); self.edge_reports(r); continue   # own ai block: no WS10 match needed
             a = ai.get(norm(r['name'])) or next((x for k, x in ai.items() if strip(x['claim'][5:]) == strip(r['name'])), None)
             mm = re.match(r'(\d+(?:\.\d+)?)\s*[-\u2013]\s*(\d+(?:\.\d+)?)', a['value']) if a else None
             if mm:
@@ -221,12 +255,17 @@ class Build:
                            'human': lst(k.get('human', '')), 'tools': lst(k.get('tools', '')), 'basis': k.get('basis', ''), 'is_estimate': True, 'fact_ids': [a['id']]}
                 self.support(n, [a['id']])
             else: unmatched.append(r['name'])
-            self.edge(r['id'], r['group'], 'MEMBER_OF')
-            if r['reports_to']: self.edge(r['id'], r['reports_to'], 'REPORTS_TO')
+            ao = r.get('ai_override')
+            if ao and 'ai' in n: n['ai'].update(share_min=ao['share_min'], share_max=ao['share_max'], basis=ao['basis'], fact_ids=n['ai']['fact_ids'] + ao['fact_ids']); self.support(n, ao['fact_ids'])
+            if r.get('ai_note') and 'ai' in n: n['ai']['note'] = r['ai_note']
+            self.edge(r['id'], r['group'], 'MEMBER_OF'); self.edge_reports(r)
         self.info['roles_without_ai'] = unmatched
         self.info['ai_facts_unmatched'] = [f"{f['id']} {f['claim']}" for f in ai.values() if f['id'] not in used]
         for g in d['groups']:
             self.support(self.nodes[g['id']], [x for n in self.nodes.values() if n['type'] == 'Role' and n['group'] == g['id'] for x in n['fact_ids']])
+
+    def edge_reports(self, r):
+        if r['reports_to']: self.edge(r['id'], r['reports_to'], 'REPORTS_TO')
 
     # -- curated phases, thresholds, bodies, risks, cases
     def phases(self):
@@ -320,7 +359,13 @@ class Build:
         for key, r in R.items():
             it, k, name = r['it'], r['k'], r['name']; cat = k.get('category', ''); rid = 'req:' + slug(name)[:50]
             ov = ovs.get('req:' + slug(name)[:50], {}); k = r['k'] = {**k, **ov.get('kv', {})}; cat = k.get('category', '')
-            sup = list(dict.fromkeys(r['sup'] + ov.get('fact_ids', []) + expand_ids(' '.join(k.get(x, '') for x in ('basis', 'how', 'facts')), set(self.F) | set(self.repl))))
+            done = {}   # an open note is resolved only when a listed answering fact is live; that fact is then attached to the requirement
+            for nid_, answers in ov.get('resolved_by', {}).items():
+                lv = [g for x in answers for g in self.live(x)]
+                if lv: done[nid_] = lv
+                elif any(u.split()[0] == nid_ for u in r['unv']): self.warn['resolved_by: no live answering fact, note stays open'].append(f"{name}: note {nid_}, missing {', '.join(answers)}")
+            r['unv'] = [u for u in r['unv'] if u.split()[0] not in done]
+            sup = list(dict.fromkeys(r['sup'] + ov.get('fact_ids', []) + [g for v in done.values() for g in v] + expand_ids(' '.join(k.get(x, '') for x in ('basis', 'how', 'facts')), set(self.F) | set(self.repl))))
             sup = [x for x in sup if x in self.F or x in self.repl]
             live = list(dict.fromkeys(g for f in sup for g in self.live(f)))
             if not live: self.warn['requirement skipped: no live support fact'].append(f"{key} {name}"); continue
@@ -382,7 +427,7 @@ class Build:
             if not n: self.err.append(f'override for unknown node {nid}'); continue
             for key, v in ov.items():
                 if key == 'fact_ids': self.support(n, v)
-                elif key == 'kv': pass   # consumed in requirements()
+                elif key in ('kv', 'resolved_by'): pass   # consumed in requirements()
                 elif key == 'roles': [self.edge(x, nid, 'RESPONSIBLE_FOR') for x in v if x in self.nodes or self.err.append(f'RESPONSIBLE_FOR role {x} missing')]
                 elif key == 'note': n.setdefault('notes', []).append(v)
                 elif key == 'legal_basis':
@@ -403,6 +448,11 @@ class Build:
                 if nid in self.junk: [self.support(self.nodes[r], [f['id']]) for r in self.junk[nid]]
                 elif nid in self.nodes and self.nodes[nid]['type'] not in ('Fact', 'Source'): self.support(self.nodes[nid], [f['id']])
                 else: self.err.append(f"dangling supports id {nid} in {f['id']}")
+        for n in self.nodes.values():   # a requirement is verified when it has at least one opened tier A/B fact; unverified_notes keep any open sub-claims visible
+            if n['type'] == 'Requirement':
+                n['verified'] = any(self.nodes['fact:' + f]['opened'] and self.tier_of(f) in 'AB' for f in n['fact_ids'])
+                n['open_questions'] = [re.split(r':\s*Tried', u)[0][:240] for u in n['unverified_notes']]   # after overrides, so cleared notes are not listed
+                n['status'] = ('verified-open' if n['unverified_notes'] else 'verified') if n['verified'] else 'unverified'
         for n in self.nodes.values():
             if n['type'] not in ('Fact', 'Source'):
                 for f in n['fact_ids']: self.edge(n['id'], 'fact:' + f, 'SUPPORTED_BY')
@@ -430,6 +480,7 @@ def export(b):
     ex['requirements'] = [rec(n, phase=one(n['id'], 'IN_PHASE'), authority=b.nodes[one(n['id'], 'FILED_WITH')]['label'], authority_id=one(n['id'], 'FILED_WITH'),
                               legal_basis=[b.nodes[x]['label'] for x in b.out[n['id']]['BASED_ON']], legal_basis_ids=b.out[n['id']]['BASED_ON'],
                               filed_by=sorted(b.inn[n['id']]['RESPONSIBLE_FOR'])) for n in of('Requirement')]
+    ex['teams'] = [rec(n, role_ids=sorted(b.inn[n['id']]['IN_TEAM'])) for n in of('Team')]
     ex['roles'] = [rec(n, requirement_ids=sorted(b.out[n['id']]['RESPONSIBLE_FOR']), group_label=b.nodes[n['group']]['label']) for n in of('Role')]
     elected = lambda n: {k: (f'{v} MLAs' if v else '0') + (f" ({n['seats_alt']})" if n['seats_alt'] else '') for k, v in n['seats_needed'].items()}
     ex['phases'] = [rec(n, time=n.get('time_range'), money=n.get('money_range'), elected=elected(n) if n['kind'] == 'growth' else None)
@@ -477,6 +528,14 @@ def validate(b, prev_ids):
         if roles[r]['group'] not in b.nodes: probs.append(f'{r} has no group')
     if roots != ['role:president']: probs.append(f'roots: {roots}')
     b.err += [f'role tree: {p}' for p in probs]
+    tp = [f"{r} has {len(b.out[r]['IN_TEAM'])} teams" for r in roles if len(b.out[r]['IN_TEAM']) != 1] + [f"{n['id']} has no roles" for n in b.nodes.values() if n['type'] == 'Team' and not b.inn[n['id']]['IN_TEAM']] + \
+         [f"{n['id']} has no facts" for n in b.nodes.values() if n['type'] == 'Team' and not n['fact_ids']]
+    b.err += [f'team: {p}' for p in tp]
+    hp = [f"{r}: cost_kind {roles[r].get('cost_kind')!r}" for r in roles if roles[r].get('cost_kind') not in ('paid', 'volunteer', 'office-bearer', 'outsourced')] + \
+         [f"{r}: no headcount, headcount_rule or headcount_note" for r in roles if not (roles[r].get('headcount') or roles[r].get('headcount_rule') or roles[r].get('headcount_note'))]
+    b.err += [f'role data: {p}' for p in hp]
+    R.append(('Rule 6c: every role has cost_kind and a headcount, headcount_rule or headcount_note', 'fail' if hp else 'pass', len(hp), hp))
+    R.append(('Rule 6b: every role in exactly one team; every team has a role and a fact', 'fail' if tp else 'pass', len(tp), tp))
     R.append(('Rule 6: role tree: one root role:president, no cycles, group set', 'fail' if probs else 'pass', len(probs), probs))
     gone = sorted(prev_ids - ids) if prev_ids else []
     R.append(('Rule 7: ids stable vs previous graph.json', 'pass' if not gone else 'warn', len(gone), gone[:50]))
@@ -544,7 +603,7 @@ def kb_md(b, ex):
         L += item(n, f"{n['category']} | phase {r['phase']} | authority {r['authority']} | due: {n['due']} | fee: {n['fee_text'] or '-'} | professional cost: {n['pro_cost_text'] or '-'} | "
                      f"penalty ({n['penalty']['severity']}): {n['penalty']['text']} | how: {'; '.join(n['how'])} | basis: {'; '.join(r['legal_basis'])} | "
                      f"filed by: {', '.join(r['filed_by']) or '-'} | verified: {n['verified']}")
-    L += ['## Authorities', ''] + [x for n in of('Authority') for x in item(n, sections[3][2](n))] + ['## Role groups', ''] + [x for n in of('RoleGroup') for x in item(n)] + ['## Roles', '']
+    L += ['## Authorities', ''] + [x for n in of('Authority') for x in item(n, sections[3][2](n))] + ['## Role groups', ''] + [x for n in of('RoleGroup') for x in item(n)] + ['## Teams', ''] + [x for n in of('Team') for x in item(n, n['description'])] + ['## Roles', '']
     for n in of('Role'):
         a = n.get('ai'); s = f"Group {n['group']}; reports to {n['reports_to']}. Responsibilities: {'; '.join(n['responsibilities'])}. Headcount {js(n['headcount'])}; monthly cost {n['salary_band'] or '-'}."
         if a: s += f" AI share {a['share_min']:g}-{a['share_max']:g}% (estimate). Automate: {', '.join(a['automate'])}. Augment: {', '.join(a['augment'])}. Human: {', '.join(a['human'])}. Tools: {', '.join(a['tools'])}."
@@ -563,7 +622,7 @@ def main():
     gp = os.path.join(KG, 'graph.json'); prev = jload(gp); prev_ids = {n['id'] for n in prev['nodes']} if prev else set()
     b = Build(); b.load_facts(); b.roles(); b.phases(); b.thresholds(); b.cases(); b.lessons(); b.costs(); b.requirements(); b.finish()
     ex = export(b)
-    order = ['Phase', 'Requirement', 'Authority', 'LegalProvision', 'Threshold', 'Body', 'RoleGroup', 'Role', 'CostItem', 'Party', 'Lesson', 'Risk', 'Source', 'Fact']
+    order = ['Phase', 'Requirement', 'Authority', 'LegalProvision', 'Threshold', 'Body', 'RoleGroup', 'Team', 'Role', 'CostItem', 'Party', 'Lesson', 'Risk', 'Source', 'Fact']
     nodes = sorted(b.nodes.values(), key=lambda n: (order.index(n['type']), n['id']))
     for n in nodes:
         if n['type'] not in ('Fact', 'Source'): n['trust_floor'] = b.floor(n)

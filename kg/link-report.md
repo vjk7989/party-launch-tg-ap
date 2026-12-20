@@ -1,17 +1,17 @@
-# Link report (378 sources)
+# Link report (418 sources)
 
 ## Counts by class
 
 - blocked: 15
 - dead: 1
 - error: 13
-- ok: 349
+- ok: 389
 
 ## Counts by tier
 
-- A: {'ok': 127, 'blocked': 5, 'error': 9, 'dead': 1}
-- B: {'ok': 113, 'blocked': 1}
-- C: {'ok': 109, 'blocked': 9, 'error': 4}
+- A: {'ok': 137, 'blocked': 5, 'error': 9, 'dead': 1}
+- B: {'ok': 139, 'blocked': 1}
+- C: {'ok': 113, 'blocked': 9, 'error': 4}
 
 ## dead
 

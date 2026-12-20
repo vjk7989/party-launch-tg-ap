@@ -19,12 +19,12 @@ KG = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(KG)
 BUILDER = os.path.join(KG, 'build_kg.py')
 
-NODE_TYPES = {'Phase', 'Requirement', 'Authority', 'LegalProvision', 'Threshold', 'Body', 'RoleGroup', 'Role',
+NODE_TYPES = {'Phase', 'Requirement', 'Authority', 'LegalProvision', 'Threshold', 'Body', 'RoleGroup', 'Team', 'Role',
               'CostItem', 'Party', 'Lesson', 'Risk', 'Fact', 'Source'}
-EDGE_TYPES = {'IN_PHASE', 'FILED_WITH', 'BASED_ON', 'REPORTS_TO', 'MEMBER_OF', 'RESPONSIBLE_FOR', 'UNLOCKS',
+EDGE_TYPES = {'IN_PHASE', 'FILED_WITH', 'BASED_ON', 'REPORTS_TO', 'MEMBER_OF', 'IN_TEAM', 'RESPONSIBLE_FOR', 'UNLOCKS',
               'APPLIES_TO', 'ILLUSTRATES', 'SUPPORTED_BY', 'CITES'}
 PREFIX = {'Phase': 'phase:', 'Requirement': 'req:', 'Authority': 'auth:', 'LegalProvision': 'law:', 'Threshold': 'thr:',
-          'Body': 'body:', 'RoleGroup': 'grp:', 'Role': 'role:', 'CostItem': 'cost:', 'Party': 'party:',
+          'Body': 'body:', 'RoleGroup': 'grp:', 'Team': 'team:', 'Role': 'role:', 'CostItem': 'cost:', 'Party': 'party:',
           'Lesson': 'lesson:', 'Risk': 'risk:', 'Fact': 'fact:', 'Source': 'src:'}
 COMPLIANCE_PHASES = {'phase:c-formation', 'phase:c-annual', 'phase:c-election', 'phase:c-polling', 'phase:c-local'}
 GROWTH_PHASES = {'phase:register', 'phase:symbol', 'phase:recognition', 'phase:opposition', 'phase:power'}
@@ -32,7 +32,7 @@ SEVERITIES = {'disqualification', 'criminal', 'loss-of-benefit', 'fine', 'delay'
 THEMES = {'entry', 'money', 'organisation', 'digital', 'alliance', 'leadership'}
 TIERS = {'A', 'B', 'C', 'X'}
 RANK = {'A': 3, 'B': 2, 'C': 1}   # independent: "best tier" = A > B > C
-EXPORTS = ['facts', 'sources', 'requirements', 'roles', 'phases', 'thresholds', 'bodies', 'cases', 'lessons', 'costs', 'risks']
+EXPORTS = ['facts', 'sources', 'requirements', 'teams', 'roles', 'phases', 'thresholds', 'bodies', 'cases', 'lessons', 'costs', 'risks']
 
 
 def load(*parts):
@@ -129,6 +129,7 @@ EDGE_SIG = {
     'BASED_ON': ({'Requirement', 'Threshold', 'Risk'}, {'LegalProvision'}),
     'REPORTS_TO': ({'Role'}, {'Role'}),
     'MEMBER_OF': ({'Role'}, {'RoleGroup'}),
+    'IN_TEAM': ({'Role'}, {'Team'}),
     'RESPONSIBLE_FOR': ({'Role'}, {'Requirement'}),
     'UNLOCKS': ({'Threshold'}, {'Phase'}),
     'APPLIES_TO': ({'Threshold'}, {'Body'}),
@@ -327,7 +328,7 @@ def test_all_export_files_present_and_lists(ex):
 
 def test_export_counts_match_graph(ex, nodes):
     c = Counter(n['type'] for n in nodes.values())
-    for k, t in (('facts', 'Fact'), ('sources', 'Source'), ('requirements', 'Requirement'), ('roles', 'Role'),
+    for k, t in (('facts', 'Fact'), ('sources', 'Source'), ('requirements', 'Requirement'), ('roles', 'Role'), ('teams', 'Team'),
                  ('phases', 'Phase'), ('thresholds', 'Threshold'), ('bodies', 'Body'), ('cases', 'Party'),
                  ('lessons', 'Lesson'), ('costs', 'CostItem'), ('risks', 'Risk')):
         assert len(ex[k]) == c[t], (k, len(ex[k]), c[t])
@@ -424,9 +425,9 @@ def test_range_ok_boundaries():
     assert not _range_ok({})
 
 
-def test_roles_export_has_47_roles(ex):
-    assert len(ex['roles']) == 47
-    assert len({r['id'] for r in ex['roles']}) == 47
+def test_roles_export_has_66_roles(ex):
+    assert len(ex['roles']) == 66
+    assert len({r['id'] for r in ex['roles']}) == 66
 
 
 def test_roles_export_group_and_reports_to_copied(ex, nodes):

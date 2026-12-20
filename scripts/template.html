@@ -307,7 +307,7 @@ function openFact(id){
 document.addEventListener("click",e=>{const c=e.target.closest(".chip");if(c)openFact(c.dataset.id);else if(e.target===dlg)dlg.close()});
 
 /* ---- register ---- */
-const rows=DATA.sources.map(s=>({sid:s.sid,source:s.title,url:s.url,publisher:s.publisher,domain:s.domain,type:s.type,facts:s.facts.length}));
+const rows=DATA.sources.map(s=>({sid:s.sid,source:s.title,url:s.url,publisher:s.publisher,domain:s.domain,type:s.type,facts:s.facts.length,arch:s.archive_url||"",ls:s.link_status||""}));
 const tb=$("#sources tbody");let type="",q="";
 function renderReg(){
  const qq=q.trim().toLowerCase();
@@ -316,6 +316,7 @@ function renderReg(){
   const tr=el("tr"),mk=(l,...k)=>{const d=el("td",{"data-l":l},...k);tr.append(d)};
   const a=/^https?:\/\//i.test(r.url)?el("a",{href:r.url,target:"_blank",rel:"noopener"},r.source):document.createTextNode(r.source);
   mk("Source",el("span",{class:"grey"},r.sid+" "),a);mk("Publisher",r.publisher+" ("+r.domain+")");mk("Type",r.type);mk("Facts cited",String(r.facts));
+  if(r.arch||r.ls==="blocked"||r.ls==="dead"||r.ls==="error"){const n=el("span",{class:"grey"},r.ls==="blocked"?" [bot-blocked] ":r.ls==="dead"||r.ls==="error"?" ["+r.ls+"] ":" ");tr.firstChild.append(n);if(r.arch)tr.firstChild.append(el("a",{href:r.arch,target:"_blank",rel:"noopener"},"archive copy"))}
   return tr}));
  $("#count").textContent="Showing "+list.length+" of "+rows.length;
 }

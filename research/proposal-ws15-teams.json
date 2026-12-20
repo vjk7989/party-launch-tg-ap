@@ -1,0 +1,1531 @@
+{
+ "teams": [
+  {
+   "id": "team:front-end",
+   "label": "Front end - public face and field cadre",
+   "description": "Leaders, spokespeople, wings and the booth-to-state cadre that voters see: rallies, door-to-door contact, polling and counting day.",
+   "fact_ids": [
+    "WS15-001",
+    "WS15-003",
+    "WS15-007",
+    "WS15-018",
+    "WS4-019",
+    "WS4-009",
+    "WS4-020"
+   ]
+  },
+  {
+   "id": "team:back-end",
+   "label": "Back end - campaign operations and people",
+   "description": "Campaign command, political strategy, volunteer and staff operations, office and logistics: the unseen machinery of the war room.",
+   "fact_ids": [
+    "WS15-001",
+    "WS15-002",
+    "WS15-004",
+    "WS15-006",
+    "WS15-033"
+   ]
+  },
+  {
+   "id": "team:technical",
+   "label": "Technical - software, data platform and security",
+   "description": "Product and engineering for the web site, cadre/member app, CRM, data pipelines, infrastructure and cyber-security.",
+   "fact_ids": [
+    "WS15-002",
+    "WS15-010",
+    "WS15-011",
+    "WS15-012",
+    "WS15-015",
+    "WS15-016",
+    "WS15-028",
+    "WS15-029",
+    "WS9-182"
+   ]
+  },
+  {
+   "id": "team:marketing",
+   "label": "Marketing and communications",
+   "description": "Brand, social media, paid digital, content, video, design, creator outreach, speeches, press and fact-check / media monitoring.",
+   "fact_ids": [
+    "WS15-005",
+    "WS15-008",
+    "WS15-009",
+    "WS15-013",
+    "WS15-014",
+    "WS15-032",
+    "WS10-014"
+   ]
+  },
+  {
+   "id": "team:sales-growth",
+   "label": "Sales, outreach and growth",
+   "description": "Membership drive, telecalling, fundraising and donor relations, community and alliance outreach and NRI outreach.",
+   "fact_ids": [
+    "WS15-011",
+    "WS15-012",
+    "WS15-019",
+    "WS15-031",
+    "WS2-024",
+    "WS2-056",
+    "WS2-057"
+   ]
+  },
+  {
+   "id": "team:analysis",
+   "label": "Analysis and research",
+   "description": "Data analytics, surveys and polling, booth-level GIS, policy and manifesto research, opposition research and sentiment analysis.",
+   "fact_ids": [
+    "WS15-002",
+    "WS15-007",
+    "WS15-017",
+    "WS15-030",
+    "WS4-028",
+    "WS4-029"
+   ]
+  },
+  {
+   "id": "team:legal",
+   "label": "Legal and compliance",
+   "description": "Registration, candidate paperwork, ECI and MCC compliance, defamation and election-petition defence, data-protection law.",
+   "fact_ids": [
+    "WS15-006",
+    "WS1-006",
+    "WS1-020",
+    "WS4-040",
+    "WS4-051",
+    "WS9-182"
+   ]
+  },
+  {
+   "id": "team:finance",
+   "label": "Finance and accounts",
+   "description": "Treasury, books of account, donation record-keeping, audit and election expenditure returns.",
+   "fact_ids": [
+    "WS15-006",
+    "WS2-024",
+    "WS2-025",
+    "WS2-032",
+    "WS4-041",
+    "WS4-051"
+   ]
+  }
+ ],
+ "role_team": {
+  "role:president": "team:front-end",
+  "role:working-president": "team:front-end",
+  "role:general-secretary": "team:front-end",
+  "role:spokesperson": "team:front-end",
+  "role:core-member": "team:front-end",
+  "role:state-exec": "team:front-end",
+  "role:youth-wing": "team:front-end",
+  "role:women-wing": "team:front-end",
+  "role:sc-st-bc-cell": "team:front-end",
+  "role:students-wing": "team:front-end",
+  "role:kisan-cell": "team:front-end",
+  "role:pc-incharge": "team:front-end",
+  "role:ac-incharge": "team:front-end",
+  "role:mandal-president": "team:front-end",
+  "role:village-president": "team:front-end",
+  "role:cluster-incharge": "team:front-end",
+  "role:booth-president": "team:front-end",
+  "role:bla2": "team:front-end",
+  "role:household-leader": "team:front-end",
+  "role:election-agent": "team:front-end",
+  "role:polling-agent": "team:front-end",
+  "role:counting-agent": "team:front-end",
+  "role:event-manager": "team:front-end",
+  "role:campaign-manager": "team:back-end",
+  "role:strategist": "team:back-end",
+  "role:volunteer-coordinator": "team:back-end",
+  "role:web-dev": "team:technical",
+  "role:ux-designer": "team:technical",
+  "role:it-cell": "team:marketing",
+  "role:social-media-manager": "team:marketing",
+  "role:district-handler": "team:marketing",
+  "role:content-writer": "team:marketing",
+  "role:video-editor": "team:marketing",
+  "role:graphic-designer": "team:marketing",
+  "role:pr-manager": "team:marketing",
+  "role:speechwriter": "team:marketing",
+  "role:call-centre": "team:sales-growth",
+  "role:fundraising": "team:sales-growth",
+  "role:nri-cell": "team:sales-growth",
+  "role:data-analyst": "team:analysis",
+  "role:war-room-lead": "team:analysis",
+  "role:surveyor": "team:analysis",
+  "role:legal-cell": "team:legal",
+  "role:legal-counsel": "team:legal",
+  "role:treasurer": "team:finance",
+  "role:compliance-ca": "team:finance",
+  "role:accountant": "team:finance"
+ },
+ "new_roles": [
+  {
+   "id": "role:tech-lead",
+   "name": "Tech lead / CTO",
+   "team": "team:technical",
+   "group": "grp:backend",
+   "reports_to": "role:campaign-manager",
+   "responsibilities": [
+    "Owns architecture, delivery and uptime of the party web site, cadre app, CRM and data platform",
+    "Chooses build-vs-buy and keeps third-party vendors away from raw voter and member data (the IT Grids / Sevamitra dispute)",
+    "Ships cadre tools such as activity logging, rewards and digital membership cards",
+    "Hires and supervises developers and sets security, labelling and data-protection standards"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1",
+    "election": "1-2"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 187000.0,
+     "note": "Rs 0-1.9 lakh"
+    },
+    "launch": {
+     "min": 169000.0,
+     "max": 187000.0,
+     "note": "Rs 1.7-1.9 lakh"
+    },
+    "election": {
+     "min": 169000.0,
+     "max": 373000.0,
+     "note": "Rs 1.7-3.7 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-042: Technical Lead band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 25.0,
+    "share_max": 45.0,
+    "automate": [
+     "code review summaries",
+     "documentation",
+     "ticket triage",
+     "boilerplate scaffolding"
+    ],
+    "augment": [
+     "architecture trade-offs",
+     "vendor evaluation",
+     "incident post-mortems"
+    ],
+    "human": [
+     "accountability for data and security",
+     "vendor and hiring decisions",
+     "sign-off on releases"
+    ],
+    "tools": [
+     "Claude Code / Copilot",
+     "Jira AI"
+    ],
+    "basis": "Software Developers 0.278 (85th pct), Computer Systems Analysts 0.313 (90th), Computer & Information Systems Managers 0.152 (53rd) in Microsoft Research scores; manager role pulls below developer share (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-020",
+     "WS15-025"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-002",
+    "WS15-010",
+    "WS15-011",
+    "WS15-015",
+    "WS15-029",
+    "WS15-042",
+    "WS15-020",
+    "WS9-182",
+    "WS10-014"
+   ]
+  },
+  {
+   "id": "role:app-developer",
+   "name": "Mobile / web app developer",
+   "team": "team:technical",
+   "group": "grp:backend",
+   "reports_to": "role:tech-lead",
+   "responsibilities": [
+    "Builds the member and cadre app: registration, digital membership cards, WhatsApp or Telegram flows",
+    "Adds activity logging with photo proof, points and recognition for field workers (the TDP Telegram bot and MyTDP model)",
+    "Connects the app to the CRM so every member record has consent and an owner",
+    "Maintains releases for Android first, with Telugu and English interfaces"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "2-4"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 61000.0,
+     "note": "Rs 0-0.61 lakh"
+    },
+    "launch": {
+     "min": 55000.0,
+     "max": 122000.0,
+     "note": "Rs 0.55-1.2 lakh"
+    },
+    "election": {
+     "min": 110000.0,
+     "max": 244000.0,
+     "note": "Rs 1.1-2.4 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS4-037: Android Developer band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 45.0,
+    "share_max": 65.0,
+    "automate": [
+     "boilerplate code",
+     "unit tests",
+     "bug fixes",
+     "UI strings and translations"
+    ],
+    "augment": [
+     "app architecture",
+     "offline sync design"
+    ],
+    "human": [
+     "product decisions with the party",
+     "security review",
+     "store release ownership"
+    ],
+    "tools": [
+     "Claude Code",
+     "Cursor",
+     "GitHub Copilot"
+    ],
+    "basis": "Web Developers 0.353 (97th pct) and Software Developers 0.278 (85th); Anthropic Economic Index (WS10-008): software tasks are the top Claude use (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-020",
+     "WS10-008"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-010",
+    "WS15-011",
+    "WS15-012",
+    "WS15-029",
+    "WS4-037",
+    "WS15-020",
+    "WS10-008"
+   ]
+  },
+  {
+   "id": "role:crm-admin",
+   "name": "CRM and membership database administrator",
+   "team": "team:technical",
+   "group": "grp:backend",
+   "reports_to": "role:tech-lead",
+   "responsibilities": [
+    "Runs the single member, volunteer and donor database: deduplication, segments and role-based access",
+    "Feeds enrolment dashboards for each membership drive and keeps records that can stand up to ECI member-affidavit checks",
+    "Manages consent, correction and deletion requests for member and voter data under the DPDP rules",
+    "Owns exports for the war room, call centre and booth teams"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "3-6"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 31000.0,
+     "note": "Rs 0-0.31 lakh"
+    },
+    "launch": {
+     "min": 28000.0,
+     "max": 62000.0,
+     "note": "Rs 0.28-0.62 lakh"
+    },
+    "election": {
+     "min": 82000.0,
+     "max": 185000.0,
+     "note": "Rs 0.82-1.9 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-038: CRM Executive band (proxy; DBA band is higher, WS15-037). Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 45.0,
+    "share_max": 65.0,
+    "automate": [
+     "deduplication",
+     "data cleaning",
+     "segment building",
+     "report generation"
+    ],
+    "augment": [
+     "schema design",
+     "data-quality rules"
+    ],
+    "human": [
+     "access control decisions",
+     "consent and grievance handling",
+     "accountability for breaches"
+    ],
+    "tools": [
+     "SQL + LLM assistants",
+     "CRM automation"
+    ],
+    "basis": "Database Administrators 0.297 (88th pct), Database Architects 0.312 (90th), Data Entry Keyers 0.315 (91st) (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-020"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-010",
+    "WS15-011",
+    "WS15-012",
+    "WS15-015",
+    "WS15-029",
+    "WS15-037",
+    "WS15-038",
+    "WS9-182",
+    "WS1-025",
+    "WS15-020"
+   ]
+  },
+  {
+   "id": "role:data-engineer",
+   "name": "Data engineer",
+   "team": "team:technical",
+   "group": "grp:backend",
+   "reports_to": "role:tech-lead",
+   "responsibilities": [
+    "Builds pipelines that join electoral rolls, booth results, surveys and social data into war-room dashboards",
+    "Keeps a constituency voter database with background and affiliation fields in the form used by Telangana war rooms",
+    "Automates daily reports (the Inclusive Minds data team ran about 50 dashboards with 12 people)",
+    "Secures datasets and logs who used them"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "2-4"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 105000.0,
+     "note": "Rs 0-1.1 lakh"
+    },
+    "launch": {
+     "min": 95000.0,
+     "max": 210000.0,
+     "note": "Rs 0.95-2.1 lakh"
+    },
+    "election": {
+     "min": 190000.0,
+     "max": 420000.0,
+     "note": "Rs 1.9-4.2 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-036: Data Engineer band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 50.0,
+    "share_max": 70.0,
+    "automate": [
+     "ETL scripts",
+     "SQL generation",
+     "data validation checks",
+     "dashboard refreshes"
+    ],
+    "augment": [
+     "data model design"
+    ],
+    "human": [
+     "access policy",
+     "source reliability judgement",
+     "privacy review"
+    ],
+    "tools": [
+     "dbt + LLM",
+     "Power BI Copilot"
+    ],
+    "basis": "Database Architects 0.312 (90th pct), Data Scientists 0.357 (98th), Computer Systems Analysts 0.313 (90th) (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-020"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-002",
+    "WS15-007",
+    "WS4-028",
+    "WS15-029",
+    "WS15-030",
+    "WS15-036",
+    "WS15-020"
+   ]
+  },
+  {
+   "id": "role:cybersecurity-lead",
+   "name": "Cybersecurity and data-protection lead",
+   "team": "team:technical",
+   "group": "grp:backend",
+   "reports_to": "role:tech-lead",
+   "responsibilities": [
+    "Secures the party web site, servers, social handles and staff devices; plans for hacking and defacement",
+    "Audits vendors and volunteers who touch member or voter data; keeps access logs",
+    "Runs incident response and breach reporting under the DPDP Act and Rules",
+    "Trains staff and volunteers on phishing, account takeover and device hygiene"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1",
+    "election": "1-3"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 69000.0,
+     "note": "Rs 0-0.69 lakh"
+    },
+    "launch": {
+     "min": 62000.0,
+     "max": 69000.0,
+     "note": "Rs 0.62-0.69 lakh"
+    },
+    "election": {
+     "min": 62000.0,
+     "max": 208000.0,
+     "note": "Rs 0.62-2.1 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-035: Information Security Analyst band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 25.0,
+    "share_max": 45.0,
+    "automate": [
+     "log monitoring",
+     "alert triage",
+     "phishing detection",
+     "policy drafting"
+    ],
+    "augment": [
+     "threat modelling",
+     "vulnerability prioritisation"
+    ],
+    "human": [
+     "incident command",
+     "access decisions",
+     "legal breach notification",
+     "staff training"
+    ],
+    "tools": [
+     "SIEM with AI triage",
+     "LLM runbook assistants"
+    ],
+    "basis": "Information Security Analysts 0.222 (74th pct) in Microsoft Research scores; accountability and breach response stay human (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-020"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-015",
+    "WS15-016",
+    "WS15-028",
+    "WS15-035",
+    "WS9-182",
+    "WS9-185",
+    "WS15-020"
+   ]
+  },
+  {
+   "id": "role:devops-engineer",
+   "name": "DevOps / IT infrastructure engineer",
+   "team": "team:technical",
+   "group": "grp:backend",
+   "reports_to": "role:tech-lead",
+   "responsibilities": [
+    "Hosts and monitors the web site, app back end and war-room tools, with backups and disaster recovery",
+    "Scales for spikes such as rally live-streams, membership-drive launches and result days",
+    "Runs office network, devices and accounts for HQ and district offices",
+    "Automates deployments so the small tech team can ship safely"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "2-3"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 82000.0,
+     "note": "Rs 0-0.82 lakh"
+    },
+    "launch": {
+     "min": 73000.0,
+     "max": 163000.0,
+     "note": "Rs 0.73-1.6 lakh"
+    },
+    "election": {
+     "min": 147000.0,
+     "max": 245000.0,
+     "note": "Rs 1.5-2.5 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-034: Devops Engineer band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 35.0,
+    "share_max": 55.0,
+    "automate": [
+     "infrastructure-as-code drafts",
+     "log summarisation",
+     "routine patching",
+     "alert triage"
+    ],
+    "augment": [
+     "capacity planning"
+    ],
+    "human": [
+     "incident response",
+     "production access approvals",
+     "on-site network fixes"
+    ],
+    "tools": [
+     "Terraform + LLM",
+     "cloud monitoring AI"
+    ],
+    "basis": "Network and Computer Systems Administrators 0.253 (81st pct), Software Developers 0.278 (85th) (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-020"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-016",
+    "WS15-028",
+    "WS15-034",
+    "WS15-020"
+   ]
+  },
+  {
+   "id": "role:brand-manager",
+   "name": "Brand and campaign creative lead",
+   "team": "team:marketing",
+   "group": "grp:backend",
+   "reports_to": "role:campaign-manager",
+   "responsibilities": [
+    "Owns party identity: name, symbol use, colours, slogans, tone and campaign themes (for example I-PAC's cinematic posters and the Navaratnalu package)",
+    "Turns the manifesto into a few memorable campaign promises and sequences them across the campaign calendar",
+    "Briefs design, video and content teams and approves what goes out",
+    "Keeps leader image and message consistent across rallies, posters and digital"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1",
+    "election": "1-2"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": null,
+   "cost_basis": "null: no salary source opened for this title",
+   "ai": {
+    "share_min": 20.0,
+    "share_max": 40.0,
+    "automate": [
+     "mood boards",
+     "slogan variants",
+     "copy drafts",
+     "asset resizing"
+    ],
+    "augment": [
+     "campaign concept",
+     "message testing"
+    ],
+    "human": [
+     "brand judgement",
+     "final approval",
+     "leader sensitivity and cultural fit"
+    ],
+    "tools": [
+     "Canva AI",
+     "LLMs for copy"
+    ],
+    "basis": "Marketing Managers 0.189 (66th pct), Advertising and Promotions Managers 0.189 (66th); strategy and approval are human (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-021"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-002",
+    "WS15-004",
+    "WS15-001",
+    "WS15-008",
+    "WS15-032",
+    "WS15-021"
+   ]
+  },
+  {
+   "id": "role:digital-ads-manager",
+   "name": "Digital ads and performance marketing manager",
+   "team": "team:marketing",
+   "group": "grp:backend",
+   "reports_to": "role:brand-manager",
+   "responsibilities": [
+    "Plans and runs paid campaigns on Meta, YouTube and Google by constituency and audience segment",
+    "Keeps ads inside ECI rules: MCMC pre-certification of party ads (including YouTube) and AI-label requirements",
+    "Reports reach, cost per contact and conversions to the war room using Google and Facebook analytics",
+    "Splits spend between party and candidate accounts with finance so election expenditure returns stay accurate"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "2-5"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 100000.0,
+     "note": "Rs 0-1 lakh"
+    },
+    "launch": {
+     "min": 91000.0,
+     "max": 200000.0,
+     "note": "Rs 0.91-2 lakh"
+    },
+    "election": {
+     "min": 182000.0,
+     "max": 500000.0,
+     "note": "Rs 1.8-5 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS4-042: Digital Marketing Manager band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 45.0,
+    "share_max": 65.0,
+    "automate": [
+     "ad copy variants",
+     "audience segmentation",
+     "bid and budget optimisation",
+     "performance reports"
+    ],
+    "augment": [
+     "creative testing",
+     "attribution"
+    ],
+    "human": [
+     "ECI approvals and labelling",
+     "spend sign-off",
+     "brand safety calls"
+    ],
+    "tools": [
+     "Meta Advantage+",
+     "Google Performance Max",
+     "LLMs for copy"
+    ],
+    "basis": "Market Research Analysts and Marketing Specialists 0.350 (97th pct), Advertising Sales Agents 0.353 (97th); election approvals limit full automation (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-021",
+     "WS10-014"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-005",
+    "WS15-009",
+    "WS15-030",
+    "WS15-032",
+    "WS4-042",
+    "WS10-014",
+    "WS15-021"
+   ]
+  },
+  {
+   "id": "role:creator-outreach-lead",
+   "name": "Influencer and creator outreach lead",
+   "team": "team:marketing",
+   "group": "grp:backend",
+   "reports_to": "role:brand-manager",
+   "responsibilities": [
+    "Identifies and manages creators, YouTubers and local influencers in Telugu; negotiates fees (reported Rs 2-3 lakh per post, up to Rs 7 lakh in Telangana 2023)",
+    "Runs village-level influencer contact (teachers, doctors) as in the YSRCP Jagan Anna Pilupu letters",
+    "Makes sure sponsored posts are disclosed and attributed to the right account for expenditure returns",
+    "Tracks which creators actually move reach, and drops those who do not"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1",
+    "election": "2-4"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 72000.0,
+     "note": "Rs 0-0.72 lakh"
+    },
+    "launch": {
+     "min": 65000.0,
+     "max": 72000.0,
+     "note": "Rs 0.65-0.72 lakh"
+    },
+    "election": {
+     "min": 130000.0,
+     "max": 290000.0,
+     "note": "Rs 1.3-2.9 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-039: Influencer Marketing Manager band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 30.0,
+    "share_max": 50.0,
+    "automate": [
+     "creator discovery and shortlists",
+     "brief drafts",
+     "performance tracking",
+     "invoice and contract drafts"
+    ],
+    "augment": [
+     "fee benchmarking",
+     "content review"
+    ],
+    "human": [
+     "relationship building",
+     "fee negotiation",
+     "disclosure and legal sign-off"
+    ],
+    "tools": [
+     "creator-platform analytics",
+     "LLM briefs"
+    ],
+    "basis": "Public Relations Specialists 0.365 (98th pct) and Market Research/Marketing Specialists 0.350 (97th) apply to the analytic part; relationship work is human (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-021"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-001",
+    "WS15-008",
+    "WS15-009",
+    "WS15-004",
+    "WS15-032",
+    "WS15-039",
+    "WS15-021"
+   ]
+  },
+  {
+   "id": "role:fact-check-lead",
+   "name": "Media monitoring and fact-check lead",
+   "team": "team:marketing",
+   "group": "grp:backend",
+   "reports_to": "role:pr-manager",
+   "responsibilities": [
+    "Monitors TV, newspapers and social media round the clock for attacks, rumours and false claims (as in the Telangana BJP IT cell and I-PAC war rooms)",
+    "Prepares verified rebuttals and rapid-response clips for the spokespeople and the social team",
+    "Checks viral claims and old-footage re-uploads before the party shares them",
+    "Owns AI-content labelling and 3-hour takedown handling under the ECI advisory and IT Rules"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "4-10"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": null,
+   "cost_basis": "null: no salary source opened for this title",
+   "ai": {
+    "share_min": 35.0,
+    "share_max": 55.0,
+    "automate": [
+     "clipping and transcription",
+     "claim detection",
+     "draft rebuttals",
+     "reverse-image search triage"
+    ],
+    "augment": [
+     "source verification",
+     "language and dialect nuance"
+    ],
+    "human": [
+     "final verification",
+     "takedown and legal decisions",
+     "what the party chooses to rebut"
+    ],
+    "tools": [
+     "Whisper transcription",
+     "LLM summarisers",
+     "reverse image search"
+    ],
+    "basis": "News Analysts, Reporters and Journalists 0.383 (99th pct), Editors 0.367 (98th); verification and accountability discount (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-021",
+     "WS10-014"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-013",
+    "WS15-001",
+    "WS15-005",
+    "WS15-014",
+    "WS15-032",
+    "WS10-014",
+    "WS10-015",
+    "WS15-021"
+   ]
+  },
+  {
+   "id": "role:membership-drive-lead",
+   "name": "Membership drive lead",
+   "team": "team:sales-growth",
+   "group": "grp:backend",
+   "reports_to": "role:general-secretary",
+   "responsibilities": [
+    "Plans enrolment drives by booth, village and college, using WhatsApp, Telegram and the app as TDP did in 2022 and 2024-25",
+    "Targets and tracks enrolment per booth in the CRM and reports to the working president",
+    "Makes sure each member record is genuine, since ECI can ask for member affidavits",
+    "Runs member benefits and recognition (accident insurance, rewards) so members stay active"
+   ],
+   "headcount": {
+    "lean": "1",
+    "launch": "2-3",
+    "election": "5-10"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 33000.0,
+     "max": 37000.0,
+     "note": "Rs 0.33-0.37 lakh"
+    },
+    "launch": {
+     "min": 67000.0,
+     "max": 110000.0,
+     "note": "Rs 0.67-1.1 lakh"
+    },
+    "election": {
+     "min": 166000.0,
+     "max": 367000.0,
+     "note": "Rs 1.7-3.7 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-041: Business Development Executive band (proxy). Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 25.0,
+    "share_max": 45.0,
+    "automate": [
+     "enrolment bots",
+     "reminders",
+     "outbound messages",
+     "drive dashboards"
+    ],
+    "augment": [
+     "target setting",
+     "message testing"
+    ],
+    "human": [
+     "field mobilisation",
+     "trust-building with local leaders",
+     "verification of genuine members"
+    ],
+    "tools": [
+     "WhatsApp Business API",
+     "LLM chat agents"
+    ],
+    "basis": "Sales Representatives of Services 0.449 (100th pct) for outbound messaging; Social and Community Service Managers 0.156 (54th) for the leadership part; field mobilisation is human (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-022"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-012",
+    "WS15-011",
+    "WS15-010",
+    "WS4-010",
+    "WS4-013",
+    "WS1-025",
+    "WS15-041",
+    "WS15-022"
+   ]
+  },
+  {
+   "id": "role:alliances-lead",
+   "name": "Alliances and community outreach lead",
+   "team": "team:sales-growth",
+   "group": "grp:backend",
+   "reports_to": "role:general-secretary",
+   "responsibilities": [
+    "Keeps a map of community, caste, trade and civil-society organisations in each constituency and runs standing contact with them",
+    "Coordinates the SC/ST, women, youth, OBC and minority wings so they speak to one plan (as in the TPCC media committee set-up)",
+    "Supports the president in alliance and seat-sharing talks with other parties by preparing constituency data",
+    "Tracks commitments made to groups and reports delivery"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1",
+    "election": "2-3"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": null,
+   "cost_basis": "null: no salary source opened for this title",
+   "ai": {
+    "share_min": 8.0,
+    "share_max": 20.0,
+    "automate": [
+     "meeting notes",
+     "stakeholder lists",
+     "follow-up drafts"
+    ],
+    "augment": [
+     "briefing papers",
+     "constituency comparisons"
+    ],
+    "human": [
+     "negotiation",
+     "trust",
+     "political judgement on partners"
+    ],
+    "tools": [
+     "LLM note-takers",
+     "CRM"
+    ],
+    "basis": "Social and Community Service Managers 0.156 (54th pct) and Legislators 0.269 (84th) used as loose proxies; negotiation is human (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-022",
+     "WS15-024"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-018",
+    "WS15-001",
+    "WS15-004",
+    "WS15-019",
+    "WS15-031",
+    "WS15-022"
+   ]
+  },
+  {
+   "id": "role:policy-researcher",
+   "name": "Policy research and manifesto lead",
+   "team": "team:analysis",
+   "group": "grp:backend",
+   "reports_to": "role:general-secretary",
+   "responsibilities": [
+    "Runs the manifesto process: public consultation, sector notes, costing and fact-checking (Congress 2019 collected 31,875 web and 4,038 WhatsApp inputs)",
+    "Turns constituency survey feedback into policy proposals, as I-PAC did for the Navaratnalu package",
+    "Prepares briefing notes and data sheets for spokespeople and the president",
+    "Keeps a tracker of promises and their costs so claims can be defended"
+   ],
+   "headcount": {
+    "lean": "1",
+    "launch": "2-4",
+    "election": "4-8"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 53000.0,
+     "max": 58000.0,
+     "note": "Rs 0.53-0.58 lakh"
+    },
+    "launch": {
+     "min": 107000.0,
+     "max": 233000.0,
+     "note": "Rs 1.1-2.3 lakh"
+    },
+    "election": {
+     "min": 213000.0,
+     "max": 466000.0,
+     "note": "Rs 2.1-4.7 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-043: Policy Analyst band (small sample, n=56). Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 45.0,
+    "share_max": 65.0,
+    "automate": [
+     "literature and data summaries",
+     "first-draft notes",
+     "translation to Telugu",
+     "consultation coding"
+    ],
+    "augment": [
+     "costing models",
+     "comparative policy scans"
+    ],
+    "human": [
+     "political choices",
+     "consultations",
+     "responsibility for factual claims"
+    ],
+    "tools": [
+     "LLM research assistants",
+     "Bhashini translation"
+    ],
+    "basis": "Political Scientists 0.391 (99th pct), Management Analysts 0.353 (97th), Statisticians 0.315 (91st) (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-023"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-017",
+    "WS15-002",
+    "WS15-030",
+    "WS15-043",
+    "WS15-023"
+   ]
+  },
+  {
+   "id": "role:opposition-researcher",
+   "name": "Opposition and political-intelligence researcher",
+   "team": "team:analysis",
+   "group": "grp:backend",
+   "reports_to": "role:strategist",
+   "responsibilities": [
+    "Builds public-record dossiers on rival candidates and parties: affidavits, speeches, past votes, court cases",
+    "Tracks movements of influential local leaders and who is being courted by other parties (as the Telangana war rooms do)",
+    "Feeds rebuttal points to spokespeople and the fact-check desk",
+    "Stays within the law: no scraping of private data and no use of vendor-held voter data (IT Grids case)"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "3-6"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 48000.0,
+     "note": "Rs 0-0.48 lakh"
+    },
+    "launch": {
+     "min": 44000.0,
+     "max": 96000.0,
+     "note": "Rs 0.44-0.96 lakh"
+    },
+    "election": {
+     "min": 132000.0,
+     "max": 288000.0,
+     "note": "Rs 1.3-2.9 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS4-042: Research Analyst band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 40.0,
+    "share_max": 60.0,
+    "automate": [
+     "document and affidavit summarisation",
+     "news clipping",
+     "timeline building"
+    ],
+    "augment": [
+     "pattern spotting across records"
+    ],
+    "human": [
+     "source judgement",
+     "legal and defamation checks",
+     "on-ground intelligence"
+    ],
+    "tools": [
+     "LLM document assistants",
+     "OSINT tools"
+    ],
+    "basis": "Political Scientists 0.391 (99th pct), News Analysts 0.383 (99th); on-ground intelligence and legal checks are human (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-023"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS4-029",
+    "WS15-001",
+    "WS15-007",
+    "WS15-015",
+    "WS4-042",
+    "WS15-023"
+   ]
+  },
+  {
+   "id": "role:gis-analyst",
+   "name": "GIS and booth data analyst",
+   "team": "team:analysis",
+   "group": "grp:backend",
+   "reports_to": "role:war-room-lead",
+   "responsibilities": [
+    "Maps booths, villages and wards with past results, swing and strength classes and cadre coverage",
+    "Supports one-booth-one-team planning (about 35,655 booths in Telangana 2023 and 46,389 in AP 2024)",
+    "Produces zone and constituency maps for the war room (the YSRCP war room worked in four zones)",
+    "Cleans and updates electoral-roll based layers and flags roll changes"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "3-8"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 60000.0,
+     "note": "Rs 0-0.6 lakh"
+    },
+    "launch": {
+     "min": 54000.0,
+     "max": 120000.0,
+     "note": "Rs 0.54-1.2 lakh"
+    },
+    "election": {
+     "min": 162000.0,
+     "max": 480000.0,
+     "note": "Rs 1.6-4.8 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS4-031: Data Analyst band (proxy; no GIS salary page opened). Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 35.0,
+    "share_max": 55.0,
+    "automate": [
+     "map layer generation",
+     "roll data cleaning",
+     "booth classification",
+     "chart production"
+    ],
+    "augment": [
+     "swing-booth identification",
+     "turnout modelling"
+    ],
+    "human": [
+     "ground truth checks",
+     "data-protection judgement",
+     "interpretation for candidates"
+    ],
+    "tools": [
+     "QGIS + Python",
+     "LLM code assistants"
+    ],
+    "basis": "Cartographers and Photogrammetrists 0.176 (62nd pct); SOC 15-1299 Computer Occupations All Other 0.298 (88th) as GIS proxy; Data Scientists 0.357 (98th) (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-023"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-003",
+    "WS15-007",
+    "WS15-030",
+    "WS4-020",
+    "WS4-031",
+    "WS15-023"
+   ]
+  },
+  {
+   "id": "role:sentiment-analyst",
+   "name": "Sentiment and social-listening analyst",
+   "team": "team:analysis",
+   "group": "grp:backend",
+   "reports_to": "role:war-room-lead",
+   "responsibilities": [
+    "Tracks Telugu and English posts, comments and videos for topics, tone and emerging rumours",
+    "Reports daily issue and sentiment shifts by region, as the I-PAC digital and research teams do",
+    "Tests which messages land through quick polls and A/B tests",
+    "Flags coordinated or fake campaigns against the party for the fact-check and legal teams"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "4-10"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 60000.0,
+     "note": "Rs 0-0.6 lakh"
+    },
+    "launch": {
+     "min": 54000.0,
+     "max": 120000.0,
+     "note": "Rs 0.54-1.2 lakh"
+    },
+    "election": {
+     "min": 216000.0,
+     "max": 600000.0,
+     "note": "Rs 2.2-6 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS4-031: Data Analyst band (proxy). Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 50.0,
+    "share_max": 70.0,
+    "automate": [
+     "post collection",
+     "topic clustering",
+     "sentiment tagging",
+     "daily digests"
+    ],
+    "augment": [
+     "regional nuance",
+     "trend interpretation"
+    ],
+    "human": [
+     "Telugu dialect and sarcasm checks",
+     "deciding what is a real shift",
+     "escalation"
+    ],
+    "tools": [
+     "LLM classifiers",
+     "social listening tools",
+     "Whisper"
+    ],
+    "basis": "Market Research Analysts and Marketing Specialists 0.350 (97th pct), Data Scientists 0.357 (98th); Survey Researchers 0.131 (45th) for the polling part (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-021",
+     "WS15-023"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-005",
+    "WS15-001",
+    "WS15-004",
+    "WS15-030",
+    "WS4-031",
+    "WS15-023"
+   ]
+  },
+  {
+   "id": "role:office-manager",
+   "name": "Office and logistics manager",
+   "team": "team:back-end",
+   "group": "grp:backend",
+   "reports_to": "role:campaign-manager",
+   "responsibilities": [
+    "Runs HQ, district and constituency offices: premises, equipment, supplies, travel and vehicles",
+    "Moves the pilot and advance teams for yatras and tours so venues and timing are ready (I-PAC padayatra pilot team)",
+    "Runs the war-room setup, shifts and catering for 24-hour operation",
+    "Controls assets and vendor bills with finance"
+   ],
+   "headcount": {
+    "lean": "1",
+    "launch": "1-2",
+    "election": "2-4"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 68000.0,
+     "max": 76000.0,
+     "note": "Rs 0.68-0.76 lakh"
+    },
+    "launch": {
+     "min": 68000.0,
+     "max": 152000.0,
+     "note": "Rs 0.68-1.5 lakh"
+    },
+    "election": {
+     "min": 137000.0,
+     "max": 303000.0,
+     "note": "Rs 1.4-3 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-045: Administration Manager band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 15.0,
+    "share_max": 30.0,
+    "automate": [
+     "scheduling",
+     "purchase requests",
+     "travel bookings",
+     "inventory lists"
+    ],
+    "augment": [
+     "route and venue planning"
+    ],
+    "human": [
+     "on-site coordination",
+     "vendor negotiation",
+     "physical logistics"
+    ],
+    "tools": [
+     "scheduling assistants",
+     "LLM email drafts"
+    ],
+    "basis": "Administrative Services Managers 0.087 (28th pct), Secretaries and Administrative Assistants 0.256 (82nd); physical and on-site logistics are human (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-024"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-001",
+    "WS15-002",
+    "WS15-004",
+    "WS15-006",
+    "WS15-033",
+    "WS15-045",
+    "WS15-024"
+   ]
+  },
+  {
+   "id": "role:hr-people-ops",
+   "name": "HR and volunteer people-ops lead",
+   "team": "team:back-end",
+   "group": "grp:backend",
+   "reports_to": "role:campaign-manager",
+   "responsibilities": [
+    "Hires, onboards and pays the paid staff; keeps contracts and statutory records",
+    "Runs talent hunts and volunteer selection for media, research and war-room teams",
+    "Handles grievances, burnout and exits in a field where 14-16 hour days are reported",
+    "Tracks volunteer hours and recognition with the CRM and the volunteer coordinator"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1-2",
+    "election": "3-6"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": {
+    "lean": {
+     "min": 0.0,
+     "max": 32000.0,
+     "note": "Rs 0-0.32 lakh"
+    },
+    "launch": {
+     "min": 29000.0,
+     "max": 65000.0,
+     "note": "Rs 0.29-0.65 lakh"
+    },
+    "election": {
+     "min": 88000.0,
+     "max": 195000.0,
+     "note": "Rs 0.88-1.9 lakh"
+    }
+   },
+   "cost_basis": "headcount x typical monthly band from WS15-040: HR Executive band. Derived estimate, not a party pay scale.",
+   "ai": {
+    "share_min": 25.0,
+    "share_max": 45.0,
+    "automate": [
+     "job posts",
+     "CV screening",
+     "onboarding paperwork",
+     "FAQ bots",
+     "leave and payroll records"
+    ],
+    "augment": [
+     "interview design",
+     "attrition analysis"
+    ],
+    "human": [
+     "hiring decisions",
+     "grievance handling",
+     "conflict and welfare"
+    ],
+    "tools": [
+     "HRMS with AI",
+     "LLM assistants"
+    ],
+    "basis": "Human Resources Specialists 0.201 (69th pct), Human Resources Managers 0.137 (47th), HR Assistants 0.217 (73rd) (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-024"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS15-006",
+    "WS15-018",
+    "WS4-027",
+    "WS15-033",
+    "WS15-040",
+    "WS15-024"
+   ]
+  },
+  {
+   "id": "role:candidate-coordinator",
+   "name": "Candidate selection and support coordinator",
+   "team": "team:front-end",
+   "group": "grp:backend",
+   "reports_to": "role:general-secretary",
+   "responsibilities": [
+    "Assembles candidate dossiers and vetting files: affidavits, case history, local standing, survey strength",
+    "Keeps Form A/B, affidavits and ID papers complete and on time for each nomination",
+    "Briefs each candidate with war-room feed (the 2019 YSRCP war room gave MLA and MP candidates real-time inputs)",
+    "Trains candidates and spokespeople for media and public events"
+   ],
+   "headcount": {
+    "lean": "0-1",
+    "launch": "1",
+    "election": "2-4"
+   },
+   "headcount_is_estimate": true,
+   "headcount_basis": "Project judgement scaled to cited team sizes (I-PAC AP 2019: 400+ staff, 200-250 at HQ, WS15-002; Inclusive Minds 12-member data team, WS4-028; BRS 119 constituency war rooms of 4-5, WS15-007; BJP Telangana IT cell ~30, WS15-013). Not a sourced per-role number.",
+   "monthly_cost_inr": null,
+   "cost_basis": "null: no salary source opened for this title",
+   "ai": {
+    "share_min": 20.0,
+    "share_max": 35.0,
+    "automate": [
+     "dossier compilation",
+     "nomination checklists",
+     "briefing notes",
+     "speech and Q&A prep"
+    ],
+    "augment": [
+     "candidate comparisons"
+    ],
+    "human": [
+     "vetting interviews",
+     "trust and persuasion",
+     "final selection by the leadership"
+    ],
+    "tools": [
+     "LLM drafting",
+     "document-checking assistants"
+    ],
+    "basis": "Project Management Specialists 0.182 (65th pct), Human Resources Specialists 0.201 (69th), Management Analysts 0.353 (97th) for dossier work (illustrative expert judgement; not measured per role); method=band from nearest-occupation score then discount for legal/relational/accountability tasks (WS10 method)",
+    "fact_ids": [
+     "WS15-024",
+     "WS15-023"
+    ],
+    "is_estimate": true
+   },
+   "fact_ids": [
+    "WS4-029",
+    "WS1-014",
+    "WS15-003",
+    "WS15-001",
+    "WS15-018",
+    "WS15-024"
+   ]
+  }
+ ],
+ "suggested_reparent": {
+  "role:web-dev": "role:tech-lead",
+  "role:ux-designer": "role:tech-lead"
+ }
+}

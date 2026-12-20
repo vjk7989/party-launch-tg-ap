@@ -252,8 +252,10 @@ def find_req(reqs, pattern):
 
 class TestRequirementsExport:
     def test_professional_tax_fee(self, reqs):
+        """PT fee is the Rs 2,500/year per-person cap (Art. 276); 'nil to Rs 15,000' is the salary slab, not the fee.
+        The generic 'nil to Rs X' slab parse stays covered synthetically in the money() tests above."""
         r = find_req(reqs, r'professional tax')
-        assert r['fee_inr']['min'] == 0 and r['fee_inr']['max'] == pytest.approx(15000)
+        assert r['fee_inr']['min'] == 0 and r['fee_inr']['max'] == pytest.approx(2500)
 
     def test_tg_shops_establishments_fee(self, reqs):
         r = find_req(reqs, r'shops and establishments.*telangana')

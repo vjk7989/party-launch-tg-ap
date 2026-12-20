@@ -1,0 +1,18 @@
+[
+ {
+  "section": "org-team-units",
+  "state": "TG",
+  "accessed": "2026-12-20",
+  "source_type": "official",
+  "id": "WS16-001",
+  "claim": "Telangana State Portal, State Profile statistics: 33 districts, 74 revenue divisions, 612 revenue mandals, 540 Mandal Praja Parishads, 32 Zilla Praja Parishads, 12,769 gram panchayats, 83.04 lakh households (household size 4, population 350.04 lakh)",
+  "value": "33 districts; 612 revenue mandals; 12,769 gram panchayats; 83.04 lakh households",
+  "unit": "count",
+  "year": 2026,
+  "source_title": "State Profile - Telangana State Portal",
+  "source_url": "https://www.telangana.gov.in/about/state-profile/",
+  "publisher": "Government of Telangana",
+  "confidence": "high",
+  "notes": "opened:State Profile page, 'Telangana Statistics' table. Household and village counts carry '(as per Census, 2011)' or no date; the portal does not date the statistics table. GP count 12,769 differs from the 12,733 sarpanch posts that voted in Dec 2025 (WS3-044); the portal figure is used as the count of units. Andhra Pradesh equivalents were not found on an official page that could be opened (apsdps.ap.gov.in, ceoandhra.nic.in, cdma/prrd.ap.gov.in gave no statistics; apfinance.gov.in Socio-Economic Survey link returned an HTML page, not the PDF), so AP mandal and district counts rest on WS3-051 and AP households are left unsourced."
+ }
+]

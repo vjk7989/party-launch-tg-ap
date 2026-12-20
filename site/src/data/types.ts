@@ -65,6 +65,8 @@ export interface Requirement extends Node {
   applies_to: 'party' | 'candidate' | 'office'
   states: StateCode[]
   verified: boolean
+  status?: ReqStatus
+  open_questions?: string[]
   notes: string[]
   unverified_notes: string[]
   updates: string[]
@@ -81,11 +83,15 @@ export interface Requirement extends Node {
   filed_by: string[] // role ids
 }
 
+export type CostKind = 'paid' | 'volunteer' | 'office-bearer' | 'outsourced'
+export type HeadcountRule = { unit: string; per_unit: [number, number]; coverage: { lean: number; launch: number; election: number } }
+export type ReqStatus = 'verified' | 'verified-open' | 'unverified'
 export type RoleGroup = 'grp:leadership' | 'grp:state' | 'grp:field' | 'grp:backend'
 export type PerStageRaw = { lean: string; launch: string; election: string }
 export type PerStageMoney = { lean: Money; launch: Money; election: Money }
 
 export interface RoleAI {
+  note?: string | null // low-confidence caveat
   share_min: number // percent, 0-100
   share_max: number
   automate: string[]
@@ -99,6 +105,15 @@ export interface RoleAI {
 
 export interface Role extends Node {
   name: string
+  team?: string // "team:front-end"
+  team_label?: string
+  cost_kind?: CostKind
+  units_note?: string | null
+  cost_note?: string | null
+  headcount_rule?: HeadcountRule | null
+  headcount_by_state?: PerState<PerStageRaw> | null
+  headcount_basis?: string | null
+  headcount_note?: string | null
   group: RoleGroup
   group_label: string
   reports_to: string | null

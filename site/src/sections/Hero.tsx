@@ -53,6 +53,11 @@ export default function Hero() {
                   <Download aria-hidden />Download the PDF dossier ({(meta.pdf_bytes / 1048576).toFixed(1)} MB)
                 </a>
               </Button>
+              <Button asChild size="lg" variant="outline" className="min-h-11">
+                <a href="./Party-Pitch-TG-AP.pdf" download>
+                  <Download aria-hidden />Pitch deck (PDF, {meta.deck_pages} slides)
+                </a>
+              </Button>
               <p className="text-sm text-muted-foreground tabular-nums">As of {formatAsOf(meta.as_of)}</p>
             </div>
             <div className="mt-6"><StateToggle state={state} onChange={setState} /></div>

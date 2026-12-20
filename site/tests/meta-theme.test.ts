@@ -298,6 +298,8 @@ function sandbox(facts: unknown[], sources: unknown[], pdf: Buffer | null) {
   fs.writeFileSync(path.join(root, 'kg', 'exports', 'sources.json'), JSON.stringify(sources))
   fs.mkdirSync(path.join(root, 'dossier'))
   if (pdf) fs.writeFileSync(path.join(root, 'dossier', 'Party-Dossier-TG-AP.pdf'), pdf)
+  fs.mkdirSync(path.join(root, 'deck'))
+  fs.writeFileSync(path.join(root, 'deck', 'Party-Pitch-TG-AP.pdf'), '%PDF-1.7\n/Type /Page\n/Type /Pages\n/Type/Page\n')
   const r = spawnSync(process.execPath, [path.join(site, 'scripts', 'sync-data.mjs')], { encoding: 'utf8' })
   const metaPath = path.join(site, 'src', 'data', 'meta.json')
   return {
@@ -315,11 +317,14 @@ describe('scripts/sync-data.mjs', () => {
     expect(fs.existsSync(pdf)).toBe(true)
     expect(fs.statSync(pdf).size).toBe(m.pdf_bytes)
     expect(m.pdf_bytes).toBeGreaterThan(0)
+    const deck = path.join(SITE, 'public', 'Party-Pitch-TG-AP.pdf')
+    expect(fs.statSync(deck).size).toBe(m.deck_bytes)
+    expect(m.deck_pages).toBe(17)
     expect(m.as_of).toMatch(/^\d{4}-\d{2}-\d{2}$/)
     expect(m.as_of).toBe(latest(realFacts))
     expect(m.facts).toBe(realFacts.length)
     expect(m.sources).toBe(realSources.length)
-    expect(Object.keys(m).sort()).toEqual(['archived', 'as_of', 'facts', 'link_status', 'pdf_bytes', 'requirements', 'sources', 'tiers', 'weak_nodes'])
+    expect(Object.keys(m).sort()).toEqual(['archived', 'as_of', 'deck_bytes', 'deck_pages', 'facts', 'link_status', 'pdf_bytes', 'requirements', 'sources', 'tiers', 'weak_nodes'])
   })
 
   it('real public PDF starts with %PDF', () => {
@@ -340,7 +345,8 @@ describe('scripts/sync-data.mjs', () => {
     expect(r.status, r.out).toBe(0)
     const out = path.join(r.site, 'public', 'Party-Dossier-TG-AP.pdf')
     expect(fs.readFileSync(out).equals(pdf)).toBe(true)
-    expect(r.meta).toMatchObject({ pdf_bytes: pdf.length, as_of: '2026-12-01', facts: 5, sources: 3 })
+    expect(r.meta).toMatchObject({ pdf_bytes: pdf.length, as_of: '2026-12-01', facts: 5, sources: 3, deck_pages: 2 })
+    expect(fs.existsSync(path.join(r.site, 'public', 'Party-Pitch-TG-AP.pdf'))).toBe(true)
     // Exports are copied too
     expect(fs.existsSync(path.join(r.site, 'src', 'data', 'facts.json'))).toBe(true)
   })

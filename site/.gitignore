@@ -25,3 +25,4 @@ dist-ssr
 
 # copied from ../dossier by scripts/sync-data.mjs
 public/Party-Dossier-TG-AP.pdf
+public/Party-Pitch-TG-AP.pdf

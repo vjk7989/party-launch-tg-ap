@@ -2,6 +2,9 @@ import sys, re, json, subprocess, tempfile, shutil, html
 from collections import Counter
 from pathlib import Path
 import markdown
+sys.path.insert(0, str(Path(__file__).parent))
+from diagrams_a import path_to_power, registration_flow, recognition_routes
+from diagrams_b import budget_flow, field_structure, compliance_timeline
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "G:/kparty")
 DOS = ROOT / "dossier"
@@ -102,6 +105,15 @@ def bare(h):
 def conv(md_chunk):
     return bare(REF.sub(refs, tables(MD(md_chunk))))
 
+def dgm(f):
+    """Chip the fact ids in a figure's caption only; the SVG is never altered."""
+    return re.sub(r"(<figcaption>)(.*?)(</figcaption>)", lambda m: m[1] + bare(REF.sub(refs, m[2])) + m[3], f, flags=re.S)
+def h3_at(h, key, fig, before=False):
+    m = re.search(r"<h3[^>]*>(?:(?!</h3>).)*" + re.escape(key) + r"(?:(?!</h3>).)*</h3>", h, re.S)
+    assert m, key
+    i = m.start() if before else m.end()
+    return h[:i] + fig + h[i:]
+
 pre_html = conv(pre_md.replace("{{METHODS_CH}}", str(METHODS_CH)).replace("{{BUDGET_CH}}", str(BUDGET_CH)))
 pre_html = re.sub(r"<h1>.*?</h1>", "", pre_html, flags=re.S)
 
@@ -136,7 +148,8 @@ SEV = {"disqualification": "disqualification", "criminal": "criminal", "loss-of-
 
 def ch_compliance(n):
     out = [f"<h2>{n}. Compliance by phase</h2>",
-           "<p>Generated from the knowledge graph. Each table lists what the party or its candidates must file, with the official fee, our estimate of the professional cost, and the penalty for default. Items marked <span class=\"badge low\">Unverified</span> rest on sources that could not be opened; treat them as leads, not as law. Items marked Verified, open questions rest on opened sources, with the open questions listed under the item.</p>"]
+           "<p>Generated from the knowledge graph. Each table lists what the party or its candidates must file, with the official fee, our estimate of the professional cost, and the penalty for default. Items marked <span class=\"badge low\">Unverified</span> rest on sources that could not be opened; treat them as leads, not as law. Items marked Verified, open questions rest on opened sources, with the open questions listed under the item.</p>",
+           dgm(compliance_timeline(REQS))]
     for t in THR:
         if t.get("caveat"):
             out.append(f'<aside class="callout"><b>Caveat: {esc(t["label"])}</b> ({esc(t["rule"])}; TG {esc(t["value"]["TG"])}, AP {esc(t["value"]["AP"])} {esc(t["unit"])})<p>{esc(t["caveat"])} {chips(t["fact_ids"])}</p></aside>')
@@ -277,6 +290,19 @@ def brng(a, z):
     if ca.split()[-1] == cz.split()[-1] and " " in ca: return f"Rs {ca.rsplit(' ', 1)[0]} to {cz}"
     return f"Rs {ca} to {cz}"
 def bv(x): return brng(x["min"], x["max"])
+def widths(shares, floor=2.5):
+    n = len(shares)
+    if n == 0: return []
+    if floor * n >= 100: return [100 / n] * n
+    small = [x < floor for x in shares]
+    while True:
+        big = sum(x for x, sm in zip(shares, small) if not sm)
+        if big <= 0: return [100 / n] * n
+        room = 100 - floor * sum(small)
+        out = [floor if sm else x * room / big for x, sm in zip(shares, small)]
+        nxt = [sm or w < floor for w, sm in zip(out, small)]
+        if nxt == small: return out
+        small = nxt
 def mid(x): return (x["min"] + x["max"]) / 2
 TF = {"A": "A (official, legal or peer-reviewed)", "B": "B (major outlet or think tank)", "C": "C (regional, social or our own estimate)"}
 _PH = {p["id"]: p["label"] for p in PHASES}
@@ -312,6 +338,7 @@ def ch_budget(n):
     out.append(f'<aside class="callout"><b>How to read the buffer.</b> {esc(BUD["uplift"]["assumption"])} The base column shows what the sources support; the buffered column is the planning figure. The buffer is applied to every line, every "of which" item and the totals; the context figures further down are not buffered.</aside>')
 
     out.append("<h3>Where it goes</h3>")
+    out.append(dgm(budget_flow(BUD, BUD["states"][0])))
     rec = "recognition"; ref = BUD["states"][0]
     tot_mid = sum(mid(l["by"][rec][ref]) for l in L)
     def shr(l):
@@ -320,11 +347,15 @@ def ch_budget(n):
     rows = [[f'<a href="#bl-{l["id"]}">{esc(l["label"])}</a>', bv(l["base"][rec][ref]), f"<b>{bv(l['by'][rec][ref])}</b>",
              shr(l), esc(TF.get(l["trust_floor"], l["trust_floor"]))] for l in L]
     out.append(f"<p>Recognition path. Telangana and Andhra Pradesh share these values. Shares are of the midpoint of each range.</p>" + table(["Line", "Sourced base", f"With {pct}% buffer", "Share at midpoint", "Weakest source tier"], rows, "btab"))
-    COL = {"campaign": "#1F5FD6", "running": "#163E8C", "candidates": "#0B1F44"}
-    colr = lambda l: COL.get(l["id"], "#9DB4DA")
-    segs = "".join(f'<span class="bseg" style="width:{100 * mid(l["by"][rec][ref]) / tot_mid:.2f}%;background:{colr(l)}" title="{esc(l["label"])}"></span>' for i, l in enumerate(L))
-    leg = "".join(f'<li><span class="bsw" style="background:{colr(l)}"></span>{esc(l["label"])} {shr(l)}</li>' for i, l in enumerate(L))
+    COL = {"campaign": "#0B5CFF", "running": "#0A3BB0", "candidates": "#0A2463"}
+    SMALL = ["#6F93D1", "#9DB4DA", "#C3D3EC", "#5B7BB5", "#8FA9D6"]
+    minor = [l["id"] for l in L if l["id"] not in COL]
+    colr = lambda l: COL[l["id"]] if l["id"] in COL else SMALL[minor.index(l["id"]) % len(SMALL)]
+    true = [100 * mid(l["by"][rec][ref]) / tot_mid for l in L]
+    segs = "".join(f'<span class="bseg" style="width:{w:.2f}%;background:{colr(l)}" data-share="{t:.2f}" title="{esc(l["label"])}"></span>' for l, t, w in zip(L, true, widths(true)))
+    leg = "".join(f'<li><span class="bsw" style="background:{colr(l)}"></span>{esc(l["label"])} {shr(l)}</li>' for l in L)
     out.append(f'<div class="bbar" role="img" aria-label="Share of the recognition-path budget by line">{segs}</div><ul class="bleg">{leg}</ul>')
+    out.append('<p class="bnote">Lines under the minimum are drawn wider so they stay visible; the table above gives the exact shares.</p>')
     diff = [l for l in L if any(l["by"]["full-slate"][st] != l["by"][rec][st] for st in BUD["states"])]
     if diff:
         rows = [[esc(l["label"])] + [bv(l["by"]["full-slate"][st]) for st in BUD["states"]] + [bv(l["by"][rec][ref])] for l in diff]
@@ -352,6 +383,18 @@ def ch_budget(n):
     out.append("<h3>Not costed yet</h3><p>These items have no sourced figure, so they are not in the budget. Treat the totals as excluding them.</p><ul>" + "".join(f"<li>{esc(g)}</li>" for g in BUD["gaps"]) + "</ul>")
     return "".join(out)
 
+# ---- hero seat field and phase ladder: figures come from kg/exports thresholds, phases and bodies ----
+thr = {x["id"]: x["value"] for x in THR}
+phs = {x["id"]: x for x in PHASES}
+asm = next(b for b in BODIES if b["id"] == "body:assembly")
+lead = lambda s: s[:1].upper() + s[1:]
+tidy = lambda s: lead(re.sub(r"\s*\((?:estimate)[^)]*\)", "", s or ""))
+HERO = {"phases": {k: {"money": tidy(phs[f"phase:{k}"]["money"]), "time": tidy(phs[f"phase:{k}"]["time"])} for k in ("register", "symbol", "recognition", "opposition", "power")}}
+for s in ("TG", "AP"):
+    HERO[s] = {"n": asm["seats"][s], "two": int(re.match(r"\d+", thr["thr:para6a-i"][s])[0]), "rec": thr["thr:para6a-iii"][s], "contest": thr["thr:para10b-contest"][s],
+               "lop": thr["thr:lop"][s], "maj": thr["thr:majority"][s]}
+hero_blob = json.dumps(HERO, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
 sections = []
 STAFF = ch_staffing()
 def add_section(n, h):
@@ -363,7 +406,12 @@ for n, c in PROSE.items():
     h = conv(c.replace("{{BUDGET_CH}}", str(BUDGET_CH)))
     if n == 11:   # spending-risk chapter (was 10)
         h = h.replace("<p><em>", '<p class="note"><em>', 1)
-    add_section(n, h.replace("<p>@@STAFF@@</p>", STAFF))
+    h = h.replace("<p>@@STAFF@@</p>", STAFF)
+    if n == 1: h += dgm(path_to_power(HERO))
+    if n == 3: h = h3_at(h, "What registration gets you", dgm(registration_flow()), before=True)
+    if n == 4: h = h3_at(h, "State-party recognition", dgm(recognition_routes(THR)))
+    if n == 7: h = h3_at(h, "Field structure used by AP/TG parties", dgm(field_structure()))
+    add_section(n, h)
     if n == 1:
         add_section(BUDGET_CH, bare(ch_budget(BUDGET_CH)))
 for n, f in ((13, ch_compliance), (14, ch_org), (15, ch_lessons)):
@@ -382,17 +430,6 @@ nf, ns = len(data["facts"]), len(data["sources"])
 
 json_blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
-# ---- hero seat field and phase ladder: figures come from kg/exports thresholds, phases and bodies ----
-thr = {x["id"]: x["value"] for x in THR}
-phs = {x["id"]: x for x in PHASES}
-asm = next(b for b in BODIES if b["id"] == "body:assembly")
-lead = lambda s: s[:1].upper() + s[1:]
-tidy = lambda s: lead(re.sub(r"\s*\((?:estimate)[^)]*\)", "", s or ""))
-HERO = {"phases": {k: {"money": tidy(phs[f"phase:{k}"]["money"]), "time": tidy(phs[f"phase:{k}"]["time"])} for k in ("register", "symbol", "recognition", "opposition", "power")}}
-for s in ("TG", "AP"):
-    HERO[s] = {"n": asm["seats"][s], "two": int(re.match(r"\d+", thr["thr:para6a-i"][s])[0]), "rec": thr["thr:para6a-iii"][s], "contest": thr["thr:para10b-contest"][s],
-               "lop": thr["thr:lop"][s], "maj": thr["thr:majority"][s]}
-hero_blob = json.dumps(HERO, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 TEMPLATE = (Path(__file__).parent / "template.html").read_text(encoding="utf-8")
 page = (TEMPLATE.replace("__NAV__", nav).replace("__PRE__", pre_html).replace("__SECTIONS__", "\n".join(sections))
@@ -400,6 +437,8 @@ page = (TEMPLATE.replace("__NAV__", nav).replace("__PRE__", pre_html).replace("_
         .replace("__DATA__", json_blob).replace("__HERO__", hero_blob)
         .replace("__MAJ_TG__", str(HERO["TG"]["maj"])).replace("__MAJ_AP__", str(HERO["AP"]["maj"]))
         .replace("__REG_TIME__", HERO["phases"]["register"]["time"].replace("-", "\u2013")))
+assert not any('class="chip"' in m for m in re.findall(r"<svg.*?</svg>", page, re.S)), "fact chip inside an SVG"
+assert page.count('<figure class="dgm">') == 6, page.count('<figure class="dgm">')
 out = DOS / "index.html"
 out.write_text(page, encoding="utf-8")
 print("index.html", out.stat().st_size, "bytes; chips missing from data:", sorted(missing))

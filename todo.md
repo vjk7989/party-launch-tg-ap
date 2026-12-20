@@ -65,3 +65,15 @@
 - Pitch deck artifact, 14 slides, white-and-blue, operational budget with buffer [x]
 - Dossier/PDF budget chapter (ch.2, generated from budget.json), chapters renumbered 1-16, PDF in white-and-blue; scripts/tests 113 [x] PDF 74 pp
 - Open: AP household count (household leaders not counted), IT Act s.79 text, 5 verified-open requirements, Reddit/X sentiment, unsourced pay for 11 paid roles [ ]
+
+## Phase 9 — Dossier polish, TG/AP pitch PDF, Pavii and chit-fund decks (user requests 2026-12-21)
+- Dossier bar: minimum 2.5% slice width, distinct blues for small lines, note [x]
+- Dossier light theme only: white, bright blue #0B5CFF, Space Grotesk + Inter, cover page [x]
+- Dossier diagrams (6, SVG from KG): path to power, registration flow, recognition routes, budget flow, field structure, compliance timeline [x]
+- Tests for bar widths, diagrams, light theme; gates; rebuild PDF; sync + deploy site [.] test writer running
+- TG vs AP side-by-side pitch PDF (compare + full-slate slides, clickable sources per slide, sources slide), bright blue, download on site [.] developer running
+- Show the live site; update hand-off, ADR, dossier + deck artifacts [ ]
+- Pavii design system from the Hyper-Gen investor deck (warm off-white, orange gradient, espresso cards) [ ]
+- Pavii proposal deck, max 12 slides, plain wording (ASD-STE100 style): private AI engine on the client's own server + blockchain-secured chat, calls, documents, knowledge graph; icons, flow diagrams; PDF [ ]
+- Chit fund research: ROSCA names by country, India Chit Funds Act 1982 (foreman commission, registration), how insider fraud happens, sourced [ ]
+- Buckleson tokenized chit fund deck, max 12 slides, same system in bright blue: franchise model, 1–2% platform fee, organiser commission by smart contract, fraud controls, flows; PDF [ ]

@@ -25,6 +25,9 @@ export function Footer() {
           <a href="./Party-Dossier-TG-AP.pdf" download className={`${link} inline-flex min-h-11 items-center gap-1.5`}>
             <Download className="size-4" aria-hidden />PDF dossier
           </a>
+          <a href="./Party-Pitch-TG-AP.pdf" download className={`${link} inline-flex min-h-11 items-center gap-1.5`}>
+            <Download className="size-4" aria-hidden />Pitch deck (PDF, {meta.deck_pages} slides)
+          </a>
           <a href={REPO_URL} target="_blank" rel="noreferrer" className={`${link} inline-flex min-h-11 items-center`}>GitHub repository</a>
           <a href="#top" className={`${link} inline-flex min-h-11 items-center gap-1.5`}>
             <ArrowUp className="size-4" aria-hidden />Back to top

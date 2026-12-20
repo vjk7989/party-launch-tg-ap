@@ -24,3 +24,7 @@
 ## ADR-004 — Single source for PDF and site (2026-12-20)
 - **Decision:** dossier.md + data.json are the source of truth; scripts/build.py renders one self-contained index.html (artifact) and prints the PDF from it with headless Chrome.
 - **Why:** PDF and interactive page can never drift; the later 3D website reuses data.json.
+
+## ADR-007 — Hosting via Vercel CLI from repo root (2026-12-20)
+Decision: deploy with `vercel deploy --prod` from the repo root; vercel.json runs `cd site && npm ci && npm run build` (prebuild syncs kg/exports) and serves site/dist. .vercelignore drops research/_pdf and screenshots.
+Why: the site build needs kg/exports outside site/, so the project root must be the repo root. The CLI is logged in; no Git integration needed yet.

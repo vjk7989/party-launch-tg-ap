@@ -26,3 +26,14 @@
 
 ## Phase 5 — Website (waiting on user's UI libraries)
 - Interactive 3D website from dossier/data.json [ ]
+
+## Phase 6 — Knowledge graph, website, hosting
+- Trust debate: 113 domains tiered A/B/C/X (advocate/skeptic, Opus judge) [x]
+- Compliance hardening: 33 items re-sourced from primary texts (ws9-hardening-a/b) [x]
+- KG builder + 79 tests (78 pass; rule-4 waits on corroboration) [x]
+- Corroboration of 61 weak nodes (ws13) + adversarial verify [.] workflow running
+- Fix stale requirement fields: Form 49A→94, Form A/B deadline, GST legal-basis text; Para 10B new-party caveat in hero [ ]
+- Site foundation + sections A–D (tsc clean, build ok) [x]
+- Site tests (lean-test-writer) + browser check 375/768/1280 [ ]
+- Public repo github.com/vjk7989/party-launch-tg-ap + Vercel https://party-launch-tg-ap.vercel.app [x]
+- Regenerate dossier/PDF + artifact from KG [ ]

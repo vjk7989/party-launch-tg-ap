@@ -28,3 +28,10 @@
 - Phase-ladder numbers in the hero are hard-coded in scripts/template.html (mirror ch.1 table).
 - Bribery content = documented reality + law only (ADR-003).
 - merge.py normalises URLs (http/www/trailing slash) when deduping sources.
+
+
+## State 2026-12-20 (latest)
+- Live: https://party-launch-tg-ap.vercel.app (public). Repo: https://github.com/vjk7989/party-launch-tg-ap (main).
+- Redeploy: `cd /g/kparty && PATH=/g/npm-global:$PATH vercel deploy --prod --yes` after `git commit` + `git push`.
+- In flight: corroboration workflow (research/ws13-corroboration-*.json, verify-ws13.md). Then: rebuild KG, run kg tests, fix stale requirement fields, rebuild site, redeploy.
+- Site build gotcha: never build while build_kg.py is writing exports (check-data fails on half-written JSON).

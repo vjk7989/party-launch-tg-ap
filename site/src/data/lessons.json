@@ -362,19 +362,19 @@
  },
  {
   "id": "lesson:ws11-026",
-  "label": "AAP crowdfunding raised Rs 20 crore target before the 2013 Delhi poll",
+  "label": "AAP said on 17 Nov 2013 it had collected the Rs 20 crore it had targeted for the Delhi ass",
   "fact_ids": [
-   "WS11-026"
+   "WS14-301"
   ],
-  "statement": "AAP crowdfunding raised Rs 20 crore target before the 2013 Delhi poll",
-  "evidence": "LSE blog via search summary; party-reported figures",
-  "implication": "small-donor model works when a novel, trusted cause is on a national stage; one-time spike",
+  "statement": "AAP said on 17 Nov 2013 it had collected the Rs 20 crore it had targeted for the Delhi assembly poll and needed no more money for that election",
+  "evidence": "India Today / IANS (2013): Rs 20 crore (party-reported)",
+  "implication": "",
   "theme": "money",
   "case_ids": [
    "party:aap"
   ],
-  "trust_floor": "C",
-  "badge": "reported"
+  "trust_floor": "B",
+  "badge": null
  },
  {
   "id": "lesson:ws11-027",
@@ -394,14 +394,14 @@
  },
  {
   "id": "lesson:ws11-028",
-  "label": "ADR reported a little over Rs 85 crore AAP donations 2012-2018",
+  "label": "ADR: AAP declared Rs 8.326 crore in donations in FY2017-18 (1,523 donations), the 4th larg",
   "fact_ids": [
-   "WS11-028"
+   "WS14-302"
   ],
-  "statement": "ADR reported a little over Rs 85 crore AAP donations 2012-2018",
-  "evidence": "ADR (snippet only; page not fetched)",
-  "implication": "even the best crowdfunded Indian party raised about Rs 12 crore a year on average (is_estimate:true, 85/7); far below big-party corporate flows",
-  "theme": "money",
+  "statement": "ADR: AAP declared Rs 8.326 crore in donations in FY2017-18 (1,523 donations), the 4th largest among regional parties after BJD, JDU and YSR-C; AAP's declared total fell from Rs 24.73 crore in FY2016-17",
+  "evidence": "Association for Democratic Reforms (2018): Rs 8.326 crore FY2017-18; Rs 24.73 crore FY2016-17",
+  "implication": "",
+  "theme": "entry",
   "case_ids": [
    "party:aap"
   ],
@@ -452,17 +452,17 @@
  },
  {
   "id": "lesson:ws11-032",
-  "label": "Village WhatsApp groups are organised along caste lines",
+  "label": "In a study of 164 WhatsApp groups from one Jharkhand village, groups were primarily organi",
   "fact_ids": [
-   "WS11-032"
+   "WS14-303"
   ],
-  "statement": "Village WhatsApp groups are organised along caste lines",
-  "evidence": "Garimella et al 2023 (search summary)",
-  "implication": "digital outreach mirrors social networks; build groups by local community, not blast broadcasts",
-  "theme": "digital",
+  "statement": "In a study of 164 WhatsApp groups from one Jharkhand village, groups were primarily organised around caste lines, and most viral content (often misinformation favouring BJP/opposing Congress) was concentrated in caste-based groups",
+  "evidence": "arXiv (Garimella et al.) (2024): Groups primarily organised around caste lines (single village, all-male sample)",
+  "implication": "",
+  "theme": "organisation",
   "case_ids": [],
-  "trust_floor": "A",
-  "badge": null
+  "trust_floor": "C",
+  "badge": "reported"
  },
  {
   "id": "lesson:ws11-033",

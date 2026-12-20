@@ -1,0 +1,523 @@
+[
+ {
+  "id": "WS14-201",
+  "section": "compliance",
+  "claim": "Hyderabad City Police Act 1348 F s.22(1): the Commissioner (and police officers not below Inspector) may give orders on the conduct of processions and assemblies in the streets and prescribe their routes and times; s.22(3): the Commissioner may by written order prohibit every kind of assembly or procession for as long as necessary for peace and public safety, not beyond one week without Government sanction. The Act text has no lead time or fee for meeting permission; practice rests on these powers.",
+  "value": "s.22(1),(3): Commissioner of City Police directs/prohibits; prohibition capped at 1 week without Government sanction",
+  "unit": "text",
+  "state": "TG",
+  "year": 2024,
+  "source_title": "Hyderabad City Police Act, 1348 F (Hyderabad City Police copy)",
+  "source_url": "https://www.hyderabadpolice.gov.in/PDF/acts/CityPoliceAct.pdf",
+  "publisher": "Hyderabad City Police (hyderabadpolice.gov.in)",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:CityPoliceAct.pdf (16 MB, text layer), PDF pp.13-14, s.22(1), 22(3), 22(4). Applies to Hyderabad city (Commissionerate) only; lead time is not in the Act and is set by police practice. Saved research/_pdf/ws14_hyd_city_police_act.pdf. Telangana High Court 2020 questioned insisting on permission for every meeting, see WS14-207.",
+  "supports": [
+   "law:state-police-acts",
+   "req:police-permission-for-public-meetings-rallies"
+  ]
+ },
+ {
+  "id": "WS14-202",
+  "section": "compliance",
+  "claim": "Police Act 1861 s.30: the District Superintendent (or Assistant) of Police directs the conduct of assemblies and processions on public roads and prescribes routes and times; where a breach of peace is likely he may require by notice that organisers apply for a licence, issued with conditions; proviso: no fee for the application or grant; s.30(4) regulates music in streets; s.30A lets police stop and disperse a licence-violating assembly; s.32: fine up to Rs 200 for disobedience.",
+  "value": "licence from District SP; no fee (s.30(3) proviso); fine up to Rs 200 (s.32)",
+  "unit": "text",
+  "state": "IN",
+  "year": 1895,
+  "source_title": "The Police Act, 1861 ss.30, 30A, 32 (Hyderabad City Police copy of the central Act)",
+  "source_url": "https://www.hyderabadpolice.gov.in/PDF/acts/IndiaPoliceAct1861.pdf",
+  "publisher": "Hyderabad City Police (hyderabadpolice.gov.in)",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:IndiaPoliceAct1861.pdf PDF pp.14-15, s.30(1)-(4), 30A, 32 (s.30 substituted by Act 8 of 1895). Central Act text; applies in AP and outside Hyderabad city in Telangana as the district-level law. Saved research/_pdf/ws14_police_act_1861_hydpolice.pdf.",
+  "supports": [
+   "law:state-police-acts",
+   "req:police-permission-for-public-meetings-rallies"
+  ]
+ },
+ {
+  "id": "WS14-203",
+  "section": "compliance",
+  "claim": "Andhra Pradesh relies on Police Act 1861 ss.30, 30A and 31 to regulate public meetings and processions on roads: G.O.Rt.No.1 (Home, Legal-II) dated 02.01.2023 was issued under these sections and challenged before the AP High Court, which quoted s.30 including the no-fee proviso.",
+  "value": "Police Act 1861 s.30/30A/31 is the AP regulating law (G.O.Rt.1 of 2.1.2023 challenged)",
+  "unit": "text",
+  "state": "AP",
+  "year": 2023,
+  "source_title": "High Court of Andhra Pradesh, order in W.P.(PIL) 5 of 2023 and batch (Kaka Ramakrishna v. State of AP)",
+  "source_url": "https://aphc.gov.in/hcorders/2023/206400000102023_1.pdf",
+  "publisher": "High Court of Andhra Pradesh (aphc.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:AP HC order PDF paras 2, 3 and 12 (quoting s.30). Order para 2 says Police Act 1961, an evident typo for 1861. Outcome (G.O. set aside) is taken from WS14-204. The HC held the police power is to regulate, not ban.",
+  "supports": [
+   "law:state-police-acts"
+  ]
+ },
+ {
+  "id": "WS14-204",
+  "section": "compliance",
+  "claim": "The Andhra Pradesh High Court set aside the G.O. of 2 Jan 2023 that sought to regulate public meetings and processions on roads, holding the police powers under the Police Act 1861 are regulatory and cannot amount to a ban (order of 12 May 2023).",
+  "value": "G.O. 2.1.2023 struck down; regulation allowed, ban not",
+  "unit": "text",
+  "state": "AP",
+  "year": 2023,
+  "source_title": "Why the Andhra HC struck down order seeking to regulate public assemblies, processions (Indian Express, 19 May 2023)",
+  "source_url": "https://indianexpress.com/article/explained/explained-law/andhra-hc-government-order-struck-down-processions-8616123/",
+  "publisher": "The Indian Express",
+  "source_type": "news",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:Indian Express explainer, full article; Government relied on ss.30, 30A, 31 Police Act 1861. Tier B outlet; corroborates WS14-203.",
+  "supports": [
+   "law:state-police-acts"
+  ]
+ },
+ {
+  "id": "WS14-205",
+  "section": "compliance",
+  "claim": "AP Police citizen charter, event permissions: Public meetings Rs 500, Rallies Rs 100, mobile advertisement vans Rs 1,000, autos Rs 500, box-type speakers at function hall/house Rs 100, each with a 7-day processing period.",
+  "value": "Public meetings Rs 500; Rallies Rs 100; vans Rs 1,000; box speakers Rs 100; 7 days",
+  "unit": "INR",
+  "state": "AP",
+  "year": 2026,
+  "source_title": "Citizen Charter - Andhra Pradesh Police",
+  "source_url": "https://appolice.gov.in/citizen-services/citizen-charter",
+  "publisher": "Andhra Pradesh Police (appolice.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:citizen charter table, Permission for Events rows (undated page). Conflict to flag: Police Act 1861 s.30(3) proviso says no fee for a s.30 licence while the charter lists charges (read as user charges). Period column read as days.",
+  "supports": [
+   "req:loudspeaker-permission",
+   "law:state-police-acts",
+   "req:police-permission-for-public-meetings-rallies"
+  ]
+ },
+ {
+  "id": "WS14-206",
+  "section": "compliance",
+  "claim": "NTR Police Commissionerate (Vijayawada): prior permission of the Commissioner of Police is necessary for processions and programs by political parties, NGOs and others; apply at the Unified Police Service Centre; decision within 7 days, maximum 15 days; licences on payment of user charges.",
+  "value": "Commissioner of Police; decision in 7 days, max 15 days",
+  "unit": "days",
+  "state": "AP",
+  "year": 2026,
+  "source_title": "Permissions, Licences and Verifications - NTR Police Commissionerate",
+  "source_url": "https://vijayawadapolice.ap.gov.in/?page_id=9790",
+  "publisher": "NTR Police Commissionerate (vijayawadapolice.ap.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:full page text. Applies to the Vijayawada commissionerate; elsewhere the Superintendent of Police acts under s.30 Police Act 1861.",
+  "supports": [
+   "law:state-police-acts",
+   "req:police-permission-for-public-meetings-rallies"
+  ]
+ },
+ {
+  "id": "WS14-207",
+  "section": "compliance",
+  "claim": "Telangana High Court (Feb 2020) asked the State and DGP to explain why police permission is insisted on even for indoor meetings and to frame guidelines on permission for protest meets and rallies; petitioners argued only the Hyderabad City Police Act and Police Act 1861 apply and prior permission is not required unless police ask for a licence.",
+  "value": "HC sought guidelines; no fixed lead time in statute",
+  "unit": "text",
+  "state": "TG",
+  "year": 2020,
+  "source_title": "Telangana: Explain permission policy for protest meets, HC to police (Times of India, 20 Feb 2020)",
+  "source_url": "https://timesofindia.indiatimes.com/city/hyderabad/explain-permission-policy-for-protest-meets-hc-to-police/articleshow/74215981.cms",
+  "publisher": "Times of India",
+  "source_type": "news",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:article text. Interim notices in 2020; final guidelines not located.",
+  "supports": [
+   "law:state-police-acts"
+  ]
+ },
+ {
+  "id": "WS14-208",
+  "section": "compliance",
+  "claim": "Telangana professional tax First Schedule (as amended up to date): salary and wage earners Nil up to Rs 15,000 a month, Rs 150 a month for Rs 15,001-20,000, Rs 200 a month above Rs 20,000; professionals with over 5 years standing Rs 2,500 a year; companies, directors, contractors above Rs 50 lakh turnover Rs 2,500 a year; the maximum slab is Rs 2,500 a year.",
+  "value": "Rs 150/month (15,001-20,000); Rs 200/month (>20,000); max Rs 2,500 per year",
+  "unit": "INR",
+  "state": "TG",
+  "year": 2026,
+  "source_title": "Telangana Tax on Professions, Trades, Callings and Employments Act 1987 - First Schedule (as amended upto date)",
+  "source_url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
+  "publisher": "Commercial Taxes Department, Government of Telangana (tgct.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:APPTSchedule.aspx, schedule rows 1-27. Confirms the live schedule matches the 2015 FAQ slabs of WS13-407. The Act page (APPTAct.aspx) states the Constitutional cap of Rs 2,500 a year. The ptax portal ePaymentGenMonthly page (2026 footer) shows the same 0/150/200 monthly slabs.",
+  "supports": [
+   "law:telangana-tax-on-professions-trades-callings-and-employments",
+   "req:professional-tax-registration-and-deduction-tg-ap"
+  ]
+ },
+ {
+  "id": "WS14-209",
+  "section": "compliance",
+  "claim": "Telangana PT Act s.6 and Rules: every employer must obtain a certificate of registration (Form I) and every other assessee a certificate of enrolment (Form II) within 30 days; wilful failure to apply carries a penalty of Rs 10-20 per day for an employer (up to Rs 5 a day for others); false information Rs 100-1,000; collecting agents credit deducted tax to the treasury by the 10th of each month; interest Rs 2 per Rs 100 per month on late payment or non-deduction (Rule 24).",
+  "value": "register/enrol within 30 days; penalty Rs 10-20/day for employers; remit by 10th monthly",
+  "unit": "days",
+  "state": "TG",
+  "year": 2026,
+  "source_title": "Telangana Tax on Professions, Trades, Callings and Employments Act 1987 - s.6 Registration and enrolment; Rules 1987",
+  "source_url": "https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/06Registration.html",
+  "publisher": "Commercial Taxes Department, Government of Telangana (tgct.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:s.6 page (sub-sections 1-6) and Rules page https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTRules.aspx (Rules 3, 4, 14(3), 20, 23, 24). A party office with salaried staff above Rs 15,000 a month must register as employer.",
+  "supports": [
+   "law:telangana-tax-on-professions-trades-callings-and-employments",
+   "req:professional-tax-registration-and-deduction-tg-ap"
+  ]
+ },
+ {
+  "id": "WS14-210",
+  "section": "compliance",
+  "claim": "Telangana Commercial Taxes Department online PT registration (PTIN) for professionals, employers and business entities at tgct.gov.in; those who have applied for GST or VAT registration need not apply separately and are auto-registered under PT; employers manage employee deductions and monthly returns online.",
+  "value": "online PTIN registration; GST-registered auto-registered under PT",
+  "unit": "text",
+  "state": "TG",
+  "year": 2026,
+  "source_title": "Profession Tax Online Registration - Commercial Taxes Department, Telangana",
+  "source_url": "https://tgct.gov.in/Profession_Tax/Registration/eRegistration",
+  "publisher": "Commercial Taxes Department, Government of Telangana (tgct.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:eRegistration page; registration fee is not stated on it.",
+  "supports": [
+   "law:telangana-tax-on-professions-trades-callings-and-employments",
+   "req:professional-tax-registration-and-deduction-tg-ap"
+  ]
+ },
+ {
+  "id": "WS14-211",
+  "section": "compliance",
+  "claim": "Andhra Pradesh professional tax First Schedule (AP Tax on Professions, Trades, Callings and Employments Act 1987), rates from 2020-21: salary Nil up to Rs 15,000 a month, Rs 150 for Rs 15,001-20,000, Rs 200 above Rs 20,000; professionals over 5 years Rs 2,500 a year; contractors Rs 2,000 (Rs 10-25 lakh turnover) and Rs 2,500 above Rs 25 lakh; maximum Rs 2,500 a year.",
+  "value": "Rs 150/month (15,001-20,000); Rs 200/month (>20,000); max Rs 2,500 per year",
+  "unit": "INR",
+  "state": "AP",
+  "year": 2020,
+  "source_title": "APPT Schedule - Andhra Pradesh Commercial Taxes PT portal",
+  "source_url": "https://myprofessiontax.apct.gov.in/assets/pdfs/PT_Schedule.pdf",
+  "publisher": "Commercial Taxes Department, Government of Andhra Pradesh (apct.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:PT_Schedule.pdf (columns: rate up to 2019-20 and from 2020-21). Salary slabs equal Telangana. Entries for firms and institutions only partly itemised here.",
+  "supports": [
+   "req:professional-tax-registration-and-deduction-tg-ap"
+  ]
+ },
+ {
+  "id": "WS14-212",
+  "section": "compliance",
+  "claim": "From 1 April 2025 all taxpayers under the AP Profession Tax Act 1987 must register on the AP Commercial Taxes Profession Tax Portal (apct.gov.in) and file returns monthly with tax payment; earlier dues are paid to the Commercial Taxes Department.",
+  "value": "mandatory online registration and monthly return from 1 Apr 2025",
+  "unit": "date",
+  "state": "AP",
+  "year": 2025,
+  "source_title": "Official launches A.P. Profession Tax Portal for registration and return filing (The Hindu, 1 Apr 2025)",
+  "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/official-launches-ap-profession-tax-portal-for-registration-and-return-filing/article69401393.ece",
+  "publisher": "The Hindu",
+  "source_type": "news",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:full article (Joint Commissioner (ST) Visakhapatnam quoted). The AP portal home page myprofessiontax.apct.gov.in timed out so portal screens could not be read.",
+  "supports": [
+   "req:professional-tax-registration-and-deduction-tg-ap"
+  ]
+ },
+ {
+  "id": "WS14-213",
+  "section": "compliance",
+  "claim": "ECI single-window system: applications on Suvidha for public meetings, rallies, processions, use of loudspeakers and vehicles must be disposed of within 24 hours by the DEO/Returning Officer permission cell (a DSP-rank police Permission Cell in-charge sits in the RO office); the party or candidate must apply at least 48 hours before the event with the expenditure plan (Annexure D1); an application may cover only events within 7 days; a separate application is needed for each event on a day.",
+  "value": "apply >=48 h before; disposal within 24 h; events within 7 days",
+  "unit": "hours",
+  "state": "IN",
+  "year": 2023,
+  "source_title": "Handbook for Returning Officer 2023, para 18.7 Single Window System (CEO Telangana copy)",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/Handbook%20for%20Returning%20Officer,%202023.pdf",
+  "publisher": "Election Commission of India (hosted by CEO Telangana)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:Handbook for RO 2023 PDF pp.253-254 paras 18.7.1-18.7.6 and Annexure D1 (lists Loudspeaker & Microphone as expenditure line). Suvidha applies in both TG and AP during elections. No fee for the Suvidha permission itself is stated. Saved research/_pdf/ws14_ro_handbook_2023_ceotg.pdf.",
+  "supports": [
+   "req:loudspeaker-permission"
+  ]
+ },
+ {
+  "id": "WS14-214",
+  "section": "compliance",
+  "claim": "ECI election permission application (Encore/Suvidha): permissions for meetings, rallies and loudspeakers can be applied for online at suvidha.eci.gov.in or offline; permission can be sought only within 48 hours before the event and is valid up to 72 hours from issue; SMS updates; applications stop 48 hours before the poll date; valid permissions can be checked through cVIGIL.",
+  "value": "apply 48 h before event; permission valid up to 72 h",
+  "unit": "hours",
+  "state": "IN",
+  "year": 2020,
+  "source_title": "Election Permission Application (ECI ICT 2020 note)",
+  "source_url": "https://www.eci.gov.in/img/2020/Election%20Permission%20Application.pdf",
+  "publisher": "Election Commission of India (eci.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:PDF Process Flow points 2 and 5. Wording as published is ambiguous and consistent with the 48-hour minimum in WS14-213. A 2020 description of the system launched 10 Mar 2019. PIB releases of 24 Oct 2024 (Suvidha 2.0 app) and 7 Apr 2024 (first-in-first-out, permissions for rallies, video vans, pamphlets) were opened too.",
+  "supports": [
+   "req:loudspeaker-permission"
+  ]
+ },
+ {
+  "id": "WS14-215",
+  "section": "compliance",
+  "claim": "Hyderabad City Loudspeakers (Regulation of Use and Licensing) Rules 1963: no loudspeaker may be used in a public place without a licence from the Commissioner of Police (or authorised DCP/ACP); outdoor public meetings are Category B (audible not beyond 25 yards, used from one hour before to one hour after the function, up to 3 hours a day static and 4 mobile, 6 hours for conferences); mobile publicity is Category C (one loudspeaker per vehicle, one day at a time); use banned 11 pm to 6 am and within 200 m of worship places, courts, hospitals; application at least one day before use; fee Rs 2 per static loudspeaker, Rs 3 mobile, Re 1 per day other; appeal to Government.",
+  "value": "licence from Commissioner of Police; apply >=1 day before; fee Rs 2 static / Rs 3 mobile; banned 11pm-6am",
+  "unit": "INR",
+  "state": "TG",
+  "year": 1973,
+  "source_title": "Hyderabad City Loudspeakers (Regulation of Use and Licensing) Rules, 1963 (in the Hyderabad City Police Act compilation)",
+  "source_url": "https://www.hyderabadpolice.gov.in/PDF/acts/CityPoliceAct.pdf",
+  "publisher": "Hyderabad City Police (hyderabadpolice.gov.in)",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:CityPoliceAct.pdf PDF pp.48-52, rules 2, 4, 7, 9, 10, 12, 13, 14. Fee rates inserted by AP Gazette 11.01.1973 and may have been revised later. Hyderabad city only; during elections the Suvidha route (WS14-213) applies. The Noise Pollution Rules 2000 night ban is 10 pm to 6 am (WS13-312).",
+  "supports": [
+   "req:loudspeaker-permission",
+   "law:state-police-acts"
+  ]
+ },
+ {
+  "id": "WS14-216",
+  "section": "compliance",
+  "claim": "Hyderabad District Election Officer (GHMC Commissioner) told parties before the GE 2023 campaign that prior permission must be taken for meetings and rallies through the Suvidha app, local police informed of the place and time, permission is mandatory for loudspeakers, and they must not be used from 10 pm to 6 am; no campaigning for 48 hours before polling.",
+  "value": "permission via Suvidha; loudspeakers banned 10pm-6am",
+  "unit": "text",
+  "state": "TG",
+  "year": 2023,
+  "source_title": "Prior permission must for election meetings, rallies: Hyderabad DEO (Siasat, 1 Nov 2023)",
+  "source_url": "https://www.siasat.com/prior-permission-must-for-election-meetings-rallies-hyderabad-deo-2788483/",
+  "publisher": "Siasat Daily",
+  "source_type": "news",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:article text. Siasat is tier C in the KG trust list, so this fact supports no node (a C fact would drag the node floor); it only corroborates WS14-213/215.",
+  "supports": []
+ },
+ {
+  "id": "WS14-217",
+  "section": "3-seat-math",
+  "claim": "Para 6A(iii) Symbols Order: a party is eligible for State-party recognition if at the last Legislative Assembly general election it has won at least three percent of the total number of Assembly seats (any fraction exceeding half being counted as one) or at least three seats, whichever is more.",
+  "value": "3% of seats (fraction over half = one) or 3 seats, whichever is more",
+  "unit": "condition",
+  "state": "IN",
+  "year": 2011,
+  "source_title": "Election Symbols (Reservation and Allotment) Order, 1968 (ECI compilation 2011), CEO Telangana copy",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+  "publisher": "Chief Electoral Officer Telangana (ceotelangana.nic.in) copy of ECI compilation",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:research/_pdf/symbols_ceotg_ge2023.pdf PDF p.4, para 6A(iii), re-read 2026-12-20 including the fraction rule. Tier A replacement for the casemine fact WS3-030. Text is the 2011 compilation; later amendments unread.",
+  "supports": [
+   "thr:para6a-iii"
+  ],
+  "supersedes": [
+   "WS3-030"
+  ]
+ },
+ {
+  "id": "WS14-218",
+  "section": "3-seat-math",
+  "claim": "Telangana (119 Assembly seats): 3% of 119 = 3.57, a fraction above half counts as one, giving 4; 3 seats is smaller, so Para 6A(iii) needs 4 MLAs.",
+  "value": "4",
+  "unit": "seats",
+  "state": "TG",
+  "year": 2023,
+  "source_title": "Election Symbols (Reservation and Allotment) Order, 1968 (ECI compilation 2011), CEO Telangana copy",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+  "publisher": "Chief Electoral Officer Telangana (ceotelangana.nic.in) copy of ECI compilation",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:Para 6A(iii) wording on PDF p.4. is_estimate:true (arithmetic; 119 seats from body:assembly facts WS3-001/002). Replaces the casemine/indiankanoon derived facts WS3-034 and WS1-041.",
+  "supports": [
+   "thr:para6a-iii"
+  ],
+  "supersedes": [
+   "WS3-034",
+   "WS1-041"
+  ]
+ },
+ {
+  "id": "WS14-219",
+  "section": "3-seat-math",
+  "claim": "Andhra Pradesh (175 Assembly seats): 3% of 175 = 5.25, a fraction below half is dropped, giving 5, which is larger than 3, so Para 6A(iii) needs 5 MLAs.",
+  "value": "5",
+  "unit": "seats",
+  "state": "AP",
+  "year": 2024,
+  "source_title": "Election Symbols (Reservation and Allotment) Order, 1968 (ECI compilation 2011), CEO Telangana copy",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+  "publisher": "Chief Electoral Officer Telangana (ceotelangana.nic.in) copy of ECI compilation",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:Para 6A(iii) wording on PDF p.4. is_estimate:true (arithmetic; 175 seats from body:assembly facts WS3-024/025). Replaces WS3-035 and WS1-042.",
+  "supports": [
+   "thr:para6a-iii"
+  ],
+  "supersedes": [
+   "WS3-035",
+   "WS1-042"
+  ]
+ },
+ {
+  "id": "WS14-220",
+  "section": "compliance",
+  "claim": "AP Shops and Establishments registration for a party office: authority is the Commissioner of Labour; apply on the AP Single Desk portal (apindustries.gov.in) or MeeSeva (ap.meeseva.gov.in) selecting AP Shops and Estts Act 1988; documents Aadhaar, PAN, authorisation letter; licence generated on the spot; fee Rs 30 (no employees), Rs 100 (up to 5), Rs 200 (6-10), Rs 350 (11-20), Rs 1,000 (21-50), Rs 2,000 (51-100), Rs 2,500 (above 100).",
+  "value": "Rs 30-2,500 by employees; on-the-spot online registration",
+  "unit": "INR",
+  "state": "AP",
+  "year": 2026,
+  "source_title": "Registration under AP Shops & Establishments Act, 1988 (AP Single Desk procedure CLR038)",
+  "source_url": "https://www.apindustries.gov.in/apindus/Data/Clerance/CLR038%20-%20Procedure%20For%20Registration%20Under%20APSE%20Act.pdf",
+  "publisher": "AP Industries Single Desk Portal (apindustries.gov.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:CLR038 PDF table rows 2, 5-9. Confirms the Rs 30-2,500 band of WS9-139 against an official page. labour.ap.gov.in pages gave no usable text, so the Labour Department portal itself is unread. Extraction of the fee table is partly garbled; bands read as 30/100/200/350/1,000/2,000/2,500. Form fields seen in the MeeSeva integrated application (ap.meeseva.gov.in Labour-Pdf, saved research/_pdf/ws14_ap_integrated_reg_form.pdf).",
+  "supports": []
+ },
+ {
+  "id": "WS14-221",
+  "section": "compliance",
+  "claim": "AP Shops and Establishments Act 1988 s.3: every employer of a new establishment must send the Inspector a statement with the prescribed fee within 30 days of commencing work; the registration certificate is valid up to 31 December following; changes are intimated within 15 days and closure within 15 days; s.61: false statement fine up to Rs 100; contravening ss.3/4/5 first offence fine up to Rs 100, second Rs 250-500, third imprisonment up to 3 months and fine Rs 500-1,000, plus up to Rs 250 per day for a continuing offence of no valid certificate.",
+  "value": "register within 30 days of start; penalty up to Rs 100 first offence, Rs 250/day continuing",
+  "unit": "days",
+  "state": "AP",
+  "year": 2018,
+  "source_title": "Andhra Pradesh Shops and Establishments Act, 1988 ss.3 and 61 (Indian Kanoon copy, version commenced 14 Nov 2018)",
+  "source_url": "https://indiankanoon.org/doc/97518543/",
+  "publisher": "Indian Kanoon (unofficial copy of statute)",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:Indian Kanoon s.3 page and s.61 page (https://indiankanoon.org/doc/51202929/). Tier C mirror; the indiacode.nic.in page (handle 16396) gave only a landing page. Validity-to-31-December wording may have changed under later AP amendments or the OSH Code; confirm with the Labour Department.",
+  "supports": []
+ },
+ {
+  "id": "WS14-222",
+  "section": "compliance",
+  "claim": "The four Labour Codes, including the Occupational Safety, Health and Working Conditions Code 2020, were made effective from 21 November 2025, rationalising 29 labour laws; the OSH Code uses a uniform 10-employee threshold with single electronic registration, voluntary for establishments below 10 employees. The PIB releases do not list State Shops and Establishments Acts as repealed; how AP maps registration under the Code was not confirmed.",
+  "value": "Labour Codes effective 21 Nov 2025; OSH Code threshold 10 employees",
+  "unit": "date",
+  "state": "IN",
+  "year": 2025,
+  "source_title": "Government Makes the Four Labour Codes effective (PIB, 21 Nov 2025) and OSH Code explainer (PIB, 22 Nov 2025)",
+  "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2192463&lang=2&reg=3",
+  "publisher": "Press Information Bureau, Government of India",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:PIB 2192463 and PIB 2192802. Caveat for WS14-220/221: the AP portal procedure page (undated) still lists the AP S&E Act route.",
+  "supports": []
+ },
+ {
+  "id": "WS14-223",
+  "section": "compliance",
+  "claim": "IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021 as updated 10.02.2026: an intermediary must prominently publish its rules and regulations, privacy policy and user agreement (r.3(1)(a)) and the name and contact of a Grievance Officer who acknowledges complaints within 24 hours and resolves them within 7 days (was 15 days until G.S.R. 120(E) of 10.02.2026), with certain removal complaints within 36 hours (was 72). These duties apply only if the party website hosts third-party content (comments, uploads); a purely publishing website is not an intermediary.",
+  "value": "Grievance officer: acknowledge 24 h, resolve 7 days (since 10.02.2026); publish privacy policy and user agreement",
+  "unit": "days",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 [updated as on 10.02.2026]",
+  "source_url": "https://www.mib.gov.in/sites/default/files/2026-05/it-rules-2021-2.pdf",
+  "publisher": "Ministry of Information and Broadcasting (mib.gov.in) copy of the MeitY rules",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:PDF p.5 rule 3(1)(a) and p.11 rule 3(2)(a)(i) with footnotes 4 and 6 (G.S.R. 120(E) dated 10.02.2026). Section 79 IT Act 2000 statute text itself unread: indiacode.nic.in returned only a landing page and eCourtsIndia blocked the request (no bypass attempted), so safe harbour is described from the Rules only. Correction: the older 15-day grievance period is out of date. Saved research/_pdf/ws14_it_rules_2021_updated_feb2026.pdf.",
+  "supports": []
+ },
+ {
+  "id": "WS14-224",
+  "section": "compliance",
+  "claim": "DPDP Act 2023 commencement: Gazette notification G.S.R. 843(E) dated 13 November 2025 brings s.1(2), s.2, ss.18-26 (Data Protection Board) and others into force on publication, s.6(9) (consent managers) after one year, and ss.3-5 (notice), s.6(1)-(8),(10) (consent), ss.7-17 and ss.27-34 (obligations, penalties) eighteen months after publication, about mid-May 2027.",
+  "value": "notice and consent duties in force about May 2027 (18 months from 13/14 Nov 2025)",
+  "unit": "date",
+  "state": "IN",
+  "year": 2025,
+  "source_title": "MeitY Gazette notification G.S.R. 843(E), 13 Nov 2025 (DPDP Act commencement)",
+  "source_url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf",
+  "publisher": "Ministry of Electronics and Information Technology (meity.gov.in), Gazette of India Extraordinary",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:Gazette PDF (Hindi and English) clauses (a)-(c); the serial carries 14 Nov 2025 while PIB says Rules notified 14 Nov 2025 (WS14-226). Exact 18-month date is 13 or 14 May 2027; confirm. Saved research/_pdf/ws14_dpdp_commencement_gsr843e.pdf.",
+  "supports": [
+   "req:dpdp-act-2023-rules-2025-for-member-voter-data"
+  ]
+ },
+ {
+  "id": "WS14-225",
+  "section": "compliance",
+  "claim": "DPDP Act 2023: every request for consent must be accompanied or preceded by a notice stating the personal data and purpose, how to withdraw consent and how to complain to the Board (s.5(1)); consent must be free, specific, informed, unconditional and unambiguous (s.6(1)) and withdrawable as easily as given (s.6(4)); penalties (Schedule, s.33): up to Rs 250 crore for failing reasonable security safeguards, Rs 200 crore for failing to notify a breach, Rs 50 crore for any other breach, Rs 10,000 for breach of Data Principal duties. A party collecting member data through a website or forms is a Data Fiduciary; no party exemption appears in the sections read.",
+  "value": "privacy notice + consent; penalty up to Rs 250 crore (security safeguards), Rs 50 crore residual",
+  "unit": "INR",
+  "state": "IN",
+  "year": 2023,
+  "source_title": "The Digital Personal Data Protection Act, 2023 (No. 22 of 2023), MeitY copy",
+  "source_url": "https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf",
+  "publisher": "Ministry of Electronics and Information Technology / Legislative Department",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:PDF p.4 s.5(1), p.5 s.6(1)-(4), p.21 Schedule. s.17 exemptions were not read in full for party applicability. Replaces the \"statute; not opened\" penalty text on the DPDP requirement. Saved research/_pdf/ws14_dpdp_act_2023_meity.pdf.",
+  "supports": [
+   "req:dpdp-act-2023-rules-2025-for-member-voter-data"
+  ]
+ },
+ {
+  "id": "WS14-226",
+  "section": "compliance",
+  "claim": "DPDP Rules 2025 were notified on 14 November 2025 with an eighteen-month phased commencement; every Data Fiduciary must issue a separate, clear consent notice stating the specific purpose; Consent Managers must be India-based companies; breaches must be reported to affected persons without delay; appeals lie to TDSAT.",
+  "value": "Rules notified 14 Nov 2025; 18-month phase-in; separate consent notice",
+  "unit": "text",
+  "state": "IN",
+  "year": 2025,
+  "source_title": "DPDP Rules, 2025 Notified (PIB explainer, 17 Nov 2025)",
+  "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655&lang=1&reg=3",
+  "publisher": "Press Information Bureau, Government of India",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:PIB explainer (Phased and Practical Implementation; notice). The Rules gazette text (rule 3 notice contents) was not retrieved; the explainer is used.",
+  "supports": [
+   "req:dpdp-act-2023-rules-2025-for-member-voter-data"
+  ]
+ },
+ {
+  "id": "WS14-227",
+  "section": "compliance",
+  "claim": ".IN domain: registered through NIXI-accredited registrars (list on registry.in, including CSC e-Governance Services and C-DAC); IN Registry wholesale price is Rs 500 per domain-year for second-level .IN (Rs 400 for co.in/org.in) and registrars set their own retail prices; the registry site carries an eKYC link labelled \"KYC is mandatory\".",
+  "value": "wholesale Rs 500/year; retail set by registrar; KYC required",
+  "unit": "INR",
+  "state": "IN",
+  "year": 2021,
+  "source_title": ".IN Registry Tariff and Accredited Registrars (NIXI)",
+  "source_url": "https://www.registry.in/tariff",
+  "publisher": "National Internet Exchange of India - .IN Registry (registry.in)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:registry.in/tariff (page says last updated 15 Jul 2021) and registry.in/accredited-registrars. The KYC statement is a navigation label; the eKYC rules page itself was not read. Host is not a .gov.in/.nic.in domain so tier follows the default for official sources.",
+  "supports": []
+ }
+]

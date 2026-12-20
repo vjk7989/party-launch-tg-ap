@@ -7,7 +7,7 @@ import { SectionHeader } from '@/components/SectionHeader'
 import { TrustBadge } from '@/components/TrustBadge'
 import { Button } from '@/components/ui/button'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
-import { cases, facts, getFact, getSourceOfFact, lessons, type CaseStudy, type Lesson, type Tier } from '@/lib/data'
+import { cases, facts, formatFactValue, getFact, getSourceOfFact, lessons, type CaseStudy, type Lesson, type Tier } from '@/lib/data'
 
 const container = 'mx-auto max-w-7xl px-4 md:px-8'
 const sec = 'scroll-mt-16 py-16 md:py-24'
@@ -136,6 +136,7 @@ function Lessons() {
 }
 
 // ---- sentiment ----
+const sentence = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
 function Sentiment() {
   const groups = useMemo(() => {
     const m = new Map<string, typeof facts>()
@@ -152,13 +153,13 @@ function Sentiment() {
         <div role="note" className="mb-8 rounded-2xl border border-warn/50 bg-warn/10 p-4 text-sm"><strong>Signal, not evidence.</strong> Items come from YouTube search results and opinion pieces. They are unrepresentative and low confidence.</div>
         {groups.map(([theme, items]) => (
           <div key={theme} className="mb-10">
-            <h3 className="mb-3 text-h3 font-semibold capitalize">{theme} <span className="text-sm font-normal text-muted-foreground">({items.length})</span></h3>
+            <h3 className="mb-3 text-h3 font-semibold">{sentence(theme)} <span className="text-sm font-normal text-muted-foreground">({items.length})</span></h3>
             <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {items.map((f) => (
                 <li key={f.id} className="flex flex-col gap-2 rounded-2xl border bg-card p-5 shadow-card dark:shadow-none">
                   <Quote className="size-4 text-primary" aria-hidden />
                   <p className="text-sm">{f.claim.replace(/^\[[^\]]+\]\s*/, '')}</p>
-                  <p className="text-xs text-muted-foreground">{f.state} · {f.value}{f.unit && f.unit !== 'text' ? ` ${f.unit}` : ''}</p>
+                  <p className="text-xs text-muted-foreground">{[f.state, formatFactValue(f)].filter(Boolean).join(' · ')}</p>
                   <div className="mt-auto flex items-center justify-between gap-2">
                     <ConfidenceBadge level={f.confidence} kind="sentiment" />
                     <FactChip ids={f.id} />

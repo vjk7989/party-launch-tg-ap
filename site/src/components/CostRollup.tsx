@@ -13,6 +13,9 @@ const TILES: { key: YearKey; label: string; note: string }[] = [
   { key: 'election', label: 'Election year', note: 'Annual items plus election-time and polling-day items' },
 ]
 
+// 4 tiles: 2x2 from md, 3+3+3+3 at lg (overrides BentoTile's md:4 / lg:4 spans via tailwind-merge)
+const TILE_SPAN = 'md:col-span-6 lg:col-span-3'
+
 export interface CostRollupProps {
   rollup: Rollup // rollupCosts() of the items matching category / applies-to / state / search
   items: Requirement[] // same items; used for the heaviest-penalty tile
@@ -31,7 +34,7 @@ export function CostRollup({ rollup, items, costs, onSeeItems }: CostRollupProps
         const t = rollup[key]
         const kg = costItemFor(key, costs)
         return (
-          <BentoTile key={key} size="md" feature={i === 2} className="flex flex-col gap-3">
+          <BentoTile key={key} size="md" feature={i === 2} className={`${TILE_SPAN} flex flex-col gap-3`}>
             <div>
               <p className={i === 2 ? 'text-sm text-primary-foreground/80' : 'text-sm text-muted-foreground'}>{label}</p>
               <p className="mt-1 text-3xl font-extrabold tabular-nums tracking-tight">{range(t.total, t.count)}</p>
@@ -57,7 +60,7 @@ export function CostRollup({ rollup, items, costs, onSeeItems }: CostRollupProps
           </BentoTile>
         )
       })}
-      <BentoTile size="md" className="flex flex-col gap-3">
+      <BentoTile size="md" className={`${TILE_SPAN} flex flex-col gap-3`}>
         <p className="text-sm text-muted-foreground">Heaviest penalties</p>
         {heavy.length === 0 ? (
           <p className="text-sm text-muted-foreground">No penalties recorded for these filters.</p>

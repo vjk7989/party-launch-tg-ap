@@ -1,34 +1,184 @@
 {
  "req:party-pan-entity-pan-form-49a-is-for-individuals-e": {
-  "name": "Party PAN (Form 94 from 1 Apr 2026) and party bank account", "form": "Form 94",
-  "note": "form mapping not confirmed on incometaxindia.gov.in (403)", "fact_ids": ["WS9-304", "WS13-313"]},
+  "name": "Party PAN (Form 94 from 1 Apr 2026) and party bank account",
+  "form": "Form 94",
+  "note": "form mapping not confirmed on incometaxindia.gov.in (403)",
+  "fact_ids": [
+   "WS9-304",
+   "WS13-313"
+  ]
+ },
  "req:form-a-b-party-authorisation-of-candidate-to-ro": {
-  "due": "By 3 pm on the last date for making nominations (Symbols Order Para 13)", "fact_ids": ["WS9-320", "WS13-206"]},
+  "due": "By 3 pm on the last date for making nominations (Symbols Order Para 13)",
+  "fact_ids": [
+   "WS9-320",
+   "WS13-206"
+  ]
+ },
  "req:printer-publisher-details-on-pamphlets-sec-127a": {
-  "due": "copies to the district magistrate / CEO within a reasonable time after printing (s.127A(2)(b))", "fact_ids": ["WS9-407", "WS13-203", "WS13-204"]},
+  "due": "copies to the district magistrate / CEO within a reasonable time after printing (s.127A(2)(b))",
+  "fact_ids": [
+   "WS9-407",
+   "WS13-203",
+   "WS13-204"
+  ]
+ },
  "req:trademark-copyright-for-party-name-logo-song-optio": {
-  "fee_inr": {"min": 9000, "max": 10000, "note": "Rs 9,000 per class e-filing for a party (Rs 4,500 only for individuals, startups and small enterprises); Rs 10,000 on paper"},
-  "fact_ids": ["WS9-418", "WS13-106", "WS13-107"]},
+  "fee_inr": {
+   "min": 9000,
+   "max": 10000,
+   "note": "Rs 9,000 per class e-filing for a party (Rs 4,500 only for individuals, startups and small enterprises); Rs 10,000 on paper"
+  },
+  "fact_ids": [
+   "WS9-418",
+   "WS13-106",
+   "WS13-107"
+  ]
+ },
  "req:epf-registration-20-employees": {
-  "note": "Code s.16(1)(a) default 10%; 12% where notified (S.O. 3582(E) not verified)", "fact_ids": ["WS9-414", "WS13-314"]},
+  "note": "Code s.16(1)(a) default 10%; 12% where notified (S.O. 3582(E) not verified)",
+  "fact_ids": [
+   "WS9-414",
+   "WS13-314"
+  ]
+ },
  "req:esi-registration-10-employees-wages-up-to-rs-21-00": {
-  "note": "applies to a party office only if the State notifies its class of establishment", "fact_ids": ["WS9-415", "WS13-408"]},
+  "note": "applies to a party office only if the State notifies its class of establishment",
+  "fact_ids": [
+   "WS9-415",
+   "WS13-408"
+  ]
+ },
  "req:form-26-affidavit-assets-cases-education-social-me": {
-  "note": "The 2016 ECI view (omission not a ground to reject) is outdated: current ECI guidance says a column left blank after notice means the nomination is rejected", "fact_ids": ["WS9-319", "WS13-401"]},
+  "note": "The 2016 ECI view (omission not a ground to reject) is outdated: current ECI guidance says a column left blank after notice means the nomination is rejected",
+  "fact_ids": [
+   "WS9-319",
+   "WS13-401"
+  ]
+ },
  "req:gst-registration-if-applicable": {
-  "legal_basis": ["CGST Act s.2(17)(e)", "CGST Act s.22", "CGST Act s.23", "CGST Act s.24"],
+  "legal_basis": [
+   "CGST Act s.2(17)(e)",
+   "CGST Act s.22",
+   "CGST Act s.23",
+   "CGST Act s.24"
+  ],
   "note": "Rs 20 lakh threshold; s.24 exceptions; no official ruling on political parties; donations are not consideration for a supply, membership subscriptions for member benefits could be argued as business under s.2(17)(e)",
-  "fact_ids": ["WS9-416", "WS13-402", "WS13-212", "WS13-213"]},
+  "fact_ids": [
+   "WS9-416",
+   "WS13-402",
+   "WS13-212",
+   "WS13-213"
+  ]
+ },
  "thr:para10b-contest": {
   "caveat": "A newly registered party cannot use the common-symbol concession at first. From 11 Jan 2024 ECI requires contribution reports and audited accounts for the last 3 financial years and expenditure statements for the last 2 elections contested (ECI Press Note ECI/PN/02/2024). Para 10B was amended on 28 Mar 2026; the filing condition is not shown to be replaced.",
-  "fact_ids": ["WS9-314", "WS9-315", "WS13-123", "WS13-124"]},
- "thr:para6a-iv": {"fact_ids": ["WS13-304"]},
+  "fact_ids": [
+   "WS9-314",
+   "WS9-315",
+   "WS13-123",
+   "WS13-124"
+  ]
+ },
+ "thr:para6a-iv": {
+  "fact_ids": [
+   "WS13-304"
+  ]
+ },
  "party:tvk": {
   "founded": "2024-02-02",
-  "results": ["108 of 234 seats, 34.92% of votes (April-May 2026)"],
+  "results": [
+   "108 of 234 seats, 34.92% of votes (April-May 2026)"
+  ],
   "outcome_text": "Vijay sworn in as Chief Minister on 10 May 2026; TVK won 108 seats (majority 118) with Congress and Left/VCK support",
-  "timeline": [{"year": 2024, "event": "Announced 2 Feb 2024"}, {"year": 2026, "event": "108 of 234 seats, 34.92%"}, {"year": 2026, "event": "Vijay sworn in as CM on 10 May 2026"}],
-  "fact_ids": ["WS13-120", "WS13-121", "WS13-122"]},
- "body:council": {"seats": {"TG": 40, "AP": 58}, "fact_ids": ["WS13-101", "WS13-102"]},
- "body:rajya-sabha": {"seats": {"TG": 7, "AP": 11}, "fact_ids": ["WS13-301", "WS13-302"]}
+  "timeline": [
+   {
+    "year": 2024,
+    "event": "Announced 2 Feb 2024"
+   },
+   {
+    "year": 2026,
+    "event": "108 of 234 seats, 34.92%"
+   },
+   {
+    "year": 2026,
+    "event": "Vijay sworn in as CM on 10 May 2026"
+   }
+  ],
+  "fact_ids": [
+   "WS13-120",
+   "WS13-121",
+   "WS13-122"
+  ]
+ },
+ "body:council": {
+  "seats": {
+   "TG": 40,
+   "AP": 58
+  },
+  "fact_ids": [
+   "WS13-101",
+   "WS13-102"
+  ]
+ },
+ "body:rajya-sabha": {
+  "seats": {
+   "TG": 7,
+   "AP": 11
+  },
+  "fact_ids": [
+   "WS13-301",
+   "WS13-302"
+  ]
+ },
+ "req:shops-and-establishments-registration-andhra-prade": {
+  "name": "AP Shops and Establishments registration (party office)",
+  "kv": {
+   "authority": "Commissioner of Labour (AP Single Desk portal / MeeSeva)",
+   "due": "Within 30 days of start, i.e. of the establishment commencing work (AP Shops and Establishments Act 1988 s.3); licence is issued on the spot online",
+   "fee": "Rs 30 (no employees) to Rs 2,500 (above 100 employees) by employee band: Rs 100 up to 5, Rs 200 for 6-10, Rs 350 for 11-20, Rs 1,000 for 21-50, Rs 2,000 for 51-100",
+   "how": "Apply on the AP Single Desk portal (apindustries.gov.in) or MeeSeva (ap.meeseva.gov.in) choosing AP Shops and Estts Act 1988; documents: Aadhaar, PAN, authorisation letter",
+   "penalty": "Fine up to Rs 100 for a first offence and up to Rs 250 per day for a continuing offence of having no valid certificate (AP Shops and Establishments Act 1988 s.61; from a tier C mirror, WS14-221)",
+   "basis": "AP Shops and Establishments Act 1988 s.3; AP Shops and Establishments Act 1988 s.61"
+  },
+  "fact_ids": [
+   "WS14-220",
+   "WS14-221",
+   "WS14-222"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "roles": [
+   "role:compliance-ca"
+  ],
+  "note": "The penalty rests only on WS14-221 (Indian Kanoon, tier C mirror); the indiacode.nic.in text was not readable, so confirm the penalty on an official copy. The four Labour Codes took effect on 21 Nov 2025; how AP maps registration under the OSH Code is unconfirmed (WS14-222), and the AP portal page still lists the AP S&E Act route."
+ },
+ "req:domain-website-and-it-rules-compliance": {
+  "name": "Party website: IT Rules 2021 duties + .IN domain",
+  "kv": {
+   "authority": "MeitY (IT Rules 2021); NIXI-accredited .IN registrar",
+   "due": "Before launch. If the site hosts third-party content: Grievance Officer acknowledges within 24 hours and resolves within 7 days; 36 hours for certain removal complaints",
+   "fee": "Rs 500 per year wholesale for a second-level .IN domain (registrars set their own retail price)",
+   "how": "Register the .IN domain through a NIXI-accredited registrar with KYC; publish privacy policy and user agreement; name a Grievance Officer if the site hosts third-party content (comments, uploads)",
+   "penalty": "Not verified in the opened sources: IT Rules 2021 duties bind only an intermediary (a site hosting third-party content); consequence of non-compliance not read (IT Act s.79 text unopened)",
+   "basis": "IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021 r.3(1)(a); IT (Intermediary Guidelines and Digital Media Ethics Code) Rules 2021 r.3(2)(a)(i)"
+  },
+  "fact_ids": [
+   "WS14-223",
+   "WS14-227"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "roles": [
+   "role:compliance-ca"
+  ],
+  "note": "A purely publishing site is not an intermediary; the grievance timings (7 days, 36 hours) apply from 10 Feb 2026 (G.S.R. 120(E)). Registry tariff page is dated 15 Jul 2021; the KYC rule is a site label and the eKYC page was not read (WS14-227)."
+ },
+ "req:dpdp-act-2023-rules-2025-for-member-voter-data": {
+  "penalty": {
+   "text": "Up to Rs 250 crore for failing reasonable security safeguards, Rs 200 crore for failing to notify a breach, Rs 50 crore for any other breach, Rs 10,000 for breach of Data Principal duties (DPDP Act 2023 Schedule, s.33; WS14-225)",
+   "severity": "fine"
+  },
+  "note": "Notice and consent duties (ss.3-5, s.6) and the penalty provisions (ss.27-34) come into force 18 months after the Nov 2025 Gazette, about 13-14 May 2027 (G.S.R. 843(E), WS14-224); exact date to confirm. s.17 exemptions were not read for party applicability."
+ }
 }

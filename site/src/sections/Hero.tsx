@@ -1,7 +1,10 @@
 import { useState } from 'react'
-import { TriangleAlert } from 'lucide-react'
+import { Download, TriangleAlert } from 'lucide-react'
 import { FactChip } from '@/components/FactChip'
 import { HeroSlot } from '@/components/HeroSlot'
+import { formatAsOf } from '@/components/Footer'
+import { Button } from '@/components/ui/button'
+import meta from '@/data/meta.json'
 import { PhaseLadder, phaseHighlight } from '@/components/PhaseLadder'
 import { SeatField, StateToggle, type SeatMark } from '@/components/SeatField'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
@@ -26,7 +29,7 @@ export default function Hero() {
   const contestCaveat = getThreshold('thr:para10b-contest')?.caveat ?? null
 
   const chips = [
-    { label: 'State-party recognition', big: `${rec.seats} MLAs`, sub: alt ? `or ${thresholdValue(alt, state)}` : '', ids: ['WS3-030', 'WS3-028'] },
+    { label: 'State-party recognition', big: `${rec.seats} MLAs`, sub: alt ? `or ${thresholdValue(alt, state)}` : '', ids: [...(getThreshold('thr:para6a-iii')?.fact_ids ?? []), ...(alt?.fact_ids.slice(0, 1) ?? [])] },
     { label: 'Common symbol', big: `${contest.seats} seats`, sub: 'contested (5% of the House), no win needed', ids: getThreshold('thr:para10b-contest')?.fact_ids ?? [], caveat: contestCaveat },
     { label: 'Leader of Opposition', big: `${lop.seats} MLAs`, sub: '10% of the House, by convention', ids: getThreshold('thr:lop')?.fact_ids ?? [] },
     { label: 'Majority', big: `${maj.seats} of ${total}`, sub: 'form the government', ids: getThreshold('thr:majority')?.fact_ids ?? [] },
@@ -42,6 +45,14 @@ export default function Hero() {
             <p className="mt-4 max-w-[68ch] text-muted-foreground">
               Five growth phases, from an ECI registration to a majority. Pick a state, then pick a phase to see how many seats it takes.
             </p>
+            <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+              <Button asChild size="lg" className="min-h-11">
+                <a href="./Party-Dossier-TG-AP.pdf" download>
+                  <Download aria-hidden />Download the PDF dossier ({(meta.pdf_bytes / 1048576).toFixed(1)} MB)
+                </a>
+              </Button>
+              <p className="text-sm text-muted-foreground tabular-nums">As of {formatAsOf(meta.as_of)}</p>
+            </div>
             <div className="mt-6"><StateToggle state={state} onChange={setState} /></div>
             <dl className="mt-6 grid gap-3 sm:grid-cols-2">
               {chips.map((c) => (

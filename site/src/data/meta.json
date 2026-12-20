@@ -1,0 +1,23 @@
+{
+  "pdf_bytes": 2423056,
+  "as_of": "2026-12-20",
+  "facts": 751,
+  "sources": 378,
+  "requirements": 34,
+  "tiers": {
+    "A": 142,
+    "B": 114,
+    "C": 122
+  },
+  "link_status": {
+    "ok": 349,
+    "blocked": 15,
+    "redirect": 0,
+    "error": 10,
+    "dead": 1,
+    "unchecked": 0,
+    "none": 3
+  },
+  "weak_nodes": 0,
+  "archived": 10
+}

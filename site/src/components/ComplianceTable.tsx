@@ -3,7 +3,7 @@ import { Badge } from '@/components/ui/badge'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import { FactChip } from '@/components/FactChip'
 import { SeverityBadge, moneyText } from '@/components/ComplianceCard'
-import { slug, type Requirement } from '@/lib/data'
+import type { Requirement } from '@/lib/data'
 import { authorityGroup, categoryOf, hasPenalty, type SortKey } from '@/lib/compliance'
 
 const COLS: { key: SortKey; label: string }[] = [
@@ -48,7 +48,7 @@ export function ComplianceTable({ items, sort, dir, onSort }: ComplianceTablePro
             <TableRow><TableCell colSpan={7} className="py-8 text-center text-muted-foreground">No requirements match these filters.</TableCell></TableRow>
           )}
           {items.map((r) => (
-            <TableRow key={r.id} id={slug(r.id)} tabIndex={-1} className="align-top target:bg-accent">
+            <TableRow key={r.id} className="align-top">
               <TableCell className="min-w-56 whitespace-normal">
                 <p className="font-medium">{r.form && <span className="mr-1 font-mono text-xs">{r.form}</span>}{r.name}</p>
                 <p className="mt-1 flex flex-wrap gap-1">

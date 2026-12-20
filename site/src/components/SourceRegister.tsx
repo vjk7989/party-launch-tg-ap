@@ -7,14 +7,15 @@ import { TrustBadge } from '@/components/TrustBadge'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
-import { facts, getFact, sources, tierCounts, type Source, type Tier } from '@/lib/data'
+import { facts, formatFactValue, getFact, sources, tierCounts, type Source, type Tier } from '@/lib/data'
 
 const PAGE = 25
 const sel = 'min-h-11 rounded-xl border bg-background px-3 text-sm focus-visible:outline-2 focus-visible:outline-ring'
 
-interface Row { s: Source; sections: string[]; opened: boolean; text: string }
+type Src = Source & { archive_url?: string; link_status?: string }
+interface Row { s: Src; sections: string[]; opened: boolean; text: string }
 
-const rows: Row[] = sources.map((s) => {
+const rows: Row[] = (sources as Src[]).map((s) => {
   const fs = s.facts.map((id) => getFact(id)).filter((f) => !!f)
   return {
     s,
@@ -23,6 +24,44 @@ const rows: Row[] = sources.map((s) => {
     text: [s.title, s.publisher, s.domain, s.sid, ...fs.map((f) => `${f.id} ${f.claim}`)].join(' ').toLowerCase(),
   }
 })
+type Sort = 'trust' | 'cited' | 'az'
+const RANK: Record<Tier, number> = { A: 0, B: 1, C: 2 }
+const az = (a: Row, b: Row) => a.s.title.localeCompare(b.s.title)
+const SORTS: Record<Sort, (a: Row, b: Row) => number> = {
+  trust: (a, b) => RANK[a.s.trust_tier] - RANK[b.s.trust_tier] || b.s.facts.length - a.s.facts.length || az(a, b),
+  cited: (a, b) => b.s.facts.length - a.s.facts.length || az(a, b),
+  az,
+}
+
+function SourceLinks({ s }: { s: Src }) {
+  const cls = 'inline-flex items-center gap-1 text-sm text-primary underline-offset-2 hover:underline'
+  return (
+    <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+      <a href={s.url} target="_blank" rel="noopener noreferrer" className={cls}>Open source <ExternalLink className="size-3.5" aria-hidden /></a>
+      {s.archive_url && <a href={s.archive_url} target="_blank" rel="noopener noreferrer" className={cls}>Archived copy <ExternalLink className="size-3.5" aria-hidden /></a>}
+      {s.link_status === 'blocked' && <span className="text-xs text-muted-foreground">site blocks automated checks</span>}
+    </p>
+  )
+}
+
+function FactList({ s }: { s: Src }) {
+  return (
+    <ul className="space-y-2">
+      {s.facts.map((id) => {
+        const f = getFact(id)
+        if (!f) return null
+        return (
+          <li key={id} className="flex flex-wrap items-start gap-2 text-sm">
+            <FactChip ids={id} />
+            <span className="min-w-0 flex-1">{f.claim} <strong className="tabular-nums">{formatFactValue(f)}</strong></span>
+            <ConfidenceBadge level={f.confidence} />
+          </li>
+        )
+      })}
+    </ul>
+  )
+}
+
 const SECTIONS = [...new Set(facts.map((f) => f.section))].sort()
 const TYPES = [...new Set(sources.map((s) => s.type))].sort()
 
@@ -32,6 +71,7 @@ export default function SourceRegister() {
   const [type, setType] = useState('all')
   const [section, setSection] = useState('all')
   const [opened, setOpened] = useState<'all' | 'opened' | 'snippet'>('all')
+  const [sort, setSort] = useState<Sort>('trust')
   const [page, setPage] = useState(0)
   const [open, setOpen] = useState<string | null>(null)
 
@@ -43,10 +83,10 @@ export default function SourceRegister() {
       (section === 'all' || r.sections.includes(section)) &&
       (opened === 'all' || (opened === 'opened') === r.opened) &&
       terms.every((t) => r.text.includes(t)),
-    )
-  }, [q, tier, type, section, opened])
+    ).sort(SORTS[sort])
+  }, [q, tier, type, section, opened, sort])
 
-  useEffect(() => setPage(0), [q, tier, type, section, opened])
+  useEffect(() => setPage(0), [q, tier, type, section, opened, sort])
 
   // The export hook gets every row, not just the visible page.
   useEffect(() => {
@@ -70,13 +110,13 @@ export default function SourceRegister() {
   return (
     <section id="sources" className="scroll-mt-16 py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
-        <SectionHeader id="sources" eyebrow="Register" title="Sources and facts" lede={`Every figure on this page traces to one of ${sources.length} sources and ${facts.length} facts. Search, filter, and open a row to see its facts.`} />
+        <SectionHeader id="sources" eyebrow="Sources" title="Sources and facts" lede={`Every figure on this page traces to one of ${sources.length} sources and ${facts.length} facts. Search, filter, and open a row to see its facts.`} />
         <div className="mb-4 flex flex-wrap items-center gap-2" aria-label="Sources by trust tier">
           {(['A', 'B', 'C'] as const).map((t) => (
             <span key={t} className="inline-flex items-center gap-2"><TrustBadge tier={t} /><span className="text-sm font-semibold tabular-nums">{counts[t]}</span></span>
           ))}
         </div>
-        <div className="mb-4 grid gap-3 md:grid-cols-2 lg:grid-cols-5">
+        <div className="mb-4 grid gap-3 md:grid-cols-2 lg:grid-cols-6">
           <label className="relative lg:col-span-2">
             <span className="sr-only">Search sources and facts</span>
             <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
@@ -102,9 +142,36 @@ export default function SourceRegister() {
               <option value="all">Opened or snippet</option><option value="opened">Page opened</option><option value="snippet">Search snippet only</option>
             </select>
           </label>
+          <label className="flex flex-col gap-1 text-xs font-medium">Sort
+            <select className={sel} value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
+              <option value="trust">Trust</option><option value="cited">Most cited</option><option value="az">A-Z</option>
+            </select>
+          </label>
         </div>
         <p className="mb-2 text-sm text-muted-foreground" role="status" aria-live="polite">{filtered.length} of {sources.length} sources, {factTotal} facts</p>
-        <div className="overflow-x-auto rounded-2xl border bg-card">
+        <ul className="space-y-3 md:hidden">
+          {visible.map(({ s, opened: o }) => {
+            const isOpen = open === s.sid
+            return (
+              <li key={s.sid} className="rounded-2xl border bg-card p-4">
+                <p className="font-semibold">{s.title}</p>
+                <p className="text-xs text-muted-foreground">{s.publisher} · {s.domain} · {o ? 'page opened' : 'snippet only'}</p>
+                <p className="mt-2 text-sm">{s.type}</p>
+                <div className="mt-2"><TrustBadge tier={s.trust_tier} /><p className="mt-1 text-xs text-muted-foreground">{s.trust_reason}</p></div>
+                <SourceLinks s={s} />
+                <div className="mt-2 flex items-center justify-between gap-2">
+                  <span className="text-sm tabular-nums">{s.facts.length} {s.facts.length === 1 ? 'fact' : 'facts'}</span>
+                  <button type="button" aria-expanded={isOpen} aria-controls={`srcm-${s.sid}`} onClick={() => setOpen(isOpen ? null : s.sid)} className="inline-flex min-h-11 items-center gap-1 rounded-xl px-3 text-sm hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring">
+                    {isOpen ? <ChevronDown className="size-4" aria-hidden /> : <ChevronRight className="size-4" aria-hidden />}{isOpen ? 'Hide facts' : 'Show facts'}
+                  </button>
+                </div>
+                {isOpen && <div id={`srcm-${s.sid}`} className="mt-2 border-t pt-3"><FactList s={s} /></div>}
+              </li>
+            )
+          })}
+          {visible.length === 0 && <li className="rounded-2xl border bg-card py-8 text-center text-sm text-muted-foreground">No sources match. Clear a filter or shorten the search.</li>}
+        </ul>
+        <div className="hidden overflow-x-auto rounded-2xl border bg-card md:block">
           <Table id="sources-table">
             <TableHeader>
               <TableRow>
@@ -126,6 +193,7 @@ export default function SourceRegister() {
                       <TableCell className="max-w-md whitespace-normal">
                         <p className="font-semibold">{s.title}</p>
                         <p className="text-xs text-muted-foreground">{s.publisher} · {s.domain} · {o ? 'page opened' : 'snippet only'}</p>
+                        <SourceLinks s={s} />
                       </TableCell>
                       <TableCell>{s.type}</TableCell>
                       <TableCell className="max-w-xs whitespace-normal">
@@ -138,20 +206,7 @@ export default function SourceRegister() {
                       <TableRow id={`src-${s.sid}`} className="bg-muted/40">
                         <TableCell />
                         <TableCell colSpan={4} className="whitespace-normal">
-                          <a href={s.url} target="_blank" rel="noopener noreferrer" className="mb-2 inline-flex items-center gap-1 text-sm text-primary underline-offset-2 hover:underline">Open source <ExternalLink className="size-3.5" aria-hidden /></a>
-                          <ul className="space-y-2">
-                            {s.facts.map((id) => {
-                              const f = getFact(id)
-                              if (!f) return null
-                              return (
-                                <li key={id} className="flex flex-wrap items-start gap-2 text-sm">
-                                  <FactChip ids={id} />
-                                  <span className="min-w-0 flex-1">{f.claim} <strong className="tabular-nums">{f.value}{f.unit && f.unit !== 'text' ? ` ${f.unit}` : ''}</strong></span>
-                                  <ConfidenceBadge level={f.confidence} />
-                                </li>
-                              )
-                            })}
-                          </ul>
+                          <FactList s={s} />
                         </TableCell>
                       </TableRow>
                     )}

@@ -130,24 +130,34 @@ export function SeatField({ total, state, thresholds, highlight, legend, classNa
 }
 
 /** Small TG | AP switch for sections that need the toggle next to their content. */
-export function StateToggle({ state, onChange }: { state: StateCode; onChange: (s: StateCode) => void }) {
+export function StateToggle({ state, onChange, compact = false }: { state: StateCode; onChange: (s: StateCode) => void; compact?: boolean }) {
   return (
-    <div role="radiogroup" aria-label="State" className="inline-flex rounded-xl border bg-card p-1">
-      {(['TG', 'AP'] as const).map((s) => (
-        <button
-          key={s}
-          type="button"
-          role="radio"
-          aria-checked={state === s}
-          onClick={() => onChange(s)}
-          className={cn(
-            'min-h-11 min-w-16 rounded-lg px-4 text-sm font-semibold transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-ring',
-            state === s ? (s === 'AP' ? 'bg-ap text-white' : 'bg-primary text-primary-foreground') : 'text-muted-foreground hover:bg-muted',
-          )}
-        >
-          {s === 'TG' ? 'Telangana' : 'Andhra'}
-        </button>
-      ))}
+    <div className="inline-flex items-center gap-2">
+      {compact && <span className="hidden text-sm font-medium text-muted-foreground md:inline" aria-hidden>State</span>}
+      <div role="radiogroup" aria-label="State" className="inline-flex rounded-xl border bg-card p-1">
+        {(['TG', 'AP'] as const).map((s) => (
+          <button
+            key={s}
+            type="button"
+            role="radio"
+            aria-checked={state === s}
+            aria-label={s === 'TG' ? 'Telangana' : 'Andhra Pradesh'}
+            onClick={() => onChange(s)}
+            className={cn(
+              'min-h-11 rounded-lg text-sm font-semibold transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-ring',
+              compact ? 'min-w-11 px-2 lg:px-3' : 'min-w-16 px-4',
+              state === s ? (s === 'AP' ? 'bg-ap text-white' : 'bg-primary text-primary-foreground') : 'text-muted-foreground hover:bg-muted',
+            )}
+          >
+            {compact ? (
+              <>
+                <span className="lg:hidden">{s}</span>
+                <span className="hidden lg:inline">{s === 'TG' ? 'Telangana' : 'Andhra Pradesh'}</span>
+              </>
+            ) : s === 'TG' ? 'Telangana' : 'Andhra Pradesh'}
+          </button>
+        ))}
+      </div>
     </div>
   )
 }

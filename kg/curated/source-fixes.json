@@ -1,0 +1,110 @@
+{
+ "S1851fe": {
+  "url": null,
+  "archive_url": null,
+  "note": "Aalto URL 404; gvrkiran.github.io has no file of that name and no Wayback snapshot exists. Paper not located at an exact live URL (nearest same-author PDF: https://gvrkiran.github.io/content/WhatsApp_Chauchard_Garimella_AUGUST2023_V3.pdf, loads, but not confirmed to be the Jharkhand paper). Fact WS11-032 was already 'search summary' only: keep tier low or drop."
+ },
+ "S572437": {
+  "url": null,
+  "archive_url": "http://web.archive.org/web/20241013225342/https://blogs.lse.ac.uk/southasia/2013/12/11/aam-aadmi/",
+  "note": "Truncated slug. Wayback has the page at .../aam-aadmi/ but its title is 'The aam aadmi enters politics: Analysing the outcome of Delhi's State Assembly elections' and it does not contain the Rs 20 crore/Quartz claim, so it does not support WS11-026. Live LSE URL is 404. Suggest re-sourcing WS11-026 to https://www.indiatoday.in/elections/story/arvind-kejriwal-says-aap-has-collected-rs-20-crore-to-fight-delhi-polls-217791-2013-11-17 (found by search, not opened)."
+ },
+ "S688940": {
+  "url": "https://cdn.osce.org/sites/default/files/f/documents/8/1/538473.pdf",
+  "archive_url": null,
+  "note": "www2.osce.org no longer resolves; old path now redirects (200, application/pdf, 2.8 MB) to cdn.osce.org. Title metadata not readable, same document id 538473 so assumed the guidelines."
+ },
+ "Sf4c80d": {
+  "url": null,
+  "archive_url": null,
+  "note": "adrindia.org/node/51821 is 404 with no Wayback snapshot. Same report not found. Closest live ADR doc: https://adrindia.org/sites/default/files/Analysis_of_donations_declared_by_National_Parties_-_FY_2017_-_18_%28_English_%29.pdf (loads; not checked for the Rs 85 crore AAP figure). Fact WS11-028 was snippet-only."
+ },
+ "S1838eb": {
+  "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "archive_url": "http://web.archive.org/web/20260324194009/https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "note": "Malformed URL replaced with the PDF already cited as S65631a: Income-tax Act 2025, Gazette Extraordinary Sec.1 No.35, 21 Aug 2025. Site has an SSL cert error from this client, so loading unverified; same document, so consider merging with S65631a."
+ },
+ "S93529d": {
+  "url": null,
+  "archive_url": null,
+  "note": "No page exists: source is a researcher estimate / synthesis / derived calculation with no external page. Drop it; facts that cite it should stay flagged is_estimate."
+ },
+ "S9e6f0c": {
+  "url": null,
+  "archive_url": null,
+  "note": "No page exists: source is a researcher estimate / synthesis / derived calculation with no external page. Drop it; facts that cite it should stay flagged is_estimate."
+ },
+ "Sd61ec8": {
+  "url": null,
+  "archive_url": null,
+  "note": "No page exists: source is a researcher estimate / synthesis / derived calculation with no external page. Drop it; facts that cite it should stay flagged is_estimate."
+ },
+ "S6de04e": {
+  "url": "https://en.wikipedia.org/wiki/Jana_Sena_Party",
+  "archive_url": null,
+  "note": "wikipedia.com -> en.wikipedia.org; page loads, title 'Janasena Party - Wikipedia'."
+ },
+ "S13bba0": {
+  "url": "https://indiacode.gov.in/items/c6952b2d-766b-49df-8217-41b17a026fd5",
+  "archive_url": null,
+  "note": "Old nic.in deep link redirected to the home page. New site item page for 'The Representation of the People Act, 1951' (confirmed via API title); loads 200. Sections list: https://indiacode.gov.in/act/c6952b2d-766b-49df-8217-41b17a026fd5/sections . Note: the fact WS2-061 cites the home page's recent-updates list (Delimitation Act 2026), not s.29C."
+ },
+ "S944a8c": {
+  "url": "https://gvrkiran.github.io/content/What-Circulates-on-Partisan-WhatsApp-in-India.pdf",
+  "archive_url": null,
+  "note": "Author page moved from users.ics.aalto.fi to gvrkiran.github.io; same filename, loads 200."
+ },
+ "S91e1da": {
+  "url": null,
+  "archive_url": "http://web.archive.org/web/20251210114920/https://elections24.eci.gov.in/docs/tnBnRp3Pt7.pdf",
+  "note": "Live URL drops connection from this client; keep original url, use archive."
+ },
+ "S1c4bb9": {
+  "url": null,
+  "archive_url": "http://web.archive.org/web/20251106200407/https://www.elections.in/results/malkajgiri-ap.html",
+  "note": "Live URL returns 525 (SSL handshake fail at origin); keep original url, use archive."
+ },
+ "S6abdb6": {
+  "url": "https://cprindia.org/journalarticles/the-politics-of-vishwas-political-mobilization-in-the-2019-national-election/",
+  "archive_url": null,
+  "note": "Ashoka host no longer resolves. Same article (Sircar, Contemporary South Asia 2020) at CPR, loads 200; publisher DOI page: https://www.tandfonline.com/doi/full/10.1080/09584935.2020.1765988 (not fetchable from this client)."
+ },
+ "S13f1d6": {
+  "url": null,
+  "archive_url": null,
+  "note": "SSL certificate error from this client (gov site chain); URL probably fine in a browser. Keep original url; archive_url given only if Wayback has a snapshot."
+ },
+ "S7c25f7": {
+  "url": null,
+  "archive_url": "http://web.archive.org/web/20251016230247/https://election.rajasthan.gov.in/Publications/AllotmentofCommonSymbolRUPP.pdf",
+  "note": "SSL certificate error from this client (gov site chain); URL probably fine in a browser. Keep original url; archive_url given only if Wayback has a snapshot."
+ },
+ "S1d3b5e": {
+  "url": null,
+  "archive_url": "http://web.archive.org/web/20250502093012/https://zpananthapuramu.ap.gov.in/assets/pdf/Panchayathraj_Act.pdf",
+  "note": "SSL certificate error from this client (gov site chain); URL probably fine in a browser. Keep original url; archive_url given only if Wayback has a snapshot."
+ },
+ "S64684b": {
+  "url": null,
+  "archive_url": "http://web.archive.org/web/20260716225908/https://www.copyright.gov.in/Copyright_Act_1957/chapter_x.html",
+  "note": "SSL certificate error from this client (gov site chain); URL probably fine in a browser. Keep original url; archive_url given only if Wayback has a snapshot."
+ },
+ "S65631a": {
+  "url": null,
+  "archive_url": "http://web.archive.org/web/20260324194009/https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "note": "SSL certificate error from this client (gov site chain); URL probably fine in a browser. Keep original url; archive_url given only if Wayback has a snapshot."
+ },
+ "Sf9fd3d": {
+  "url": null,
+  "archive_url": "http://web.archive.org/web/20250815090711/https://egazette.gov.in/WriteReadData/2020/222111.pdf",
+  "note": "SSL certificate error from this client (gov site chain); URL probably fine in a browser. Keep original url; archive_url given only if Wayback has a snapshot."
+ },
+ "_drop": [
+  "S93529d",
+  "S9e6f0c",
+  "Sd61ec8",
+  "S1851fe",
+  "S572437",
+  "Sf4c80d"
+ ]
+}

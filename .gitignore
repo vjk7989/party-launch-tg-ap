@@ -11,3 +11,5 @@ __pycache__/
 site/shot*.png
 
 .vercel
+research/_ws14/
+research/_work/

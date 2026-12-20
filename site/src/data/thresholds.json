@@ -97,8 +97,8 @@
    "phase:symbol"
   ],
   "applies_to": [
-   "body:lok-sabha",
-   "body:assembly"
+   "body:assembly",
+   "body:lok-sabha"
   ],
   "law_ids": [
    "law:symbols-order-para-10b"
@@ -166,11 +166,9 @@
   "id": "thr:para6a-iii",
   "label": "State party: 3% of Assembly seats or 3 seats, whichever is more",
   "fact_ids": [
-   "WS3-030",
-   "WS3-034",
-   "WS3-035",
-   "WS1-041",
-   "WS1-042",
+   "WS14-217",
+   "WS14-218",
+   "WS14-219",
    "WS13-501"
   ],
   "caveat": null,

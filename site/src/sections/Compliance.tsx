@@ -1,12 +1,14 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { Search } from 'lucide-react'
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
+import { Search, SlidersHorizontal } from 'lucide-react'
 import { SectionHeader } from '@/components/SectionHeader'
 import { ComplianceCard } from '@/components/ComplianceCard'
 import { ComplianceTable } from '@/components/ComplianceTable'
 import { CostRollup } from '@/components/CostRollup'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
+import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
+import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import { Switch } from '@/components/ui/switch'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
@@ -19,6 +21,15 @@ import {
 import { cn } from '@/lib/utils'
 
 const ALL = 'all'
+const FIRST = 9
+const DESKTOP = '(min-width: 768px)'
+const subscribe = (cb: () => void) => {
+  if (typeof matchMedia !== 'function') return () => {}
+  const m = matchMedia(DESKTOP)
+  m.addEventListener?.('change', cb)
+  return () => m.removeEventListener?.('change', cb)
+}
+const useDesktop = () => useSyncExternalStore(subscribe, () => typeof matchMedia !== 'function' || matchMedia(DESKTOP).matches, () => true)
 const money = (r: { min: number; max: number }, n: number) => (n === 0 ? 'n/a' : formatINRRange(r.min, r.max))
 const Grid = ({ children }: { children: React.ReactNode }) => <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">{children}</div>
 const Empty = () => <p className="rounded-2xl border border-dashed p-6 text-center text-muted-foreground">No requirements match these filters.</p>
@@ -34,6 +45,9 @@ export default function Compliance() {
   const [sort, setSort] = useState<SortKey>('authority')
   const [dir, setDir] = useState<'asc' | 'desc'>('asc')
   const [closed, setClosed] = useState<string[]>([])
+  const [showAll, setShowAll] = useState(false)
+  const [sheetOpen, setSheetOpen] = useState(false)
+  const desktop = useDesktop()
 
   const all = useMemo(() => dedupe(requirements), [])
   const categories = useMemo(() => [...new Set(all.map(categoryOf))].sort(), [all])
@@ -43,14 +57,22 @@ export default function Compliance() {
   const items = filterRequirements(unphased, { phases })
   const rollup = rollupCosts(unphased)
   const sum = totals(items)
+  // Below 768 only the first cards render until "Show all"; desktop always renders every card.
+  const capped = !desktop && !showAll && items.length > FIRST
+  const shown = capped ? items.slice(0, FIRST) : items
+  const activeFilters = (category !== ALL ? 1 : 0) + (appliesTo ? 1 : 0) + (penaltyOnly ? 1 : 0)
 
   const stateRef = useRef(appState)
   stateRef.current = appState
   // Deep link to a card hidden by filters: clear them so the card renders.
   useEffect(() => {
     const run = () => {
-      const h = decodeURIComponent(location.hash.slice(1))
-      if (!h.startsWith('req-') || document.getElementById(h)) return
+      let h = location.hash.slice(1)
+      try { h = decodeURIComponent(h) } catch { /* keep raw */ }
+      if (!h.startsWith('req-')) return
+      // Make sure the card can render: full list, a card view, groups open.
+      setShowAll(true); setClosed([]); setView((v) => (v === 'table' ? 'phase' : v))
+      if (document.getElementById(h)) return
       setCategory(ALL); setAppliesTo(''); setPenaltyOnly(false); setQuery(''); setPhases([])
       const req = all.find((r) => slug(r.id) === h)
       if (req?.states?.length && !req.states.includes(stateRef.current)) setAppState(req.states[0])
@@ -66,7 +88,30 @@ export default function Compliance() {
   }
   const seeItems = (p: readonly string[]) => { setPhases(p); setView('phase') }
   const phaseOn = (id: string) => phases.length === 1 && phases[0] === id
-  const authorityGroups = groupBy(items, (r) => authorityGroup(r.authority), AUTHORITY_GROUPS)
+  const authorityGroups = groupBy(shown, (r) => authorityGroup(r.authority), AUTHORITY_GROUPS)
+
+  const controls = (
+    <>
+      <Select value={category} onValueChange={setCategory}>
+        <SelectTrigger aria-label="Category" className="h-11 min-w-44 rounded-xl"><SelectValue /></SelectTrigger>
+        <SelectContent>
+          <SelectItem value={ALL}>All categories</SelectItem>
+          {categories.map((c) => <SelectItem key={c} value={c}>{c}</SelectItem>)}
+        </SelectContent>
+      </Select>
+      <ToggleGroup type="single" variant="outline" value={appliesTo} onValueChange={(v) => setAppliesTo(v as AppliesTo | '')} aria-label="Applies to">
+        {(['party', 'candidate', 'office'] as const).map((a) => <ToggleGroupItem key={a} value={a} className="min-h-11 px-4 capitalize">{a}</ToggleGroupItem>)}
+      </ToggleGroup>
+      <label className="flex min-h-11 items-center gap-2 text-sm">
+        <Switch checked={penaltyOnly} onCheckedChange={setPenaltyOnly} />Has penalty
+      </label>
+    </>
+  )
+  const showMore = capped && (
+    <div className="mt-4 flex justify-center">
+      <Button variant="outline" className="h-11 rounded-xl px-6" onClick={() => setShowAll(true)}>Show all {items.length}</Button>
+    </div>
+  )
 
   return (
     <>
@@ -77,31 +122,35 @@ export default function Compliance() {
           <div className="space-y-6">
             <CostRollup rollup={rollup} items={unphased} costs={costs} onSeeItems={seeItems} />
 
-            <div className="sticky top-14 z-10 space-y-3 rounded-2xl border bg-background/90 p-3 backdrop-blur md:p-4">
-              <div className="flex flex-wrap items-center gap-3">
-                <div className="relative min-w-48 flex-1">
+            <div className="sticky top-[var(--nav-h,64px)] z-10 rounded-2xl border bg-background/90 p-3 backdrop-blur md:p-4">
+              <div className="flex items-center gap-3 md:flex-wrap">
+                <div className="relative min-w-0 flex-1 md:min-w-48">
                   <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
                   <Input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search form, authority, law" aria-label="Search requirements" className="h-11 rounded-xl pl-9" />
                 </div>
-                <Select value={category} onValueChange={setCategory}>
-                  <SelectTrigger aria-label="Category" className="h-11 min-w-44 rounded-xl"><SelectValue /></SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value={ALL}>All categories</SelectItem>
-                    {categories.map((c) => <SelectItem key={c} value={c}>{c}</SelectItem>)}
-                  </SelectContent>
-                </Select>
-                <ToggleGroup type="single" variant="outline" value={appliesTo} onValueChange={(v) => setAppliesTo(v as AppliesTo | '')} aria-label="Applies to">
-                  {(['party', 'candidate', 'office'] as const).map((a) => <ToggleGroupItem key={a} value={a} className="min-h-11 px-4 capitalize">{a}</ToggleGroupItem>)}
-                </ToggleGroup>
-                <label className="flex min-h-11 items-center gap-2 text-sm">
-                  <Switch checked={penaltyOnly} onCheckedChange={setPenaltyOnly} />Has penalty
-                </label>
+                {desktop ? controls : (
+                  <Sheet open={sheetOpen} onOpenChange={setSheetOpen}>
+                    <SheetTrigger asChild>
+                      <Button variant="outline" className="h-11 shrink-0 rounded-xl px-4">
+                        <SlidersHorizontal className="size-4" aria-hidden />Filters{activeFilters > 0 && <span className="ml-1 rounded-full bg-primary px-1.5 text-xs text-primary-foreground tabular-nums">{activeFilters}</span>}
+                      </Button>
+                    </SheetTrigger>
+                    <SheetContent side="bottom" className="max-h-[85dvh] overflow-y-auto p-4">
+                      <SheetHeader className="p-0">
+                        <SheetTitle>Filters</SheetTitle>
+                        <SheetDescription>Narrow the requirements by category, who they apply to, and penalty.</SheetDescription>
+                      </SheetHeader>
+                      <div className="flex flex-col items-start gap-4">{controls}</div>
+                      <Button className="h-11 rounded-xl" onClick={() => setSheetOpen(false)}>Show {items.length} {items.length === 1 ? 'item' : 'items'}</Button>
+                    </SheetContent>
+                  </Sheet>
+                )}
               </div>
-              <p className="text-sm text-muted-foreground" aria-live="polite">
-                <strong className="text-foreground">{items.length}</strong> {items.length === 1 ? 'item' : 'items'} ({appState}) · fees {money(sum.fee, sum.count)} · professional cost {money(sum.pro, sum.count)}
-                {phases.length > 0 && <> · <button type="button" className="text-primary underline underline-offset-4" onClick={() => setPhases([])}>clear phase filter</button></>}
-              </p>
             </div>
+            <p className="text-sm text-muted-foreground" aria-live="polite">
+              <strong className="text-foreground">{items.length}</strong> {items.length === 1 ? 'item' : 'items'} ({appState}) · fees {money(sum.fee, sum.count)} · professional cost {money(sum.pro, sum.count)}
+              {phases.length > 0 && <> · <button type="button" className="text-primary underline underline-offset-4" onClick={() => setPhases([])}>clear phase filter</button></>}
+            </p>
 
             <Tabs value={view} onValueChange={setView}>
               <TabsList className="h-auto max-w-full flex-wrap justify-start rounded-xl">
@@ -131,7 +180,7 @@ export default function Compliance() {
                     )
                   })}
                 </ol>
-                {items.length === 0 ? <Empty /> : <Grid>{items.map((r) => <ComplianceCard key={r.id} req={r} />)}</Grid>}
+                {items.length === 0 ? <Empty /> : <><Grid>{shown.map((r) => <ComplianceCard key={r.id} req={r} />)}</Grid>{showMore}</>}
               </TabsContent>
 
               <TabsContent value="authority" className="mt-4">
@@ -150,6 +199,7 @@ export default function Compliance() {
                     })}
                   </Accordion>
                 )}
+                {items.length > 0 && showMore}
               </TabsContent>
 
               <TabsContent value="table" className="mt-4">

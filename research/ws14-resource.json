@@ -1,0 +1,53 @@
+[
+ {
+  "section": "research-lessons",
+  "state": "IN",
+  "accessed": "2026-12-20",
+  "source_type": "news",
+  "id": "WS14-301",
+  "claim": "AAP said on 17 Nov 2013 it had collected the Rs 20 crore it had targeted for the Delhi assembly poll and needed no more money for that election",
+  "value": "Rs 20 crore (party-reported)",
+  "unit": "INR crore",
+  "year": 2013,
+  "source_title": "Arvind Kejriwal says AAP has collected Rs 20 crore to fight Delhi polls (IANS via India Today)",
+  "source_url": "https://www.indiatoday.in/elections/story/arvind-kejriwal-says-aap-has-collected-rs-20-crore-to-fight-delhi-polls-217791-2013-11-17",
+  "publisher": "India Today / IANS",
+  "confidence": "medium",
+  "notes": "opened:article body paras 1-3 (published 18 Nov 2013 per page metadata, 'AAP said on Sunday'); AAP statement 'target of Rs.20 crores ... achieved'. Party-reported figure, not audited. Original WS11-026 extras (about 20 days early; Rs 1.29 crore in a day) NOT found in this page and are not carried over.",
+  "replaces": "WS11-026"
+ },
+ {
+  "section": "research-lessons",
+  "state": "IN",
+  "accessed": "2026-12-20",
+  "source_type": "research",
+  "id": "WS14-302",
+  "claim": "ADR: AAP declared Rs 8.326 crore in donations in FY2017-18 (1,523 donations), the 4th largest among regional parties after BJD, JDU and YSR-C; AAP's declared total fell from Rs 24.73 crore in FY2016-17",
+  "value": "Rs 8.326 crore FY2017-18; Rs 24.73 crore FY2016-17",
+  "unit": "INR crore",
+  "year": 2018,
+  "source_title": "Analysis of Donations declared by Regional Political Parties - FY 2017-18 (ADR)",
+  "source_url": "https://adrindia.org/sites/default/files/Analysis_of_donations_declared_by_Regional_Parties_-_FY_2017_-_18.pdf",
+  "publisher": "Association for Democratic Reforms",
+  "confidence": "high",
+  "notes": "opened:ADR PDF read with pypdf, p.9 table (rank 4 AAP 8.325 cr above Rs 20,000 + 0.0013 below = Rs 8.326 cr, 1523 donations), p.11 comparison table (AAP FY2016-17 24.73 vs FY2017-18 8.326). The original WS11-028 claim of 'over Rs 85 crore 2012-2018' was NOT found in any ADR document opened and is excluded; do not derive Rs 12 crore a year from it.",
+  "replaces": "WS11-028"
+ },
+ {
+  "section": "research-lessons",
+  "state": "IN",
+  "accessed": "2026-12-20",
+  "source_type": "research",
+  "id": "WS14-303",
+  "claim": "In a study of 164 WhatsApp groups from one Jharkhand village, groups were primarily organised around caste lines, and most viral content (often misinformation favouring BJP/opposing Congress) was concentrated in caste-based groups",
+  "value": "Groups primarily organised around caste lines (single village, all-male sample)",
+  "unit": "text",
+  "year": 2024,
+  "source_title": "Deciphering Viral Trends in WhatsApp: A Case Study From a Village in Rural India (arXiv 2407.08172 v1; later retitled Global Patterns of Viral Content on WhatsApp)",
+  "source_url": "https://arxiv.org/html/2407.08172v1",
+  "publisher": "arXiv (Garimella et al.)",
+  "confidence": "medium",
+  "notes": "opened:arXiv v1 HTML, Introduction ('groups are primarily organized around caste lines') and Data Collection (village in Jharkhand, 164 groups, all-male sample, categories incl. caste groups). It is an arXiv preprint (June/July 2024), NOT the ICWSM 2023 paper named in WS11-032, so the original ICWSM 2023 citation is dropped. One village only: not generalisable.",
+  "replaces": "WS11-032"
+ }
+]

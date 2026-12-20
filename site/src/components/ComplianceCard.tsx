@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { ChevronDown, ExternalLink, Scale, TriangleAlert } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
@@ -32,17 +33,27 @@ export function ComplianceCard({ req }: { req: Requirement }) {
   const research = allNotes.filter((s) => !notes.includes(s))
   const unverified = (req.unverified_notes ?? []).filter((s) => s?.trim())
   const filers = (req.filed_by ?? []).map((id) => ({ id, role: getRole(id) }))
+  const id = slug(req.id)
+  const detailsId = `details-${id}`
+  // A #req-… deep link to this card opens its details.
+  const linked = () => {
+    if (typeof location === 'undefined') return false
+    try { return decodeURIComponent(location.hash.slice(1)) === id } catch { return false }
+  }
+  const [open, setOpen] = useState(linked)
+  useEffect(() => {
+    const onHash = () => { if (linked()) setOpen(true) }
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [id])
   return (
-    <article id={slug(req.id)} tabIndex={-1} className="flex flex-col gap-3 rounded-2xl border bg-card p-5 text-card-foreground shadow-card outline-none transition-shadow duration-150 hover:shadow-hover focus-visible:ring-2 focus-visible:ring-ring target:ring-2 target:ring-ring dark:shadow-none">
+    <article id={id} tabIndex={-1} className="flex flex-col gap-3 rounded-2xl border bg-card p-5 text-card-foreground shadow-card outline-none transition-shadow duration-150 hover:shadow-hover focus-visible:ring-2 focus-visible:ring-ring target:ring-2 target:ring-ring dark:shadow-none">
       <header className="space-y-2">
         <div className="flex flex-wrap items-center gap-1.5">
           <Badge variant="secondary" className="rounded-full">{categoryOf(req)}</Badge>
-          {phase && <Badge variant="outline" className="rounded-full">{phase.name}</Badge>}
-          <Badge variant="outline" className="rounded-full capitalize">{req.applies_to}</Badge>
-          <TrustBadge tier={req.trust_floor} compact />
           {req.verified === false && <Badge variant="secondary" className="rounded-full border-warn/50 text-warn">Unverified</Badge>}
-          {req.badge === 'reported' && <ConfidenceBadge kind="reported" />}
-          {req.is_estimate && <ConfidenceBadge kind="estimate" />}
+          {hasPenalty(req) && <SeverityBadge severity={req.penalty!.severity} />}
         </div>
         <h3 className="text-lg font-semibold leading-snug">
           {req.form && <span className="mr-1.5 rounded-md bg-accent px-1.5 py-0.5 font-mono text-sm text-accent-foreground">{req.form}</span>}
@@ -50,6 +61,31 @@ export function ComplianceCard({ req }: { req: Requirement }) {
         </h3>
       </header>
 
+      <dl className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+        <div className="col-span-2"><dt className="text-muted-foreground">Due / trigger</dt><dd>{req.due?.trim() || 'Not recorded'}</dd></div>
+        <div><dt className="text-muted-foreground">Official fee</dt><dd className="font-medium tabular-nums">{moneyText(req.fee_inr, req.fee_text)}</dd></div>
+        <div><dt className="text-muted-foreground">Professional cost</dt><dd className="font-medium tabular-nums">{moneyText(req.pro_cost_inr, req.pro_cost_text)}</dd></div>
+      </dl>
+
+      <button
+        type="button"
+        aria-expanded={open}
+        aria-controls={detailsId}
+        onClick={() => setOpen((o) => !o)}
+        className="group flex min-h-11 w-full items-center justify-between rounded-xl border px-3 text-sm font-semibold hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring"
+      >
+        Details
+        <ChevronDown className={cn('size-4 transition-transform duration-250', open && 'rotate-180')} aria-hidden />
+      </button>
+
+      <div id={detailsId} hidden={!open} className="flex flex-col gap-3">
+      <div className="flex flex-wrap items-center gap-1.5">
+        {phase && <Badge variant="outline" className="rounded-full">{phase.name}</Badge>}
+        <Badge variant="outline" className="rounded-full capitalize">{req.applies_to}</Badge>
+        <TrustBadge tier={req.trust_floor} compact />
+        {req.badge === 'reported' && <ConfidenceBadge kind="reported" />}
+        {req.is_estimate && <ConfidenceBadge kind="estimate" />}
+      </div>
       <dl className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
         <div className="col-span-2"><dt className="text-muted-foreground">Authority</dt><dd className="font-medium">{authority}</dd></div>
         <div className="col-span-2">
@@ -73,9 +109,6 @@ export function ComplianceCard({ req }: { req: Requirement }) {
             </Collapsible>
           )}
         </div>
-        <div className="col-span-2"><dt className="text-muted-foreground">Due / trigger</dt><dd>{req.due?.trim() || 'Not recorded'}</dd></div>
-        <div><dt className="text-muted-foreground">Official fee</dt><dd className="font-medium tabular-nums">{moneyText(req.fee_inr, req.fee_text)}</dd></div>
-        <div><dt className="text-muted-foreground">Professional cost</dt><dd className="font-medium tabular-nums">{moneyText(req.pro_cost_inr, req.pro_cost_text)}</dd></div>
       </dl>
 
       {unverified.length > 0 && (
@@ -89,7 +122,6 @@ export function ComplianceCard({ req }: { req: Requirement }) {
         <div role="note" className="flex gap-2 rounded-xl border border-destructive/30 bg-destructive/10 p-3 text-sm text-destructive">
           <TriangleAlert className="mt-0.5 size-4 shrink-0" aria-hidden />
           <div className="space-y-1">
-            <SeverityBadge severity={req.penalty!.severity} />
             <p><span className="sr-only">Penalty: </span>{req.penalty!.text}</p>
           </div>
         </div>
@@ -113,6 +145,7 @@ export function ComplianceCard({ req }: { req: Requirement }) {
           )}
         </CollapsibleContent>
       </Collapsible>
+      </div>
 
       <footer className="mt-auto flex flex-wrap items-end justify-between gap-2 border-t pt-3 text-sm">
         <p className="min-w-0 text-muted-foreground">

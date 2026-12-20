@@ -25,7 +25,7 @@
 - Test PDF + artifact: 34 tests pass [x]
 
 ## Phase 5 — Website (waiting on user's UI libraries)
-- Interactive 3D website from dossier/data.json [ ]
+- Interactive 3D website from dossier/data.json [x] superseded by the Phase 6 shadcn/bento site
 
 ## Phase 6 — Knowledge graph, website, hosting
 - Trust debate: 113 domains tiered A/B/C/X (advocate/skeptic, Opus judge) [x]
@@ -40,3 +40,17 @@
 - Delete old Vercel project party-launch-tg-ap [x]
 - Regenerate dossier/PDF (63 pp) + artifact from KG [x]
 - Remaining weak nodes (8): AP professional tax, Noise Rules gazette, PAN form (403), ESI rates, police acts, loudspeaker, RP Act 33A/125A unopened [ ]
+
+## Phase 7 — Finish the website (user request 2026-12-20)
+- CI: Pages actions bumped to node24 releases (checkout v7, setup-node v7, configure-pages v6, upload-pages-artifact v5, deploy-pages v5) [x]
+- Source weak nodes batch A (ESI, PAN form, Noise Rules, RP Act 33A/125A) -> research/ws14-weak-a.json [.] researching
+- Source weak nodes batch B (police acts, TG/AP professional tax, loudspeaker, para 6A(iii) cause, AP Shops & Est., IT/DPDP rules) -> research/ws14-weak-b.json [.] researching
+- Link check of all 348 sources (kg/check_links.py): 314 ok, 14 bot-blocked, 4 dead, 13 error, 3 empty URL [x]
+- Replacement/archive URLs for broken sources -> kg/curated/source-fixes.json [.] researching
+- Team-based org chart (front end, back end, technical, marketing, sales/outreach, analysis, legal, finance): teams, new roles, AI share, sources -> research/ws15-teams*.json [.] researching
+- KG builder: merge ws14/ws15, teams, source fixes + archive links, link status in exports; tests [ ]
+- UX audit of live site (3 widths) -> prioritized plan [.] auditing
+- Site: light + dark theme with toggle, design-system pass, bento layout [ ]
+- Site: Teams section (team bento + tree by team, responsibilities, AI share, sources) [ ]
+- Site: fix glitches from audit; fix flaky deep-link focus test (CI 50615439651) [ ]
+- Regenerate PDF + artifact, deploy, verify live [ ]

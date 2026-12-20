@@ -18,10 +18,25 @@ export function useOpenFact(): string | null {
   )
 }
 
+// Retry timers still pending. Cleared on unmount and whenever the hash changes, so a stale retry can never
+// steal focus for an old hash (or, in tests, from a previous render's deep link).
+const pending = new Set<ReturnType<typeof setTimeout>>()
+function cancelPending() {
+  pending.forEach(clearTimeout)
+  pending.clear()
+}
+function retry(fn: () => void) {
+  const t = setTimeout(() => {
+    pending.delete(t)
+    fn()
+  }, 100)
+  pending.add(t)
+}
+
 function focusTarget(id: string, tries = 8) {
   const el = document.getElementById(id)
   if (!el) {
-    if (tries > 0) setTimeout(() => focusTarget(id, tries - 1), 100)
+    if (tries > 0) retry(() => focusTarget(id, tries - 1))
     return
   }
   if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1')
@@ -32,7 +47,7 @@ function focusTarget(id: string, tries = 8) {
 function scrollToId(id: string, tries = 8) {
   const el = document.getElementById(id)
   if (!el) {
-    if (tries > 0) setTimeout(() => scrollToId(id, tries - 1), 100)
+    if (tries > 0) retry(() => scrollToId(id, tries - 1))
     return
   }
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -46,6 +61,7 @@ function scrollToId(id: string, tries = 8) {
 export function useHashTarget() {
   useEffect(() => {
     const run = (initial = false) => {
+      cancelPending()
       let h = location.hash.slice(1)
       try {
         h = decodeURIComponent(h)
@@ -60,6 +76,9 @@ export function useHashTarget() {
     run(true)
     const onHash = () => run()
     window.addEventListener('hashchange', onHash)
-    return () => window.removeEventListener('hashchange', onHash)
+    return () => {
+      window.removeEventListener('hashchange', onHash)
+      cancelPending()
+    }
   }, [])
 }

@@ -7,15 +7,9 @@ import { StatTile } from '@/components/StatTile'
 import { Badge } from '@/components/ui/badge'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import { useAppState } from '@/hooks/useAppState'
-import { costs, formatINRRange, getFact, getPhase, risks, type Fact, type PenaltySeverity, type StateCode } from '@/lib/data'
+import { costs, formatFactValue, formatINRRange, getFact, getPhase, risks, type Fact, type PenaltySeverity, type StateCode } from '@/lib/data'
 
-/** "10106.20" + "INR crore" -> "10,106.2 INR crore"; ranges and text pass through. */
-function fmt(f: Fact | undefined): string {
-  if (!f) return ''
-  const n = Number(f.value)
-  const v = f.value !== '' && Number.isFinite(n) ? n.toLocaleString('en-IN', { maximumFractionDigits: 2 }) : f.value
-  return f.unit && f.unit !== 'text' ? `${v} ${f.unit}` : v
-}
+const fmt = (f: Fact | undefined) => (f ? formatFactValue(f) : '')
 const v = (id: string) => fmt(getFact(id))
 const n = (id: string) => Number(getFact(id)?.value).toLocaleString('en-IN', { maximumFractionDigits: 2 })
 
@@ -24,30 +18,41 @@ const LOG_MIN = 5
 const LOG_MAX = 11
 const pos = (x: number) => ((Math.log10(x) - LOG_MIN) / (LOG_MAX - LOG_MIN)) * 100
 const TICKS = [1e5, 1e6, 1e7, 1e8, 1e9, 1e10, 1e11]
-const tickLabel = (x: number) => (x >= 1e7 ? `${x / 1e7 >= 1000 ? (x / 1e7).toLocaleString('en-IN') : x / 1e7} cr` : `${x / 1e5} lakh`)
+const tickLabel = (x: number) => (x >= 1e7 ? `${(x / 1e7).toLocaleString('en-IN')} cr` : `${x / 1e5} lakh`)
+const tickShort = (x: number) => (x >= 1e7 ? `${(x / 1e7).toLocaleString('en-IN')}cr` : `${x / 1e5}L`)
 const COST_ORDER = ['cost:register', 'cost:symbol', 'cost:recognition', 'cost:power', 'cost:c-formation', 'cost:c-annual', 'cost:c-election']
 
 function CostBars() {
   const rows = COST_ORDER.map((id) => costs.find((c) => c.id === id)).filter((c) => !!c)
+  const opposition = getPhase('phase:opposition')
+  // The opposition phase has no cost record; it sits between "first election" and "win power" as "not estimated".
+  const at = rows.findIndex((c) => c.id === 'cost:power')
+  const items: { key: string; name: string; range?: string; c?: (typeof rows)[number] }[] = rows.map((c) => ({
+    key: c.id, name: getPhase(c.phase)?.name ?? c.label, range: formatINRRange(c.min_inr, c.max_inr), c,
+  }))
+  if (opposition) items.splice(at < 0 ? items.length : at, 0, { key: opposition.id, name: opposition.name })
   return (
     <div className="rounded-3xl border bg-card p-5 shadow-card dark:shadow-none md:p-6">
       <h3 className="text-h3 font-semibold">Cost ranges by phase, on a log scale</h3>
       <p className="mt-1 max-w-[68ch] text-sm text-muted-foreground">Each gridline is ten times the one before, so a bar twice as long is not twice the money. All ranges are estimates built from the cited facts.</p>
-      <div className="mt-5 overflow-x-auto">
-        <div className="min-w-[640px]">
-          <div className="relative ml-52 h-6 text-xs text-muted-foreground" aria-hidden>
-            {TICKS.map((t) => (
-              <span key={t} className="absolute -translate-x-1/2 tabular-nums" style={{ left: `${pos(t)}%` }}>{tickLabel(t)}</span>
-            ))}
-          </div>
-          <ul className="space-y-3">
-            {rows.map((c) => (
-              <li key={c.id} className="flex items-center gap-3">
-                <div className="w-52 shrink-0">
-                  <p className="text-sm font-semibold">{getPhase(c.phase)?.name ?? c.label}</p>
-                  <p className="text-xs tabular-nums text-muted-foreground">{formatINRRange(c.min_inr, c.max_inr)}</p>
-                </div>
-                <div className="relative h-7 flex-1" role="img" aria-label={`${getPhase(c.phase)?.name}: ${formatINRRange(c.min_inr, c.max_inr)}, estimate`}>
+      <div className="mt-5">
+        <div className="relative mb-1 h-5 text-[10px] text-muted-foreground sm:text-xs md:ml-[13.75rem] md:mr-[7.75rem]" aria-hidden>
+          {TICKS.map((t) => (
+            <span key={t} className="absolute whitespace-nowrap tabular-nums" style={{ left: `${pos(t)}%`, transform: `translateX(-${pos(t)}%)` }}>
+              <span className="sm:hidden">{tickShort(t)}</span><span className="hidden sm:inline">{tickLabel(t)}</span>
+            </span>
+          ))}
+        </div>
+        <ul className="space-y-4 md:space-y-3">
+          {items.map(({ key, name, range, c }) => (
+            <li key={key} className="grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1 md:grid-cols-[13rem_1fr_7rem]">
+              <div>
+                <p className="text-sm font-semibold">{name}</p>
+                <p className={`text-xs tabular-nums text-muted-foreground ${range ? '' : 'italic'}`}>{range ?? 'not estimated'}</p>
+              </div>
+              <div className="flex items-center justify-end gap-1 md:col-start-3 md:row-start-1">{c && <FactChip ids={c.fact_ids} />}</div>
+              {c ? (
+                <div className="relative col-span-2 h-7 md:col-span-1 md:col-start-2 md:row-start-1" role="img" aria-label={`${name}: ${range}, estimate`}>
                   {TICKS.map((t) => (
                     <span key={t} className="absolute inset-y-0 w-px bg-border" style={{ left: `${pos(t)}%` }} aria-hidden />
                   ))}
@@ -56,13 +61,12 @@ function CostBars() {
                     style={{ left: `${pos(c.min_inr)}%`, width: `${Math.max(pos(c.max_inr) - pos(c.min_inr), 1.5)}%` }}
                   />
                 </div>
-                <div className="flex w-28 shrink-0 items-center justify-end gap-1">
-                  <FactChip ids={c.fact_ids} />
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
+              ) : (
+                <div className="col-span-2 flex h-7 items-center rounded-full border border-dashed px-3 text-xs italic text-muted-foreground md:col-span-1 md:col-start-2 md:row-start-1">No cost estimate for this phase</div>
+              )}
+            </li>
+          ))}
+        </ul>
       </div>
       <div className="mt-4 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
         <ConfidenceBadge kind="estimate" />

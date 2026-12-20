@@ -12,6 +12,7 @@ export const SECTIONS = [
   { id: 'cases', label: 'Cases' },
   { id: 'lessons', label: 'Lessons' },
   { id: 'sentiment', label: 'Sentiment' },
+  { id: 'method', label: 'Method' },
   { id: 'sources', label: 'Sources' },
 ] as const
 export type SectionId = (typeof SECTIONS)[number]['id']

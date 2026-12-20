@@ -61,10 +61,10 @@ def kv(notes, keys):
 def money(text):
     """'Rs 50,000-2,00,000 + Rs 1-3 lakh' -> {min,max,note}; '+' parts are summed; None if unparseable."""
     if not text: return None
-    if re.match(r'\s*(nil|none|no fee|free)\b', text, re.I): return {'min': 0, 'max': 0, 'note': text}
+    if re.match(r'\s*(nil|none|no fee|free)\b(?!\s+to\s+Rs)', text, re.I): return {'min': 0, 'max': 0, 'note': text}
     lo = hi = 0; found = False
-    for part in text.split('+'):
-        m = re.search(r'Rs\.?\s*(\d[\d,]*\.?\d*)\s*(lakh|crore)?\s*(?:-|\u2013|to)\s*(?:Rs\.?\s*)?(\d[\d,]*\.?\d*)\s*(lakh|crore)?', part)
+    for part in re.sub(r'\bnil\s+to\s+(?=Rs)', 'Rs 0 to ', text, flags=re.I).split('+'):   # 'nil to Rs 5,000' = 0-5,000
+        m = re.search(r'Rs\.?\s*(\d[\d,]*\.?\d*)\s*(lakh|crore)?\s*(?:\([^)]*\)\s*)?(?:-|\u2013|to)\s*(?:Rs\.?\s*)?(\d[\d,]*\.?\d*)\s*(lakh|crore)?', part)
         if m:
             lo += num(m.group(1)) * MULT[m.group(2) or m.group(4)]; hi += num(m.group(3)) * MULT[m.group(4) or m.group(2)]; found = True; continue
         m = re.search(r'Rs\.?\s*(\d[\d,]*\.?\d*)\s*(lakh|crore)?', part)
@@ -73,10 +73,13 @@ def money(text):
 
 
 def cost_range(value, unit):
-    """'0.01-0.05' + 'INR crore' -> (min_inr, max_inr); unit word = earliest lakh/crore in value+unit."""
-    m = re.search(r'lakh|crore', f'{value} {unit}'); mult = MULT[m.group(0)] if m else 1
-    r = re.search(r'(\d[\d,]*\.?\d*)\s*-\s*(\d[\d,]*\.?\d*)', value)
-    return (num(r.group(1)) * mult, num(r.group(2)) * mult) if r else None
+    """'0.01-0.05' + 'INR crore' -> (min_inr, max_inr); the unit is the lakh/crore word right after the LEADING range,
+    else the first lakh/crore word of the fact's unit field (never a later '(30-60 seats x 40 lakh)' aside in the value)."""
+    r = re.search(r'(\d[\d,]*\.?\d*)\s*(?:-|\u2013|to)\s*(\d[\d,]*\.?\d*)\s*(lakh|crore)?', value)
+    if not r: return None
+    w = r.group(3) or (re.search(r'lakh|crore', unit or '') or [None])[0]
+    mult = MULT[w]
+    return (num(r.group(1)) * mult, num(r.group(2)) * mult)
 
 
 def expand_ids(text, known):
@@ -98,10 +101,21 @@ class Build:
         n = {'id': nid, 'type': typ, 'label': label, 'fact_ids': [], **kw}; self.nodes[nid] = n
         self.support(n, fact_ids); return n
 
+    def live(self, fid):
+        """Live facts that stand in for `fid`: itself if live, else follow superseded -> superseding transitively (cycle-safe)."""
+        out, seen, todo = [], set(), [fid]
+        while todo:
+            x = todo.pop(0)
+            if x in seen: continue
+            seen.add(x)
+            if x in self.F: out.append(x)
+            else: todo += self.repl.get(x, [])
+        return list(dict.fromkeys(out))
+
     def support(self, n, fids):
         for f in fids:
-            if f in self.repl:   # superseded: the superseding live facts take its place in every fact_ids list
-                self.support(n, [g for g in self.repl[f] if g in self.F])
+            if f in self.repl:   # superseded: the live facts at the end of the replacement chain take its place in every fact_ids list
+                self.support(n, self.live(f))
             elif f in self.F:
                 if f not in n['fact_ids']: n['fact_ids'].append(f)
             elif f in self.dropped: self.warn['curated reference to excluded/superseded fact'].append(f"{n['id']} -> {f} ({self.dropped[f]})")
@@ -118,7 +132,9 @@ class Build:
         eligible = lambda f: (f.get('source_url') or f.get('is_estimate') or 'is_estimate:true' in f.get('notes', '')) and not f['claim'].startswith('UNVERIFIED:') and 'adv-refuted' not in f.get('notes', '')
         self.repl = defaultdict(list)   # superseded id -> superseding ids (live ones replace it in fact_ids lists)
         for f in raw:
-            for s_ in f.get('supersedes', []): self.repl[s_].append(f['id'])
+            for s_ in f.get('supersedes', []) + ([f['replaces']] if f.get('replaces') else []): self.repl[s_].append(f['id'])   # 'replaces' = single-id synonym
+        for k in self.repl:
+            if k not in self.raw: self.warn['replaces/supersedes target not in research facts'].append(f"{k} (named by {', '.join(self.repl[k])})")
         self.repl = {k: v for k, v in self.repl.items() if k in self.raw}
         self.superseded = sorted(self.repl); self.dropped, self.F = {}, {}
         for f in raw:
@@ -128,12 +144,24 @@ class Build:
         verdicts = {}
         for p in sorted(glob.glob(os.path.join(KG, 'trust', 'batch-*.json'))):
             for v in jload(p, []): verdicts[re.sub(r'^www\.', '', v['domain'].lower())] = v
-        by_src = defaultdict(list)
-        for fid, f in self.F.items():
-            by_src[norm_url(f['source_url']) if f.get('source_url') else 'estimate:' + norm(f.get('publisher', '') + f.get('source_title', ''))].append(fid)
+        fixes = jload(os.path.join(KG, 'curated', 'source-fixes.json'), {}); drop = set(fixes.get('_drop', [])); self.fixes = {k: v for k, v in fixes.items() if k != '_drop'}
+        self.src_dropped, by_src = {}, defaultdict(list)
+        skey = lambda f: norm_url(f['source_url']) if f.get('source_url') else 'estimate:' + norm(f.get('publisher', '') + f.get('source_title', ''))
+        sid_of = lambda key: 'S' + hashlib.sha1(key.encode()).hexdigest()[:6]
+        natural = {skey(f) for f in self.F.values()}
+        for fid, f in list(self.F.items()):
+            key = skey(f); fu = self.fixes.get(sid_of(key), {}).get('url')
+            if fu:   # url correction; if the corrected url is already another source's url the two merge into that source
+                self.F[fid] = f = {**f, 'source_url': fu}
+                if norm_url(fu) in natural: key = norm_url(fu)
+            if sid_of(key) in drop and not key.startswith('estimate:'):   # dropped real source: researcher estimates survive as URL-less estimates, the rest go
+                if f.get('is_estimate') or 'is_estimate:true' in f.get('notes', ''):
+                    self.F[fid] = f = {**f, 'source_url': ''}; key = skey(f); self.src_dropped[fid] = 'kept as estimate'
+                else: self.dropped[fid] = f'source {sid_of(key)} dropped'; self.src_dropped[fid] = 'dropped'; del self.F[fid]; continue
+            by_src[key].append(fid)
         self.src, self.fsid, self.defaults, self.rule_tiered, self.n_verdict = {}, {}, [], [], 0
         for key, fids in sorted(by_src.items()):
-            sid = 'S' + hashlib.sha1(key.encode()).hexdigest()[:6]; f0 = self.F[fids[0]]
+            sid = sid_of(key); f0 = self.F[fids[0]]
             est = key.startswith('estimate:'); dom = '(estimate, no URL)' if est else key.split('/')[0]
             typ = Counter(self.F[i]['source_type'] for i in fids).most_common(1)[0][0]
             v = next((verdicts[d] for d in sorted(verdicts, key=len, reverse=True) if dom == d or dom.endswith('.' + d)), None) if not est else None
@@ -151,6 +179,13 @@ class Build:
         for sid in list(self.src):
             self.src[sid]['facts'] = [i for i in self.src[sid]['facts'] if i in self.F]
             if not self.src[sid]['facts']: del self.src[sid]
+        lr = {x['sid']: x for x in jload(os.path.join(KG, 'link-report.json'), {}).get('sources', [])}
+        for sid, s in self.src.items():
+            fx = self.fixes.get(sid, {}); s['archive_url'] = fx.get('archive_url') or lr.get(sid, {}).get('archive') or ''
+            if fx.get('url'): s['url'] = fx['url']; s['domain'] = norm_url(fx['url']).split('/')[0]   # facts were already re-pointed above
+            r = lr.get(sid)   # a url-fixed source is 'ok' etc. only when the report row was checked against the new url, else 'fixed'
+            cls = {'redirect-changed-domain': 'redirect'}.get(r['class'], r['class']) if r else None
+            s['link_status'] = 'none' if not s['url'] else 'fixed' if fx.get('url') and (not r or norm_url(r['url']) != norm_url(s['url'])) else cls or 'unchecked'
         for sid, s in self.src.items(): self.node('src:' + sid, 'Source', s['title'] or s['domain'], [], **{('source_type' if k == 'type' else k): v for k, v in s.items() if k != 'facts'})
         for fid, f in self.F.items():
             nts = f.get('notes', ''); opened = 'verified:' in nts or not OPENED_NO.search(nts)
@@ -225,14 +260,15 @@ class Build:
             self.case_keys[c['id']] = [re.sub(r' Party$', '', a.strip()) for a in re.sub(r'\s*\(.*?\)', '', c['label']).split('/')]
 
     def lessons(self):
-        for f in self.F.values():
-            ws = f['id'].split('-')[0]
-            if not ((ws == 'WS11' and f['claim'].startswith('LESSON:')) or ws == 'WS12'): continue
+        isles = lambda f: (f['id'].split('-')[0] == 'WS11' and f['claim'].startswith('LESSON:')) or f['id'].split('-')[0] == 'WS12'
+        # a replaced LESSON fact keeps its node id and is rebuilt from the live replacement (text and citations)
+        for oid, f, fids in [(f['id'], f, [f['id']]) for f in self.F.values() if isles(f)] + \
+                [(o['id'], self.F[lv[0]], lv) for o in self.raw.values() if isles(o) and o['id'] in self.repl and (lv := self.live(o['id']))]:
             k = kv(f.get('notes', ''), ('evidence', 'implication')); st = re.sub(r'^LESSON:\s*', '', f['claim'])
             ev = k.get('evidence') or f"{f.get('publisher', '')} ({f.get('year')}): {f['value']}"; imp = k.get('implication', '')
             text = f'{st} {ev} {imp}'; sc = {t: len(re.findall(p, text, re.I)) for t, p in THEMES}; best = max(sc.values())
             theme = next(t for t, _ in THEMES if sc[t] == best) if best else 'entry'
-            n = self.node('lesson:' + f['id'].lower(), 'Lesson', st[:90], [f['id']], statement=st, evidence=ev, implication=imp, theme=theme)
+            n = self.node('lesson:' + oid.lower(), 'Lesson', st[:90], fids, statement=st, evidence=ev, implication=imp, theme=theme)
             for pid, ks in self.case_keys.items():
                 if any(re.search(r'\b' + re.escape(a) + r'\b', text) for a in ks): self.edge(pid, n['id'], 'ILLUSTRATES')
 
@@ -252,6 +288,7 @@ class Build:
         bnum = [int(f['id'][4:]) for f in base]
         owner = lambda fid: next((f['id'] for f in reversed(base) if int(f['id'][4:]) <= int(fid[4:]) and int(fid[4:]) - int(f['id'][4:]) < 6), None) if fid.startswith('WS9-') else None
         toks = lambda t: {w for w in re.findall(r'[a-z0-9]+', re.sub(r'^(ITEM|UNVERIFIED):', '', t).lower()) if len(w) >= 3 and w not in STOP}
+        ovs = jload(os.path.join(KG, 'curated', 'overrides.json'), {})   # a req: entry may add support facts ('fact_ids') and field text ('kv') before the live-support test
         R = {}   # key (ITEM fact id) -> requirement draft
         for it in base:
             nk = norm(it['claim'][5:]); sup = [it['id']] + [f['id'] for f in w9 if f['id'] != it['id'] and not f['claim'].startswith('ITEM:') and len(nk) >= 8 and nk in norm(f['claim'])]
@@ -282,9 +319,10 @@ class Build:
                     if isitem: r['k'].update({kk: vv for kk, vv in kv(h['notes'], KEYS).items() if vv and not re.match(r'\s*(not stated|none stated|unknown|n/?a)\b', vv, re.I)})
         for key, r in R.items():
             it, k, name = r['it'], r['k'], r['name']; cat = k.get('category', ''); rid = 'req:' + slug(name)[:50]
-            sup = list(dict.fromkeys(r['sup'] + expand_ids(' '.join(k.get(x, '') for x in ('basis', 'how', 'facts')), set(self.F) | set(self.repl))))
+            ov = ovs.get('req:' + slug(name)[:50], {}); k = r['k'] = {**k, **ov.get('kv', {})}; cat = k.get('category', '')
+            sup = list(dict.fromkeys(r['sup'] + ov.get('fact_ids', []) + expand_ids(' '.join(k.get(x, '') for x in ('basis', 'how', 'facts')), set(self.F) | set(self.repl))))
             sup = [x for x in sup if x in self.F or x in self.repl]
-            live = [g for f in sup for g in (self.repl.get(f) or [f]) if g in self.F]
+            live = list(dict.fromkeys(g for f in sup for g in self.live(f)))
             if not live: self.warn['requirement skipped: no live support fact'].append(f"{key} {name}"); continue
             if rid in seen: rid += '-' + it['id'].lower()
             seen.add(rid); est = 'is_estimate:true' in it['notes']
@@ -344,6 +382,8 @@ class Build:
             if not n: self.err.append(f'override for unknown node {nid}'); continue
             for key, v in ov.items():
                 if key == 'fact_ids': self.support(n, v)
+                elif key == 'kv': pass   # consumed in requirements()
+                elif key == 'roles': [self.edge(x, nid, 'RESPONSIBLE_FOR') for x in v if x in self.nodes or self.err.append(f'RESPONSIBLE_FOR role {x} missing')]
                 elif key == 'note': n.setdefault('notes', []).append(v)
                 elif key == 'legal_basis':
                     self.edges -= {e for e in self.edges if e[0] == nid and e[2] == 'BASED_ON'}

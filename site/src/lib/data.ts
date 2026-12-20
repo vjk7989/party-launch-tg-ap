@@ -148,3 +148,42 @@ export function formatINRRange(min: number, max: number): string {
   return `${formatINR(min)} - ${formatINR(max)}`
 }
 export const formatMoney = (m: Money) => (m ? formatINRRange(m.min, m.max) : 'n/a')
+
+// ---- fact values ----
+const NUM = /^~?\d+(\.\d+)?$/
+const RANGE = /^~?(\d[\d,]*(?:\.\d+)?)\s*-\s*(\d[\d,]*(?:\.\d+)?)$/
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+const num = (x: string) => {
+  const t = x.startsWith('~') ? '~' : ''
+  const raw = x.replace(/^~/, '')
+  return t + (/^\d+(\.\d+)?$/.test(raw) ? Number(raw).toLocaleString('en-IN', { maximumFractionDigits: 2 }) : raw)
+}
+const numOrRange = (v: string) => {
+  const r = RANGE.exec(v)
+  return r ? `${num(r[1])}\u2013${num(r[2])}` : num(v)
+}
+const isNumeric = (v: string) => NUM.test(v) || RANGE.test(v)
+/** "2026-11-11" -> "11 Nov 2026"; anything else passes through. */
+export function formatDate(v: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v)
+  return m && Number(m[2]) >= 1 && Number(m[2]) <= 12 ? `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}` : v
+}
+/**
+ * One display string for a fact's value+unit. Descriptive values (text, rules, conditions)
+ * print alone; bare numbers get their unit; "n/a" and empty values give ''.
+ */
+export function formatFactValue(f: { value: string; unit?: string }): string {
+  const v = (f.value ?? '').trim()
+  const unit = (f.unit ?? '').trim()
+  if (!v || /^n\/a$/i.test(v)) return ''
+  if (unit === 'date' || unit === 'date reported') return formatDate(v)
+  if (!isNumeric(v)) return v
+  if (/^INR\b/.test(unit)) {
+    const rest = unit.replace(/^INR\s*\/?\s*/, '').replace(/^(year|month|day)\b/, 'per $1')
+    return `Rs ${numOrRange(v)}${rest ? ` ${rest}` : ''}`
+  }
+  const pct = /^(?:percent|%)(?:\s+(.*))?$/.exec(unit)
+  if (pct) return `${numOrRange(v)}%${pct[1] ? ` ${pct[1]}` : ''}`
+  if (!unit || ['text', 'rule', 'condition', 'date', 'dates'].includes(unit)) return numOrRange(v)
+  return `${numOrRange(v)} ${unit}`
+}

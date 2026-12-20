@@ -437,10 +437,12 @@
   },
   "requirement_ids": [
    "req:audited-annual-accounts-and-auditor-s-report",
+   "req:domain-website-and-it-rules-compliance",
    "req:form-24a-contribution-report-donations-rs-20-000",
    "req:gst-registration-if-applicable",
    "req:itr-7-political-party-return",
    "req:party-election-expenditure-statement",
+   "req:shops-and-establishments-registration-andhra-prade",
    "req:tan-only-if-deducting-tds-on-salaries-rent-fees"
   ],
   "group_label": "Backend and war room",
@@ -2518,6 +2520,7 @@
    ]
   },
   "requirement_ids": [
+   "req:domain-website-and-it-rules-compliance",
    "req:dpdp-act-2023-rules-2025-for-member-voter-data"
   ],
   "group_label": "Backend and war room",

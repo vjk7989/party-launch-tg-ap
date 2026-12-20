@@ -1,0 +1,7 @@
+[
+  { "title": "Telangana polling stations", "detail": "Sources give 35,655 and 35,356 for Telangana. Both are shown until a primary ECI figure settles it.", "fact_ids": ["WS3-011"] },
+  { "title": "BRS 2024 spend", "detail": "Reported figures differ: Rs 103 crore versus Rs 120 crore. Filed accounts are the better guide.", "fact_ids": ["WS2-045", "WS5-020"] },
+  { "title": "Jan Suraaj vote share", "detail": "Bihar 2025 vote share is reported between 3.34% and 3.44%, depending on the source and rounding.", "fact_ids": ["WS6-042", "WS12-013"] },
+  { "title": "GHMC split", "detail": "Whether GHMC was split into 3 corporations is reported differently across sources.", "fact_ids": ["WS3-040", "WS3-039", "WS13-217"] },
+  { "title": "Companies Act s.182 cap", "detail": "Sources conflict on whether the 7.5% of average net profit cap on company donations is restored.", "fact_ids": ["WS2-049"] }
+]

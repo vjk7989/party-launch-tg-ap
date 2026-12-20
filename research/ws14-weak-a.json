@@ -1,0 +1,249 @@
+[
+  {
+    "id": "WS14-101",
+    "section": "weak-nodes",
+    "claim": "Code on Social Security 2020: Ministry of Labour notification S.O. 5319(E) dated 21 Nov 2025 appoints 21 November 2025 as the date on which sections 1-14, 15(1)-(2), 16(1)(c), 17-141, 143 (except as per S.O. 2060(E) of 3 May 2023), 144-163 and parts of s.164 come into force (this covers Chapter IV, State insurance / ESI)",
+    "value": "In force from 21 Nov 2025 (sections 17-141 incl. ESI chapter)",
+    "unit": "date",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "Gazette of India Extraordinary No. 5143, S.O. 5319(E), 21 Nov 2025 (ESIC-hosted copy)",
+    "source_url": "https://srosalem.esic.gov.in/attachments/circularfile/The_Gazette_od_India_1787044079.pdf",
+    "publisher": "Ministry of Labour and Employment, Gazette of India (copy on srosalem.esic.gov.in)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Gazette Extraordinary No.5143 PDF p.1-2, S.O. 5319(E): 'appoints the 21st day of November, 2025 as the date on which the following provisions of the said Code, shall come into force ... 4. sections 17 to 141'. Later corrigendum S.O. 5936(E) of 19 Dec 2025 on s.164 only: reported on wikilabour.in, gazette not read here. Confirms the node's implied status: Code in force since 21 Nov 2025.",
+    "supports": [
+      "law:esi-act-1948-code-on-social-security-2020"
+    ]
+  },
+  {
+    "id": "WS14-102",
+    "section": "weak-nodes",
+    "claim": "ESIC circular 28 Nov 2025: following Gazette Notification No. 5143 dated 21.11.2025 the Code on Social Security 2020 has come into force with effect from 21.11.2025; ESI Act 1948 is 'since repealed'",
+    "value": "ESI Act 1948 repealed; Code on Social Security 2020 in force from 21.11.2025",
+    "unit": "status",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "ESIC circular File No. N-11011/2/2025-BFT-II dated 28-11-2025, Implementation of the Code on Social Security, 2020",
+    "source_url": "https://esic.gov.in/attachments/circularfile/Implementation_the_Code_on_Social_Security_2020_English_1764326385.pdf",
+    "publisher": "Employees' State Insurance Corporation (Ministry of Labour)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:ESIC circular PDF p.1: 'the Code on Social Security, 2020 has come into force with effect from 21.11.2025' and 'previous definition given under the ESI Act 1948 (since repealed)'. Corroborated by ESIC employer notice of 30 Dec 2025 (avantiscdnprodstorage legal-update copy, opened): 'implemented the Code on Social Security, 2020 w.e.f. 21st Nov., 2025 and repealed the ESI Act, 1948'. CORRECTION to node framing: the ESI Act 1948 no longer exists as a live statute; cite Chapter IV of the Code (contributions s.29).",
+    "supports": [
+      "law:esi-act-1948-code-on-social-security-2020"
+    ]
+  },
+  {
+    "id": "WS14-103",
+    "section": "weak-nodes",
+    "claim": "ESIC Standard Note on ESI Scheme as on 01.01.2026: under the Code on Social Security 2020 the ESI Scheme covers every establishment where ten or more persons are employed other than a seasonal factory (hazardous occupations notified by Centre: even a single employee); contributions payable under s.29 of the Code from the date notified by the Centre",
+    "value": "10 or more persons (every establishment other than seasonal factory), in notified areas",
+    "unit": "threshold",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Standard Note on Employees' State Insurance Scheme (as on 01.01.2026), Section 1(A) Coverage",
+    "source_url": "https://nta.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+    "publisher": "Employees' State Insurance Corporation (nta.esic.gov.in)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Standard Note PDF p.4 'The ESI Scheme covers every establishment in areas where in which ten or more persons are employed other than a seasonal factory' with provisos on hazardous occupations, plantations and s.29 contribution date; p.5 'The Scheme has been extended to all 36 States and Union Territories'. corrects:WS13-215: esic.gov.in/coverage (factories only, pre-Code wording) is superseded; under the Code the 10+ threshold covers any establishment (not just factories) in notified areas, so a party office with 10+ persons in a notified area is covered.",
+    "supports": [
+      "law:esi-act-1948-code-on-social-security-2020"
+    ]
+  },
+  {
+    "id": "WS14-104",
+    "section": "weak-nodes",
+    "claim": "ESI wage ceiling for coverage remains Rs 21,000 per month (Rs 25,000 per month for persons with disability), as on 01.01.2026 under the Code on Social Security 2020",
+    "value": "21000 (25000 PwD)",
+    "unit": "INR per month",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Standard Note on Employees' State Insurance Scheme (as on 01.01.2026)",
+    "source_url": "https://nta.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+    "publisher": "Employees' State Insurance Corporation (nta.esic.gov.in)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Standard Note PDF p.5 (Code coverage paragraph) 'The wage ceiling for coverage under the ESI Scheme remains Rs 21,000 per month (Rs 25,000 per month in the case of persons with disability)'; repeated in the scheme-extension section. Note the Code redefines 'wages' (s.2(88)) per ESIC employer notice 30 Dec 2025 (opened), which may widen who is covered.",
+    "supports": [
+      "law:esi-act-1948-code-on-social-security-2020"
+    ]
+  },
+  {
+    "id": "WS14-105",
+    "section": "weak-nodes",
+    "claim": "ESI contribution rates: employer 3.25% and employee 0.75% of wages (combined 4%), effective 1 July 2019 (cut from 4.75%/1.75%); employees earning up to Rs 176 per day are exempt from their own share",
+    "value": "3.25 employer; 0.75 employee",
+    "unit": "percent of wages",
+    "state": "IN",
+    "year": 2019,
+    "source_title": "ESIC Standard Note (as on 01.01.2026) section on contribution income; ESIC 'Contribution' page",
+    "source_url": "https://nta.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+    "publisher": "Employees' State Insurance Corporation",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Standard Note PDF p.12 'reducing the combined rate of contribution equal to 4 percent of the wages ... 3.25 percent being the employers' share and 0.75 percent being the employees' share ... come into effect from 1st July, 2019'. Also opened https://esic.gov.in/contribution (page 'Last updated 2025-04-04'): 'employee's contribution rate (w.e.f. 01.07.2019) is 0.75% ... employer's is 3.25%'; daily-wage exemption Rs 176. The note was issued after the Code came into force and still reports these rates; no new rate notification under the Code opened. corroborates node claim: employer 3.25 / employee 0.75 is correct.",
+    "supports": [
+      "law:esi-act-1948-code-on-social-security-2020"
+    ]
+  },
+  {
+    "id": "WS14-106",
+    "section": "weak-nodes",
+    "claim": "Income-tax Rules 2026 (G.S.R. 198(E), 20 March 2026), in force 1 April 2026: rule 158 requires an application under section 262 of the Income-tax Act 2025 for a PAN to be made in Form 93, 94, 95 or 96 as the case may be",
+    "value": "Rule 158(1): Form 93/94/95/96",
+    "unit": "form",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Income-tax Rules, 2026, G.S.R. 198(E), Gazette Extraordinary 20 Mar 2026, rule 1(2) and rule 158",
+    "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf",
+    "publisher": "CBDT, Ministry of Finance (incometax.gov.in e-filing portal copy of the Gazette)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Rules PDF p.1 (gazette 1533) rule 1(2) 'They shall come into force on the 1st April, 2026'; PDF p.116 (gazette 1648) rule 158(1) 'An application under section 262 for allotment of a Permanent Account Number shall be made in Form No. 93, Form No. 94, Form No. 95 and Form No. 96, as the case maybe'.",
+    "supports": [
+      "law:income-tax-act-2025-pan-provisions"
+    ]
+  },
+  {
+    "id": "WS14-107",
+    "section": "weak-nodes",
+    "claim": "Income-tax Rules 2026 rule 158(8) table, serial 6: an 'Association of persons (other than trusts) or body of individuals formed or registered in India' applies in Form No. 94, with proof of identity/address being (a) copy of agreement, or (b) registration certificate from Charity Commissioner/Registrar of Co-operative Society/other competent authority, or (c) a Central/State Government department document establishing identity and address",
+    "value": "Form 94 for AOP/BOI (non-trust); trusts row 5 also Form 94",
+    "unit": "form",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Income-tax Rules, 2026, rule 158 Table (serial 5-7) and Form No. 94",
+    "source_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf",
+    "publisher": "CBDT, Ministry of Finance (incometax.gov.in e-filing portal copy of the Gazette)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Rules PDF p.119-120 (gazette 1651-1652) rule 158 Table: row 5 trusts Form No. 94; row 6 'Association of persons (other than trusts) or body of individuals formed or registered in India' Form No. 94; row 7 AJP Form No. 94. Form 94 itself PDF p.575 (gazette 2107): 'Application for Allotment of PAN [For an Indian Company / an Entity incorporated in India / an Unincorporated Entity formed in India]'; field 2 lists 'Formation of Body of Individuals or Association of Persons'. The Rules do not name registered political parties separately; a party is a non-individual Indian entity (typically AOP/BOI or society/trust). Which row a given party fits depends on its legal form: not stated in the Rules.",
+    "supports": [
+      "law:income-tax-act-2025-pan-provisions"
+    ]
+  },
+  {
+    "id": "WS14-108",
+    "section": "weak-nodes",
+    "claim": "Income Tax Department FAQ: Form 94 is the PAN application form for an Indian company, an entity incorporated in India or an unincorporated entity formed in India; Company, LLP, Firm, Trust, HUF, AOP, BOI and AJP can apply by filing Form 94; Form 93 (Indian-citizen individual) replaced Form 49A and Form 94 replaced Form 49AA for entities; applications online via Protean or UTIITSL",
+    "value": "Form 94 = non-individual Indian entities incl. AOP/BOI",
+    "unit": "form",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Form No. 93/94/95/96 (earlier Form 49A/49AA) - FAQs on PAN Forms; PAN page",
+    "source_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-93-94-95-96-faqs",
+    "publisher": "Income Tax Department, CBDT (incometaxindia.gov.in)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:FAQ PDF p.1 table (Form 94 'Non-Individual Indian Entities'; corresponding section 262 of IT Act 2025, Rule 158 of IT Rules 2026; earlier 49A & 49AA, s.139A) and Form 94 FAQ 2 'Any Indian company, LLP, firm, trust, HUF, AOP, BOI and AJP incorporated/formed in India can apply ... by filing Form No. 94'; FAQ 5 portals of Protean/UTIITSL. Also opened https://www.incometaxindia.gov.in/pan (published 2026-04-17) listing the same forms. incometaxindia.gov.in was reachable this time (earlier 403 in WS13-214). corrects:WS9-008: Form 49A is for individuals as stated, but from 1 Apr 2026 entities use Form 94 only (Form 93 is for individuals, not entities).",
+    "supports": [
+      "law:income-tax-act-2025-pan-provisions"
+    ]
+  },
+  {
+    "id": "WS14-109",
+    "section": "weak-nodes",
+    "claim": "Noise Pollution (Regulation and Control) Rules 2000, rule 5(1)-(2) as originally notified (S.O. 123(E), 14 Feb 2000): a loud speaker or public address system shall not be used except after obtaining written permission from the authority, and not at night (between 10.00 p.m. to 6.00 a.m.) except in closed premises for communication within (auditoria, conference rooms, community halls, banquet halls)",
+    "value": "No use 10 pm-6 am except closed premises; written permission needed",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2000,
+    "source_title": "The Noise Pollution (Regulation and Control) Rules, 2000, Gazette of India Extraordinary Part II Sec 3(ii), S.O. 123(E), 14 Feb 2000, rule 5",
+    "source_url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_16_18_00011_198629_1517807327582&filename=14.02.2000_rules_s.o._123%28e%29_the_noise_pollution_%28regulation_and_control%29_rules%2C_2000.pdf&type=rule",
+    "publisher": "Ministry of Environment and Forests via India Code (indiacode.nic.in)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:India Code copy of the Gazette PDF, rule 5 'Restrictions on the use of loud speakers/public address system.-(1) ... shall not be used except after obtaining written permission from the authority. (2) ... shall not be used at night (between 10.00 p.m. to 6.00 a.m.) except in closed premises ...'. Opened as the original 2000 text; amendments covered by WS14-110. cpcb.nic.in/noise-pollution-rules/ returned a page-not-found when read, so CPCB page not relied on. Confirms WS13-312 from the primary text.",
+    "supports": [
+      "law:noise-pollution-rules-2000"
+    ]
+  },
+  {
+    "id": "WS14-110",
+    "section": "weak-nodes",
+    "claim": "Noise Pollution (Regulation and Control) (Amendment) Rules 2002, S.O. 1088(E) of 11 Oct 2002, inserts rule 5(3): notwithstanding sub-rule (2), the State Government may, on conditions to reduce noise, permit loud speakers or public address systems during night hours (between 10.00 p.m. to 12.00 midnight) on or during any cultural or religious festive occasion of limited duration not exceeding fifteen days in all during a calendar year",
+    "value": "State relaxation 10 pm-12 midnight, max 15 days per calendar year",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2002,
+    "source_title": "MoEF Notification S.O. 1088(E), 11 Oct 2002, Noise Pollution (Regulation and Control) (Amendment) Rules 2002",
+    "source_url": "https://cpc.parivesh.nic.in/writereaddata/ENV/noisepollution/noise5.pdf",
+    "publisher": "Ministry of Environment and Forests (cpc.parivesh.nic.in, MoEF/CPCB PARIVESH portal)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:PARIVESH-hosted notification PDF p.1: rule 2 'in rule 5, after sub rule (2), the following sub-rule shall be inserted ... (3) Notwithstanding anything contained in sub-rule (2), the State Government may ... permit use of loud speakers or public address systems during night hours (between 10.00 p.m. to 12.00 midnight) on or during any cultural or religious festive occasion of a limited duration not exceeding fifteen days in all during a calender year'. Note lists principal rules S.O. 123(E) 14 Feb 2000 and amendment S.O. 1046(E) 22 Nov 2000. Later amendments (e.g. 2010) not checked. Confirms the node claim; the relaxation is a State Government power, not available to a party on its own.",
+    "supports": [
+      "law:noise-pollution-rules-2000"
+    ]
+  },
+  {
+    "id": "WS14-111",
+    "section": "weak-nodes",
+    "claim": "Representation of the People Act 1951 s.33A (as quoted in Resurgence India v ECI, 2013): a candidate shall furnish, in the nomination paper, whether he is accused of an offence punishable with 2+ years in a pending case where a charge has been framed, or convicted and sentenced to 1+ year; s.33A(2) the candidate or proposer must also deliver an affidavit sworn by the candidate in the prescribed form verifying this information; s.33A(3) the returning officer displays the affidavit at a conspicuous place",
+    "value": "Affidavit in prescribed form with nomination (Form 26 under rule 4A)",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2013,
+    "source_title": "Resurgence India v. Election Commission of India, W.P.(C) 121 of 2008, Supreme Court judgment, para 13 (ECI-hosted copy)",
+    "source_url": "https://www.eci.gov.in/eci/public/api/document?id=17402",
+    "publisher": "Election Commission of India (eci.gov.in) hosting Supreme Court judgment",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:ECI-hosted judgment PDF p.9-10 para 13 quoting ss.33A(1)-(3) in full. The Act itself: legislative.gov.in PDF opened but only the arrangement of sections (33A 'Right to information', 125A 'Penalty for filing false affidavit, etc.') was readable; indiacode.nic.in section page returned only the heading. So the section text is from the Supreme Court quotation (2013), later amendments not checked. Form 26 in the Conduct of Elections Rules 1961 was revised by Law Ministry notification of 1 Aug 2012 (ECI letter 3/4/2012/SDR of 24 Aug 2012, opened at ceodelhi.gov.in) merging the two affidavits into one Form 26 (criminal record, assets, liabilities, education).",
+    "supports": [
+      "law:rp-act-s-33a-125a"
+    ]
+  },
+  {
+    "id": "WS14-112",
+    "section": "weak-nodes",
+    "claim": "Representation of the People Act 1951 s.125A: a candidate who, with intent to be elected, himself or through his proposer fails to furnish information under s.33A(1), gives false information he knows or believes to be false, or conceals information in the nomination paper or in the s.33A(2) affidavit, is punishable with imprisonment up to six months, or with fine, or with both",
+    "value": "Up to 6 months imprisonment, or fine, or both",
+    "unit": "penalty",
+    "state": "IN",
+    "year": 2013,
+    "source_title": "Resurgence India v. Election Commission of India, W.P.(C) 121 of 2008, Supreme Court judgment, para 13 (ECI-hosted copy)",
+    "source_url": "https://www.eci.gov.in/eci/public/api/document?id=17402",
+    "publisher": "Election Commission of India (eci.gov.in) hosting Supreme Court judgment",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:ECI-hosted judgment PDF p.11-12 para 13 quoting s.125A: '(i) fails to furnish information relating to sub-section (1) of section 33A; or (ii) gives false information ... (iii) conceals any information ... be punishable with imprisonment for a term which may extend to six months, or with fine, or with both.' Same text read on indiankanoon.org/doc/147340716/ (tier C, not relied on). Statute's own text on indiacode/legislative.gov.in not readable here; amendments after 2013 not checked. Confirms the node claim.",
+    "supports": [
+      "law:rp-act-s-33a-125a"
+    ]
+  },
+  {
+    "id": "WS14-113",
+    "section": "weak-nodes",
+    "claim": "ECI letter No. 3/4/2012/SDR dated 24 Aug 2012: Government amended Form 26 (Conduct of Elections Rules 1961) so one affidavit replaces the earlier two; revised Form 26 notified in the Gazette on 01.08.2012; candidates for Parliament and State Legislatures file only the revised Form 26 with the nomination paper, on stamp paper, declaring criminal background, assets, liabilities and educational qualifications",
+    "value": "Single revised Form 26 affidavit (notified 1 Aug 2012)",
+    "unit": "form",
+    "state": "IN",
+    "year": 2012,
+    "source_title": "ECI letter 3/4/2012/SDR, 24 Aug 2012 (Annexure IX-C, Handbook para 5.13), CEO Delhi copy",
+    "source_url": "https://ceodelhi.gov.in/WriteReadData/AFFIDAVIT(FROM26)(REVISED%20BY%20ECI).pdf",
+    "publisher": "Election Commission of India (copy on ceodelhi.gov.in)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:PDF pp.1-2 of the ceodelhi copy (book pp.276-277), paras 1-3. Confirms Form 26 as the single affidavit; the current (post-2012) Form 26 may have been revised again (social media accounts field per WS13-406); later revisions not checked here.",
+    "supports": [
+      "law:rp-act-s-33a-125a"
+    ]
+  }
+]

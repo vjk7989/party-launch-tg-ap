@@ -1,0 +1,3812 @@
+{
+ "sources": [
+  {
+   "sid": "S0088a4",
+   "url": "https://www.newsonair.gov.in/ec-issues-fresh-guidelines-on-ai-and-synthetic-content-use-in-bihar-poll-campaigns",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://newsonair.gov.in/ec-issues-fresh-guidelines-on-ai-and-synthetic-content-use-in-bihar-poll-campaigns/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S029beb",
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2192463&lang=2&reg=3",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2192463&lang=2&reg=3",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S035bf1",
+   "url": "https://www.youtube.com/watch?v=Ummkxb29pbs",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=Ummkxb29pbs",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0474a4",
+   "url": "https://www.outlookindia.com/national/indepth-after-its-100-strike-rate-jana-sena-party-must-prove-it-can-evolve-into-a-self-sustaining-political-force",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.outlookindia.com/national/indepth-after-its-100-strike-rate-jana-sena-party-must-prove-it-can-evolve-into-a-self-sustaining-political-force",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S04e7ae",
+   "url": "https://telanganatoday.com/lop-status-cant-be-granted-to-jagan-andhra-assembly-speaker-ayyannapatrudu",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telanganatoday.com/lop-status-cant-be-granted-to-jagan-andhra-assembly-speaker-ayyannapatrudu",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S056cd1",
+   "url": "https://electionsofindia.org/party/ysrcp/vidhan-sabha/andhra-pradesh/2014/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://electionsofindia.org/party/ysrcp/vidhan-sabha/andhra-pradesh/2014/",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S05deeb",
+   "url": "https://lokniti.org/media/PDF-upload/1586442683_99215700_party_performance.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://lokniti.org/media/PDF-upload/1586442683_99215700_party_performance.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S063ca5",
+   "url": "https://www.eci.gov.in/img/2020/Election%20Permission%20Application.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/img/2020/Election%20Permission%20Application.pdf",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S063cf6",
+   "url": "https://www.eci.gov.in/EBooks/Leap_of_faith_Second_Edition/files/basic-html/page256.html",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/EBooks/Leap_of_faith_Second_Edition/files/basic-html/page256.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S068590",
+   "url": "https://theprint.in/india/donations-of-rs-100-each-will-help-jan-suraaj-raise-rs-200-crore-prashant-kishor/2240576",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://theprint.in/india/donations-of-rs-100-each-will-help-jan-suraaj-raise-rs-200-crore-prashant-kishor/2240576",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S068919",
+   "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Allotment_of_Symbols.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Allotment_of_Symbols.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S06e7e0",
+   "url": "https://sec.ap.gov.in/Uploads/Doc26/Allotment%20of%20common%20symbol.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://sec.ap.gov.in/Uploads/Doc26/Allotment%20of%20common%20symbol.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S07ac8c",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S07adc7",
+   "url": "https://www.youtube.com/watch?v=tsYN_YLKWkY",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=tsYN_YLKWkY",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S08240a",
+   "url": "https://carnegieendowment.org/posts/2018/06/elections-without-money-impractical-authors-of-costs-of-democracy",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://carnegieendowment.org/posts/2018/06/elections-without-money-impractical-authors-of-costs-of-democracy",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S083a22",
+   "url": "https://electionsofindia.org/party/aap/vidhan-sabha/delhi/2013/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://electionsofindia.org/party/aap/vidhan-sabha/delhi/2013/",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0aab8f",
+   "url": "https://en.wikipedia.org/wiki/Telangana_Legislative_Council",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Telangana_Legislative_Council",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0b30fc",
+   "url": "https://carnegieendowment.org/research/2018/05/costs-of-democracy-political-finance-in-india?lang=en",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://carnegieendowment.org/research/2018/05/costs-of-democracy-political-finance-in-india",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0b508d",
+   "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Nomination_Process.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Nomination_Process.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0c03e9",
+   "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0cfd30",
+   "url": "https://www.siasat.com/telangana-sir-final-voter-list-may-have-68-lakh-fewer-names-3602432/amp/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/telangana-sir-final-voter-list-may-have-68-lakh-fewer-names-3602432/amp/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0d40c9",
+   "url": "https://www.gulte.com/political-news/291612/ysrcp-spent-a-bomb-on-google-ads-campaigning",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.gulte.com/political-news/291612/ysrcp-spent-a-bomb-on-google-ads-campaigning",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0e3e28",
+   "url": "https://ceotelangana.nic.in/GE_2023/Handbook For Polling Agent  13.07.2023.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/GE_2023/Handbook%20For%20Polling%20Agent%20%2013.07.2023.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0e6aae",
+   "url": "https://ipindia.gov.in/storage/uploads/others/ZAyEj620WLCcGtFi4vdUIxKpI4vVJvUnbPwGcZOQ.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ipindia.gov.in/storage/uploads/others/ZAyEj620WLCcGtFi4vdUIxKpI4vVJvUnbPwGcZOQ.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S0eae4d",
+   "url": "https://tgct.gov.in/Profession_Tax/Registration/eRegistration",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://tgct.gov.in/Profession_Tax/Registration/eRegistration",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S107ef6",
+   "url": "https://www.thenewsminute.com/telangana/lack-of-transparency-arbitrary-divisions-why-rwas-activists-oppose-ghmc-delimitation",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/telangana/lack-of-transparency-arbitrary-divisions-why-rwas-activists-oppose-ghmc-delimitation",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S10c4b6",
+   "url": "https://www.eci.gov.in/EBooks/eci-atlas/files/basic-html/page101.html",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/EBooks/eci-atlas/files/basic-html/page101.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S10d12a",
+   "url": "https://incometaxindia.gov.in/pan",
+   "tier": "A",
+   "status": 403,
+   "final_url": "https://www.incometaxindia.gov.in/pan",
+   "content_type": "text/html",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S10daa7",
+   "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/political-funding-reforms",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/political-funding-reforms",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S1188f9",
+   "url": "https://www.greatandhra.com/politics/opinion/starting-a-party-is-easy-but-who-will-vote-for-it/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.greatandhra.com/politics/opinion/starting-a-party-is-easy-but-who-will-vote-for-it/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S127a2d",
+   "url": "https://electionsofindia.org/party/trs/vidhan-sabha/telangana/2014/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://electionsofindia.org/party/trs/vidhan-sabha/telangana/2014/",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S12fdd4",
+   "url": "https://www.onmanorama.com/news/india/2019/04/16/vellore-elections-cancelled-after-it-raid-money-haul.html",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.onmanorama.com/news/india/2019/04/16/vellore-elections-cancelled-after-it-raid-money-haul.html",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S13bba0",
+   "url": "https://indiacode.gov.in/items/c6952b2d-766b-49df-8217-41b17a026fd5",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://indiacode.gov.in/items/c6952b2d-766b-49df-8217-41b17a026fd5",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S13f1d6",
+   "url": "https://election.rajasthan.gov.in/Publications/Deleted%20RUPPs%20List%20-%20ECI%20order%20and%20P.N.%20dt.%2019.09.2025.pdf",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "SSLError: HTTPSConnectionPool(host='election.rajasthan.gov.in', port=443): Max retries exceeded with url: /Publications/Deleted%20RUPPs%20List%20-%20ECI%20order%20and%20P.N.%20dt.%2019.09.2025.pdf (Ca",
+   "class": "error",
+   "archive": null
+  },
+  {
+   "sid": "S140958",
+   "url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/123/",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/123/",
+   "content_type": "text/plain",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S14db9e",
+   "url": "https://www.ambitionbox.com/profile/social-media-manager-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/social-media-manager-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S16396c",
+   "url": "https://www.businesstoday.in/amp/india/story/bihar-election-results-2025-prashant-kishor-jan-suraaj-party-nda-jdu-bjp-mahagathbandhan-rjd-congress-502194-2025-11-14",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.businesstoday.in/amp/india/story/bihar-election-results-2025-prashant-kishor-jan-suraaj-party-nda-jdu-bjp-mahagathbandhan-rjd-congress-502194-2025-11-14",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S16861b",
+   "url": "https://www.adrindia.org/sites/default/files/06.03.2020-All%20political%20parties.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.adrindia.org/sites/default/files/06.03.2020-All%20political%20parties.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S18194a",
+   "url": "https://eztax.in/income-tax-act-2025/section-137",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://eztax.in/income-tax-act-2025/section-137",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S185477",
+   "url": "https://tsec.gov.in/download.do?fileName=L1VwbG9hZHMvVFNFQy9wZGYvYXBwbGljYXRpb25fZm9ybV9mb3JfcmVnaXN0cmF0aW9uX29mX3BvbGl0aWNhbF9wYXJ0eV8yNDcucGRm",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://tsec.gov.in/download.do?fileName=L1VwbG9hZHMvVFNFQy9wZGYvYXBwbGljYXRpb25fZm9ybV9mb3JfcmVnaXN0cmF0aW9uX29mX3BvbGl0aWNhbF9wYXJ0eV8yNDcucGRm",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S18c4a8",
+   "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page135.html",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page135.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S195111",
+   "url": "https://carnegieendowment.org/podcasts/grand-tamasha/a-new-era-of-electioneering-in-india",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://carnegieendowment.org/podcasts/grand-tamasha/a-new-era-of-electioneering-in-india",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S198c4d",
+   "url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
+   "content_type": "application/msword",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S1c4bb9",
+   "url": "https://elections.in/results/malkajgiri-ap.html",
+   "tier": "C",
+   "status": 525,
+   "final_url": "https://elections.in/results/malkajgiri-ap.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "error",
+   "archive": "http://web.archive.org/web/20251106200407/https://www.elections.in/results/malkajgiri-ap.html"
+  },
+  {
+   "sid": "S1c8202",
+   "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_16_18_00011_198629_1517807327582&filename=14.02.2000_rules_s.o._123%28e%29_the_noise_pollution_%28regulation_and_control%29_rules%2C_2000.pdf&type=rule",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='upload.indiacode.nic.in', port=443): Max retries exceeded with url: /showfile?actid=AC_CEN_16_18_00011_198629_1517807327582&filename=14.02.2000_rules_s.o._123",
+   "class": "error",
+   "archive": "http://web.archive.org/web/20260123134156/https://upload.indiacode.nic.in/showfile?actid=AC_CEN_16_18_00011_198629_1517807327582&type=rule&filename=14.02.2000_rules_s.o._123(e)_the_noise_pollution_(regulation_and_control)_rules,_2000.pdf"
+  },
+  {
+   "sid": "S1cc55f",
+   "url": "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S1d3b5e",
+   "url": "https://zpananthapuramu.ap.gov.in/assets/pdf/Panchayathraj_Act.pdf",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "SSLError: HTTPSConnectionPool(host='zpananthapuramu.ap.gov.in', port=443): Max retries exceeded with url: /assets/pdf/Panchayathraj_Act.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI",
+   "class": "error",
+   "archive": "http://web.archive.org/web/20250502093012/https://zpananthapuramu.ap.gov.in/assets/pdf/Panchayathraj_Act.pdf"
+  },
+  {
+   "sid": "S1db948",
+   "url": "https://en.wikipedia.org/wiki/YSR_Congress_Party",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/YSR_Congress_Party",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S1db972",
+   "url": "https://www.trai.gov.in/sites/default/files/2024-09/DPDT_11082024.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.trai.gov.in/sites/default/files/2024-09/DPDT_11082024.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S1df8c6",
+   "url": "https://www.siasat.com/ex-ips-officer-lakshmi-narayana-floats-new-party-in-andhra-pradesh-2939828/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/ex-ips-officer-lakshmi-narayana-floats-new-party-in-andhra-pradesh-2939828/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S210eb6",
+   "url": "https://www.ambitionbox.com/profile/data-analyst-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/data-analyst-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S224ef0",
+   "url": "https://aphc.gov.in/hcorders/2023/206400000102023_1.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://aphc.gov.in/hcorders/2023/206400000102023_1.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S241ac5",
+   "url": "https://www.siasat.com/ec-derecognises-474-parties-26-from-telangana-andhra-pradesh-3273545/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/ec-derecognises-474-parties-26-from-telangana-andhra-pradesh-3273545/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S24392e",
+   "url": "https://esic.gov.in/coverage",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://esic.gov.in/coverage",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S24d245",
+   "url": "https://www.theindiaforum.in/politics/triumph-political-party-public-office",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.theindiaforum.in/politics/triumph-political-party-public-office",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S261530",
+   "url": "https://www.youtube.com/watch?v=mrFgaWAlD_M",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=mrFgaWAlD_M",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S265854",
+   "url": "https://vijayawadapolice.ap.gov.in/?page_id=9790",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "ConnectionError: HTTPSConnectionPool(host='vijayawadapolice.ap.gov.in', port=443): Max retries exceeded with url: /?page_id=9790 (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection obj",
+   "class": "dead",
+   "archive": "http://web.archive.org/web/20241122161734/http://vijayawadapolice.ap.gov.in/?page_id=9790"
+  },
+  {
+   "sid": "S26b4e3",
+   "url": "https://hyderabadmail.com/ghmc-elections-date-delay-explained/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://hyderabadmail.com/ghmc-elections-date-delay-explained/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S26f733",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655&lang=1&reg=3",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190655&lang=1&reg=3",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S27a109",
+   "url": "https://www.adrindia.org/sites/default/files/Updated_Eng_Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25_0.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.adrindia.org/sites/default/files/Updated_Eng_Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25_0.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S285208",
+   "url": "https://theprint.in/politics/aaps-crowdfunding-effort-a-flop-party-now-plans-door-to-door-campaign-for-election-funds/332661",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://theprint.in/politics/aaps-crowdfunding-effort-a-flop-party-now-plans-door-to-door-campaign-for-election-funds/332661",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S29078f",
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/ec-announces-poll-expenditure-limits-for-local-body-candidates-in-telangana-1907550",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/southern-states/telangana/ec-announces-poll-expenditure-limits-for-local-body-candidates-in-telangana-1907550",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S2a9447",
+   "url": "https://indiacode.ecourtsindia.com/bns/section/173/",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://indiacode.ecourtsindia.com/bns/section/173/",
+   "content_type": "text/plain",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S2ace06",
+   "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/joseph-vijay-takes-oath-as-tamil-nadu-cm-shattering-decades-of-dravidian-duopoly",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/tamil-nadu/joseph-vijay-takes-oath-as-tamil-nadu-cm-shattering-decades-of-dravidian-duopoly",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S2c2783",
+   "url": "https://carnegieendowment.org/research/2024/03/how-technology-is-and-isnt-transforming-election-campaigns-in-india",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://carnegieendowment.org/research/2024/03/how-technology-is-and-isnt-transforming-election-campaigns-in-india",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S2d5d24",
+   "url": "https://www.indiavotes.com/vidhan-sabha/bihar/2025/party/jan-suraaj-party/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.indiavotes.com/vidhan-sabha/bihar/2025/party/jan-suraaj-party/",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S2e2792",
+   "url": "https://www.deccanherald.com/india/chiru-charisma-failed-strike-chord-2542751",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanherald.com/india/chiru-charisma-failed-strike-chord-2542751",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S2e789f",
+   "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Telangana",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Telangana",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S2eff7d",
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/poll-panel-doubles-expenditure-limits-1132289",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/news/cities/vijayawada/poll-panel-doubles-expenditure-limits-1132289",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S30608a",
+   "url": "https://press.umich.edu/Books/A/Altering-Party-Systems",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://press.umich.edu/Books/A/Altering-Party-Systems",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S308fb6",
+   "url": "https://www.siasat.com/candidates-shudder-at-poll-expenses-for-ensuing-assembly-and-lok-sabha-polls-2712841/amp/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/candidates-shudder-at-poll-expenses-for-ensuing-assembly-and-lok-sabha-polls-2712841/amp/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3093e1",
+   "url": "https://www.ambitionbox.com/profile/web-developer-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/web-developer-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S30e598",
+   "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/limiting-expenditure-on-elections/print_manually",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/limiting-expenditure-on-elections/print_manually",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3166f8",
+   "url": "https://www.youtube.com/watch?v=k5-q-3MTD2o",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=k5-q-3MTD2o",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S31a08a",
+   "url": "https://www.businesstoday.in/latest/economy-politics/story/parties-spent-less-than-1-of-their-total-election-funds-on-google-facebook-ads-203029-2019-06-07",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.businesstoday.in/latest/economy-politics/story/parties-spent-less-than-1-of-their-total-election-funds-on-google-facebook-ads-203029-2019-06-07",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S33f8c8",
+   "url": "https://www.thenewsminute.com/article/powerstar-pawan-kalyan-films-politics-what-explains-his-hold-over-fans-59103",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/article/powerstar-pawan-kalyan-films-politics-what-explains-his-hold-over-fans-59103",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S345ec1",
+   "url": "https://www.cesifo.org/DocDL/cesifo1_wp10504.pdf",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.cesifo.org/DocDL/cesifo1_wp10504.pdf",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S34b8ca",
+   "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59217102025CW161212025_222438.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://delhihighcourt.nic.in/app/showFileJudgment/59217102025CW161212025_222438.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S367e0d",
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/its-official-ghmc-is-now-indias-biggest-civic-body-1926338",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/southern-states/telangana/its-official-ghmc-is-now-indias-biggest-civic-body-1926338",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3833b5",
+   "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Expenditure_Monitoring.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Expenditure_Monitoring.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S389157",
+   "url": "https://prsindia.org/files/bills_acts/acts_parliament/2014/the-andhra-pradesh-reorganisation-act,-2014.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://prsindia.org/files/bills_acts/acts_parliament/2014/the-andhra-pradesh-reorganisation-act,-2014.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S38ffca",
+   "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Telangana%20Panchayat%20Raj%20Act,%202018..pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Telangana%20Panchayat%20Raj%20Act,%202018..pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S39dcc7",
+   "url": "https://www.tribuneindia.com/news/india/ec-delists-474-political-parties",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.tribuneindia.com/news/india/ec-delists-474-political-parties",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S39fe71",
+   "url": "https://www.ambitionbox.com/profile/android-developer-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/android-developer-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3a09ff",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/brs-to-begin-membership-drive-from-feb-ahead-of-party-plenary/articleshow/116863755.cms",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://timesofindia.indiatimes.com/city/hyderabad/brs-to-begin-membership-drive-from-feb-ahead-of-party-plenary/articleshow/116863755.cms",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3c01e0",
+   "url": "https://scroll.in/latest/925882/bjp-spent-nearly-45-or-rs-27000-crore-of-total-expenditure-for-2019-lok-sabha-polls-report",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://scroll.in/latest/925882/bjp-spent-nearly-45-or-rs-27000-crore-of-total-expenditure-for-2019-lok-sabha-polls-report",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3c1a7d",
+   "url": "https://www.businesstoday.in/india/story/earned-rs241-cr-in-last-3-yrs-prashant-kishor-makes-big-declaration-ahead-of-bihar-polls-496321-2025-09-30",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.businesstoday.in/india/story/earned-rs241-cr-in-last-3-yrs-prashant-kishor-makes-big-declaration-ahead-of-bihar-polls-496321-2025-09-30",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3c1dde",
+   "url": "https://www.thehansindia.com/posts/index/Hyderabad-Tab/2014-05-03/Note-for-vote-1000-2000-per-vote-was-the-norm/93862",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/posts/index/hyderabad-tab/2014-05-03/note-for-vote-1000-2000-per-vote-was-the-norm/93862",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3c9663",
+   "url": "https://www.newsonair.gov.in/ec-mandates-pre-certification-of-political-ads-on-electronic-and-digital-media",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://newsonair.gov.in/ec-mandates-pre-certification-of-political-ads-on-electronic-and-digital-media/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3cb280",
+   "url": "https://en.wikipedia.org/wiki/Jan_Suraaj_Party",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Jan_Suraaj_Party",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3e4de4",
+   "url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3ecf8f",
+   "url": "https://en.wikipedia.org/wiki/Jana_Sena_Party",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Jana_Sena_Party",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S3f7fc6",
+   "url": "https://www.barandbench.com/view-point/unveiling-the-veil-apex-court-electoral-bonds-corporate-governance-companies-act",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.barandbench.com/view-point/unveiling-the-veil-apex-court-electoral-bonds-corporate-governance-companies-act",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S402e2b",
+   "url": "https://indiankanoon.org/doc/167836723/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://indiankanoon.org/doc/167836723/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S408434",
+   "url": "https://thesouthfirst.com/telangana/electoral-bonds-bjp-received-%e2%82%b96060-crore-brs-with-%e2%82%b91214-7-crore-tops-in-south/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thesouthfirst.com/telangana/electoral-bonds-bjp-received-%E2%82%B96060-crore-brs-with-%E2%82%B91214-7-crore-tops-in-south/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4096b8",
+   "url": "https://www.business-standard.com/amp/article/pti-stories/pawan-kalyan-s-jana-sena-fails-to-shine-in-ap-119052301829_1.html",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.business-standard.com/amp/article/pti-stories/pawan-kalyan-s-jana-sena-fails-to-shine-in-ap-119052301829_1.html",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S40cee1",
+   "url": "https://newsonair.gov.in/kalvakuntla-kavitha-launches-new-political-party-telangana-rashtra-sena/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://newsonair.gov.in/kalvakuntla-kavitha-launches-new-political-party-telangana-rashtra-sena/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S417c75",
+   "url": "https://theprint.in/india/adr-flags-gaps-in-rupp-financial-disclosures-jan-suraaj-among-top-recipients-of-donations/3085265/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://theprint.in/india/adr-flags-gaps-in-rupp-financial-disclosures-jan-suraaj-among-top-recipients-of-donations/3085265/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S41aa0b",
+   "url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/Revised%20Proforma%20of%20application%20for%20allotment%20of%20common%20symbol%20under%20para%2010%20B%20of%20symbol%20order%201968.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/Revised%20Proforma%20of%20application%20for%20allotment%20of%20common%20symbol%20under%20para%2010%20B%20of%20symbol%20order%201968.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S42756c",
+   "url": "https://www.oneindia.com/2012/03/12/chiranjeevis-prp-formally-merges-with-congress.html",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://www.oneindia.com/2012/03/12/chiranjeevis-prp-formally-merges-with-congress.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S42de0d",
+   "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S45af38",
+   "url": "https://www.ambitionbox.com/profile/chartered-accountant-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/chartered-accountant-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S47c845",
+   "url": "https://telanganatoday.com/election-commission-proposes-for-cap-on-cash-donations-to-political-parties",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telanganatoday.com/election-commission-proposes-for-cap-on-cash-donations-to-political-parties",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S49460e",
+   "url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/8/",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/8/",
+   "content_type": "text/plain",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S49cd6a",
+   "url": "https://www.eci.gov.in/telangana-legislative-election-2023-statistical-report",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/telangana-legislative-election-2023-statistical-report",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4b89ab",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nda-seals-ysrcps-fate-in-rural-local-body-polls-by-winning-499-zptc-and-5861-mptc-seats/article71681314.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/national/andhra-pradesh/nda-seals-ysrcps-fate-in-rural-local-body-polls-by-winning-499-zptc-and-5861-mptc-seats/article71681314.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4bcc52",
+   "url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.tgct.gov.in/tgportal/AllActs/APPT/APPTSchedule.aspx",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4c16d6",
+   "url": "https://en.wikipedia.org/wiki/2024_Andhra_Pradesh_Legislative_Assembly_election",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/2024_Andhra_Pradesh_Legislative_Assembly_election",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4c217b",
+   "url": "https://www.idea.int/data-tools/question-view/549",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.idea.int/data-tools/data/question?question_id=9213&database_theme=302",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4d0ae6",
+   "url": "https://www.etvbharat.com/en/state/congress-sweeps-telangana-panchayat-polls-2025-wins-majority-of-sarpanch-seats-enn25121800850",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.etvbharat.com/en/state/congress-sweeps-telangana-panchayat-polls-2025-wins-majority-of-sarpanch-seats-enn25121800850",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4d15b2",
+   "url": "https://telanganatoday.com/model-code-of-conduct-comes-into-effect",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telanganatoday.com/model-code-of-conduct-comes-into-effect",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4dce2a",
+   "url": "https://ceoassam.nic.in/handbook/the-conduct-of-elections-rules-1961.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceoassam.nic.in/handbook/the-conduct-of-elections-rules-1961.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4dd2cd",
+   "url": "https://www.ambitionbox.com/profile/telecaller-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/telecaller-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4dffb3",
+   "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4e3413",
+   "url": "https://www.newsgram.com/bihar/2025/11/04/eci-seizes-108-crore-before-bihar-polls",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.newsgram.com/bihar/2025/11/04/eci-seizes-108-crore-before-bihar-polls",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4e8d03",
+   "url": "https://www.youtube.com/watch?v=FASYUc0IFjk",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=FASYUc0IFjk",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4ebec1",
+   "url": "https://www.businesstoday.in/india/story/my-fee-starts-at-rs-100-crore-prashant-kishor-discloses-his-charge-for-advising-during-elections-452303-2024-11-02",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.businesstoday.in/india/story/my-fee-starts-at-rs-100-crore-prashant-kishor-discloses-his-charge-for-advising-during-elections-452303-2024-11-02",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S4ffc6f",
+   "url": "https://indianexpress.com/article/india/andhra-pradesh-cm-jagan-mohan-reddy-sister-y-s-sharmila-joins-congress-9094459/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://indianexpress.com/article/india/andhra-pradesh-cm-jagan-mohan-reddy-sister-y-s-sharmila-joins-congress-9094459/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S50435c",
+   "url": "https://carnegieendowment.org/posts/2017/02/if-money-is-not-distributed-you-are-finished",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://carnegieendowment.org/posts/2017/02/if-money-is-not-distributed-you-are-finished",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S50c686",
+   "url": "https://ceodelhi.gov.in/PDFFolders/2026/Training_of_SDMs_EROs_AEROs_BLAs10June2026.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceodelhi.gov.in/PDFFolders/2026/Training_of_SDMs_EROs_AEROs_BLAs10June2026.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S50debc",
+   "url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tamil-nadu-assembly-election-results-2026-at-a-glance-infographics/article70934940.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tamil-nadu-assembly-election-results-2026-at-a-glance-infographics/article70934940.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S51c9e2",
+   "url": "https://www.news9live.com/elections/telangana-assembly-election/telangana-polls-final-election-related-seizures-of-cash-liquor-and-freebies-valued-at-rs-737-crore-2363248",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.news9live.com/elections/telangana-assembly-election/telangana-polls-final-election-related-seizures-of-cash-liquor-and-freebies-valued-at-rs-737-crore-2363248",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S525ee9",
+   "url": "https://www.ambitionbox.com/profile/research-analyst-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/research-analyst-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S5440a9",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/telangana-hc-nod-to-brs-rythu-maha-dharna-in-nalgonda-1855900",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/amp/southern-states/telangana/telangana-hc-nod-to-brs-rythu-maha-dharna-in-nalgonda-1855900",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S556aa6",
+   "url": "https://ceopuducherry.py.gov.in/admin/forms/form_26_english.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceopuducherry.py.gov.in/admin/forms/form_26_english.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S556e85",
+   "url": "https://en.wikipedia.org/wiki/Tamilaga_Vettri_Kazhagam",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Tamilaga_Vettri_Kazhagam",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S55fea7",
+   "url": "https://indianexpress.com/article/explained/explained-law/andhra-hc-government-order-struck-down-processions-8616123/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://indianexpress.com/article/explained/explained-law/andhra-hc-government-order-struck-down-processions-8616123/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S56069c",
+   "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59208122025CW185982025_210518.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://delhihighcourt.nic.in/app/showFileJudgment/59208122025CW185982025_210518.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S570212",
+   "url": "https://brsonline.in/about/timeline/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://brsonline.in/about/timeline/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S578287",
+   "url": "https://esic.gov.in/attachments/circularfile/Implementation_the_Code_on_Social_Security_2020_English_1764326385.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://esic.gov.in/attachments/circularfile/Implementation_the_Code_on_Social_Security_2020_English_1764326385.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S586124",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/of-rs-130-crore-cash-seized-during-telangana-polls-30-unaccounted-i-t/articleshow/106345045.cms",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://timesofindia.indiatimes.com/city/hyderabad/of-rs-130-crore-cash-seized-during-telangana-polls-30-unaccounted-i-t/articleshow/106345045.cms",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S58abda",
+   "url": "https://doi.org/10.1177/019251218500600408",
+   "tier": "A",
+   "status": 403,
+   "final_url": "https://journals.sagepub.com/doi/10.1177/019251218500600408",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S58b554",
+   "url": "https://old.eci.gov.in/files/file/15582-press-note-regarding-revised-proforma-of-application-for-common-symbol-allotment-under-the-provisions-of-para-10-b-submission-of-annual-audited-accounts-contribution-report-and-election-expenditure-statement/",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://old.eci.gov.in/files/file/15582-press-note-regarding-revised-proforma-of-application-for-common-symbol-allotment-under-the-provisions-of-para-10-b-submission-of-annual-audited-accounts-contribution-report-and-election-expenditure-statement/",
+   "content_type": "text/html;charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S596506",
+   "url": "https://tollbit.theregister.com/2025/01/10/ai_jobs_wef/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://tollbit.theregister.com/2025/01/10/ai_jobs_wef/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S59e062",
+   "url": "https://www.tribuneindia.com/news/haryana/all-parties-must-nominate-booth-level-agents-poll-officer",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.tribuneindia.com/news/haryana/all-parties-must-nominate-booth-level-agents-poll-officer",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S5ab738",
+   "url": "https://timesofindia.indiatimes.com/city/vijayawada/tdp-national-president-and-andhra-pradesh-chief-minister-chandrababu-naidu-directs-state-body-to-complete-organisational-elections-by-may-15/articleshow/120438590.cms",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://timesofindia.indiatimes.com/city/vijayawada/tdp-national-president-and-andhra-pradesh-chief-minister-chandrababu-naidu-directs-state-body-to-complete-organisational-elections-by-may-15/articleshow/120438590.cms",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S5b3416",
+   "url": "https://api.sci.gov.in/supremecourt/2011/36674/36674_2011_Judgement_25-Sep-2018.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://api.sci.gov.in/supremecourt/2011/36674/36674_2011_Judgement_25-Sep-2018.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S5d4343",
+   "url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S5fd98d",
+   "url": "https://arxiv.org/html/2407.08172v1",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://arxiv.org/html/2407.08172v1",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S5ffcf2",
+   "url": "https://telanganatoday.com/vijayasai-reddy-launches-new-political-party-in-andhra-pradesh",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telanganatoday.com/vijayasai-reddy-launches-new-political-party-in-andhra-pradesh",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S600d65",
+   "url": "https://ceodelhi.gov.in/WriteReadData/AFFIDAVIT(FROM26)(REVISED%20BY%20ECI).pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceodelhi.gov.in/WriteReadData/AFFIDAVIT(FROM26)(REVISED%20BY%20ECI).pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S60aca1",
+   "url": "https://newsmeter.in/data-stories/ap-polls-winning-parties-vote-share-up-from-2019-polls-tdp-4560-bjp-283-730478",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://newsmeter.in/data-stories/ap-polls-winning-parties-vote-share-up-from-2019-polls-tdp-4560-bjp-283-730478",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S623d91",
+   "url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/125/",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/125/",
+   "content_type": "text/plain",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S62ee74",
+   "url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/ECI's%20Order%20dated%2025.05.2022.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/ECI's%20Order%20dated%2025.05.2022.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S62fca6",
+   "url": "https://www.siasat.com/ec-asks-kavithas-trs-for-alternate-names-after-objections-3501096/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/ec-asks-kavithas-trs-for-alternate-names-after-objections-3501096/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S633ff9",
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/brs-to-reorganize-itself-after-local-body-polls-1920029",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/southern-states/telangana/brs-to-reorganize-itself-after-local-body-polls-1920029",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S63a670",
+   "url": "https://arxiv.org/html/2507.07935v6",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://arxiv.org/html/2507.07935v6",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S63fec0",
+   "url": "https://www.thehindu.com/news/national/Praja-Rajyam-Party-merges-with-Congress/article15130731.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/national/Praja-Rajyam-Party-merges-with-Congress/article15130731.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S64684b",
+   "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_x.html",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "SSLError: HTTPSConnectionPool(host='copyright.gov.in', port=443): Max retries exceeded with url: /Copyright_Act_1957/chapter_x.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_V",
+   "class": "error",
+   "archive": "http://web.archive.org/web/20260716225908/https://www.copyright.gov.in/Copyright_Act_1957/chapter_x.html"
+  },
+  {
+   "sid": "S64b3ab",
+   "url": "https://newsmeter.in/top-stories/telangana-elections-rs-745-crores-worth-cash-valuables-liquor-drugs-freebies-seized-since-oct-9-721270",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://newsmeter.in/top-stories/telangana-elections-rs-745-crores-worth-cash-valuables-liquor-drugs-freebies-seized-since-oct-9-721270",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S64b691",
+   "url": "https://swarajyamag.com/amp/story/news-brief/election-commission-of-india-raises-poll-expenditure-cap-for-candidates-ahead-of-assembly-polls",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://swarajyamag.com/amp/story/news-brief/election-commission-of-india-raises-poll-expenditure-cap-for-candidates-ahead-of-assembly-polls",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S65631a",
+   "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "SSLError: HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: /WriteReadData/2025/265620.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY",
+   "class": "error",
+   "archive": "http://web.archive.org/web/20260324194009/https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+  },
+  {
+   "sid": "S6688c6",
+   "url": "https://www.eci.gov.in/political-party-registration",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/political-party-registration",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S66ac8a",
+   "url": "https://www.eci.gov.in/eci-backend/public/all_files/full-statistical-reports/telangana/2023/Electors_Data_Summary.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/eci-backend/public/all_files/full-statistical-reports/telangana/2023/Electors_Data_Summary.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S67141a",
+   "url": "https://ipindia.gov.in/forms-official-fees",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ipindia.gov.in/forms-official-fees",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6755a6",
+   "url": "https://telanganatoday.com/opinion-rise-of-political-consultants",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telanganatoday.com/opinion-rise-of-political-consultants",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S686151",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/js-starts-exercise-for-building-stronger-grassroots-leadership-for-party-1968653",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/js-starts-exercise-for-building-stronger-grassroots-leadership-for-party-1968653",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S688940",
+   "url": "https://cdn.osce.org/sites/default/files/f/documents/8/1/538473.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://cdn.osce.org/sites/default/files/f/documents/8/1/538473.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S688f2c",
+   "url": "https://adrindia.org/sites/default/files/Eng_Report_Analysis_of_Income_and_Expenditure_Regional_Parties_FY_2024-25.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://adrindia.org/sites/default/files/Eng_Report_Analysis_of_Income_and_Expenditure_Regional_Parties_FY_2024-25.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S689832",
+   "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Andhra_Pradesh",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Andhra_Pradesh",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S68e08f",
+   "url": "https://www.siasat.com/supreme-court-reserves-order-in-revanths-2015-cash-for-vote-case-3597673/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/supreme-court-reserves-order-in-revanths-2015-cash-for-vote-case-3597673/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6abdb6",
+   "url": "https://cprindia.org/journalarticles/the-politics-of-vishwas-political-mobilization-in-the-2019-national-election/",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://cprindia.org/journalarticles/the-politics-of-vishwas-political-mobilization-in-the-2019-national-election/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6bbe6b",
+   "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Legislative_Council",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Legislative_Council",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6c6a13",
+   "url": "https://www.siasat.com/prior-permission-must-for-election-meetings-rallies-hyderabad-deo-2788483/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/prior-permission-must-for-election-meetings-rallies-hyderabad-deo-2788483/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6d7c58",
+   "url": "https://old.eci.gov.in/files/file/12951-registration-of-political-parties-under-section-29a-of-the-representation-of-the-people-act-1951-public-notice-period-regarding/",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://old.eci.gov.in/files/file/12951-registration-of-political-parties-under-section-29a-of-the-representation-of-the-people-act-1951-public-notice-period-regarding/",
+   "content_type": "text/html;charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6d8d5b",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/2023-assembly-polls-tall-leaders-but-poll-expenditure-still-humble/articleshow/108956115.cms",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://timesofindia.indiatimes.com/city/hyderabad/2023-assembly-polls-tall-leaders-but-poll-expenditure-still-humble/articleshow/108956115.cms",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6de2be",
+   "url": "https://www.youtube.com/watch?v=tuhOFrlUXIc",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=tuhOFrlUXIc",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6f699d",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2021017&lang=2&reg=3",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2021017&lang=2&reg=3",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S6faa13",
+   "url": "https://assets.publishing.service.gov.uk/media/57a08d3240f0b649740016e0/wp180web.pdf",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://assets.publishing.service.gov.uk/media/57a08d3240f0b649740016e0/wp180web.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S702446",
+   "url": "https://adrindia.org/sites/default/files/English_Analysis_of_donations_declared_by_National_Parties_FY_2024-25.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://adrindia.org/sites/default/files/English_Analysis_of_donations_declared_by_National_Parties_FY_2024-25.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S70b7e8",
+   "url": "https://prsindia.org/files/bills_acts/acts_parliament/2015/the-andhra-pradesh-reorganisation-(amendment)-act,-2015.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://prsindia.org/files/bills_acts/acts_parliament/2015/the-andhra-pradesh-reorganisation-(amendment)-act,-2015.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7117dc",
+   "url": "https://ceoodisha.nic.in/docs/HandBooks/Handbook%20for%20Candidate-2023_Edition_2.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceoodisha.nic.in/docs/HandBooks/Handbook%20for%20Candidate-2023_Edition_2.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7179f6",
+   "url": "https://thesouthfirst.com/andhrapradesh/vijaya-sai-reddy-launches-new-political-party-calls-for-end-to-family-dominance-in-state-politics/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thesouthfirst.com/andhrapradesh/vijaya-sai-reddy-launches-new-political-party-calls-for-end-to-family-dominance-in-state-politics/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S72360e",
+   "url": "https://thesouthfirst.com/news/ys-jagan-tells-mlas-and-in-charges-to-inform-people-about-welfare-schemes-form-booth-teams-with-volunteers",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thesouthfirst.com/news/ys-jagan-tells-mlas-and-in-charges-to-inform-people-about-welfare-schemes-form-booth-teams-with-volunteers/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S72aba5",
+   "url": "https://www.uniindia.com/south-india/2026-assembly-pollls-tvk-reports-rs198-cr-expenditure-10-fold-lesser-than-dmks-spending/193503",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.uniindia.com/south-india/2026-assembly-pollls-tvk-reports-rs198-cr-expenditure-10-fold-lesser-than-dmks-spending/193503",
+   "content_type": "text/html;charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S72b0fb",
+   "url": "https://www.thehindu.com/news/national/election-commission-of-india-de-lists-474-more-registered-unrecognised-parties-for-flouting-norms/article70069434.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/national/election-commission-of-india-de-lists-474-more-registered-unrecognised-parties-for-flouting-norms/article70069434.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7303d4",
+   "url": "https://www.youtube.com/watch?v=1BAgeFCwR3o",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=1BAgeFCwR3o",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S741f6b",
+   "url": "https://www.incometaxindia.gov.in/w/section-13a",
+   "tier": "A",
+   "status": 403,
+   "final_url": "https://www.incometaxindia.gov.in/w/section-13a",
+   "content_type": "text/html",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S745abf",
+   "url": "https://adrindia.org/sites/default/files/Analysis_of_donations_declared_by_Regional_Parties_-_FY_2017_-_18.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://adrindia.org/sites/default/files/Analysis_of_donations_declared_by_Regional_Parties_-_FY_2017_-_18.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7492b2",
+   "url": "https://www.mib.gov.in/sites/default/files/2026-05/it-rules-2021-2.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.mib.gov.in/sites/default/files/2026-05/it-rules-2021-2.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S74e280",
+   "url": "https://cpc.parivesh.nic.in/writereaddata/ENV/noisepollution/noise5.pdf",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "SSLError: HTTPSConnectionPool(host='cpc.parivesh.nic.in', port=443): Max retries exceeded with url: /writereaddata/ENV/noisepollution/noise5.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: ",
+   "class": "error",
+   "archive": "http://web.archive.org/web/20260117122554/http://cpc.parivesh.nic.in/writereaddata/ENV/noisepollution/noise5.pdf"
+  },
+  {
+   "sid": "S75cdc3",
+   "url": "https://ceodelhi.gov.in/PDFFolders/2026/Filing_of_Election_Expenditure_by_Political_Parties7Apr2026.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceodelhi.gov.in/PDFFolders/2026/Filing_of_Election_Expenditure_by_Political_Parties7Apr2026.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S76790a",
+   "url": "https://www.youtube.com/watch?v=s_3vsfPnUOA",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=s_3vsfPnUOA",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S77e33d",
+   "url": "https://www.youtube.com/watch?v=t5WvD5DAD8s",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=t5WvD5DAD8s",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S77ec0a",
+   "url": "https://PRSINDIA.org/files/legislature/legislature_state_vital_stats_/TS_MLA_Profile.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://prsindia.org/files/legislature/legislature_state_vital_stats_/TS_MLA_Profile.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S780ccf",
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17402",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/eci/public/api/document?id=17402",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S78a857",
+   "url": "https://openthemagazine.com/politics/tamil-nadu-assembly-election-2026-result-first-bout-first-blood",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://openthemagazine.com/politics/tamil-nadu-assembly-election-2026-result-first-bout-first-blood",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S78f35f",
+   "url": "https://www.mmg.mpg.de/60549/wp-13-01",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.mmg.mpg.de/60549/wp-13-01",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S79aed5",
+   "url": "https://srosalem.esic.gov.in/attachments/circularfile/The_Gazette_od_India_1787044079.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://srosalem.esic.gov.in/attachments/circularfile/The_Gazette_od_India_1787044079.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7a0824",
+   "url": "https://www.tribuneindia.com/news/india/election-commission-delists-334-registered-unrecognised-political-parties",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.tribuneindia.com/news/india/election-commission-delists-334-registered-unrecognised-political-parties",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7b4391",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Bharatiya_Nagarik_Suraksha_Sanhita,_2023.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Bharatiya_Nagarik_Suraksha_Sanhita,_2023.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7c25f7",
+   "url": "https://election.rajasthan.gov.in/Publications/AllotmentofCommonSymbolRUPP.pdf",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "SSLError: HTTPSConnectionPool(host='election.rajasthan.gov.in', port=443): Max retries exceeded with url: /Publications/AllotmentofCommonSymbolRUPP.pdf (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LE",
+   "class": "error",
+   "archive": "http://web.archive.org/web/20251016230247/https://election.rajasthan.gov.in/Publications/AllotmentofCommonSymbolRUPP.pdf"
+  },
+  {
+   "sid": "S7c4d82",
+   "url": "https://PRSINDIA.org/files/bills_acts/acts_parliament/2010/the-foreign-contribution-(regulation)-act,-2010.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://prsindia.org/files/bills_acts/acts_parliament/2010/the-foreign-contribution-(regulation)-act,-2010.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7e00a8",
+   "url": "https://www.nishithdesai.com/research-and-articles/hotline/technology-law-analysis/deepfakes-disclosure-and-due-diligence-unpacking-indias-sgi-amendments-15532",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.nishithdesai.com/research-and-articles/hotline/technology-law-analysis/deepfakes-disclosure-and-due-diligence-unpacking-indias-sgi-amendments-15532",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7e46b3",
+   "url": "https://www.thenewsminute.com/telangana/brs-losses-congress-gains-how-telangana-voted-in-2023",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/telangana/brs-losses-congress-gains-how-telangana-voted-in-2023",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7e9461",
+   "url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7fe994",
+   "url": "https://www.ptinews.com/story/business/2024-ls-polls-pegged-as-costliest-ever-expenditure-may-touch-rs-1-35-lakh-crore-expert/1454373",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ptinews.com/story/business/2024-ls-polls-pegged-as-costliest-ever-expenditure-may-touch-rs-1-35-lakh-crore-expert/1454373",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S7ffd56",
+   "url": "https://ceoassam.nic.in/handbook/the-registration-electors-rules-1960.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceoassam.nic.in/handbook/the-registration-electors-rules-1960.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S802ae4",
+   "url": "https://www.theweek.in/magazine/theweek/current/2023/05/26/hyderabad-real-estate-market-influence-on-telangana-assembly-elections.html",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.theweek.in/magazine/theweek/current/2023/05/26/hyderabad-real-estate-market-influence-on-telangana-assembly-elections.html",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S80fc7a",
+   "url": "https://sec.ap.gov.in/Uploads/Doc26/Election_Schedule_N_2026.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://sec.ap.gov.in/Uploads/Doc26/Election_Schedule_N_2026.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S81769e",
+   "url": "https://deccanchronicle.com/nation/assets-of-top-52-candidates-from-telangana-in-ls-fray-nearly-rs-4000-cr-892760",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/nation/assets-of-top-52-candidates-from-telangana-in-ls-fray-nearly-rs-4000-cr-892760",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S821267",
+   "url": "https://academic.oup.com/book/35360",
+   "tier": "A",
+   "status": 403,
+   "final_url": "https://academic.oup.com/book/35360",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S82f255",
+   "url": "https://prsindia.org/files/legislature/legislature_state_vital_stats_/Profile-16th_Andhra_Pradesh_Assembly.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://prsindia.org/files/legislature/legislature_state_vital_stats_/Profile-16th_Andhra_Pradesh_Assembly.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8411e6",
+   "url": "https://delhihighcourt.nic.in/app/showFileJudgment/JIS30012025CW11472025_211548.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://delhihighcourt.nic.in/app/showFileJudgment/JIS30012025CW11472025_211548.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S848636",
+   "url": "https://www.influenceindustry.org/en/explorer/case-studies/india-sridharan-consulting/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.influenceindustry.org/en/explorer/case-studies/india-sridharan-consulting/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S84be5a",
+   "url": "https://www.casemine.com/act/in/5f5f115b9fca195c05cce2c7",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://www.casemine.com/act/in/5f5f115b9fca195c05cce2c7",
+   "content_type": "text/html",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S85b3cc",
+   "url": "https://ceodelhi.gov.in/PDFFolders/Amendment_in_Election_Symbols1april2026.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceodelhi.gov.in/PDFFolders/Amendment_in_Election_Symbols1april2026.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S85ffb8",
+   "url": "https://indianexpress.com/article/india/telangana-municipal-election-results-2026-live-updates-municipal-corporations-municipalities-election-result-counting-10528940/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://indianexpress.com/article/india/telangana-municipal-election-results-2026-live-updates-municipal-corporations-municipalities-election-result-counting-10528940/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S86bfa1",
+   "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page117.html",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page117.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S872979",
+   "url": "https://www.youtube.com/watch?v=Qhu0VfTtdM4",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=Qhu0VfTtdM4",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S874c81",
+   "url": "https://www.ambitionbox.com/profile/data-scientist-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/data-scientist-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S87c726",
+   "url": "https://conference.nber.org/conf_papers/f192587/f192587.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://conference.nber.org/conf_papers/f192587.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S899506",
+   "url": "https://theprint.in/india/vijays-tvk-wins-an-impressive-108-seats-in-tn-polls/2922425/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://theprint.in/india/vijays-tvk-wins-an-impressive-108-seats-in-tn-polls/2922425/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8a6c38",
+   "url": "https://www.youtube.com/watch?v=CmiklJC3Dcc",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=CmiklJC3Dcc",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8ab974",
+   "url": "https://www.deccanherald.com/india/andhra-pradesh/congress-hopes-of-revival-in-andhra-pradesh-falters-3065775",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanherald.com/india/andhra-pradesh/congress-hopes-of-revival-in-andhra-pradesh-falters-3065775",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8b0c6d",
+   "url": "https://www.youtube.com/watch?v=0N6j46Up0XE",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=0N6j46Up0XE",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8c07b2",
+   "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/actor-vijay-launches-political-party-named-tamilaga-vetri-kazhagam",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/tamil-nadu/actor-vijay-launches-political-party-named-tamilaga-vetri-kazhagam",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8c915b",
+   "url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8cb74d",
+   "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8dba4c",
+   "url": "https://thc.nic.in/Central%20Governmental%20Acts/Andhra%20Pradesh%20Reorganisation%20Act,%202014..pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://thc.nic.in/Central%20Governmental%20Acts/Andhra%20Pradesh%20Reorganisation%20Act,%202014..pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8e4c8f",
+   "url": "https://www.ambitionbox.com/profile/legal-associate-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/legal-associate-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8eb106",
+   "url": "https://thewire.in/government/corporate-donations-via-trusts-triple-to-rs-3811-crore-bjp-receives-over-80-report",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://thewire.in/government/corporate-donations-via-trusts-triple-to-rs-3811-crore-bjp-receives-over-80-report",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S8ebc16",
+   "url": "https://www.newsonair.gov.in/government-implements-four-new-labour-codes/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://newsonair.gov.in/government-implements-four-new-labour-codes/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S91e1da",
+   "url": "https://elections24.eci.gov.in/docs/tnBnRp3Pt7.pdf",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "ConnectionError: Remote end closed connection without response",
+   "class": "error",
+   "archive": "http://web.archive.org/web/20251210114920/https://elections24.eci.gov.in/docs/tnBnRp3Pt7.pdf"
+  },
+  {
+   "sid": "S929ef5",
+   "url": "https://ceotelangana.nic.in/GE_2023/Handbook%20for%20Returning%20Officer,%202023.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/GE_2023/Handbook%20for%20Returning%20Officer,%202023.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S93529d",
+   "url": "",
+   "tier": "C",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "MissingSchema: Invalid URL '': No scheme supplied. Perhaps you meant https://?",
+   "class": "error",
+   "archive": null,
+   "archive_error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "sid": "S944a8c",
+   "url": "https://gvrkiran.github.io/content/What-Circulates-on-Partisan-WhatsApp-in-India.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://gvrkiran.github.io/content/What-Circulates-on-Partisan-WhatsApp-in-India.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S94d6a2",
+   "url": "https://casi.sas.upenn.edu/node/5868",
+   "tier": "B",
+   "status": 403,
+   "final_url": "https://casi.sas.upenn.edu/node/5868",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "S9575d3",
+   "url": "https://www.khaitanco.com/sites/default/files/2026-04/ERGO%20-%20Decoding%20PAN%20ammendments%20-%2013%20April%202026.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.khaitanco.com/sites/default/files/2026-04/ERGO%20-%20Decoding%20PAN%20ammendments%20-%2013%20April%202026.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S95d05f",
+   "url": "https://indianexpress.com/article/cities/hyderabad/rs-5-lakh-insurance-and-voting-rights-for-party-workers-as-tdp-woos-new-members-9757196/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://indianexpress.com/article/cities/hyderabad/rs-5-lakh-insurance-and-voting-rights-for-party-workers-as-tdp-woos-new-members-9757196/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S964379",
+   "url": "https://www.news18.com/news/politics/with-about-rs-100-cr-spent-in-each-ls-constituency-we-just-witnessed-the-most-expensive-election-ever-2171789.html",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.news18.com/news/politics/with-about-rs-100-cr-spent-in-each-ls-constituency-we-just-witnessed-the-most-expensive-election-ever-2171789.html",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S964462",
+   "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S977b72",
+   "url": "https://www.compliancecalendar.in/learn/political-party-registration-fees-eligibility-timeline",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.compliancecalendar.in/learn/political-party-registration-fees-eligibility-timeline",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S9818b0",
+   "url": "https://www.youtube.com/watch?v=XvNFV5IKH-I",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=XvNFV5IKH-I",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S9a0b05",
+   "url": "https://www.outlookindia.com/elections/the-rise-of-ai-deception-in-elections-deepfakes-voice-cloning-and-robocalls-pose-new-challenges",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.outlookindia.com/elections/the-rise-of-ai-deception-in-elections-deepfakes-voice-cloning-and-robocalls-pose-new-challenges",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S9a4bbb",
+   "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S9a7b9c",
+   "url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1987/1987AP22.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1987/1987AP22.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S9e6f0c",
+   "url": "",
+   "tier": "C",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "MissingSchema: Invalid URL '': No scheme supplied. Perhaps you meant https://?",
+   "class": "error",
+   "archive": null,
+   "archive_error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "sid": "S9e7351",
+   "url": "https://www.loksatta.org/node/5851",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.loksatta.org/node/5851",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "S9faa41",
+   "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa06c8f",
+   "url": "https://delhihighcourt.nic.in/app/showFileJudgment/74809012026CW21402019_165441.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://delhihighcourt.nic.in/app/showFileJudgment/74809012026CW21402019_165441.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa1e793",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1978164&lang=2&reg=3",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1978164&lang=2&reg=3",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa20cbc",
+   "url": "https://thesouthfirst.com/andhrapradesh/ap-sec-notifies-indirect-elections-to-leadership-posts-in-659-mandal-parishads-28-zilla-parishads/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thesouthfirst.com/andhrapradesh/ap-sec-notifies-indirect-elections-to-leadership-posts-in-659-mandal-parishads-28-zilla-parishads/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa3411d",
+   "url": "https://megpns.gov.in/gazette/2016/08/31-08-16-X.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://megpns.gov.in/gazette/2016/08/31-08-16-X.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa37690",
+   "url": "https://www.timesnownews.com/elections/article/telangana-rashtra-samithi-kcr-trs-andhra-pradesh-chandrababu-naidu-2019-lok-sabha-election-rythu-bandhu-congress-mamata-banerjee-telugu-desam-party/381057",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.timesnownews.com/elections/article/telangana-rashtra-samithi-kcr-trs-andhra-pradesh-chandrababu-naidu-2019-lok-sabha-election-rythu-bandhu-congress-mamata-banerjee-telugu-desam-party/381057",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa4175d",
+   "url": "https://www.cambridge.org/core/books/why-ethnic-parties-succeed/5986492AB6E80E881BFABCC44252CD74",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.cambridge.org/core/books/why-ethnic-parties-succeed/5986492AB6E80E881BFABCC44252CD74",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa54a70",
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/official-launches-ap-profession-tax-portal-for-registration-and-return-filing/article69401393.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/cities/Visakhapatnam/official-launches-ap-profession-tax-portal-for-registration-and-return-filing/article69401393.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa55c5d",
+   "url": "https://www.newindianexpress.com/states/andhra-pradesh/2024/May/30/seizures-touch-all-time-high-of-rs-3427-cr-in-andhra-pradesh",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.newindianexpress.com/states/andhra-pradesh/2024/May/30/seizures-touch-all-time-high-of-rs-3427-cr-in-andhra-pradesh",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa64350",
+   "url": "https://thewire.in/politics/why-andhras-jaya-prakash-narayana-failed-where-delhis-arvind-kejriwal-succeeded",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://thewire.in/politics/why-andhras-jaya-prakash-narayana-failed-where-delhis-arvind-kejriwal-succeeded",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa67d05",
+   "url": "https://appolice.gov.in/citizen-services/citizen-charter",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://appolice.gov.in/citizen-services/citizen-charter",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa74619",
+   "url": "https://en.wikipedia.org/wiki/List_of_Rajya_Sabha_members_from_Telangana",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/List_of_Rajya_Sabha_members_from_Telangana",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa7fa21",
+   "url": "https://www.thehindu.com/news/national/telangana/kavitha-launches-telangana-rashtra-sena-charges-brs-with-betraying-telangana/article70905664.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/national/telangana/kavitha-launches-telangana-rashtra-sena-charges-brs-with-betraying-telangana/article70905664.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa89f93",
+   "url": "https://www.registry.in/tariff",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.registry.in/tariff",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa8ac96",
+   "url": "https://www.youtube.com/watch?v=7PJoso4Ecqo",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=7PJoso4Ecqo",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa8f31b",
+   "url": "https://www.hyderabadpolice.gov.in/PDF/acts/IndiaPoliceAct1861.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.hyderabadpolice.gov.in/PDF/acts/IndiaPoliceAct1861.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa91261",
+   "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Scrutiny_of_Nominations.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Scrutiny_of_Nominations.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sa94f69",
+   "url": "https://www.ndtvprofit.com/india/lok-sabha-elections-record-rs-10000-crore-seizures-made-says-poll-body-chief-10780079",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://www.ndtvprofit.com/india/lok-sabha-elections-record-rs-10000-crore-seizures-made-says-poll-body-chief-10780079",
+   "content_type": "text/html",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "Sa9bc63",
+   "url": "https://telanganatoday.com/election-commission-increases-upper-limit-of-poll-expenses",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telanganatoday.com/election-commission-increases-upper-limit-of-poll-expenses",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Saf405f",
+   "url": "https://www.thehansindia.com/pdf_upload/gomsno292-zones-circles-ghmc-2220-1611869.pdf",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/pdf_upload/gomsno292-zones-circles-ghmc-2220-1611869.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Saf7076",
+   "url": "https://nta.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://nta.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Saf804a",
+   "url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/77/",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/77/",
+   "content_type": "text/plain",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "Sb032db",
+   "url": "https://adrindia.org/sites/default/files/Legalities%20of%20donations.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://adrindia.org/sites/default/files/Legalities%20of%20donations.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb18060",
+   "url": "https://www.youtube.com/watch?v=kuJcQ5lseBs",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=kuJcQ5lseBs",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb28a57",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/explain-permission-policy-for-protest-meets-hc-to-police/articleshow/74215981.cms",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://timesofindia.indiatimes.com/city/hyderabad/explain-permission-policy-for-protest-meets-hc-to-police/articleshow/74215981.cms",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb31741",
+   "url": "https://ideas.repec.org/a/cup/bjposi/v38y2008i01p113-133_00.html",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ideas.repec.org/a/cup/bjposi/v38y2008i01p113-133_00.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb3b7e4",
+   "url": "https://www.cambridge.org/core/product/8E09F17622747B98FD39924ED3825ECE",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.cambridge.org/core/books/why-regional-parties/8E09F17622747B98FD39924ED3825ECE",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb4f834",
+   "url": "https://www.cmsindia.org/sites/default/files/2019-05/Poll-Expenditure-the-2019-elections-cms-report.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.cmsindia.org/sites/default/files/2019-05/Poll-Expenditure-the-2019-elections-cms-report.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb72855",
+   "url": "https://www.youtube.com/watch?v=97_UqYm4-_o",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=97_UqYm4-_o",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb88769",
+   "url": "https://www.ambitionbox.com/profile/project-manager-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/project-manager-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb9bf40",
+   "url": "https://www.ambitionbox.com/profile/public-relations-manager-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/public-relations-manager-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sb9c862",
+   "url": "https://www.youtube.com/watch?v=R97fZo8QUCs",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=R97fZo8QUCs",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sbb4b07",
+   "url": "https://en.wikipedia.org/wiki/Lok_Satta_Party",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Lok_Satta_Party",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sbb7b49",
+   "url": "https://thefederal.com/elections-2026/tamil-nadu-elections-spending-cap-vs-real-cost-235361",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thefederal.com/elections-2026/tamil-nadu-elections-spending-cap-vs-real-cost-235361",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sbcd6cd",
+   "url": "https://www.businesstoday.in/elections/tamil-nadu/story/tamil-nadu-election-results-2026-how-vijay-broke-the-dravidian-binary-while-stalin-lost-the-plot-529653-2026-05-04",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.businesstoday.in/elections/tamil-nadu/story/tamil-nadu-election-results-2026-how-vijay-broke-the-dravidian-binary-while-stalin-lost-the-plot-529653-2026-05-04",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sbd0c32",
+   "url": "https://www.youtube.com/watch?v=_QRkJu88vf0",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=_QRkJu88vf0",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sbdcb67",
+   "url": "https://www.onmanorama.com/news/india/2025/09/19/election-commission-delists-parties.html",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.onmanorama.com/news/india/2025/09/19/election-commission-delists-parties.html",
+   "content_type": "text/html;charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc0de75",
+   "url": "https://www.hindustantimes.com/india-news/andhra-pradesh-local-body-polls-tdp-led-nda-wins-115-of-123-mayor-municipal-chairman-posts-101796303591031.html",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.hindustantimes.com/india-news/andhra-pradesh-local-body-polls-tdp-led-nda-wins-115-of-123-mayor-municipal-chairman-posts-101796303591031.html",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc0de89",
+   "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/6-Electors-Data-Summary.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/6-Electors-Data-Summary.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc1295a",
+   "url": "https://eztax.in/income-tax-act-2025/schedule-viii",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://eztax.in/income-tax-act-2025/schedule-viii",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc1abc8",
+   "url": "https://indianexpress.com/article/india/telangana-panchayat-elections-results-2025-live-updates-bjp-congress-brs-10425175/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://indianexpress.com/article/india/telangana-panchayat-elections-results-2025-live-updates-bjp-congress-brs-10425175/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc2694f",
+   "url": "https://thesouthfirst.com/telangana/ys-sharmila-led-ysrtp-opts-out-of-telangana-assembly-polls-extends-support-to-congress/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thesouthfirst.com/telangana/ys-sharmila-led-ysrtp-opts-out-of-telangana-assembly-polls-extends-support-to-congress/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc3c30b",
+   "url": "https://ceotelangana.nic.in/GE_2023/Pressnote_4004_1.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/GE_2023/Pressnote_4004_1.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc3fee7",
+   "url": "https://www.oneindia.com/chennai/how-much-did-vijays-tvk-dmk-and-aiadmk-spend-in-2026-elections-8218223.html",
+   "tier": "C",
+   "status": 403,
+   "final_url": "https://www.oneindia.com/chennai/how-much-did-vijays-tvk-dmk-and-aiadmk-spend-in-2026-elections-8218223.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "Sc4ad74",
+   "url": "https://www.youtube.com/watch?v=tB_lFtwRIis",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=tB_lFtwRIis",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc4c761",
+   "url": "https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/06Registration.html",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ptax.tgct.gov.in/tgportal/AllActs/APPT/APPTAct/06Registration.html",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc4d432",
+   "url": "https://www.indiavotes.com/vidhan-sabha/andhra-pradesh-27/2009/party/prap/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.indiavotes.com/vidhan-sabha/andhra-pradesh-27/2009/party/prap/",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc627b3",
+   "url": "https://roharyana.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://roharyana.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc71890",
+   "url": "https://www.caclubindia.com/acts/33948-income-not-to-be-included-in-the-total-income-of-political-parties-and-electoral-trusts-income-tax-act-2025.asp",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.caclubindia.com/acts/33948-income-not-to-be-included-in-the-total-income-of-political-parties-and-electoral-trusts-income-tax-act-2025.asp",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc740f4",
+   "url": "https://myprofessiontax.apct.gov.in/assets/pdfs/PT_Schedule.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://myprofessiontax.apct.gov.in/assets/pdfs/PT_Schedule.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc7bba1",
+   "url": "https://thehansindia.com/telangana/telangana-jana-samithi-stripped-of-matchbox-symbol-651542",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/telangana/telangana-jana-samithi-stripped-of-matchbox-symbol-651542",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc7e32c",
+   "url": "https://carnegieendowment.org/research/2025/01/how-indian-voters-decide",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://carnegieendowment.org/research/2025/01/how-indian-voters-decide",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sc94bdc",
+   "url": "https://en.wikipedia.org/wiki/Model_Code_of_Conduct",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Model_Code_of_Conduct",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sca581f",
+   "url": "https://www.news18.com/elections/local-body/telangana/municipal-election-result/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.news18.com/elections/local-body/telangana/municipal-election-result/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scabd3d",
+   "url": "https://api.sci.gov.in/supremecourt/2020/24482/24482_2020_32_1502_29152_Judgement_10-Aug-2021.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://api.sci.gov.in/supremecourt/2020/24482/24482_2020_32_1502_29152_Judgement_10-Aug-2021.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scb0787",
+   "url": "https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scb2b37",
+   "url": "https://www.legislative.gov.in/static/uploads/2025/07/bc1af8cb87510787b60a5801af2c36a8.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.legislative.gov.in/static/uploads/2025/07/bc1af8cb87510787b60a5801af2c36a8.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scb8a44",
+   "url": "https://www.indiatoday.in/elections/story/arvind-kejriwal-says-aap-has-collected-rs-20-crore-to-fight-delhi-polls-217791-2013-11-17",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.indiatoday.in/elections/story/arvind-kejriwal-says-aap-has-collected-rs-20-crore-to-fight-delhi-polls-217791-2013-11-17",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scc0d40",
+   "url": "https://www.thehindu.com/news/national/telangana/costly-contest-major-parties-spent-lavishly-for-telangana-assembly-elections-reveals-report/article68403224.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/national/telangana/costly-contest-major-parties-spent-lavishly-for-telangana-assembly-elections-reveals-report/article68403224.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scccdaf",
+   "url": "https://www.ambitionbox.com/profile/content-writer-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/content-writer-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scdfcb7",
+   "url": "https://en.wikipedia.org/wiki/YSR_Telangana_Party",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/YSR_Telangana_Party",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sce4080",
+   "url": "https://www.siasat.com/72-pc-of-parties-in-telangana-ap-unregistered-report-3566889/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/72-pc-of-parties-in-telangana-ap-unregistered-report-3566889/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sce7d0f",
+   "url": "https://www.scconline.com/blog/post/2020/01/02/registration-of-political-parties-under-s-29a-of-representation-of-the-people-act-1951-political-parties-registration-tracking-management-system",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.scconline.com/blog/post/2020/01/02/registration-of-political-parties-under-s-29a-of-representation-of-the-people-act-1951-political-parties-registration-tracking-management-system/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sce8fd8",
+   "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page129.html",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page129.html",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sceae1a",
+   "url": "https://www.thenewsminute.com/andhra-pradesh/rs-85-crore-spent-campaign-jagans-ysrcp-paid-rs-37-cr-i-pac-consultancy-112433",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/andhra-pradesh/rs-85-crore-spent-campaign-jagans-ysrcp-paid-rs-37-cr-i-pac-consultancy-112433",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scf809d",
+   "url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/generic_multiple_files/noisef.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/generic_multiple_files/noisef.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Scf9a9c",
+   "url": "https://carnegieendowment.org/posts/2017/01/why-money-and-muscle-still-rule-in-indian-politics",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://carnegieendowment.org/posts/2017/01/why-money-and-muscle-still-rule-in-indian-politics",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd07d3f",
+   "url": "https://en.wikipedia.org/wiki/Praja_Rajyam_Party",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Praja_Rajyam_Party",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd0ba0d",
+   "url": "https://www.apindustries.gov.in/apindus/Data/Clerance/CLR038%20-%20Procedure%20For%20Registration%20Under%20APSE%20Act.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.apindustries.gov.in/apindus/Data/Clerance/CLR038%20-%20Procedure%20For%20Registration%20Under%20APSE%20Act.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd0cda6",
+   "url": "https://www.adrindia.org/content/jagan-led-ysrcp-spent-rs-8949-cr-elections-2019-20-audit-report",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.adrindia.org/content/jagan-led-ysrcp-spent-rs-8949-cr-elections-2019-20-audit-report",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd12f41",
+   "url": "https://ceotelangana.nic.in/Reports and Accounts statements of State Level Political Parties/Notices & Referances/2014-Guidelines on transparency and accountability in party funds and election expenditure.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/2014-Guidelines%20on%20transparency%20and%20accountability%20in%20party%20funds%20and%20election%20expenditure.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd3dc6a",
+   "url": "https://www.thenewsminute.com/andhra-pradesh/ap-politician-so-tired-bribing-voters-he-wants-put-end-cash-votes-100510",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/andhra-pradesh/ap-politician-so-tired-bribing-voters-he-wants-put-end-cash-votes-100510",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd3f11a",
+   "url": "https://www.youtube.com/watch?v=ts3Eh1eRCc4",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=ts3Eh1eRCc4",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd51d2c",
+   "url": "https://labour.telangana.gov.in/content/ActsRules/TELANGANASHOPSANDESTABLISHMENTSACT1988.htm",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://labour.telangana.gov.in/content/ActsRules/TELANGANASHOPSANDESTABLISHMENTSACT1988.htm",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd582e9",
+   "url": "https://ceotelangana.nic.in/GE_2018/MCC/2306_4A_27.09.2018.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/GE_2018/MCC/2306_4A_27.09.2018.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd61ec8",
+   "url": "",
+   "tier": "C",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "MissingSchema: Invalid URL '': No scheme supplied. Perhaps you meant https://?",
+   "class": "error",
+   "archive": null,
+   "archive_error": "Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "sid": "Sd74a1a",
+   "url": "https://www.thehansindia.com/hans/opinion/news-analysis/uphill-task-for-political-startups-despite-joseph-vijays-win-in-tn-1083960",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/hans/opinion/news-analysis/uphill-task-for-political-startups-despite-joseph-vijays-win-in-tn-1083960",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd77a3d",
+   "url": "https://prsindia.org/files/bills_acts/acts_states/telangana/2019/2019%20Telangana%2011.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://prsindia.org/files/bills_acts/acts_states/telangana/2019/2019%20Telangana%2011.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd84e49",
+   "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNS2023.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNS2023.pdf",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd8c9ac",
+   "url": "https://telanganatoday.com/property-seizures-up-by-454-per-cent-in-telangana-polls-2023",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telanganatoday.com/property-seizures-up-by-454-per-cent-in-telangana-polls-2023",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd988ec",
+   "url": "https://delhihighcourt.nic.in/app/showFileJudgment/ABL02022026CW13612026_172831.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://delhihighcourt.nic.in/app/showFileJudgment/ABL02022026CW13612026_172831.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sd9ad4d",
+   "url": "https://techpolicy.press/the-era-of-aigenerated-election-campaigning-is-underway-in-india",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.techpolicy.press/the-era-of-aigenerated-election-campaigning-is-underway-in-india/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sda24b6",
+   "url": "https://www.ambitionbox.com/profile/video-editor-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/video-editor-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sdadc27",
+   "url": "https://deccanchronicle.com/southern-states/telangana/hc-tells-cops-to-permit-dharma-raksha-sabha-at-balapur-on-jan-24-with-riders-1931904",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/southern-states/telangana/hc-tells-cops-to-permit-dharma-raksha-sabha-at-balapur-on-jan-24-with-riders-1931904",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sdbbff5",
+   "url": "https://www.youtube.com/watch?v=PUeWTOW_mBc",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=PUeWTOW_mBc",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sdc2af2",
+   "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzGjJMI0%2FjETs7fjrM8lYn4q0vCivj94MhpU3oJn7R5vrT16TiGkIgrvGfcMND0TasK6qlsuh5iZIkAbkwBAifqg%3D%3D",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzGjJMI0%2FjETs7fjrM8lYn4q0vCivj94MhpU3oJn7R5vrT16TiGkIgrvGfcMND0TasK6qlsuh5iZIkAbkwBAifqg%3D%3D",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sdcea3e",
+   "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/rs-85-crore-spent-campaign-jagans-ysrcp-paid-rs-37-cr-i-pac-consultancy-112433",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/andhra-pradesh/rs-85-crore-spent-campaign-jagans-ysrcp-paid-rs-37-cr-i-pac-consultancy-112433",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sddb3c2",
+   "url": "https://en.wikipedia.org/wiki/2019_Andhra_Pradesh_Legislative_Assembly_election",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/2019_Andhra_Pradesh_Legislative_Assembly_election",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sde2175",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nda-sweeps-andhra-urban-local-body-polls-wins-16-of-17-corporations-and-99-of-106-municipalities/article71763733.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/national/andhra-pradesh/nda-sweeps-andhra-urban-local-body-polls-wins-16-of-17-corporations-and-99-of-106-municipalities/article71763733.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sde94d5",
+   "url": "https://adrindia.org/sites/default/files/English_Analysis_of_Funds_Collected_and_Expenditure_Incurred_by_Political_Parties.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://adrindia.org/sites/default/files/English_Analysis_of_Funds_Collected_and_Expenditure_Incurred_by_Political_Parties.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sded3b0",
+   "url": "https://ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Se3366d",
+   "url": "https://www.newslaundry.com/2017/03/17/how-bjps-it-cell-waged-war-and-won-in-up",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.newslaundry.com/2017/03/17/how-bjps-it-cell-waged-war-and-won-in-up",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Se4095b",
+   "url": "https://www.hyderabadpolice.gov.in/PDF/acts/CityPoliceAct.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.hyderabadpolice.gov.in/PDF/acts/CityPoliceAct.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Se68b8e",
+   "url": "https://www.thenewsminute.com/video/yen-endra-kelvi/the-big-fat-telangana-election-kcr-revanth-reddy-bjp-congress-rahul-modi",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/video/yen-endra-kelvi/the-big-fat-telangana-election-kcr-revanth-reddy-bjp-congress-rahul-modi",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Se7d882",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Se8853a",
+   "url": "https://www.businesstoday.in/personal-finance/tax/story/income-tax-act-2025-comes-into-force-from-april-1-marks-major-tax-reform-cbdt-523616-2026-04-01",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.businesstoday.in/personal-finance/tax/story/income-tax-act-2025-comes-into-force-from-april-1-marks-major-tax-reform-cbdt-523616-2026-04-01",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Se974ab",
+   "url": "http://www.adrindia.org/sites/default/files/ECI_compendium_2014_on_election_expenditure.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "http://www.adrindia.org/sites/default/files/ECI_compendium_2014_on_election_expenditure.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sea8e53",
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-93-94-95-96-faqs",
+   "tier": "A",
+   "status": 403,
+   "final_url": "https://www.incometaxindia.gov.in/documents/d/guest/form-93-94-95-96-faqs",
+   "content_type": "text/html",
+   "error": null,
+   "class": "blocked"
+  },
+  {
+   "sid": "Seaef99",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/jagan-calls-upon-party-leaders-to-strengthen-party-organisational-framework-1830883",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/jagan-calls-upon-party-leaders-to-strengthen-party-organisational-framework-1830883",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Seaff38",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-assembly-speaker-rejects-jagans-demand-for-lop-status-1865031",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-assembly-speaker-rejects-jagans-demand-for-lop-status-1865031",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Seb384b",
+   "url": "https://www.youtube.com/watch?v=t3BZwYU7-_c",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=t3BZwYU7-_c",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Seb6916",
+   "url": "https://www.ambitionbox.com/profile/graphic-designer-salary",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.ambitionbox.com/profile/graphic-designer-salary",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Seb8e84",
+   "url": "https://www.thehansindia.com/live-updates/ghmc-election-results-2020-live-updates-counting-of-votes-for-the-greater-hyderabad-polls-result-today-660014",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/live-updates/ghmc-election-results-2020-live-updates-counting-of-votes-for-the-greater-hyderabad-polls-result-today-660014",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sebcd66",
+   "url": "https://www.deccanherald.com/elections/india/elections-ap-poll-violations-3050145",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanherald.com/elections/india/elections-ap-poll-violations-3050145",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sebf70d",
+   "url": "https://newsonair.gov.in/tvk-founder-c-joseph-vijay-to-take-oath-as-tamil-nadu-chief-minister-today/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://newsonair.gov.in/tvk-founder-c-joseph-vijay-to-take-oath-as-tamil-nadu-chief-minister-today/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Seca333",
+   "url": "https://www.aljazeera.com/features/2024/4/19/can-sunil-kanugolu-bring-indias-modi-down-10-years-after-helping-him-win",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.aljazeera.com/features/2024/4/19/can-sunil-kanugolu-bring-indias-modi-down-10-years-after-helping-him-win",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sed4b1e",
+   "url": "https://telanganatoday.com/bjp-spent-whopping-rs-1737-68-cr-for-lok-sabha-elections-reveals-report",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telanganatoday.com/bjp-spent-whopping-rs-1737-68-cr-for-lok-sabha-elections-reveals-report",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sedfe33",
+   "url": "https://rgupta.substack.com/p/how-to-remake-a-political-party",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://rgupta.substack.com/p/how-to-remake-a-political-party",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "See0853",
+   "url": "https://www.freepressjournal.in/analysis/prashant-kishors-bihar-debut-falls-flat-but-its-too-early-to-write-his-political-obituary",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.freepressjournal.in/analysis/prashant-kishors-bihar-debut-falls-flat-but-its-too-early-to-write-his-political-obituary",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "See0f0c",
+   "url": "https://www.businesstoday.in/amp/personal-finance/tax/story/itr-5-itr-7-forms-available-for-online-filing-check-eligibility-deadlines-and-key-details-495146-2025-09-22",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.businesstoday.in/amp/personal-finance/tax/story/itr-5-itr-7-forms-available-for-online-filing-check-eligibility-deadlines-and-key-details-495146-2025-09-22",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sef68a6",
+   "url": "https://adrindia.org/sites/default/files/Amended_Guidelines_for_Party_registration.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://adrindia.org/sites/default/files/Amended_Guidelines_for_Party_registration.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sefac1c",
+   "url": "https://thefederal.com/states/south/telangana/andhra-parties-spent-rs-10000-crore-to-bribe-voters-admits-tdp-mp",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://thefederal.com/states/south/telangana/andhra-parties-spent-rs-10000-crore-to-bribe-voters-admits-tdp-mp",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sefd038",
+   "url": "https://www.aljazeera.com/economy/2024/4/27/jobless-tech-savvy-engineers-mbas-are-problem-solvers-of-indian-elections",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.aljazeera.com/economy/2024/4/27/jobless-tech-savvy-engineers-mbas-are-problem-solvers-of-indian-elections",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf003c4",
+   "url": "https://scroll.in/latest/1014488/ahead-of-assembly-polls-ec-raises-expenditure-limit-of-candidates",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://scroll.in/latest/1014488/ahead-of-assembly-polls-ec-raises-expenditure-limit-of-candidates",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf012ef",
+   "url": "https://etvbharat.com/en/!bharat/eci-recognises-jana-sena-party-reserves-symbol-enn25012202000",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.etvbharat.com/en/!bharat/eci-recognises-jana-sena-party-reserves-symbol-enn25012202000",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf0653b",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/chittoor-losing-candidate-asks-voters-to-return-money-2001627",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/chittoor-losing-candidate-asks-voters-to-return-money-2001627",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf0b014",
+   "url": "https://www.newsdrum.in/analysis/will-manugode-by-poll-be-the-costliest-election-in-indias-electoral-history",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.newsdrum.in/analysis/will-manugode-by-poll-be-the-costliest-election-in-indias-electoral-history",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf16e69",
+   "url": "https://www.thehansindia.com/news/cities/chennai/eci-recognises-tvk-as-state-party-reserves-whistle-symbol-1120535",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/news/cities/chennai/eci-recognises-tvk-as-state-party-reserves-whistle-symbol-1120535",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf184af",
+   "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59218092025CW145122025_190118.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://delhihighcourt.nic.in/app/showFileJudgment/59218092025CW145122025_190118.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf19440",
+   "url": "https://telugurise.com/en/telangana-local-body-polls",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://telugurise.com/en/telangana-local-body-polls",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf31b81",
+   "url": "https://www.siasat.com/ts-politicians-spend-%e2%82%b925cr-on-ads-50-of-2018-19-election-2920820/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.siasat.com/ts-politicians-spend-%E2%82%B925cr-on-ads-50-of-2018-19-election-2920820/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf38265",
+   "url": "https://indiankanoon.org/doc/97518543/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://indiankanoon.org/doc/97518543/",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf3f45c",
+   "url": "https://deccanherald.com/elections/bihar/bankipur-bypoll-results-prashant-kishor-ends-bjps-31-year-reign-with-stunning-victory-4097549",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.deccanherald.com/elections/bihar/bankipur-bypoll-results-prashant-kishor-ends-bjps-31-year-reign-with-stunning-victory-4097549",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf3fb98",
+   "url": "https://cprindia.org/books/ideology-and-identity-the-changing-party-systems-of-india/",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://cprindia.org/books/ideology-and-identity-the-changing-party-systems-of-india/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf41981",
+   "url": "https://thehansindia.com/andhra-pradesh/parties-candidate-in-audit-mode-over-money-spent-for-votes-880670",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.thehansindia.com/andhra-pradesh/parties-candidate-in-audit-mode-over-money-spent-for-votes-880670",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf46a45",
+   "url": "https://www.thenewsminute.com/tamil-nadu/vijays-tvk-party-gets-whistle-as-its-symbol-ahead-of-2026-assembly-elections",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thenewsminute.com/tamil-nadu/vijays-tvk-party-gets-whistle-as-its-symbol-ahead-of-2026-assembly-elections",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf50f44",
+   "url": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+   "content_type": "text/html;charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf53ca0",
+   "url": "https://en.wikipedia.org/wiki/Aam_Aadmi_Party",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://en.wikipedia.org/wiki/Aam_Aadmi_Party",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf5742b",
+   "url": "https://www.eci.gov.in/eci/public/api/document?id=17554",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.eci.gov.in/eci/public/api/document?id=17554",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf793ae",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253528&reg=3&lang=1",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253528&reg=3&lang=1",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sf9fd3d",
+   "url": "https://egazette.gov.in/WriteReadData/2020/222111.pdf",
+   "tier": "A",
+   "status": null,
+   "final_url": null,
+   "content_type": null,
+   "error": "SSLError: HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: /WriteReadData/2020/222111.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY",
+   "class": "error",
+   "archive": "http://web.archive.org/web/20250815090711/https://egazette.gov.in/WriteReadData/2020/222111.pdf"
+  },
+  {
+   "sid": "Sfa278c",
+   "url": "https://www.newsonair.gov.in/ec-issues-order-to-regulate-political-advertisements-across-electronic-digital-media",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://newsonair.gov.in/ec-issues-order-to-regulate-political-advertisements-across-electronic-digital-media/",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sfacf41",
+   "url": "https://sec.ap.gov.in/LatestUpdates",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://sec.ap.gov.in/LatestUpdates",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sfc3873",
+   "url": "https://electionsofindia.org/party/lsp/vidhan-sabha/andhra-pradesh/2009/",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://electionsofindia.org/party/lsp/vidhan-sabha/andhra-pradesh/2009/",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sfc49f2",
+   "url": "https://www.youtube.com/watch?v=bZ8tXn0-6h4",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=bZ8tXn0-6h4",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sfc9b00",
+   "url": "https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://www.meity.gov.in/static/uploads/2024/02/Digital-Personal-Data-Protection-Act-2023.pdf",
+   "content_type": "application/pdf",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sfd0ecb",
+   "url": "https://www.youtube.com/watch?v=tF49BLSf-lQ",
+   "tier": "C",
+   "status": 200,
+   "final_url": "https://www.youtube.com/watch?v=tF49BLSf-lQ",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sfd2462",
+   "url": "https://www.thehindu.com/news/national/telangana/mlc-teenmar-mallanna-launches-new-political-party/article70062298.ece",
+   "tier": "B",
+   "status": 200,
+   "final_url": "https://www.thehindu.com/news/national/telangana/mlc-teenmar-mallanna-launches-new-political-party/article70062298.ece",
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "class": "ok"
+  },
+  {
+   "sid": "Sfefb2e",
+   "url": "https://ceotelangana.nic.in/Reports and Accounts statements of State Level Political Parties/Reorts and Accounts of political parties.html",
+   "tier": "A",
+   "status": 200,
+   "final_url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Reorts%20and%20Accounts%20of%20political%20parties.html",
+   "content_type": "text/html",
+   "error": null,
+   "class": "ok"
+  }
+ ],
+ "consistency": {
+  "facts_with_unknown_sid": [],
+  "missing_fields": [],
+  "duplicate_urls": {
+   "": [
+    "S93529d",
+    "S9e6f0c",
+    "Sd61ec8"
+   ]
+  }
+ }
+}

@@ -6,36 +6,36 @@ Generated 2026-12-20 by kg/build_kg.py.
 
 | Node type | n |
 |---|---|
-| Authority | 25 |
+| Authority | 27 |
 | Body | 8 |
 | CostItem | 7 |
-| Fact | 716 |
-| LegalProvision | 59 |
+| Fact | 751 |
+| LegalProvision | 62 |
 | Lesson | 65 |
 | Party | 12 |
 | Phase | 10 |
-| Requirement | 32 |
+| Requirement | 34 |
 | Risk | 4 |
 | Role | 47 |
 | RoleGroup | 4 |
-| Source | 348 |
+| Source | 378 |
 | Threshold | 9 |
 
 | Edge type | n |
 |---|---|
 | APPLIES_TO | 11 |
-| BASED_ON | 63 |
-| CITES | 716 |
-| FILED_WITH | 32 |
+| BASED_ON | 66 |
+| CITES | 751 |
+| FILED_WITH | 34 |
 | ILLUSTRATES | 21 |
-| IN_PHASE | 39 |
+| IN_PHASE | 41 |
 | MEMBER_OF | 47 |
 | REPORTS_TO | 46 |
-| RESPONSIBLE_FOR | 33 |
-| SUPPORTED_BY | 1034 |
+| RESPONSIBLE_FOR | 36 |
+| SUPPORTED_BY | 1114 |
 | UNLOCKS | 9 |
 
-Trust verdicts applied to 323 sources; 3 on default tier.
+Trust verdicts applied to 334 sources; 4 on default tier.
 
 ## Checks
 
@@ -47,36 +47,32 @@ Trust verdicts applied to 323 sources; 3 on default tier.
 | Rule 2: every Fact has exactly one CITES | pass | 0 |
 | Rule 3: every Source has tier A/B/C/X and reason | pass | 0 |
 | Rule 4: tier-C-only support on legal/fee/threshold/count nodes | pass | 0 |
-| Rule 4b: unopened-only support on requirement/threshold/body/law nodes | warn | 8 |
+| Rule 4b: unopened-only support on requirement/threshold/body/law nodes | pass | 0 |
 | Rule 5: no node relies on a tier X source | pass | 0 |
 | Rule 6: role tree: one root role:president, no cycles, group set | pass | 0 |
 | Rule 7: ids stable vs previous graph.json | pass | 0 |
-| Facts excluded (no URL and not estimate / superseded / tier X) | info | 156 |
-| Facts superseded by hardening facts | info | 118 |
+| Facts excluded (no URL and not estimate / superseded / tier X) | info | 164 |
+| Facts superseded by hardening facts | info | 126 |
 | Facts marked opened=false | info | 112 |
-| Sources on default tier (no trust verdict yet) | info | 3 |
-| Sources tiered by government-domain rule (no debate verdict) | info | 22 |
+| Sources on default tier (no trust verdict yet) | info | 4 |
+| Sources tiered by government-domain rule (no debate verdict) | info | 40 |
 | Roles without matching WS10 ROLE fact | info | 0 |
 | WS10 ROLE facts without matching role | info | 0 |
 | Requirements marked verified=false | info | 6 |
 | Requirements without a filed_by role | info | 11 |
 | Requirements with unparseable fee or pro cost (raw text kept) | info | 5 |
-| requirement skipped: no live support fact | warn | 2 |
 
-### Rule 4b: unopened-only support on requirement/threshold/body/law nodes (8)
+### Facts excluded (no URL and not estimate / superseded / tier X) (164)
 
-- thr:para6a-iii (no opened tier A/B fact)
-- law:income-tax-act-2025-pan-provisions (no opened tier A/B fact)
-- law:rp-act-s-33a-125a (no opened tier A/B fact)
-- law:state-police-acts (no opened tier A/B fact)
-- req:loudspeaker-permission (no opened tier A/B fact)
-- law:noise-pollution-rules-2000 (no opened tier A/B fact)
-- law:telangana-tax-on-professions-trades-callings-and-employments (no opened tier A/B fact)
-- law:esi-act-1948-code-on-social-security-2020 (no opened tier A/B fact)
-
-### Facts excluded (no URL and not estimate / superseded / tier X) (156)
-
+- WS1-041: superseded by WS14-218
+- WS1-042: superseded by WS14-219
+- WS11-026: superseded by WS14-301
+- WS11-028: superseded by WS14-302
+- WS11-032: superseded by WS14-303
 - WS13-411: adv-refuted
+- WS3-030: superseded by WS14-217
+- WS3-034: superseded by WS14-218
+- WS3-035: superseded by WS14-219
 - WS4-018: tier X source
 - WS4-025: tier X source
 - WS4-026: tier X source
@@ -233,8 +229,16 @@ Trust verdicts applied to 323 sources; 3 on default tier.
 - WS9-417: UNVERIFIED (kept as note on requirement)
 - WS9-420: UNVERIFIED (kept as note on requirement)
 
-### Facts superseded by hardening facts (118)
+### Facts superseded by hardening facts (126)
 
+- WS1-041
+- WS1-042
+- WS11-026
+- WS11-028
+- WS11-032
+- WS3-030
+- WS3-034
+- WS3-035
 - WS9-001
 - WS9-007
 - WS9-013
@@ -354,22 +358,31 @@ Trust verdicts applied to 323 sources; 3 on default tier.
 - WS9-197
 - WS9-198
 
-### Sources on default tier (no trust verdict yet) (3)
+### Sources on default tier (no trust verdict yet) (4)
 
-- egazette.gov.in (gazette extra. part ii sec 1 no.35, 21 aug 2025; pdf saved locally as _pdf
+- indiatoday.in
 - khaitanco.com
 - rbi.org.in
+- registry.in
 
-### Sources tiered by government-domain rule (no debate verdict) (22)
+### Sources tiered by government-domain rule (no debate verdict) (40)
 
+- aphc.gov.in
 - api.sci.gov.in
 - api.sci.gov.in
+- apindustries.gov.in
+- appolice.gov.in
 - cbic-gst.gov.in
 - copyright.gov.in
+- cpc.parivesh.nic.in
 - dpcc.delhi.gov.in
 - egazette.gov.in
 - egazette.gov.in
 - esic.gov.in
+- esic.gov.in
+- hyderabadpolice.gov.in
+- hyderabadpolice.gov.in
+- incometax.gov.in
 - ipindia.gov.in
 - ipindia.gov.in
 - ipindia.gov.in
@@ -377,12 +390,22 @@ Trust verdicts applied to 323 sources; 3 on default tier.
 - labour.telangana.gov.in
 - megpns.gov.in
 - meity.gov.in
+- meity.gov.in
+- meity.gov.in
+- mib.gov.in
+- myprofessiontax.apct.gov.in
+- nta.esic.gov.in
+- ptax.tgct.gov.in
 - roharyana.esic.gov.in
+- srosalem.esic.gov.in
+- tgct.gov.in
+- tgct.gov.in
 - tgct.gov.in
 - thc.nic.in
 - thc.nic.in
 - trai.gov.in
 - tsec.gov.in
+- vijayawadapolice.ap.gov.in
 - zpananthapuramu.ap.gov.in
 
 ### Requirements marked verified=false (6)
@@ -415,8 +438,3 @@ Trust verdicts applied to 323 sources; 3 on default tier.
 - req:epf-registration-20-employees fee="12 percent contribution each (S.O. 3582(E) dated 1 Jul 2026 under s.16(1)(a) first proviso, deemed in force from 21 Nov 2025, 'Employees Provident Funds Scheme, 2026')" pro='Rs 10,000-30,000 per year (estimate)'
 - req:esi-registration-10-employees-wages-up-to-rs-21-00 fee='3.25 percent employer contribution' pro='Rs 10,000-25,000 per year (estimate)'
 - req:social-media-online-campaign-content-is-subject-to fee='' pro=''
-
-### requirement skipped: no live support fact (2)
-
-- WS9-139 Shops and Establishments registration - Andhra Pradesh (party office)
-- WS9-175 Domain, website and IT-Rules compliance

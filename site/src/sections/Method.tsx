@@ -1,4 +1,5 @@
 import { ConfidenceBadge, type ConfidenceKind } from '@/components/ConfidenceBadge'
+import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
 import { DISCLAIMER } from '@/components/Footer'
 import { SectionHeader } from '@/components/SectionHeader'
@@ -40,8 +41,9 @@ export default function Method() {
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <SectionHeader id="method" eyebrow="Method" title="How to read this site, and how it was checked" lede="What the badges mean, who did the research, and what is still unsettled." />
         <div className="grid grid-cols-12 gap-4">
-          <div className={`${card} col-span-12 lg:col-span-7`}>
-            <h3 className="text-lg font-bold">How to read this site</h3>
+          <Expandable title="How to read this site" className="col-span-12 lg:col-span-7" render={() => (
+          <div className={`${card} h-full`}>
+            <h3 className="pr-10 text-lg font-bold">How to read this site</h3>
             <p className="mt-2 text-sm text-muted-foreground">Every source has a trust tier.</p>
             <ul className="mt-3 space-y-3">
               {TIERS.map((t) => (
@@ -66,9 +68,11 @@ export default function Method() {
               A fact chip like <FactChip ids="WS3-011" /> opens the claim, its source, the tier and the date it was opened.
             </p>
           </div>
+          )} />
 
-          <div className={`${card} col-span-12 lg:col-span-5`}>
-            <h3 className="text-lg font-bold">How it was researched and verified</h3>
+          <Expandable title="How it was researched and verified" className="col-span-12 lg:col-span-5" render={() => (
+          <div className={`${card} h-full`}>
+            <h3 className="pr-10 text-lg font-bold">How it was researched and verified</h3>
             <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
               {RULES.map((r) => <li key={r}>{r}</li>)}
             </ul>
@@ -87,11 +91,13 @@ export default function Method() {
               {checked} checked, {ls.error} errors, {ls.dead} dead, {ls.unchecked} not yet checked. {meta.facts} facts, {meta.requirements} filing requirements, {meta.weak_nodes} weakly supported nodes.
             </p>
           </div>
+          )} />
 
-          <div className={`${card} col-span-12 lg:col-span-8`}>
-            <h3 className="text-lg font-bold">Open questions</h3>
+          <Expandable title="Open questions" className="col-span-12 lg:col-span-8" render={(mode) => (
+          <div className={`${card} h-full`}>
+            <h3 className="pr-10 text-lg font-bold">Open questions</h3>
             <p className="mt-2 text-sm text-muted-foreground">Where sources disagree, both figures stay visible until a primary text settles it.</p>
-            <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+            <ul className={mode === 'full' ? 'mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3' : 'mt-3 grid gap-3 sm:grid-cols-2'}>
               {questions.map((q) => (
                 <li key={q.title} className="rounded-xl border bg-background p-4">
                   <p className="font-semibold">{q.title}</p>
@@ -105,6 +111,7 @@ export default function Method() {
               ))}
             </ul>
           </div>
+          )} />
 
           <div className="col-span-12 rounded-2xl bg-primary p-5 text-primary-foreground md:p-6 lg:col-span-4">
             <h3 className="text-lg font-bold">Disclaimer</h3>

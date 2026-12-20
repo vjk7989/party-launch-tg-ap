@@ -41,11 +41,11 @@
   ],
   "party": "AAP (Delhi)",
   "lessons": [
+   "lesson:ws12-007",
+   "lesson:ws11-027",
    "lesson:ws11-028",
    "lesson:ws12-014",
-   "lesson:ws11-027",
-   "lesson:ws11-026",
-   "lesson:ws12-007"
+   "lesson:ws11-026"
   ],
   "trust_floor": "C",
   "badge": "reported"
@@ -131,10 +131,10 @@
   ],
   "party": "Jana Sena Party",
   "lessons": [
+   "lesson:ws11-023",
    "lesson:ws11-045",
    "lesson:ws11-024",
-   "lesson:ws11-025",
-   "lesson:ws11-023"
+   "lesson:ws11-025"
   ],
   "trust_floor": "C",
   "badge": "reported"
@@ -210,9 +210,9 @@
   "party": "Lok Satta",
   "lessons": [
    "lesson:ws11-044",
-   "lesson:ws11-021",
    "lesson:ws11-022",
-   "lesson:ws11-046"
+   "lesson:ws11-046",
+   "lesson:ws11-021"
   ],
   "trust_floor": "C",
   "badge": "reported"

@@ -1,4 +1,5 @@
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
+import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
 import { phaseHighlight } from '@/components/PhaseLadder'
 import { assembly, getFact, growthPhases, type StateCode } from '@/lib/data'
@@ -13,6 +14,10 @@ const fmt = (n: number) => Math.round(n).toLocaleString('en-IN')
 
 /** Booth arithmetic: booths, voters and workers per booth, and workers needed at each growth phase. Derived rows are estimates. */
 export function BoothMath({ state }: { state: StateCode }) {
+  return <Expandable title={`Booth arithmetic (${state})`} description="Booths, voters and workers per booth, and workers needed at each growth phase." render={(m) => <Booths state={state} full={m === 'full'} />} />
+}
+
+function Booths({ state, full }: { state: StateCode; full: boolean }) {
   const booths = parse(BOOTH_IDS[state])
   const electors = parse(ELECTOR_IDS[state])
   const acs = assembly.seats[state]
@@ -27,7 +32,7 @@ export function BoothMath({ state }: { state: StateCode }) {
   return (
     <div className="flex flex-col gap-4">
       <div>
-        <h3 className="text-xl font-semibold">Booth arithmetic ({state})</h3>
+        <h3 className="pr-10 text-xl font-semibold">Booth arithmetic ({state})</h3>
         <p className="mt-1 text-sm text-muted-foreground">One booth team per polling station is the unit of ground strength. Workers needed grow with the constituencies you contest.</p>
       </div>
       <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -41,7 +46,7 @@ export function BoothMath({ state }: { state: StateCode }) {
         Per-constituency and per-booth figures are computed from reported counts. 15-18 per booth is one party's reported team size.
       </div>
       <div className="overflow-x-auto">
-        <table className="w-full text-sm">
+        <table className={`w-full ${full ? 'text-base' : 'text-sm'}`}>
           <caption className="sr-only">Workers needed by growth phase, {state}</caption>
           <thead>
             <tr className="border-b text-left text-muted-foreground">

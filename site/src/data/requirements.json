@@ -414,14 +414,14 @@
   "authority": "ECI/CEO",
   "authority_id": "auth:eci-ceo",
   "legal_basis": [
-   "SC Lok Prahari 2018",
+   "RK 2020 order",
    "PIF 2018",
-   "RK 2020 order"
+   "SC Lok Prahari 2018"
   ],
   "legal_basis_ids": [
-   "law:sc-lok-prahari-2018",
+   "law:rk-2020-order",
    "law:pif-2018",
-   "law:rk-2020-order"
+   "law:sc-lok-prahari-2018"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -910,13 +910,13 @@
   "authority_id": "auth:returning-officer",
   "legal_basis": [
    "CE Rules 1961 Rule 4A",
-   "SC PUCL/PIF",
-   "RP Act s.33A/125A"
+   "RP Act s.33A/125A",
+   "SC PUCL/PIF"
   ],
   "legal_basis_ids": [
    "law:ce-rules-1961-rule-4a",
-   "law:sc-pucl-pif",
-   "law:rp-act-s-33a-125a"
+   "law:rp-act-s-33a-125a",
+   "law:sc-pucl-pif"
   ],
   "filed_by": [
    "role:election-agent"
@@ -1058,15 +1058,15 @@
   "authority": "GST Council/State GST",
   "authority_id": "auth:gst-council-state-gst",
   "legal_basis": [
+   "CGST Act s.23",
    "CGST Act s.2(17)(e)",
    "CGST Act s.24",
-   "CGST Act s.23",
    "CGST Act s.22"
   ],
   "legal_basis_ids": [
+   "law:cgst-act-s-23",
    "law:cgst-act-s-2-17-e",
    "law:cgst-act-s-24",
-   "law:cgst-act-s-23",
    "law:cgst-act-s-22"
   ],
   "filed_by": [
@@ -1831,12 +1831,12 @@
   "authority": "ECI",
   "authority_id": "auth:eci",
   "legal_basis": [
-   "RP Act s.29A",
-   "ECI Guidelines 2 Dec 2019"
+   "ECI Guidelines 2 Dec 2019",
+   "RP Act s.29A"
   ],
   "legal_basis_ids": [
-   "law:rp-act-s-29a",
-   "law:eci-guidelines-2-dec-2019"
+   "law:eci-guidelines-2-dec-2019",
+   "law:rp-act-s-29a"
   ],
   "filed_by": [
    "role:general-secretary",
@@ -2152,14 +2152,14 @@
   "authority": "Telangana SEC",
   "authority_id": "auth:telangana-sec",
   "legal_basis": [
-   "TG Municipalities Act 2019",
    "AP Panchayat Raj Act 1994",
-   "TG Panchayat Raj Act 2018"
+   "TG Panchayat Raj Act 2018",
+   "TG Municipalities Act 2019"
   ],
   "legal_basis_ids": [
-   "law:tg-municipalities-act-2019",
    "law:ap-panchayat-raj-act-1994",
-   "law:tg-panchayat-raj-act-2018"
+   "law:tg-panchayat-raj-act-2018",
+   "law:tg-municipalities-act-2019"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -2222,13 +2222,13 @@
   "authority": "DEO/RO",
   "authority_id": "auth:deo-ro",
   "legal_basis": [
-   "ECI instructions",
    "Police Acts",
+   "ECI instructions",
    "Loudspeaker rules"
   ],
   "legal_basis_ids": [
-   "law:eci-instructions",
    "law:police-acts",
+   "law:eci-instructions",
    "law:loudspeaker-rules"
   ],
   "filed_by": [
@@ -2422,12 +2422,12 @@
   "authority": "RO/DEO",
   "authority_id": "auth:ro-deo",
   "legal_basis": [
-   "Motor Vehicles Act",
-   "MCC"
+   "MCC",
+   "Motor Vehicles Act"
   ],
   "legal_basis_ids": [
-   "law:motor-vehicles-act",
-   "law:mcc"
+   "law:mcc",
+   "law:motor-vehicles-act"
   ],
   "filed_by": [
    "role:event-manager"

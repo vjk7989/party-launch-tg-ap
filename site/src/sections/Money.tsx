@@ -1,6 +1,8 @@
 import { Info, TriangleAlert } from 'lucide-react'
-import { BentoGrid, BentoTile } from '@/components/BentoGrid'
+import { BentoGrid, SPAN } from '@/components/BentoGrid'
 import { ConfidenceBadge, type ConfidenceKind } from '@/components/ConfidenceBadge'
+import { DetailCard, factDetail } from '@/components/DetailDialog'
+import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
 import { SectionHeader } from '@/components/SectionHeader'
 import { StatTile } from '@/components/StatTile'
@@ -9,6 +11,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { useAppState } from '@/hooks/useAppState'
 import { costs, formatFactValue, formatINRRange, getFact, getPhase, risks, type Fact, type PenaltySeverity, type StateCode } from '@/lib/data'
 
+const TILE = `${SPAN.md} rounded-2xl border bg-card p-5 text-card-foreground shadow-card dark:shadow-none md:p-6`
 const fmt = (f: Fact | undefined) => (f ? formatFactValue(f) : '')
 const v = (id: string) => fmt(getFact(id))
 const n = (id: string) => Number(getFact(id)?.value).toLocaleString('en-IN', { maximumFractionDigits: 2 })
@@ -19,10 +22,12 @@ const LOG_MAX = 11
 const pos = (x: number) => ((Math.log10(x) - LOG_MIN) / (LOG_MAX - LOG_MIN)) * 100
 const TICKS = [1e5, 1e6, 1e7, 1e8, 1e9, 1e10, 1e11]
 const tickLabel = (x: number) => (x >= 1e7 ? `${(x / 1e7).toLocaleString('en-IN')} cr` : `${x / 1e5} lakh`)
+const tickFull = (x: number) => (x >= 1e7 ? `${(x / 1e7).toLocaleString('en-IN')} crore` : `${x / 1e5} lakh`)
 const tickShort = (x: number) => (x >= 1e7 ? `${(x / 1e7).toLocaleString('en-IN')}cr` : `${x / 1e5}L`)
 const COST_ORDER = ['cost:register', 'cost:symbol', 'cost:recognition', 'cost:power', 'cost:c-formation', 'cost:c-annual', 'cost:c-election']
 
-function CostBars() {
+function CostBars({ mode = 'inline' }: { mode?: 'inline' | 'full' }) {
+  const full = mode === 'full'
   const rows = COST_ORDER.map((id) => costs.find((c) => c.id === id)).filter((c) => !!c)
   const opposition = getPhase('phase:opposition')
   // The opposition phase has no cost record; it sits between "first election" and "win power" as "not estimated".
@@ -32,18 +37,18 @@ function CostBars() {
   }))
   if (opposition) items.splice(at < 0 ? items.length : at, 0, { key: opposition.id, name: opposition.name })
   return (
-    <div className="rounded-3xl border bg-card p-5 shadow-card dark:shadow-none md:p-6">
-      <h3 className="text-h3 font-semibold">Cost ranges by phase, on a log scale</h3>
-      <p className="mt-1 max-w-[68ch] text-sm text-muted-foreground">Each gridline is ten times the one before, so a bar twice as long is not twice the money. All ranges are estimates built from the cited facts.</p>
+    <div className={full ? '' : 'rounded-3xl border bg-card p-5 shadow-card dark:shadow-none md:p-6'}>
+      {!full && <h3 className="pr-10 text-h3 font-semibold">Cost ranges by phase, on a log scale</h3>}
+      <p className={full ? 'max-w-[68ch] text-sm text-muted-foreground' : 'mt-1 max-w-[68ch] text-sm text-muted-foreground'}>Each gridline is ten times the one before, so a bar twice as long is not twice the money. All ranges are estimates built from the cited facts.</p>
       <div className="mt-5">
         <div className="relative mb-1 h-5 text-[10px] text-muted-foreground sm:text-xs md:ml-[13.75rem] md:mr-[7.75rem]" aria-hidden>
           {TICKS.map((t) => (
             <span key={t} className="absolute whitespace-nowrap tabular-nums" style={{ left: `${pos(t)}%`, transform: `translateX(-${pos(t)}%)` }}>
-              <span className="sm:hidden">{tickShort(t)}</span><span className="hidden sm:inline">{tickLabel(t)}</span>
+              {full ? tickFull(t) : <><span className="sm:hidden">{tickShort(t)}</span><span className="hidden sm:inline">{tickLabel(t)}</span></>}
             </span>
           ))}
         </div>
-        <ul className="space-y-4 md:space-y-3">
+        <ul className={full ? 'space-y-6' : 'space-y-4 md:space-y-3'}>
           {items.map(({ key, name, range, c }) => (
             <li key={key} className="grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1 md:grid-cols-[13rem_1fr_7rem]">
               <div>
@@ -52,12 +57,12 @@ function CostBars() {
               </div>
               <div className="flex items-center justify-end gap-1 md:col-start-3 md:row-start-1">{c && <FactChip ids={c.fact_ids} />}</div>
               {c ? (
-                <div className="relative col-span-2 h-7 md:col-span-1 md:col-start-2 md:row-start-1" role="img" aria-label={`${name}: ${range}, estimate`}>
+                <div className={`relative col-span-2 ${full ? 'h-10' : 'h-7'} md:col-span-1 md:col-start-2 md:row-start-1`} role="img" aria-label={`${name}: ${range}, estimate`}>
                   {TICKS.map((t) => (
                     <span key={t} className="absolute inset-y-0 w-px bg-border" style={{ left: `${pos(t)}%` }} aria-hidden />
                   ))}
                   <span
-                    className="absolute top-1 h-5 rounded-full bg-primary"
+                    className={`absolute rounded-full bg-primary ${full ? 'top-1.5 h-7' : 'top-1 h-5'}`}
                     style={{ left: `${pos(c.min_inr)}%`, width: `${Math.max(pos(c.max_inr) - pos(c.min_inr), 1.5)}%` }}
                   />
                 </div>
@@ -90,30 +95,33 @@ function Costs() {
     <section id="costs" className="scroll-mt-16 py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <SectionHeader id="costs" eyebrow="Costs" title="Cost model by phase" lede="Registering is cheap. Running a state organisation costs crores a year. Competing for a majority is a different order of magnitude." />
-        <CostBars />
+        <Expandable title="Cost ranges by phase, on a log scale" description="Each gridline is ten times the one before. All ranges are estimates built from the cited facts." render={(m) => <CostBars mode={m} />} />
         <h3 className="mb-1 mt-12 text-h3 font-semibold">Three numbers people confuse</h3>
         <p className="mb-4 max-w-[68ch] text-sm text-muted-foreground">Election spending is quoted at three different levels. They measure different things and cannot be compared directly.</p>
+        <Expandable title="Three numbers people confuse" description="Election spending quoted at three different levels." className="pt-10">
         <BentoGrid>
-          <BentoTile size="md" className="flex flex-col gap-2">
+          <DetailCard className={TILE} detail={factDetail('All actors (CMS estimate)', ['WS5-001', 'WS5-008'], 'Lok Sabha 2024 spending by all actors, estimated by the Centre for Media Studies.', 'Three numbers')}>
             <Badge variant="secondary" className="w-fit rounded-full">1 · All actors (CMS estimate)</Badge>
             <p className="text-3xl font-extrabold tabular-nums">{v('WS5-008')}</p>
             <p className="text-sm text-muted-foreground">Lok Sabha 2024, estimated by the Centre for Media Studies. The 2019 estimate was {v('WS5-001')}. Includes unreported and informal spending.</p>
             <div className="mt-auto flex justify-end gap-1"><FactChip ids={['WS5-001', 'WS5-008']} /></div>
-          </BentoTile>
-          <BentoTile size="md" className="flex flex-col gap-2">
+          </DetailCard>
+          <DetailCard className={TILE} detail={factDetail('Party-declared spending', ['WS5-009', 'WS5-010'], 'Declared by 32 parties for 2024.', 'Three numbers')}>
             <Badge variant="secondary" className="w-fit rounded-full">2 · Party-declared</Badge>
             <p className="text-3xl font-extrabold tabular-nums">{v('WS5-009')}</p>
             <p className="text-sm text-muted-foreground">Declared by 32 parties for 2024, roughly {v('WS5-010')} of the CMS figure.</p>
             <div className="mt-auto flex justify-end"><FactChip ids={['WS5-009', 'WS5-010']} /></div>
-          </BentoTile>
-          <BentoTile size="md" className="flex flex-col gap-2">
+          </DetailCard>
+          <DetailCard className={TILE} detail={factDetail('Candidate-declared spending cap', ['WS5-021', 'WS5-026'], 'The legal cap per candidate, and what marquee candidates declared.', 'Three numbers')}>
             <Badge variant="secondary" className="w-fit rounded-full">3 · Candidate-declared</Badge>
             <p className="text-3xl font-extrabold tabular-nums">{v('WS5-021')}</p>
             <p className="text-sm text-muted-foreground">The legal cap per candidate (Lok Sabha; Assembly). Marquee candidates in Kamareddy declared far less than the Assembly cap ({v('WS5-026')}). Reported real campaign costs are much higher.</p>
             <div className="mt-auto flex justify-end"><FactChip ids={['WS5-021', 'WS5-026']} /></div>
-          </BentoTile>
+          </DetailCard>
         </BentoGrid>
+        </Expandable>
         <h3 className="mb-3 mt-12 text-h3 font-semibold">{state === 'TG' ? 'Telangana' : 'Andhra Pradesh'} benchmarks</h3>
+        <Expandable title={`${state === 'TG' ? 'Telangana' : 'Andhra Pradesh'} benchmarks`} placement="above">
         <div className="overflow-x-auto rounded-2xl border bg-card">
           <Table>
             <TableHeader>
@@ -135,6 +143,7 @@ function Costs() {
             </TableBody>
           </Table>
         </div>
+        </Expandable>
       <Consultancy />
       </div>
     </section>
@@ -156,6 +165,7 @@ function Consultancy() {
     <div className="mt-12">
       <h3 className="mb-1 text-h3 font-semibold">Political consultancy fees</h3>
       <p className="mb-4 max-w-[68ch] text-sm text-muted-foreground">What professional campaign firms are reported to charge. Figures come from press reports, party filings as reported, or the consultant's own statement. They are not audited price lists.</p>
+      <Expandable title="Political consultancy fees" placement="above">
       <div className="hidden overflow-x-auto rounded-2xl border bg-card sm:block">
         <Table>
           <TableHeader>
@@ -191,6 +201,7 @@ function Consultancy() {
           )
         })}
       </ul>
+      </Expandable>
     </div>
   )
 }
@@ -225,28 +236,33 @@ function Risk() {
           <p><strong>Documented risk, not guidance.</strong> This section records what is public about seizures, claims and penalties. It does not suggest that any party or person did, or should, break the law. Allegations and press reports are labelled as such and are not findings.</p>
         </div>
         <h3 className="mb-3 text-h3 font-semibold">Seizures recorded by the Election Commission</h3>
+        <Expandable title="Seizures recorded by the Election Commission" className="pt-10">
         <BentoGrid>
           <StatTile label="All of India, Lok Sabha 2024" value={n('WS7-001')} unit="INR crore" factIds="WS7-001" size="md">Drugs were the largest category: {v('WS7-004')}</StatTile>
           <StatTile label="Cash seized, all of India, 2024" value={n('WS7-002')} unit="INR crore" factIds="WS7-002" size="md" />
           <StatTile label={`${st.name} seizures, Mar-May 2024`} value={n(st.cash)} unit="INR crore" factIds={st.cash} size="md" tone="feature">Official election seizure system, to 18 May 2024</StatTile>
         </BentoGrid>
+        </Expandable>
         <h3 className="mb-1 mt-12 text-h3 font-semibold">Cash-per-vote and spending claims</h3>
         <p className="mb-4 max-w-[68ch] text-sm text-muted-foreground">Each item is a press report or a claim by an interested party. None is a court finding.</p>
+        <Expandable title="Cash-per-vote and spending claims" description="Press reports and claims by interested parties. None is a court finding." className="pt-10">
         <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {CLAIMS.map(({ id, kind }) => {
             const f = getFact(id)
             if (!f) return null
             return (
-              <li key={id} className="flex flex-col gap-2 rounded-2xl border bg-card p-5 shadow-card dark:shadow-none">
+              <DetailCard as="li" key={id} className="rounded-2xl border bg-card p-5 shadow-card dark:shadow-none" detail={factDetail('Claim', id, f.claim, kind === 'allegation' ? 'Allegation' : 'Press report')}>
                 <ConfidenceBadge kind={kind} level={f.confidence} />
                 <p className="text-sm">{f.claim}</p>
                 <p className="text-lg font-extrabold tabular-nums">{fmt(f)}</p>
                 <div className="mt-auto flex justify-end"><FactChip ids={id} /></div>
-              </li>
+              </DetailCard>
             )
           })}
         </ul>
+        </Expandable>
         <h3 className="mb-3 mt-12 flex items-center gap-2 text-h3 font-semibold"><TriangleAlert className="size-5 text-destructive" aria-hidden />Law and penalties</h3>
+        <Expandable title="Law and penalties" placement="above">
         <div className="overflow-x-auto rounded-2xl border bg-card">
           <Table>
             <TableHeader>
@@ -271,6 +287,7 @@ function Risk() {
             </TableBody>
           </Table>
         </div>
+        </Expandable>
       </div>
     </section>
   )

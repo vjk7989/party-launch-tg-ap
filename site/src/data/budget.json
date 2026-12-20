@@ -1,0 +1,1017 @@
+{
+ "as_of": "2026-12-20",
+ "horizon_text": "Operational budget: register, run the party for two years, and run its first Assembly campaign (lawful, declared spending)",
+ "scenarios": [
+  {
+   "id": "recognition",
+   "label": "Recognition path",
+   "description": "Contest 30 to 60 Assembly seats, enough to chase State-party recognition; candidates spend up to the legal cap."
+  },
+  {
+   "id": "full-slate",
+   "label": "Full slate",
+   "description": "Contest every Assembly and Lok Sabha seat in the state; candidates spend up to the legal cap."
+  }
+ ],
+ "states": [
+  "TG",
+  "AP"
+ ],
+ "unit": "INR",
+ "lines": [
+  {
+   "id": "setup",
+   "label": "Registration and legal setup",
+   "description": "Forming the party, registering it with the Election Commission and the first legal notices and filings.",
+   "formula_text": "cost:c-formation (min-max)",
+   "assumption": "One-off cost, same in both states. The registration fee band overlaps with this band and is shown but not added.",
+   "fact_ids": [
+    "WS9-199"
+   ],
+   "trust_floor": "C",
+   "is_estimate": true,
+   "by": {
+    "recognition": {
+     "TG": {
+      "min": 495000,
+      "max": 1320000
+     },
+     "AP": {
+      "min": 495000,
+      "max": 1320000
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 495000,
+      "max": 1320000
+     },
+     "AP": {
+      "min": 495000,
+      "max": 1320000
+     }
+    }
+   },
+   "of_which": [
+    {
+     "id": "register",
+     "label": "of which ECI registration (overlaps, not added)",
+     "formula_text": "cost:register (min-max)",
+     "fact_ids": [
+      "WS5-041"
+     ],
+     "by": {
+      "recognition": {
+       "TG": {
+        "min": 165000,
+        "max": 825000
+       },
+       "AP": {
+        "min": 165000,
+        "max": 825000
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 165000,
+        "max": 825000
+       },
+       "AP": {
+        "min": 165000,
+        "max": 825000
+       }
+      }
+     },
+     "indicative": true,
+     "added": false,
+     "cover": null,
+     "base": {
+      "recognition": {
+       "TG": {
+        "min": 100000.0,
+        "max": 500000.0
+       },
+       "AP": {
+        "min": 100000.0,
+        "max": 500000.0
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 100000.0,
+        "max": 500000.0
+       },
+       "AP": {
+        "min": 100000.0,
+        "max": 500000.0
+       }
+      }
+     }
+    }
+   ],
+   "base": {
+    "recognition": {
+     "TG": {
+      "min": 300000.0,
+      "max": 800000.0
+     },
+     "AP": {
+      "min": 300000.0,
+      "max": 800000.0
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 300000.0,
+      "max": 800000.0
+     },
+     "AP": {
+      "min": 300000.0,
+      "max": 800000.0
+     }
+    }
+   }
+  },
+  {
+   "id": "running",
+   "label": "Running the party organisation for 2 years",
+   "description": "Headquarters, district units and the core team while the party builds up.",
+   "formula_text": "cost:symbol (per year) x 2 years",
+   "assumption": "Two years of the lean-party running cost (symbol/office upkeep band per year from WS5-042) multiplied by 2; the band assumes a lean new party at 20-100 percent of a mature party's administrative cost.",
+   "fact_ids": [
+    "WS5-042"
+   ],
+   "trust_floor": "A",
+   "is_estimate": true,
+   "by": {
+    "recognition": {
+     "TG": {
+      "min": 165000000,
+      "max": 825000000
+     },
+     "AP": {
+      "min": 165000000,
+      "max": 825000000
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 165000000,
+      "max": 825000000
+     },
+     "AP": {
+      "min": 165000000,
+      "max": 825000000
+     }
+    }
+   },
+   "of_which": [
+    {
+     "id": "payroll",
+     "label": "of which staff payroll (27 distinct team figures x 24 months, not added)",
+     "formula_text": "sum of launch-stage monthly cost per distinct paid or outsourced team x 24 months",
+     "fact_ids": [
+      "WS4-041",
+      "WS4-051",
+      "WS4-037",
+      "WS4-038",
+      "WS4-049",
+      "WS4-043",
+      "WS4-041",
+      "WS4-051",
+      "WS4-035",
+      "WS4-046",
+      "WS4-031",
+      "WS4-047",
+      "WS4-028",
+      "WS4-042",
+      "WS4-045",
+      "WS4-020",
+      "WS4-031",
+      "WS4-027",
+      "WS4-040",
+      "WS4-051",
+      "WS4-010",
+      "WS4-013",
+      "WS4-029",
+      "WS4-042",
+      "WS4-039",
+      "WS4-050",
+      "WS4-031",
+      "WS4-048",
+      "WS4-034",
+      "WS4-044",
+      "WS4-052"
+     ],
+     "by": {
+      "recognition": {
+       "TG": {
+        "min": 144908280,
+        "max": 271038240
+       },
+       "AP": {
+        "min": 144908280,
+        "max": 271038240
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 144908280,
+        "max": 271038240
+       },
+       "AP": {
+        "min": 144908280,
+        "max": 271038240
+       }
+      }
+     },
+     "indicative": false,
+     "added": false,
+     "cover": "staff payroll",
+     "base": {
+      "recognition": {
+       "TG": {
+        "min": 87823200.0,
+        "max": 164265600.0
+       },
+       "AP": {
+        "min": 87823200.0,
+        "max": 164265600.0
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 87823200.0,
+        "max": 164265600.0
+       },
+       "AP": {
+        "min": 87823200.0,
+        "max": 164265600.0
+       }
+      }
+     }
+    },
+    {
+     "id": "compliance",
+     "label": "of which annual compliance, audit and filings x 2 (not added)",
+     "formula_text": "cost:c-annual x 2",
+     "fact_ids": [
+      "WS9-200"
+     ],
+     "by": {
+      "recognition": {
+       "TG": {
+        "min": 990000,
+        "max": 3960000
+       },
+       "AP": {
+        "min": 990000,
+        "max": 3960000
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 990000,
+        "max": 3960000
+       },
+       "AP": {
+        "min": 990000,
+        "max": 3960000
+       }
+      }
+     },
+     "indicative": false,
+     "added": false,
+     "cover": "annual compliance",
+     "base": {
+      "recognition": {
+       "TG": {
+        "min": 600000.0,
+        "max": 2400000.0
+       },
+       "AP": {
+        "min": 600000.0,
+        "max": 2400000.0
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 600000.0,
+        "max": 2400000.0
+       },
+       "AP": {
+        "min": 600000.0,
+        "max": 2400000.0
+       }
+      }
+     }
+    }
+   ],
+   "base": {
+    "recognition": {
+     "TG": {
+      "min": 100000000.0,
+      "max": 500000000.0
+     },
+     "AP": {
+      "min": 100000000.0,
+      "max": 500000000.0
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 100000000.0,
+      "max": 500000000.0
+     },
+     "AP": {
+      "min": 100000000.0,
+      "max": 500000000.0
+     }
+    }
+   }
+  },
+  {
+   "id": "campaign",
+   "label": "Party's central election campaign",
+   "description": "Publicity, travel and support run by the party centre, apart from what candidates spend.",
+   "formula_text": "cost:recognition (min-max)",
+   "assumption": "Party-level central campaign band from WS5-043 for a partial slate; it is not scaled with the number of seats contested because no source gives that scaling.",
+   "fact_ids": [
+    "WS5-043"
+   ],
+   "trust_floor": "B",
+   "is_estimate": true,
+   "by": {
+    "recognition": {
+     "TG": {
+      "min": 330000000,
+      "max": 1485000000
+     },
+     "AP": {
+      "min": 330000000,
+      "max": 1485000000
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 330000000,
+      "max": 1485000000
+     },
+     "AP": {
+      "min": 330000000,
+      "max": 1485000000
+     }
+    }
+   },
+   "of_which": [
+    {
+     "id": "cat-publicity",
+     "label": "of which publicity (indicative 53%)",
+     "formula_text": "cost:recognition x category share (WS5-016: publicity / 3766 crore total)",
+     "fact_ids": [
+      "WS5-016",
+      "WS5-043"
+     ],
+     "by": {
+      "recognition": {
+       "TG": {
+        "min": 175979554,
+        "max": 791907993
+       },
+       "AP": {
+        "min": 175979554,
+        "max": 791907993
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 175979554,
+        "max": 791907993
+       },
+       "AP": {
+        "min": 175979554,
+        "max": 791907993
+       }
+      }
+     },
+     "indicative": true,
+     "added": false,
+     "cover": null,
+     "base": {
+      "recognition": {
+       "TG": {
+        "min": 106654275.09,
+        "max": 479944237.92
+       },
+       "AP": {
+        "min": 106654275.09,
+        "max": 479944237.92
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 106654275.09,
+        "max": 479944237.92
+       },
+       "AP": {
+        "min": 106654275.09,
+        "max": 479944237.92
+       }
+      }
+     }
+    },
+    {
+     "id": "cat-travel",
+     "label": "of which travel (indicative 21%)",
+     "formula_text": "cost:recognition x category share (WS5-016: travel / 3766 crore total)",
+     "fact_ids": [
+      "WS5-016",
+      "WS5-043"
+     ],
+     "by": {
+      "recognition": {
+       "TG": {
+        "min": 69697823,
+        "max": 313640202
+       },
+       "AP": {
+        "min": 69697823,
+        "max": 313640202
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 69697823,
+        "max": 313640202
+       },
+       "AP": {
+        "min": 69697823,
+        "max": 313640202
+       }
+      }
+     },
+     "indicative": true,
+     "added": false,
+     "cover": null,
+     "base": {
+      "recognition": {
+       "TG": {
+        "min": 42241104.62,
+        "max": 190084970.79
+       },
+       "AP": {
+        "min": 42241104.62,
+        "max": 190084970.79
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 42241104.62,
+        "max": 190084970.79
+       },
+       "AP": {
+        "min": 42241104.62,
+        "max": 190084970.79
+       }
+      }
+     }
+    },
+    {
+     "id": "cat-transfers-to-candidates",
+     "label": "of which transfers to candidates (indicative 11%)",
+     "formula_text": "cost:recognition x category share (WS5-016: transfers to candidates / 3766 crore total)",
+     "fact_ids": [
+      "WS5-016",
+      "WS5-043"
+     ],
+     "by": {
+      "recognition": {
+       "TG": {
+        "min": 35243229,
+        "max": 158594530
+       },
+       "AP": {
+        "min": 35243229,
+        "max": 158594530
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 35243229,
+        "max": 158594530
+       },
+       "AP": {
+        "min": 35243229,
+        "max": 158594530
+       }
+      }
+     },
+     "indicative": true,
+     "added": false,
+     "cover": null,
+     "base": {
+      "recognition": {
+       "TG": {
+        "min": 21359532.66,
+        "max": 96117896.97
+       },
+       "AP": {
+        "min": 21359532.66,
+        "max": 96117896.97
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 21359532.66,
+        "max": 96117896.97
+       },
+       "AP": {
+        "min": 21359532.66,
+        "max": 96117896.97
+       }
+      }
+     }
+    },
+    {
+     "id": "cat-other",
+     "label": "of which other (indicative 15%)",
+     "formula_text": "cost:recognition x category share (WS5-016: other / 3766 crore total)",
+     "fact_ids": [
+      "WS5-016",
+      "WS5-043"
+     ],
+     "by": {
+      "recognition": {
+       "TG": {
+        "min": 49079395,
+        "max": 220857276
+       },
+       "AP": {
+        "min": 49079395,
+        "max": 220857276
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 49079395,
+        "max": 220857276
+       },
+       "AP": {
+        "min": 49079395,
+        "max": 220857276
+       }
+      }
+     },
+     "indicative": true,
+     "added": false,
+     "cover": null,
+     "base": {
+      "recognition": {
+       "TG": {
+        "min": 29745087.63,
+        "max": 133852894.32
+       },
+       "AP": {
+        "min": 29745087.63,
+        "max": 133852894.32
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 29745087.63,
+        "max": 133852894.32
+       },
+       "AP": {
+        "min": 29745087.63,
+        "max": 133852894.32
+       }
+      }
+     }
+    },
+    {
+     "id": "election-staff",
+     "label": "of which election-period staff surge (27 team figures x 3 months, not added)",
+     "formula_text": "sum of election-stage monthly cost per distinct paid or outsourced team x 3 months",
+     "fact_ids": [
+      "WS4-041",
+      "WS4-051",
+      "WS4-037",
+      "WS4-038",
+      "WS4-049",
+      "WS4-043",
+      "WS4-041",
+      "WS4-051",
+      "WS4-035",
+      "WS4-046",
+      "WS4-031",
+      "WS4-047",
+      "WS4-028",
+      "WS4-042",
+      "WS4-045",
+      "WS4-020",
+      "WS4-031",
+      "WS4-027",
+      "WS4-040",
+      "WS4-051",
+      "WS4-010",
+      "WS4-013",
+      "WS4-029",
+      "WS4-042",
+      "WS4-039",
+      "WS4-050",
+      "WS4-031",
+      "WS4-048",
+      "WS4-034",
+      "WS4-044",
+      "WS4-052"
+     ],
+     "by": {
+      "recognition": {
+       "TG": {
+        "min": 87825870,
+        "max": 229139460
+       },
+       "AP": {
+        "min": 87825870,
+        "max": 229139460
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 87825870,
+        "max": 229139460
+       },
+       "AP": {
+        "min": 87825870,
+        "max": 229139460
+       }
+      }
+     },
+     "indicative": false,
+     "added": false,
+     "cover": "election staff surge",
+     "base": {
+      "recognition": {
+       "TG": {
+        "min": 53227800.0,
+        "max": 138872400.0
+       },
+       "AP": {
+        "min": 53227800.0,
+        "max": 138872400.0
+       }
+      },
+      "full-slate": {
+       "TG": {
+        "min": 53227800.0,
+        "max": 138872400.0
+       },
+       "AP": {
+        "min": 53227800.0,
+        "max": 138872400.0
+       }
+      }
+     }
+    }
+   ],
+   "base": {
+    "recognition": {
+     "TG": {
+      "min": 200000000.0,
+      "max": 900000000.0
+     },
+     "AP": {
+      "min": 200000000.0,
+      "max": 900000000.0
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 200000000.0,
+      "max": 900000000.0
+     },
+     "AP": {
+      "min": 200000000.0,
+      "max": 900000000.0
+     }
+    }
+   }
+  },
+  {
+   "id": "candidates",
+   "label": "Candidates' own campaigns at the legal cap",
+   "description": "What the party's candidates may lawfully spend themselves, up to the Election Commission cap.",
+   "formula_text": "recognition: 30-60 Assembly seats x Rs 40 lakh; full slate: Assembly seats x Rs 40 lakh + Lok Sabha seats x Rs 95 lakh",
+   "assumption": "30-60 seats at the legal cap of Rs 40 lakh each (WS5-043). Candidates may spend less; reported real spend is far higher (see context). The buffered figure exceeds the per-candidate legal cap (Rs 40 lakh) and covers party-side support for candidates, not more declared candidate spending. Every Assembly seat at the Assembly cap plus every Lok Sabha seat at the Lok Sabha cap (WS5-021); equals WS2-017/018.",
+   "fact_ids": [
+    "WS5-021",
+    "WS5-043",
+    "WS3-001",
+    "WS3-002",
+    "WS3-003",
+    "WS3-005",
+    "WS2-017",
+    "WS2-018"
+   ],
+   "trust_floor": "C",
+   "is_estimate": true,
+   "by": {
+    "recognition": {
+     "TG": {
+      "min": 198000000,
+      "max": 396000000
+     },
+     "AP": {
+      "min": 198000000,
+      "max": 396000000
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 1051875000,
+      "max": 1051875000
+     },
+     "AP": {
+      "min": 1546875000,
+      "max": 1546875000
+     }
+    }
+   },
+   "of_which": [],
+   "base": {
+    "recognition": {
+     "TG": {
+      "min": 120000000.0,
+      "max": 240000000.0
+     },
+     "AP": {
+      "min": 120000000.0,
+      "max": 240000000.0
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 637500000.0,
+      "max": 637500000.0
+     },
+     "AP": {
+      "min": 937500000.0,
+      "max": 937500000.0
+     }
+    }
+   }
+  },
+  {
+   "id": "deposits",
+   "label": "Security deposits for candidates",
+   "description": "Money each candidate must deposit with the nomination.",
+   "formula_text": "recognition: seats x Assembly deposit; full slate: Assembly seats x Assembly deposit + Lok Sabha seats x Lok Sabha deposit",
+   "assumption": "Security deposit at the general-category rate for every seat contested; SC/ST rates are half. Cash needed up front; not counted inside the legal expenditure cap.",
+   "fact_ids": [
+    "WS2-015",
+    "WS2-014",
+    "WS2-019",
+    "WS3-001",
+    "WS3-002",
+    "WS3-003",
+    "WS3-005"
+   ],
+   "trust_floor": "C",
+   "is_estimate": true,
+   "by": {
+    "recognition": {
+     "TG": {
+      "min": 495000,
+      "max": 990000
+     },
+     "AP": {
+      "min": 495000,
+      "max": 990000
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 2664750,
+      "max": 2664750
+     },
+     "AP": {
+      "min": 3918750,
+      "max": 3918750
+     }
+    }
+   },
+   "of_which": [],
+   "base": {
+    "recognition": {
+     "TG": {
+      "min": 300000.0,
+      "max": 600000.0
+     },
+     "AP": {
+      "min": 300000.0,
+      "max": 600000.0
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 1615000.0,
+      "max": 1615000.0
+     },
+     "AP": {
+      "min": 2375000.0,
+      "max": 2375000.0
+     }
+    }
+   }
+  },
+  {
+   "id": "election-compliance",
+   "label": "Election-time compliance and filings",
+   "description": "Expenditure accounts, candidate affidavits, agents and legal filings during the election.",
+   "formula_text": "cost:c-election (min-max)",
+   "assumption": "Same in both states and both scenarios; not scaled with the number of candidates.",
+   "fact_ids": [
+    "WS9-201"
+   ],
+   "trust_floor": "C",
+   "is_estimate": true,
+   "by": {
+    "recognition": {
+     "TG": {
+      "min": 4950000,
+      "max": 15675000
+     },
+     "AP": {
+      "min": 4950000,
+      "max": 15675000
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 4950000,
+      "max": 15675000
+     },
+     "AP": {
+      "min": 4950000,
+      "max": 15675000
+     }
+    }
+   },
+   "of_which": [],
+   "base": {
+    "recognition": {
+     "TG": {
+      "min": 3000000.0,
+      "max": 9500000.0
+     },
+     "AP": {
+      "min": 3000000.0,
+      "max": 9500000.0
+     }
+    },
+    "full-slate": {
+     "TG": {
+      "min": 3000000.0,
+      "max": 9500000.0
+     },
+     "AP": {
+      "min": 3000000.0,
+      "max": 9500000.0
+     }
+    }
+   }
+  }
+ ],
+ "totals": {
+  "recognition": {
+   "TG": {
+    "min": 698940000,
+    "max": 2723985000
+   },
+   "AP": {
+    "min": 698940000,
+    "max": 2723985000
+   }
+  },
+  "full-slate": {
+   "TG": {
+    "min": 1554984750,
+    "max": 3381534750
+   },
+   "AP": {
+    "min": 2051238750,
+    "max": 3877788750
+   }
+  }
+ },
+ "totals_base": {
+  "recognition": {
+   "TG": {
+    "min": 423600000.0,
+    "max": 1650900000.0
+   },
+   "AP": {
+    "min": 423600000.0,
+    "max": 1650900000.0
+   }
+  },
+  "full-slate": {
+   "TG": {
+    "min": 942415000.0,
+    "max": 2049415000.0
+   },
+   "AP": {
+    "min": 1243175000.0,
+    "max": 2350175000.0
+   }
+  }
+ },
+ "uplift": {
+  "rate": 0.65,
+  "assumption": "65% planning buffer on every sourced estimate, set by the client, because real spending runs far above declared and sourced figures.",
+  "applies_to": "lines, of_which and totals; context is unbuffered"
+ },
+ "trust_floor": "C",
+ "checks": [],
+ "context": {
+  "win_power": {
+   "min": 9000000000.0,
+   "max": 44000000000.0,
+   "note": "Reported-spend scenario to win power (60-88 seats), not a plan. A central add-on of Rs 100-330 crore (WS5-011, WS5-019) is excluded from this band.",
+   "fact_ids": [
+    "WS5-044"
+   ],
+   "added": false
+  },
+  "reported_spend_per_candidate": {
+   "text": "Reported real spend per competitive Telangana Assembly candidate is Rs 15-50 crore, far above the legal cap; the plan above counts only the legal cap.",
+   "min_crore": 15,
+   "max_crore": 50,
+   "fact_ids": [
+    "WS5-024",
+    "WS5-025"
+   ]
+  },
+  "benchmarks": {
+   "spent": [
+    {
+     "label": "TVK, Tamil Nadu Assembly 2026 (first election)",
+     "crore": 19.8,
+     "fact_id": "WS5-039"
+    },
+    {
+     "label": "YSRCP, Andhra Pradesh 2019 (Assembly + Lok Sabha)",
+     "crore": 85.65,
+     "fact_id": "WS5-017"
+    },
+    {
+     "label": "TDP, Andhra Pradesh 2019 (Assembly + Lok Sabha)",
+     "crore": 77.75,
+     "fact_id": "WS5-018"
+    },
+    {
+     "label": "BRS, Telangana Assembly 2023",
+     "crore": 175.19,
+     "fact_id": "WS5-019"
+    }
+   ],
+   "income": [
+    {
+     "label": "Jana Sena FY2024-25 income",
+     "crore": 64.107,
+     "fact_id": "WS5-034"
+    },
+    {
+     "label": "TDP FY2024-25 income",
+     "crore": 228.315,
+     "fact_id": "WS5-031"
+    },
+    {
+     "label": "YSRCP FY2024-25 income",
+     "crore": 140.386,
+     "fact_id": "WS5-032"
+    },
+    {
+     "label": "BRS FY2024-25 income",
+     "crore": 123.675,
+     "fact_id": "WS5-033"
+    }
+   ]
+  }
+ },
+ "gaps": [
+  "Office rent, utilities and vehicles",
+  "Cost of one rally or public meeting",
+  "Booth-day logistics per booth",
+  "Membership drive unit cost (per member enrolled)",
+  "Technology stack cost (website, app, CRM) beyond staff pay"
+ ],
+ "assumptions": {
+  "running": "Two years of the lean-party running cost (symbol/office upkeep band per year from WS5-042) multiplied by 2; the band assumes a lean new party at 20-100 percent of a mature party's administrative cost.",
+  "campaign": "Party-level central campaign band from WS5-043 for a partial slate; it is not scaled with the number of seats contested because no source gives that scaling.",
+  "candidates_recognition": "30-60 seats at the legal cap of Rs 40 lakh each (WS5-043). Candidates may spend less; reported real spend is far higher (see context). The buffered figure exceeds the per-candidate legal cap (Rs 40 lakh) and covers party-side support for candidates, not more declared candidate spending.",
+  "candidates_full": "Every Assembly seat at the Assembly cap plus every Lok Sabha seat at the Lok Sabha cap (WS5-021); equals WS2-017/018.",
+  "deposits": "Security deposit at the general-category rate for every seat contested; SC/ST rates are half. Cash needed up front; not counted inside the legal expenditure cap.",
+  "payroll": "Monthly staff cost per role is the launch-stage figure for the whole team in that role; figures shared by roles with the same supporting fact and the same range are counted once. Volunteers and office-bearers carry no pay."
+ }
+}

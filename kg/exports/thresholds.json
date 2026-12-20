@@ -97,8 +97,8 @@
    "phase:symbol"
   ],
   "applies_to": [
-   "body:lok-sabha",
-   "body:assembly"
+   "body:assembly",
+   "body:lok-sabha"
   ],
   "law_ids": [
    "law:symbols-order-para-10b"
@@ -239,8 +239,8 @@
    "phase:recognition"
   ],
   "applies_to": [
-   "body:assembly",
-   "body:lok-sabha"
+   "body:lok-sabha",
+   "body:assembly"
   ],
   "law_ids": [
    "law:symbols-order-para-6a"

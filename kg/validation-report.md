@@ -65,6 +65,7 @@ Trust verdicts applied to 360 sources; 17 on default tier.
 | Requirements marked verified=false | info | 0 |
 | Requirements without a filed_by role | info | 11 |
 | Requirements with unparseable fee or pro cost (raw text kept) | info | 5 |
+| budget check | warn | 0 |
 
 ### Facts excluded (no URL and not estimate / superseded / tier X) (164)
 

@@ -1,14 +1,16 @@
 import { CalendarClock, ClipboardCheck, FileSignature, Landmark, Newspaper, ScrollText, Search, Stamp } from 'lucide-react'
 import type { ComponentType } from 'react'
-import { BentoGrid, BentoTile } from '@/components/BentoGrid'
+import { BentoGrid, SPAN } from '@/components/BentoGrid'
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
+import { DetailCard, factDetail, type DetailContent } from '@/components/DetailDialog'
+import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
 import { SectionHeader } from '@/components/SectionHeader'
 import { StatTile } from '@/components/StatTile'
 import { TrustBadge } from '@/components/TrustBadge'
 import { Badge } from '@/components/ui/badge'
 import { useAppState } from '@/hooks/useAppState'
-import { formatINR, getFact, getThreshold, thresholdValue, type StateCode } from '@/lib/data'
+import { formatINR, getFact, getThreshold, STATE_NAME, thresholdValue, type StateCode, type Threshold } from '@/lib/data'
 import { cn } from '@/lib/utils'
 
 const val = (id: string) => getFact(id)?.value ?? ''
@@ -46,6 +48,29 @@ const MCC = [
 ]
 const BENEFITS = ['WS1-043', 'WS1-044', 'WS1-045', 'WS1-046', 'WS1-047']
 
+const CARD = 'rounded-2xl border bg-card p-5 text-card-foreground shadow-card dark:shadow-none'
+const TILE = `${SPAN.md} ${CARD} md:p-6`
+
+/** Detail content for a threshold: rule, value for both states, caveat, law references and facts. */
+function thresholdDetail(t: Threshold, state: StateCode): DetailContent {
+  const other: StateCode = state === 'TG' ? 'AP' : 'TG'
+  return {
+    title: t.label,
+    eyebrow: 'Threshold',
+    summary: t.rule,
+    factIds: t.fact_ids,
+    sections: [
+      {
+        heading: 'Value',
+        body: <ul className="list-disc space-y-1 pl-4">{[state, other].map((s) => <li key={s}><strong>{STATE_NAME[s]}:</strong> {String(thresholdValue(t, s))} {t.unit}</li>)}</ul>,
+      },
+      { heading: 'Rule', body: <p>{t.rule}</p> },
+      ...(t.caveat ? [{ heading: 'Caveat', body: <p>{t.caveat}</p> }] : []),
+      ...(t.law_ids.length ? [{ heading: 'Law', body: <p>{t.law_ids.join('; ')}</p> }] : []),
+    ],
+  }
+}
+
 function StateTag({ state }: { state: StateCode }) {
   return <Badge variant="outline" className="rounded-full">{state === 'TG' ? 'Telangana' : 'Andhra Pradesh'}</Badge>
 }
@@ -60,9 +85,10 @@ function Register() {
           <StatTile label="Application fee" value={formatINR(num('WS1-010'))} unit="demand draft" factIds={['WS1-010']} size="md">Non-refundable processing fee</StatTile>
           <StatTile label="Realistic time to certificate" value={val('WS1-028')} unit="months" factIds="WS1-028" size="md" tone="feature">Filing to certificate</StatTile>
         </BentoGrid>
+        <Expandable title="Registration steps" description="The seven steps of registering under Sec 29A." className="pt-10">
         <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4" aria-label="Registration steps">
           {STEPS.map((s, i) => (
-            <li key={s.title} className="flex flex-col gap-2 rounded-2xl border bg-card p-5 shadow-card dark:shadow-none">
+            <DetailCard as="li" key={s.title} className={CARD} detail={factDetail(s.title, s.ids, s.body, `Step ${i + 1}`)}>
               <div className="flex items-center gap-3">
                 <span className="flex size-9 items-center justify-center rounded-full bg-primary font-bold tabular-nums text-primary-foreground">{i + 1}</span>
                 <s.icon className="size-5 text-primary" aria-hidden />
@@ -70,22 +96,25 @@ function Register() {
               <h3 className="text-base font-semibold">{s.title}</h3>
               <p className="text-sm text-muted-foreground">{s.body}</p>
               <div className="mt-auto flex justify-end pt-1"><FactChip ids={s.ids} /></div>
-            </li>
+            </DetailCard>
           ))}
         </ol>
+        </Expandable>
         <h3 className="mb-3 mt-12 text-h3 font-semibold">Document checklist</h3>
+        <Expandable title="Document checklist" description="Everything the application must include." className="pt-10">
         <BentoGrid>
           {CHECKLIST.map((c) => {
             const f = getFact(c.ids[0])
             return (
-              <BentoTile key={c.title} size="md" className="flex flex-col gap-2">
+              <DetailCard key={c.title} className={TILE} detail={factDetail(c.title, c.ids, f?.claim, 'Document checklist')}>
                 <h4 className="font-semibold">{c.title}</h4>
                 <p className="text-sm text-muted-foreground">{f?.claim}</p>
                 <div className="mt-auto flex justify-end"><FactChip ids={c.ids} /></div>
-              </BentoTile>
+              </DetailCard>
             )
           })}
         </BentoGrid>
+        </Expandable>
         <p className="mt-4 max-w-[68ch] text-sm text-muted-foreground">
           Observed delays are longer than the guideline: some applications were still pending after six to twenty-one months, in one case until a High Court order. <FactChip ids={['WS1-023', 'WS1-024', 'WS1-027']} />
         </p>
@@ -103,8 +132,9 @@ function Recognition() {
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <SectionHeader id="recognition" eyebrow="Recognition" title="Symbol and state-party thresholds" lede="Registration gives a party legal existence. A common symbol and state-party status are separate steps with their own tests." />
         <div className="mb-4 flex items-center gap-2 text-sm text-muted-foreground" aria-live="polite">Showing values for <StateTag state={state} /> (change with the TG | AP toggle)</div>
+        <Expandable title="Symbol and state-party thresholds" description="Step 1: common symbol. Step 2: five routes to state-party status." className="pt-10">
         <div className="grid gap-4 lg:grid-cols-3">
-          <div className="rounded-3xl bg-primary p-6 text-primary-foreground lg:col-span-1">
+          <DetailCard className="rounded-3xl bg-primary p-6 text-primary-foreground lg:col-span-1" bodyClassName="gap-0" detail={b ? thresholdDetail(b, state) : { title: 'Common symbol' }}>
             <p className="text-xs font-semibold uppercase tracking-widest opacity-80">Step 1 · Para 10B</p>
             <h3 className="mt-1 text-h3 font-semibold">Common symbol</h3>
             {b && <p className="mt-3 text-4xl font-extrabold tabular-nums">{String(thresholdValue(b, state))}<span className="ml-2 text-base font-medium opacity-80">{b.unit}</span></p>}
@@ -115,7 +145,7 @@ function Recognition() {
               </p>
             )}
             <div className="mt-4 flex justify-end [&_*]:text-primary-foreground">{b && <FactChip ids={[...b.fact_ids, ...(lim?.fact_ids ?? [])]} />}</div>
-          </div>
+          </DetailCard>
           <div className="rounded-3xl border bg-card p-6 shadow-card dark:shadow-none lg:col-span-2">
             <p className="text-xs font-semibold uppercase tracking-widest text-primary">Step 2 · Para 6A</p>
             <h3 className="mt-1 text-h3 font-semibold">State party: any one of five routes</h3>
@@ -124,7 +154,7 @@ function Recognition() {
                 const t = getThreshold(id)
                 if (!t) return null
                 return (
-                  <li key={id} className="flex flex-col gap-1 rounded-2xl bg-muted p-4">
+                  <DetailCard as="li" key={id} className="rounded-2xl bg-muted p-4" bodyClassName="gap-1" detail={thresholdDetail(t, state)}>
                     <span className="text-xs font-semibold text-muted-foreground">{t.rule}</span>
                     <span className="text-lg font-extrabold tabular-nums">{String(thresholdValue(t, state))}{typeof thresholdValue(t, state) === 'number' && <span className="ml-1 text-sm font-medium text-muted-foreground">{t.unit}</span>}</span>
                     <span className="text-sm text-muted-foreground">{t.label}</span>
@@ -132,31 +162,35 @@ function Recognition() {
                       {t.badge ? <ConfidenceBadge kind="reported" /> : <span />}
                       <FactChip ids={t.fact_ids} />
                     </span>
-                  </li>
+                  </DetailCard>
                 )
               })}
             </ul>
           </div>
         </div>
+        </Expandable>
         <h3 className="mb-3 mt-12 flex items-center gap-2 text-h3 font-semibold"><Landmark className="size-5 text-primary" aria-hidden />What recognition gives a party</h3>
+        <Expandable title="What recognition gives a party" className="pt-10">
         <BentoGrid>
           {BENEFITS.map((id) => {
             const f = getFact(id)
             return (
-              <BentoTile key={id} size="md" className={cn('flex flex-col gap-2')}>
+              <DetailCard key={id} className={cn(TILE)} detail={factDetail('Benefit of recognition', id, f?.claim, 'Recognition')}>
                 <p className="text-sm">{f?.claim}</p>
                 {f && f.value && f.value !== 'text' && <p className="text-sm font-semibold tabular-nums text-primary">{f.value}</p>}
                 <div className="mt-auto flex justify-end"><FactChip ids={id} /></div>
-              </BentoTile>
+              </DetailCard>
             )
           })}
         </BentoGrid>
+        </Expandable>
         <h3 className="mb-3 mt-12 text-h3 font-semibold">What changes once the Model Code of Conduct applies</h3>
+        <Expandable title="Model Code of Conduct" className="pt-10">
         <BentoGrid>
           {MCC.map((m) => {
             const f = getFact(m.id)
             return (
-              <BentoTile key={m.id} size="lg" className="flex flex-col gap-2">
+              <DetailCard key={m.id} className={`${SPAN.lg} ${CARD} md:p-6`} detail={factDetail(m.title, m.id, f?.notes?.split(' | ')[0], 'Model Code of Conduct')}>
                 <h4 className="font-semibold">{m.title}</h4>
                 <p className="text-sm">{f?.claim}</p>
                 <p className="text-sm text-muted-foreground">{f?.notes?.split(' | ')[0]}</p>
@@ -167,14 +201,15 @@ function Recognition() {
                   </span>
                   <FactChip ids={m.id} />
                 </div>
-              </BentoTile>
+              </DetailCard>
             )
           })}
-          <BentoTile size="full" className="flex flex-wrap items-center justify-between gap-2 text-sm">
+          <div className={`${SPAN.full} ${CARD} flex flex-wrap items-center justify-between gap-2 text-sm`}>
             <p>The MCC is not a statute. Breaches are pursued through ECI directions and election-law offences, for example RP Act s.125 (promoting enmity): {getFact('WS7-039')?.value}.</p>
             <FactChip ids={['WS7-039']} />
-          </BentoTile>
+          </div>
         </BentoGrid>
+        </Expandable>
         <p className="mt-4 max-w-[68ch] text-sm text-muted-foreground">Precedents: Jana Sena in AP and TVK in Tamil Nadu were recognised after their first elections (reported). <FactChip ids={['WS1-055', 'WS1-056']} /></p>
       </div>
     </section>

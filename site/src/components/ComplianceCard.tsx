@@ -23,7 +23,7 @@ export function SeverityBadge({ severity }: { severity: keyof typeof SEVERITY_LA
 const JUNK_NOTE = /^(optional|gap|general knowledge|not (re-)?opened|not recorded)$/i
 
 /** One requirement: form, authority, legal basis, due, fees, how to get it, penalty, sources. Tolerates empty fields. */
-export function ComplianceCard({ req }: { req: Requirement }) {
+export function ComplianceCard({ req, inDialog = false }: { req: Requirement; inDialog?: boolean }) {
   const phase = getPhase(req.phase)
   const href = portalHref(req.portal_url)
   const authority = authorityGroup(req.authority) === 'Not specified' ? 'Authority not specified' : req.authority
@@ -36,13 +36,13 @@ export function ComplianceCard({ req }: { req: Requirement }) {
   const unverified = (req.unverified_notes ?? []).filter((s) => s?.trim())
   const filers = (req.filed_by ?? []).map((id) => ({ id, role: getRole(id) }))
   const id = slug(req.id)
-  const detailsId = `details-${id}`
+  const detailsId = `${inDialog ? "dlg-" : ""}details-${id}`
   // A #req-… deep link to this card opens its details.
   const linked = () => {
     if (typeof location === 'undefined') return false
     try { return decodeURIComponent(location.hash.slice(1)) === id } catch { return false }
   }
-  const [open, setOpen] = useState(linked)
+  const [open, setOpen] = useState(() => inDialog || linked())
   useEffect(() => {
     const onHash = () => { if (linked()) setOpen(true) }
     window.addEventListener('hashchange', onHash)
@@ -50,7 +50,7 @@ export function ComplianceCard({ req }: { req: Requirement }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id])
   return (
-    <article id={id} tabIndex={-1} className="flex flex-col gap-3 rounded-2xl border bg-card p-5 text-card-foreground shadow-card outline-none transition-shadow duration-150 hover:shadow-hover focus-visible:ring-2 focus-visible:ring-ring target:ring-2 target:ring-ring dark:shadow-none">
+    <article id={inDialog ? undefined : id} tabIndex={-1} className="flex flex-col gap-3 rounded-2xl border bg-card p-5 text-card-foreground shadow-card outline-none transition-shadow duration-150 hover:shadow-hover focus-visible:ring-2 focus-visible:ring-ring target:ring-2 target:ring-ring dark:shadow-none">
       <header className="space-y-2">
         <div className="flex flex-wrap items-center gap-1.5">
           <Badge variant="secondary" className="rounded-full">{categoryOf(req)}</Badge>
@@ -76,7 +76,7 @@ export function ComplianceCard({ req }: { req: Requirement }) {
         onClick={() => setOpen((o) => !o)}
         className="group flex min-h-11 w-full items-center justify-between rounded-xl border px-3 text-sm font-semibold hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring"
       >
-        Details
+        {inDialog && open ? 'Hide details' : 'Details'}
         <ChevronDown className={cn('size-4 transition-transform duration-250', open && 'rotate-180')} aria-hidden />
       </button>
 

@@ -67,6 +67,7 @@ function expected(list: Role[], stage: Stage, state: State) {
   let costed = 0
   let paid = 0
   let withHc = 0
+  const groups = new Set<string>()
   const byKind: Record<Kind, [number, number] | null> = { paid: null, volunteer: null, 'office-bearer': null, outsourced: null }
   for (const r of list) {
     const h = hcOf(r, stage, state)
@@ -79,7 +80,10 @@ function expected(list: Role[], stage: Stage, state: State) {
     paid++
     const c = r.monthly_cost_inr && !('raw' in r.monthly_cost_inr) ? r.monthly_cost_inr[stage] : null
     if (c) {
-      pay = add(pay, [c.min, c.max])
+      // one team figure copied onto several roles (shared_cost_group) is counted once per sum
+      const grp = (r as { shared_cost_group?: string | null }).shared_cost_group
+      if (!grp || !groups.has(grp)) pay = add(pay, [c.min, c.max])
+      if (grp) groups.add(grp)
       costed++
     }
   }
@@ -1173,5 +1177,113 @@ describe('RolePanel', () => {
     const r = ROLES[5]
     const c = panelFor(r)
     expect(byName(c, 'a', 'Show in hierarchy').getAttribute('href')).toBe(`#${slug(r.id)}`)
+  })
+})
+
+// =====================================================================
+describe('shared_cost_group: one team figure counted once in payroll', () => {
+  const grpOf = (r: Role) => (r as { shared_cost_group?: string | null }).shared_cost_group ?? null
+  const shared = ROLES.filter((r) => grpOf(r))
+  const groups = [...new Set(shared.map(grpOf))] as string[]
+  const members = (gid: string) => ROLES.filter((r) => grpOf(r) === gid)
+  const naivePay = (list: Role[], s: Stage) =>
+    list.filter(isPaid).reduce<[number, number] | null>((a, r) => {
+      const c = r.monthly_cost_inr && !('raw' in r.monthly_cost_inr) ? r.monthly_cost_inr[s] : null
+      return c ? add(a, [c.min, c.max]) : a
+    }, null)
+
+  it('data: the four groups are content-writer/graphic-designer/video-editor, data-analyst/war-room-lead, district-handler/social-media-manager, web-dev/ux-designer', () => {
+    const sets = groups.map((gid) => members(gid).map((r) => r.id.replace('role:', '')).sort().join('/')).sort()
+    expect(sets).toEqual([
+      'content-writer/graphic-designer/video-editor',
+      'data-analyst/war-room-lead',
+      'district-handler/social-media-manager',
+      'ux-designer/web-dev',
+    ])
+  })
+
+  it('data: members of a group carry the same cost per stage, sit in one team, and are paid', () => {
+    for (const gid of groups) {
+      const ms = members(gid)
+      expect(new Set(ms.map((r) => r.team)).size, gid).toBe(1)
+      for (const r of ms) expect(isPaid(r), r.id).toBe(true)
+      for (const [s] of STAGES) {
+        const costs = ms.map((r) => JSON.stringify(r.monthly_cost_inr && !('raw' in r.monthly_cost_inr) ? [r.monthly_cost_inr[s]?.min, r.monthly_cost_inr[s]?.max] : null))
+        expect(new Set(costs).size, `${gid} ${s}`).toBe(1)
+      }
+    }
+  })
+
+  it('team payroll differs from the naive sum exactly by the duplicated copies, for each affected team and stage', () => {
+    for (const t of TEAMS) {
+      const list = teamRoles(t.id)
+      for (const [s] of STAGES) {
+        const e = expected(list, s, 'TG')
+        const naive = naivePay(list, s)
+        let dupMin = 0
+        let dupMax = 0
+        for (const gid of groups) {
+          const ms = list.filter((r) => grpOf(r) === gid)
+          const c = ms[0]?.monthly_cost_inr && !('raw' in ms[0].monthly_cost_inr!) ? (ms[0].monthly_cost_inr as Record<Stage, { min: number; max: number } | null>)[s] : null
+          if (ms.length > 1 && c) {
+            dupMin += c.min * (ms.length - 1)
+            dupMax += c.max * (ms.length - 1)
+          }
+        }
+        if (!naive) expect(e.pay).toBeNull()
+        else {
+          expect(e.pay![0]).toBeCloseTo(naive[0] - dupMin, 2)
+          expect(e.pay![1]).toBeCloseTo(naive[1] - dupMax, 2)
+        }
+      }
+    }
+  })
+
+  it('rendered payroll uses the deduplicated sum (team rows + total) and not the naive one', async () => {
+    await renderOrg()
+    const table = sec().querySelector('table')!
+    const affected = TEAMS.filter((t) => teamRoles(t.id).some((r) => grpOf(r)))
+    expect(affected.map((t) => t.id).sort()).toEqual(['team:analysis', 'team:marketing', 'team:technical'])
+    ;[...table.querySelectorAll('tbody tr')].forEach((tr, i) => {
+      const list = teamRoles(TEAMS[i].id)
+      const cell = tr.querySelectorAll('td')[3].textContent ?? ''
+      expectPayroll(cell, expected(list, 'launch', 'TG'))
+      const naive = naivePay(list, 'launch')
+      const e = expected(list, 'launch', 'TG')
+      if (naive && e.pay && (naive[0] !== e.pay[0] || naive[1] !== e.pay[1])) {
+        const naiveText = formatINRRange(naive[0], naive[1])
+        if (naiveText !== formatINRRange(e.pay[0], e.pay[1])) expect(cell).not.toContain(naiveText)
+      }
+    })
+    expectPayroll(table.querySelectorAll('tfoot td')[3].textContent ?? '', expected(ROLES, 'launch', 'TG'))
+  })
+
+  it('"n of m paid roles costed" still counts every shared role, and headcount still adds every role', async () => {
+    await renderOrg()
+    for (const t of TEAMS.filter((x) => teamRoles(x.id).some((r) => grpOf(r)))) {
+      const list = teamRoles(t.id)
+      const paid = list.filter(isPaid)
+      const costed = paid.filter((r) => r.monthly_cost_inr && !('raw' in r.monthly_cost_inr) && r.monthly_cost_inr.launch)
+      const txt = tile(t.id).textContent ?? ''
+      if (costed.length < paid.length) expect(txt).toContain(`${costed.length} of ${paid.length} paid roles costed`)
+      else expect(txt).not.toMatch(/roles costed/)
+      const hc = list.map((r) => hcOf(r, 'launch', 'TG')).filter(Boolean).reduce((a, b) => add(a, b!), null as [number, number] | null)
+      expect(txt).toContain(hc ? fmt(hc) : 'Headcount not set')
+    }
+  })
+
+  it('RoleDetail of each shared role says "shared team figure (with <the others>)"; others do not', () => {
+    for (const r of ROLES) {
+      const c = render(<RolePanel role={r} desktop stage="launch" onClose={() => {}} />).container
+      const gid = grpOf(r)
+      if (gid) {
+        const others = members(gid).filter((x) => x.id !== r.id).map((x) => x.name)
+        expect(c.textContent, r.id).toContain(`Cost is a shared team figure (with ${others.join(', ')}); team totals count it once.`)
+        // the role's own cost row is still its full figure, not a split share
+        const m = (r.monthly_cost_inr as Record<Stage, { min: number; max: number }>).launch
+        expect(c.querySelector('tr[aria-current="true"]')!.querySelectorAll('td')[1].textContent).toBe(formatMoney(m))
+      } else expect(c.textContent, r.id).not.toContain('shared team figure')
+      c.remove()
+    }
   })
 })

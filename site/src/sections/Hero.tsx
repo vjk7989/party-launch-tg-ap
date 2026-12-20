@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Download, TriangleAlert } from 'lucide-react'
+import BudgetSummary from '@/components/BudgetSummary'
 import { FactChip } from '@/components/FactChip'
 import { HeroSlot } from '@/components/HeroSlot'
 import { formatAsOf } from '@/components/Footer'
@@ -38,6 +39,7 @@ export default function Hero() {
   return (
     <section id="top" className="scroll-mt-16 py-16 md:py-24">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
+        <BudgetSummary />
         <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
           <div>
             <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-primary">The answer</p>

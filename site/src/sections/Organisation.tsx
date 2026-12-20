@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Search } from 'lucide-react'
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
+import { Expandable } from '@/components/Expandable'
 import { OrgTree } from '@/components/OrgTree'
 import { ShowInHierarchyContext } from '@/components/RolePanel'
 import { SectionHeader } from '@/components/SectionHeader'
@@ -131,7 +132,7 @@ export default function Organisation() {
             <TeamsView stage={stage} query={query} />
           </TabsContent>
           <TabsContent value="hierarchy">
-            <OrgTree stage={stage} query={query} selectedId={pinned} onSelect={setPinned} />
+            <Expandable title="Organisation hierarchy" description="Every role, who it reports to, and its share of AI-exposed work (estimate)." className="pt-10" render={(m) => <OrgTree stage={stage} query={query} selectedId={pinned} onSelect={setPinned} noIds={m === 'full'} />} />
           </TabsContent>
         </Tabs>
         </ShowInHierarchyContext.Provider>

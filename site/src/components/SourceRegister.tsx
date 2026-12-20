@@ -1,10 +1,12 @@
-import { Fragment, useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { ChevronDown, ChevronRight, ExternalLink, Search } from 'lucide-react'
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
+import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
 import { SectionHeader } from '@/components/SectionHeader'
 import { TrustBadge } from '@/components/TrustBadge'
 import { Button } from '@/components/ui/button'
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import { facts, formatFactValue, getFact, sources, tierCounts, type Source, type Tier } from '@/lib/data'
@@ -62,6 +64,33 @@ function FactList({ s }: { s: Src }) {
   )
 }
 
+const titleBtn = 'rounded-md text-left hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-ring'
+
+function SourceDetail({ s, onClose, opener }: { s: Src | null; onClose: () => void; opener: { current: HTMLElement | null } }) {
+  return (
+    <Dialog open={!!s} onOpenChange={(o) => { if (!o) onClose() }}>
+      <DialogContent onCloseAutoFocus={(e) => { e.preventDefault(); opener.current?.focus() }} className="max-h-[88vh] overflow-y-auto rounded-2xl sm:max-w-2xl">
+        {s && (
+          <>
+            <DialogTitle className="leading-snug">{s.title}</DialogTitle>
+            <DialogDescription>{s.publisher} · {s.domain}</DialogDescription>
+            <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
+              <dt className="text-muted-foreground">Type</dt><dd>{s.type}</dd>
+              <dt className="text-muted-foreground">Trust tier</dt><dd><TrustBadge tier={s.trust_tier} /><p className="mt-1 text-xs text-muted-foreground">{s.trust_reason}</p></dd>
+              <dt className="text-muted-foreground">Link status</dt><dd>{s.link_status ?? 'not checked'}</dd>
+            </dl>
+            <SourceLinks s={s} />
+            <div>
+              <h4 className="text-sm font-semibold">Facts citing this source ({s.facts.length})</h4>
+              <div className="mt-2"><FactList s={s} /></div>
+            </div>
+          </>
+        )}
+      </DialogContent>
+    </Dialog>
+  )
+}
+
 const SECTIONS = [...new Set(facts.map((f) => f.section))].sort()
 const TYPES = [...new Set(sources.map((s) => s.type))].sort()
 
@@ -74,6 +103,8 @@ export default function SourceRegister() {
   const [sort, setSort] = useState<Sort>('trust')
   const [page, setPage] = useState(0)
   const [open, setOpen] = useState<string | null>(null)
+  const [detail, setDetail] = useState<Src | null>(null)
+  const opener = useRef<HTMLElement | null>(null)
 
   const filtered = useMemo(() => {
     const terms = q.toLowerCase().split(/\s+/).filter(Boolean)
@@ -149,12 +180,41 @@ export default function SourceRegister() {
           </label>
         </div>
         <p className="mb-2 text-sm text-muted-foreground" role="status" aria-live="polite">{filtered.length} of {sources.length} sources, {factTotal} facts</p>
+        <Expandable title="Source register" description={`${filtered.length} sources, all columns`} placement="above" className="mt-12" render={(mode) => mode === 'full' ? (
+          <div className="overflow-x-auto rounded-2xl border bg-card">
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHead>Source</TableHead><TableHead>Publisher</TableHead><TableHead>Type</TableHead><TableHead>Trust</TableHead><TableHead>Link status</TableHead><TableHead>Archive</TableHead><TableHead className="text-right">Facts</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {filtered.map(({ s, opened: o }) => (
+                  <TableRow key={s.sid} className="align-top">
+                    <TableCell className="max-w-md whitespace-normal">
+                      <button type="button" onClick={(e) => { opener.current = e.currentTarget; setDetail(s) }} aria-haspopup="dialog" className={titleBtn}>{s.title}</button>
+                      <p className="text-xs text-muted-foreground">{s.domain} · {o ? 'page opened' : 'snippet only'}</p>
+                    </TableCell>
+                    <TableCell className="whitespace-normal">{s.publisher}</TableCell>
+                    <TableCell>{s.type}</TableCell>
+                    <TableCell className="max-w-xs whitespace-normal"><TrustBadge tier={s.trust_tier} /><p className="mt-1 text-xs text-muted-foreground">{s.trust_reason}</p></TableCell>
+                    <TableCell>{s.link_status ?? 'not checked'}</TableCell>
+                    <TableCell>{s.archive_url ? <a href={s.archive_url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-primary hover:underline">Archived <ExternalLink className="size-3.5" aria-hidden /></a> : 'none'}</TableCell>
+                    <TableCell className="text-right tabular-nums">{s.facts.length}</TableCell>
+                  </TableRow>
+                ))}
+                {filtered.length === 0 && <TableRow><TableCell colSpan={7} className="py-8 text-center text-muted-foreground">No sources match.</TableCell></TableRow>}
+              </TableBody>
+            </Table>
+          </div>
+        ) : (
+          <>
         <ul className="space-y-3 md:hidden">
           {visible.map(({ s, opened: o }) => {
             const isOpen = open === s.sid
             return (
               <li key={s.sid} className="rounded-2xl border bg-card p-4">
-                <p className="font-semibold">{s.title}</p>
+                <p className="font-semibold"><button type="button" onClick={(e) => { opener.current = e.currentTarget; setDetail(s) }} aria-haspopup="dialog" className={titleBtn}>{s.title}</button></p>
                 <p className="text-xs text-muted-foreground">{s.publisher} · {s.domain} · {o ? 'page opened' : 'snippet only'}</p>
                 <p className="mt-2 text-sm">{s.type}</p>
                 <div className="mt-2"><TrustBadge tier={s.trust_tier} /><p className="mt-1 text-xs text-muted-foreground">{s.trust_reason}</p></div>
@@ -191,7 +251,7 @@ export default function SourceRegister() {
                         </button>
                       </TableCell>
                       <TableCell className="max-w-md whitespace-normal">
-                        <p className="font-semibold">{s.title}</p>
+                        <p className="font-semibold"><button type="button" onClick={(e) => { opener.current = e.currentTarget; setDetail(s) }} aria-haspopup="dialog" title="Open source detail" className={titleBtn}>{s.title}</button></p>
                         <p className="text-xs text-muted-foreground">{s.publisher} · {s.domain} · {o ? 'page opened' : 'snippet only'}</p>
                         <SourceLinks s={s} />
                       </TableCell>
@@ -217,12 +277,15 @@ export default function SourceRegister() {
             </TableBody>
           </Table>
         </div>
+          </>
+        )} />
         <nav aria-label="Register pages" className="mt-4 flex items-center justify-between gap-2">
           <Button variant="outline" className="min-h-11 rounded-xl" disabled={cur === 0} onClick={() => setPage(cur - 1)}>Previous</Button>
           <span className="text-sm tabular-nums text-muted-foreground">Page {cur + 1} of {pages}</span>
           <Button variant="outline" className="min-h-11 rounded-xl" disabled={cur >= pages - 1} onClick={() => setPage(cur + 1)}>Next</Button>
         </nav>
       </div>
+      <SourceDetail s={detail} onClose={() => setDetail(null)} opener={opener} />
     </section>
   )
 }

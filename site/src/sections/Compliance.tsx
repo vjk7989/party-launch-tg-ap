@@ -3,6 +3,7 @@ import { Search, SlidersHorizontal } from 'lucide-react'
 import { SectionHeader } from '@/components/SectionHeader'
 import { ComplianceCard } from '@/components/ComplianceCard'
 import { ComplianceTable } from '@/components/ComplianceTable'
+import { Expandable } from '@/components/Expandable'
 import { CostRollup } from '@/components/CostRollup'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 import { Button } from '@/components/ui/button'
@@ -180,13 +181,16 @@ export default function Compliance() {
                     )
                   })}
                 </ol>
-                {items.length === 0 ? <Empty /> : <><Grid>{shown.map((r) => <ComplianceCard key={r.id} req={r} />)}</Grid>{showMore}</>}
+                {items.length === 0 ? <Empty /> : <><Expandable title="Compliance requirements" description={`${items.length} requirements (${appState}) with current filters`} placement="above" className="mt-12" render={(mode) => <Grid>{(mode === 'full' ? items : shown).map((r) => <ComplianceCard key={r.id} req={r} inDialog={mode === 'full'} />)}</Grid>} />{showMore}</>}
               </TabsContent>
 
               <TabsContent value="authority" className="mt-4">
                 {items.length === 0 ? <Empty /> : (
-                  <Accordion type="multiple" value={authorityGroups.map(([g]) => g).filter((g) => !closed.includes(g))} onValueChange={(open) => setClosed(authorityGroups.map(([g]) => g).filter((g) => !open.includes(g)))} className="space-y-3">
-                    {authorityGroups.map(([g, rs]) => {
+                  <Expandable title="Requirements by authority" description={`${items.length} requirements grouped by authority`} placement="above" className="mt-12" render={(mode) => {
+                  const groups = mode === 'full' ? groupBy(items, (r) => authorityGroup(r.authority), AUTHORITY_GROUPS) : authorityGroups
+                  return (
+                  <Accordion type="multiple" value={groups.map(([g]) => g).filter((g) => !closed.includes(g))} onValueChange={(open) => setClosed(groups.map(([g]) => g).filter((g) => !open.includes(g)))} className="space-y-3">
+                    {groups.map(([g, rs]) => {
                       const t = totals(rs)
                       return (
                         <AccordionItem key={g} value={g} className="rounded-2xl border bg-card px-4 not-last:border-b">
@@ -198,12 +202,13 @@ export default function Compliance() {
                       )
                     })}
                   </Accordion>
+                  )}} />
                 )}
                 {items.length > 0 && showMore}
               </TabsContent>
 
               <TabsContent value="table" className="mt-4">
-                <ComplianceTable items={sortRequirements(items, sort, dir)} sort={sort} dir={dir} onSort={onSort} />
+                <Expandable title="Compliance table" description={`${items.length} requirements, all columns`} placement="above" className="mt-12" render={() => <ComplianceTable items={sortRequirements(items, sort, dir)} sort={sort} dir={dir} onSort={onSort} />} />
               </TabsContent>
             </Tabs>
           </div>

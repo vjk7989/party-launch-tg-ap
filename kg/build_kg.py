@@ -216,11 +216,12 @@ class Build:
         strip = lambda s: norm(re.sub(r'\(.*?\)', '', s)); used, unmatched = set(), []
         lst = lambda s: [x.strip() for x in re.split(r'[;,]', s) if x.strip()]
         for r in d['roles']:
-            extra, hc, cost, band = [], None, None, None
+            extra, hc, cost, band, csrc = [], None, None, None, None
             f = self.F.get('WS4-' + WS4_ROLE.get(r['id'], ''))
             if f:
-                extra.append(f['id']); val = f['value']
+                extra.append(f['id']); val = f['value']; csrc = f['id']
                 seg = WS4_SEGMENT.get(r['id'])   # one WS4 fact can hold several roles: 'Legal headcount ...; Rs ... . Accounts/CA headcount ...; Rs ...'
+                if seg: csrc += '#' + seg
                 if seg: val = next((x for x in re.split(r'\.\s+(?=[A-Z])', val) if x.startswith(seg)), val)
                 m = re.match(r'(?:.*?headcount|seats)\s*(.*?);\s*(?:monthly\s*)?(.*)$', val, re.S)
                 hp, cp = (m.group(1).split('/'), m.group(2).split('/')) if m else ([], [])
@@ -239,7 +240,7 @@ class Build:
             n = self.node(r['id'], 'Role', r['name'], r['fact_ids'] + extra, name=r['name'], group=r['group'], reports_to=r['reports_to'],
                           responsibilities=r['responsibilities'], headcount=hc, monthly_cost_inr=cost, salary_band=band,
                           team=r['team'], team_label=self.nodes[r['team']]['label'] if r['team'] in self.nodes else None,
-                          cost_kind=r.get('cost_kind'), **{k: r[k] for k in ('headcount_is_estimate', 'headcount_basis', 'cost_basis', 'cost_note', 'headcount_note', 'headcount_rule') if k in r})
+                          cost_kind=r.get('cost_kind'), cost_source=csrc, shared_cost_group=None, **{k: r[k] for k in ('headcount_is_estimate', 'headcount_basis', 'cost_basis', 'cost_note', 'headcount_note', 'headcount_rule') if k in r})
             if r.get('headcount_rule'):
                 ns = [u['note'] for u in self.units.get(r['headcount_rule']['unit'], {}).values() if isinstance(u, dict) and u.get('note')]
                 if ns: n['units_note'] = '; '.join(ns)
@@ -261,8 +262,19 @@ class Build:
             self.edge(r['id'], r['group'], 'MEMBER_OF'); self.edge_reports(r)
         self.info['roles_without_ai'] = unmatched
         self.info['ai_facts_unmatched'] = [f"{f['id']} {f['claim']}" for f in ai.values() if f['id'] not in used]
+        self.share_groups()
         for g in d['groups']:
             self.support(self.nodes[g['id']], [x for n in self.nodes.values() if n['type'] == 'Role' and n['group'] == g['id'] for x in n['fact_ids']])
+
+    def share_groups(self):
+        """A WS4 estimate fact covers a whole team; roles copying the same team figure (same cost source and identical ranges at every stage) share a group, counted once in payroll sums."""
+        g = defaultdict(list)
+        for n in self.nodes.values():
+            if n['type'] == 'Role' and n.get('cost_source') and isinstance(n.get('monthly_cost_inr'), dict) and all(isinstance(v, dict) and 'min' in v for v in n['monthly_cost_inr'].values()):
+                g[(n['cost_source'], tuple((k, v['min'], v['max']) for k, v in sorted(n['monthly_cost_inr'].items())))].append(n)
+        for (src, _), ns in g.items():
+            if len(ns) > 1:
+                for n in ns: n['shared_cost_group'] = src
 
     def edge_reports(self, r):
         if r['reports_to']: self.edge(r['id'], r['reports_to'], 'REPORTS_TO')
@@ -468,6 +480,121 @@ class Build:
         return 'sentiment' if all(self.F[f]['source_type'] == 'social' for f in n['fact_ids']) else 'reported'
 
 
+def build_budget(b):
+    """Plan-to-first-election rollup: every line is computed from KG nodes/facts (formula_text says how); kg/curated/budget.json holds only multipliers, assumptions and benchmark numbers."""
+    cfg = jload(os.path.join(KG, 'curated', 'budget.json'))
+    if not cfg: return None
+    SC, ST = [s_['id'] for s_ in cfg['scenarios']], ('TG', 'AP'); checks = []
+    lakh, crore = 1e5, 1e7
+    cost = lambda i: b.nodes[i]; fv = lambda i: str(b.F[i]['value']) if i in b.F else ''
+    rng = lambda lo, hi: {'min': round(lo, 2), 'max': round(hi, 2)}
+    const = lambda lo, hi: {sc: {st: rng(lo, hi) for st in ST} for sc in SC}   # same in every scenario and state
+    floor = lambda ids: min((b.tier_of(i) for i in ids if i in b.F), key=RANK.get, default=None)   # weakest tier among the facts (b.floor() gives the best)
+    def line(id_, label, desc, formula, assumption, ids, by, ow=()):
+        ids = list(dict.fromkeys(ids)); missing = [i for i in ids if i not in b.F]
+        if missing: checks.append(f'{id_}: fact ids not live: {missing}')
+        if not ids: checks.append(f'{id_}: no fact ids')
+        return {'id': id_, 'label': label, 'description': desc, 'formula_text': formula, 'assumption': assumption, 'fact_ids': [i for i in ids if i in b.F], 'trust_floor': floor(ids), 'is_estimate': True, 'by': by, 'of_which': list(ow)}
+    def ow(id_, label, formula, ids, by, indicative=True, cover=None): return {'id': id_, 'label': label, 'formula_text': formula, 'fact_ids': [i for i in ids if i in b.F], 'by': by, 'indicative': indicative, 'added': False, 'cover': cover}
+    def has_num(num, text):   # whole-number match, tolerant of thousands commas (3,766 / 3766 / 1,23,456); 19.8 does not match 19.81 or 119.8
+        ip, _, fp = f'{num:.6f}'.rstrip('0').rstrip('.').partition('.')
+        pat = r'(?<![\d.,])' + ',?'.join(ip) + (r'\.' + fp if fp else '') + r'(?!\d|\.\d)'
+        return bool(re.search(pat, text))
+    ncost = lambda i: (cost(i)['min_inr'], cost(i)['max_inr'])
+    # payroll: launch / election monthly staff cost, identical (same facts and same range) team figures counted once
+    def payroll(stage):
+        seen, lo, hi, ids = set(), 0, 0, []
+        for n in sorted((n for n in b.nodes.values() if n['type'] == 'Role'), key=lambda n: n['id']):
+            c = (n.get('monthly_cost_inr') or {}).get(stage)
+            if n.get('cost_kind') not in ('paid', 'outsourced') or not isinstance(c, dict) or 'min' not in c: continue
+            key = (n['shared_cost_group'], c['min'], c['max']) if n.get('shared_cost_group') else (n['id'],)   # roles copying one team figure count once
+            if key in seen: continue
+            seen.add(key); lo += c['min']; hi += c['max']; ids += [f for f in n['fact_ids'] if f.startswith('WS4-')]
+        return lo, hi, ids, len(seen)
+    pl, ph, pids, pn = payroll('launch'); el, eh, eids, en = payroll('election')
+    # 1 setup
+    f, r_ = ncost('cost:c-formation'), ncost('cost:register')
+    setup = line('setup', 'Registration and legal setup', 'Forming the party, registering it with the Election Commission and the first legal notices and filings.', 'cost:c-formation (min-max)',
+                 'One-off cost, same in both states. The registration fee band overlaps with this band and is shown but not added.', cost('cost:c-formation')['fact_ids'], const(*f),
+                 [ow('register', 'of which ECI registration (overlaps, not added)', 'cost:register (min-max)', cost('cost:register')['fact_ids'], const(*r_))])
+    # 2 running
+    y = cfg['years_of_building']; s_ = ncost('cost:symbol'); ca = ncost('cost:c-annual')
+    running = line('running', f'Running the party organisation for {y} years', 'Headquarters, district units and the core team while the party builds up.', f'cost:symbol (per year) x {y} years',
+                   cfg['assumptions']['running'], cost('cost:symbol')['fact_ids'], const(s_[0] * y, s_[1] * y),
+                   [ow('payroll', f'of which staff payroll ({pn} distinct team figures x 24 months, not added)', f'sum of launch-stage monthly cost per distinct paid or outsourced team x {12 * y} months', pids, const(pl * 12 * y, ph * 12 * y), False, 'staff payroll'),
+                    ow('compliance', f'of which annual compliance, audit and filings x {y} (not added)', f'cost:c-annual x {y}', cost('cost:c-annual')['fact_ids'], const(ca[0] * y, ca[1] * y), False, 'annual compliance')])
+    # 3 campaign
+    rc = ncost('cost:recognition'); sp = cfg['campaign_split']; tot = sp['total_crore']
+    shares = {'publicity': sp['publicity_crore'] / tot, 'travel': sp['travel_crore'] / tot, 'transfers to candidates': sp['candidate_lumpsum_crore'] / tot}
+    shares['other'] = 1 - sum(shares.values())
+    for k, nm in (('publicity_crore', 'publicity'), ('travel_crore', 'travel'), ('candidate_lumpsum_crore', 'lump-sum to candidates')):
+        if not has_num(sp[k], fv(sp['fact_id'])): checks.append(f"campaign split: {sp[k]} not found in {sp['fact_id']} ({nm})")
+    if not has_num(tot, b.raw[sp['fact_id']].get('notes', '')): checks.append(f'campaign split: total {tot:,g} not found in {sp["fact_id"]} notes')
+    mm = int(cfg['election_staff_months'])
+    campaign_ow = [ow('cat-' + slug(k), f'of which {k} (indicative {v * 100:.0f}%)', f"cost:recognition x category share ({sp['fact_id']}: {k} / {tot:g} crore total)", [sp['fact_id']] + cost('cost:recognition')['fact_ids'], const(rc[0] * v, rc[1] * v)) for k, v in shares.items()]
+    campaign_ow.append(ow('election-staff', f'of which election-period staff surge ({en} team figures x {mm} months, not added)', f'sum of election-stage monthly cost per distinct paid or outsourced team x {mm} months', eids, const(el * mm, eh * mm), False, 'election staff surge'))
+    campaign = line('campaign', "Party's central election campaign", 'Publicity, travel and support run by the party centre, apart from what candidates spend.', 'cost:recognition (min-max)', cfg['assumptions']['campaign'], cost('cost:recognition')['fact_ids'], const(*rc), campaign_ow)
+    # 4 candidates + deposits
+    cap = b.F[cfg['candidate_cap_fact']]['value']; ls_cap = float(re.search(r'([\d.]+)\s*lakh\s*\(LS\)', cap).group(1)) * lakh; as_cap = float(re.search(r'([\d.]+)\s*lakh\s*\(Assembly\)', cap).group(1)) * lakh
+    rs = re.search(r'\((\d+)-(\d+) seats', fv(cfg['recognition_seats_fact'])); s_lo, s_hi = int(rs.group(1)), int(rs.group(2))
+    dep = {k: float(re.match(r'[\d.]+', fv(i)).group(0)) for k, i in cfg['deposit_facts'].items()}
+    seats = {k: b.nodes[i]['seats'] for k, i in (('ac', 'body:assembly'), ('ls', 'body:lok-sabha'))}
+    cand, depl = {'recognition': {}, 'full-slate': {}}, {'recognition': {}, 'full-slate': {}}
+    for st in ST:
+        cand['recognition'][st] = rng(s_lo * as_cap, s_hi * as_cap); depl['recognition'][st] = rng(s_lo * dep['assembly'], s_hi * dep['assembly'])
+        full = seats['ac'][st] * as_cap + seats['ls'][st] * ls_cap; cand['full-slate'][st] = rng(full, full)
+        d = seats['ac'][st] * dep['assembly'] + seats['ls'][st] * dep['lok_sabha']; depl['full-slate'][st] = rng(d, d)
+        chk = float(re.match(r'[\d.]+', fv(cfg['full_slate_check_facts'][st])).group(0))
+        if abs(chk - full) > 1: checks.append(f'candidates full-slate {st}: computed {full:,.0f} differs from {cfg["full_slate_check_facts"][st]} ({chk:,.0f})')
+        dv = [float(x) for x in re.findall(r'[\d.]+', fv(cfg['deposit_check_facts'][st]))][0 if st == 'TG' else 1]
+        if abs(dv - d) > 1: checks.append(f'deposits full-slate {st}: computed {d:,.0f} differs from {cfg["deposit_check_facts"][st]} ({dv:,.0f})')
+    cids = [cfg['candidate_cap_fact'], cfg['recognition_seats_fact'], 'WS3-001', 'WS3-002', 'WS3-003', 'WS3-005', 'WS2-017', 'WS2-018']
+    candidates = line('candidates', "Candidates' own campaigns at the legal cap", 'What the party\'s candidates may lawfully spend themselves, up to the Election Commission cap.',
+                      f'recognition: {s_lo}-{s_hi} Assembly seats x Rs {as_cap / lakh:g} lakh; full slate: Assembly seats x Rs {as_cap / lakh:g} lakh + Lok Sabha seats x Rs {ls_cap / lakh:g} lakh', cfg['assumptions']['candidates_recognition'] + ' ' + cfg['assumptions']['candidates_full'], cids, cand)
+    deposits = line('deposits', 'Security deposits for candidates', 'Money each candidate must deposit with the nomination.', 'recognition: seats x Assembly deposit; full slate: Assembly seats x Assembly deposit + Lok Sabha seats x Lok Sabha deposit',
+                    cfg['assumptions']['deposits'], list(cfg['deposit_facts'].values()) + list(dict.fromkeys(cfg['deposit_check_facts'].values())) + [ 'WS3-001', 'WS3-002', 'WS3-003', 'WS3-005'], depl)
+    ec = ncost('cost:c-election')
+    elcomp = line('election-compliance', 'Election-time compliance and filings', 'Expenditure accounts, candidate affidavits, agents and legal filings during the election.', 'cost:c-election (min-max)', 'Same in both states and both scenarios; not scaled with the number of candidates.', cost('cost:c-election')['fact_ids'], const(*ec))
+    lines = [setup, running, campaign, candidates, deposits, elcomp]
+    for l in lines:   # a line can never be smaller than a real (non-indicative) component inside it: raise it and say so
+        raised = {}
+        for o in (o for o in l['of_which'] if not o['indicative']):
+            for sc in SC:
+                for st in ST:
+                    for k in ('min', 'max'):
+                        if o['by'][sc][st][k] > l['by'][sc][st][k]: l['by'][sc][st][k] = o['by'][sc][st][k]; raised.setdefault(o['id'], o['cover'] or o['label'])
+        if raised: l['floor_raised_by'] = sorted(raised); l['formula_text'] += ' (raised to cover ' + ' and '.join(raised.values()) + ')'
+        for o in (o for o in l['of_which'] if not o['indicative']):
+            for sc in SC:
+                for st in ST:
+                    if o['by'][sc][st]['min'] > l['by'][sc][st]['min'] or o['by'][sc][st]['max'] > l['by'][sc][st]['max']: b.err.append(f"budget: {l['id']}/{o['id']} {sc} {st} exceeds its parent line")
+    tsum = lambda key: {sc: {st: rng(sum(l[key][sc][st]['min'] for l in lines), sum(l[key][sc][st]['max'] for l in lines)) for st in ST} for sc in SC}
+    for l in lines:
+        for x in (l, *l['of_which']): x['base'] = x['by']
+    totals_base = tsum('base')
+    mult = 1 + cfg['planning_uplift']   # headline values carry the client's planning buffer; `base` keeps the sourced figure
+    buf = lambda by: {sc: {st: {k: round(v * mult) for k, v in d.items()} for st, d in sts.items()} for sc, sts in by.items()}
+    for l in lines:
+        for x in (l, *l['of_which']): x['by'] = buf(x['base'])
+    totals = tsum('by')
+    for l in lines:   # sanity: of_which that are real splits must fit in the parent
+        for o in l['of_which']:
+            for sc in SC:
+                for st in ST:
+                    if o['by'][sc][st]['max'] > l['by'][sc][st]['max'] * 1.0001 and o['id'] not in ('register',): checks.append(f"{l['id']}/{o['id']} {sc} {st}: max {o['by'][sc][st]['max']:,.0f} exceeds parent {l['by'][sc][st]['max']:,.0f}")
+    for grp in ('spent', 'income'):
+        for it in cfg['benchmarks'][grp]:
+            if not has_num(it['crore'], fv(it['fact_id'])): checks.append(f"benchmark {it['label']}: {it['crore']} not found in {it['fact_id']}")
+    pw = cost(cfg['win_power']['cost_id']); allids = [i for l in lines for i in l['fact_ids']]
+    return {'as_of': str(datetime.date.today()), 'horizon_text': cfg['horizon_text'], 'scenarios': cfg['scenarios'], 'states': list(ST), 'unit': 'INR', 'lines': lines, 'totals': totals, 'totals_base': totals_base, 'uplift': {'rate': cfg['planning_uplift'], 'assumption': cfg['planning_uplift_assumption'], 'applies_to': 'lines, of_which and totals; context is unbuffered'},
+            'trust_floor': floor(allids), 'checks': checks,
+            'context': {'win_power': {'min': pw['min_inr'], 'max': pw['max_inr'], 'note': cfg['win_power']['note'], 'fact_ids': pw['fact_ids'], 'added': False},
+                        'reported_spend_per_candidate': {**{k: cfg['reported_spend_warning'][k] for k in ('text', 'min_crore', 'max_crore', 'fact_ids')}},
+                        'benchmarks': cfg['benchmarks']},
+            'gaps': cfg['gaps'], 'assumptions': cfg['assumptions']}
+
+
+
 # ---------------------------------------------------------------- flat exports
 def export(b):
     of = lambda t: sorted((n for n in b.nodes.values() if n['type'] == t), key=lambda n: n['id'])
@@ -491,6 +618,8 @@ def export(b):
     ex['lessons'] = [rec(n, case_ids=sorted(b.inn[n['id']]['ILLUSTRATES'])) for n in of('Lesson')]
     ex['costs'] = [rec(n) for n in of('CostItem')]
     ex['risks'] = [rec(n, laws=[b.nodes[x]['label'] for x in n['law_ids']]) for n in of('Risk')]
+    bud = build_budget(b)
+    if bud: ex['budget'] = bud; b.warn['budget check'] += bud['checks']
     os.makedirs(os.path.join(KG, 'exports'), exist_ok=True)
     for k, v in ex.items(): jdump(os.path.join(KG, 'exports', k + '.json'), v)
     return ex

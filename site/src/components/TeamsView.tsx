@@ -3,6 +3,7 @@ import { ArrowLeft, BarChart3, ChevronRight, Cpu, Landmark, Megaphone, Scale, Se
 import { AIShareMeter } from '@/components/AIShareMeter'
 import { BentoGrid, BentoTile } from '@/components/BentoGrid'
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
+import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
 import { RoleDetail } from '@/components/RolePanel'
 import { useAppState } from '@/hooks/useAppState'
@@ -158,7 +159,7 @@ function StagingTile({ stage }: { stage: Stage }) {
   const cell = (id: Stage) => cn('p-2 text-right', id === stage && 'bg-accent')
   return (
     <>
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2 pr-10">
         <h3 className="text-sm font-semibold">Staffing by stage, {STATE_NAME[state]} (people; monthly payroll of paid roles)</h3>
         <ConfidenceBadge kind="estimate" />
       </div>
@@ -356,10 +357,11 @@ export function TeamsView({ stage, query }: { stage: Stage; query: string }) {
           </div>
         </BentoTile>
         <BentoTile size="full" className="md:col-span-8 lg:col-span-6">
-          <div aria-live="polite"><StagingTile stage={stage} /></div>
+          <Expandable title="Staffing by stage" description="Headcount per stage and monthly payroll of paid roles, by team."><div aria-live="polite"><StagingTile stage={stage} /></div></Expandable>
         </BentoTile>
         <BentoTile size="full" className="lg:col-span-3">
-          <div className="mb-3 flex items-center justify-between gap-2">
+          <Expandable title="AI exposure extremes" description="The most and least AI-exposed roles, with the share of task time AI could take over (estimate).">
+          <div className="mb-3 flex items-center justify-between gap-2 pr-10">
             <p className="text-sm font-semibold">AI exposure extremes</p>
             <ConfidenceBadge kind="estimate" />
           </div>
@@ -376,6 +378,7 @@ export function TeamsView({ stage, query }: { stage: Stage; query: string }) {
               ) : null,
             )}
           </ul>
+          </Expandable>
         </BentoTile>
         {teams.map((t) => (
           <div key={t.id} className="col-span-12 md:col-span-6 lg:col-span-3">

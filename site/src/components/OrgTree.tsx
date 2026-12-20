@@ -40,9 +40,13 @@ export interface OrgTreeProps {
   /** Pinned role id. When omitted, selection is kept internally. */
   selectedId?: string | null
   onSelect?: (id: string | null) => void
+  /** Full-screen copy: render no element ids / data-role-id, so the inline tree keeps the only ones. */
+  noIds?: boolean
 }
 
-export function OrgTree({ stage = 'launch', query: queryProp, selectedId, onSelect }: OrgTreeProps) {
+export function OrgTree({ stage = 'launch', query: queryProp, selectedId, onSelect, noIds = false }: OrgTreeProps) {
+  const rootRef = useRef<HTMLDivElement>(null)
+  const nodeEl = (id: string) => rootRef.current?.querySelector<HTMLElement>(`[data-tree-node="${id}"]`) ?? null
   const wide = useMedia('(min-width: 1024px)')
   const root = useMemo(() => roleTree(), [])
   const [ownQuery, setOwnQuery] = useState('')
@@ -107,7 +111,7 @@ export function OrgTree({ stage = 'launch', query: queryProp, selectedId, onSele
 
   const focusNode = (id: string) => {
     setFocusId(id)
-    document.getElementById(slug(id))?.focus()
+    nodeEl(id)?.focus()
   }
 
   // Deep link #role-x: clear filters, expand ancestors, pin, focus once rendered.
@@ -137,7 +141,7 @@ export function OrgTree({ stage = 'launch', query: queryProp, selectedId, onSele
   useEffect(() => {
     const id = pendingFocus.current
     if (!id) return
-    const el = document.getElementById(slug(id))
+    const el = nodeEl(id)
     if (!el) return
     pendingFocus.current = null
     el.scrollIntoView({ block: 'center' })
@@ -202,6 +206,7 @@ export function OrgTree({ stage = 'launch', query: queryProp, selectedId, onSele
           onSelect={select}
           onToggle={toggle}
           onFocusItem={setFocusId}
+          noId={noIds}
         />
         {kids.length > 0 && (
           <ul
@@ -264,7 +269,7 @@ export function OrgTree({ stage = 'launch', query: queryProp, selectedId, onSele
       </div>
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start">
-        <div className="min-w-0 rounded-2xl border bg-card p-3 sm:p-4" onKeyDown={onKeyDown}>
+        <div ref={rootRef} className="min-w-0 rounded-2xl border bg-card p-3 sm:p-4" onKeyDown={onKeyDown}>
           {flat.length === 0 ? (
             <p className="text-sm text-muted-foreground">No role matches.</p>
           ) : (

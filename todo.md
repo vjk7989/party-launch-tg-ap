@@ -56,4 +56,12 @@
 - Site: audit P0/P1 wave 1 + flaky deep-link test (timer leak in useHashTarget) [x]
 - Site: audit P1-4/P1-5/P1-6 (org tree clipping, stray tiles, MCC/booth math/backend team/consultancy) [x]
 - Regenerate PDF (68 pp, ch.13 by team, generated staffing tables, status badges, link stats) + artifact, deploy, verify live [x] commit 1c7bdc2
+- KG: budget model export (budget.json): setup, running, campaign, candidates, deposits, election compliance; of_which, context, gaps; payroll dedup by shared_cost_group [x]
+- KG: operational budget with 65% planning buffer (base + buffered, totals_base), context unbuffered [x] kg/tests 385
+- Site: Operational budget answer at the top (total, where it goes, base toggle, detail dialogs, context, gaps) [x]
+- Site: Expandable full-screen button on every chart/table block; DetailDialog on every tile, phase, threshold, MCC, route, case, lesson, source, requirement row [x] 551 tests
+- Site: white-and-blue palette from the "Party brief" design system [x]
+- Design system artifact "Party brief" (tokens, README, cover) [x]
+- Pitch deck artifact, 14 slides, white-and-blue, operational budget with buffer [x]
+- Dossier/PDF budget chapter [ ]
 - Open: AP household count (household leaders not counted), IT Act s.79 text, 5 verified-open requirements, Reddit/X sentiment, unsourced pay for 11 paid roles [ ]

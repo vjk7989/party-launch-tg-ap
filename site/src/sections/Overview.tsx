@@ -1,4 +1,6 @@
-import { BentoGrid, BentoTile } from '@/components/BentoGrid'
+import { BentoGrid, SPAN } from '@/components/BentoGrid'
+import { DetailCard, factDetail } from '@/components/DetailDialog'
+import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
 import { SectionHeader } from '@/components/SectionHeader'
 import { StatTile } from '@/components/StatTile'
@@ -36,6 +38,7 @@ export default function Overview() {
           title="Five phases, three changes"
           lede={`The whole route is ${growthPhases.map((p) => p.label.split(' (')[0].toLowerCase()).join(', ')}. These are the numbers that frame it.`}
         />
+        <Expandable title="Key numbers" description="The numbers that frame the route, and what changed." className="pt-10">
         <BentoGrid>
           <StatTile size="md" tone="feature" label="Registration fee" value={`Rs ${num('WS1-010').toLocaleString('en-IN')}`} factIds="WS1-010">
             Non-refundable demand draft with the Sec 29A application
@@ -56,16 +59,22 @@ export default function Overview() {
             After the Dec 2025 merger
           </StatTile>
           {CHANGES.map((c) => (
-            <BentoTile key={c.title} size="md" className="flex flex-col justify-between gap-3">
+            <DetailCard
+              key={c.title}
+              detail={factDetail(c.title, c.ids, c.body, 'What changed')}
+              className={`${SPAN.md} rounded-2xl border bg-card p-5 text-card-foreground shadow-card dark:shadow-none md:p-6`}
+              bodyClassName="justify-between gap-3"
+            >
               <div>
                 <p className="text-xs font-semibold uppercase tracking-widest text-primary">What changed</p>
                 <h3 className="mt-1 text-xl font-semibold">{c.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{c.body}</p>
               </div>
               <div className="flex justify-end"><FactChip ids={c.ids} /></div>
-            </BentoTile>
+            </DetailCard>
           ))}
         </BentoGrid>
+        </Expandable>
       </div>
     </section>
   )

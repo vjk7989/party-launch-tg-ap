@@ -6,23 +6,23 @@ Generated 2026-12-20 from `kg/graph.json`. Single source of truth for the dossie
 
 #### Formation (`phase:c-formation`)
 compliance phase 1. Register the party and open the legal and tax identity
-Facts: WS9-418, WS13-106, WS13-107, WS14-220, WS14-221, WS14-222, WS9-304, WS9-305, WS9-008, WS9-009, WS9-010, WS9-011, WS9-012, WS13-313, WS14-106, WS14-107, WS14-108, WS9-314, WS9-315, WS9-044, WS9-045, WS9-046, WS9-047, WS9-048, WS9-423, WS9-412, WS14-208, WS14-209, WS14-210, WS14-211, WS14-212, WS9-301, WS9-302, WS9-002, WS9-003, WS9-004, WS9-005, WS9-006, WS1-001, WS1-002, WS1-003, WS1-004, WS1-005, WS1-006, WS1-007, WS1-008, WS1-009, WS1-010, WS1-011, WS1-012, WS1-013, WS1-014, WS1-015, WS1-016, WS1-017, WS1-018, WS1-019, WS1-020, WS1-021, WS1-022, WS1-023, WS1-024, WS1-025, WS1-026, WS1-027, WS1-028, WS9-199
-Sources: IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, [A]; IP India: Basics of Copyright; Forms & Official Fees [A]; Registration under AP Shops & Establishments Act, 1988 (AP Single Desk [A]; Andhra Pradesh Shops and Establishments Act, 1988 ss.3 and 61 (Indian  [C]; Government Makes the Four Labour Codes effective (PIB, 21 Nov 2025) an [A]; Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + Income Tax  [A] (+24 more)
+Facts: WS14-220, WS14-221, WS14-222, WS9-418, WS13-106, WS13-107, WS9-314, WS9-315, WS9-044, WS9-045, WS9-046, WS9-047, WS9-048, WS9-423, WS9-301, WS9-302, WS9-002, WS9-003, WS9-004, WS9-005, WS9-006, WS1-001, WS1-002, WS1-003, WS1-004, WS1-005, WS1-006, WS1-007, WS1-008, WS1-009, WS1-010, WS1-011, WS1-012, WS1-013, WS1-014, WS1-015, WS1-016, WS1-017, WS1-018, WS1-019, WS1-020, WS1-021, WS1-022, WS1-023, WS1-024, WS1-025, WS1-026, WS1-027, WS1-028, WS9-304, WS9-305, WS9-008, WS9-009, WS9-010, WS9-011, WS9-012, WS13-313, WS14-106, WS14-107, WS14-108, WS9-412, WS14-208, WS14-209, WS14-210, WS14-211, WS14-212, WS9-199
+Sources: Registration under AP Shops & Establishments Act, 1988 (AP Single Desk [A]; Andhra Pradesh Shops and Establishments Act, 1988 ss.3 and 61 (Indian  [C]; Government Makes the Four Labour Codes effective (PIB, 21 Nov 2025) an [A]; IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, [A]; IP India: Basics of Copyright; Forms & Official Fees [A]; Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A] (+24 more)
 
 #### Every year (`phase:c-annual`)
 compliance phase 2. Annual returns, accounts, contribution reports, office and staff registrations
-Facts: WS9-415, WS13-408, WS9-309, WS9-312, WS9-036, WS9-307, WS9-018, WS9-308, WS9-024, WS2-032, WS2-033, WS2-034, WS2-035, WS2-036, WS2-037, WS2-038, WS9-416, WS13-402, WS13-212, WS13-213, WS9-311, WS9-026, WS9-027, WS9-028, WS9-029, WS9-030, WS9-414, WS13-314, WS14-223, WS14-227, WS9-419, WS9-408, WS9-409, WS9-410, WS9-421, WS9-200
-Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026 [A]; Income-tax Act 2025 (Gazette of India Extraordinary, 21 Aug 2025), s.2 [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]; ECI letter 14 Oct 2014 on transparency guidelines for unrecognised par [A]; ECI letter 76/EE/2026-PPEMS dated 2 Apr 2026 (forwarded by CEO Delhi 6 [A] (+12 more)
+Facts: WS9-415, WS13-408, WS9-311, WS9-026, WS9-027, WS9-028, WS9-029, WS9-030, WS9-307, WS9-018, WS9-414, WS13-314, WS9-408, WS9-409, WS9-410, WS9-421, WS9-309, WS9-312, WS9-036, WS9-308, WS9-024, WS2-032, WS2-033, WS2-034, WS2-035, WS2-036, WS2-037, WS2-038, WS9-419, WS9-416, WS13-402, WS13-212, WS13-213, WS14-223, WS14-227, WS9-200
+Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026 [A]; Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]; Income-tax Act 2025 (Gazette of India Extraordinary, 21 Aug 2025), s.2 [A]; Code on Social Security, 2020: Towards Universal and Inclusive Social  [A]; Code on Social Security, 2020 (Act 36 of 2020), Gazette of India Extra [A] (+12 more)
 
 #### Election time (`phase:c-election`)
 compliance phase 3. Campaign approvals, candidate filings and expenditure accounts
-Facts: WS9-326, WS9-401, WS9-402, WS9-406, WS9-403, WS9-313, WS9-042, WS9-319, WS9-062, WS9-063, WS9-064, WS9-065, WS9-066, WS13-401, WS9-320, WS9-072, WS13-206, WS9-316, WS9-050, WS9-051, WS9-052, WS9-053, WS9-054, WS9-325, WS9-092, WS9-093, WS9-094, WS9-095, WS9-096, WS9-405, WS9-317, WS9-318, WS9-056, WS9-057, WS9-058, WS9-059, WS9-060, WS9-321, WS9-074, WS9-075, WS9-076, WS9-077, WS9-078, WS9-404, WS9-407, WS13-203, WS13-204, WS9-201
-Sources: EC issues fresh guidelines on AI and synthetic content in Bihar poll c [B]; ECI action on unlawful social media content (PIB, 19 Apr 2026) [A]; ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]; Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A] (+8 more)
+Facts: WS9-317, WS9-318, WS9-056, WS9-057, WS9-058, WS9-059, WS9-060, WS9-404, WS9-407, WS13-203, WS13-204, WS9-316, WS9-050, WS9-051, WS9-052, WS9-053, WS9-054, WS9-405, WS9-403, WS9-319, WS9-062, WS9-063, WS9-064, WS9-065, WS9-066, WS13-401, WS9-321, WS9-074, WS9-075, WS9-076, WS9-077, WS9-078, WS9-320, WS9-072, WS13-206, WS9-406, WS9-325, WS9-092, WS9-093, WS9-094, WS9-095, WS9-096, WS9-326, WS9-401, WS9-402, WS9-313, WS9-042, WS9-201
+Sources: Representation of the People Act 1951 (Sec 29A) [A]; Nomination Process (CEO Delhi training material, 31 Aug 2024) [A]; Researcher estimate / general legal knowledge [C]; Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]; ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]; Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A] (+8 more)
 
 #### Polling and counting day (`phase:c-polling`)
 compliance phase 4. Agents, forms and disclosures on polling and counting day
-Facts: WS9-424, WS9-324, WS9-090, WS9-323, WS9-080, WS9-081, WS9-082, WS9-083, WS9-084
-Sources: ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]; Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]; Researcher estimate / general legal knowledge [C]; Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 2020, judgme [A]; Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]
+Facts: WS9-323, WS9-080, WS9-081, WS9-082, WS9-083, WS9-084, WS9-324, WS9-090, WS9-424
+Sources: Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 2020, judgme [A]; Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]; Researcher estimate / general legal knowledge [C]; Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]; ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]
 
 #### Local bodies (`phase:c-local`)
 compliance phase 5. State Election Commission registration and symbols for local polls
@@ -463,7 +463,7 @@ Facts: WS9-326, WS9-401, WS9-402
 Sources: EC issues fresh guidelines on AI and synthetic content in Bihar poll c [B]; ECI action on unlawful social media content (PIB, 19 Apr 2026) [A]
 
 #### Audited annual accounts and auditor's report (`req:audited-annual-accounts-and-auditor-s-report`)
-Party finance | phase phase:c-annual | authority CEO/ECI + IT Dept | due: 31 October each year | fee: none | professional cost: Rs 40,000-3,00,000 CA audit by turnover (estimate) | penalty (loss-of-benefit): Show-cause, delisting risk, loss of exemption | how: Appoint a practising CA; file with ECI/CEO | basis: ECI guideline 2014 on accounts; IT Act | filed by: role:compliance-ca, role:treasurer | verified: True
+Party finance | phase phase:c-annual | authority CEO/ECI + IT Dept | due: 31 October each year | fee: none | professional cost: Rs 40,000-3,00,000 CA audit by turnover (estimate) | penalty (loss-of-benefit): Show-cause, delisting risk, loss of exemption | how: Appoint a practising CA; file with ECI/CEO | basis: IT Act; ECI guideline 2014 on accounts | filed by: role:compliance-ca, role:treasurer | verified: True
 Facts: WS9-309, WS9-312, WS9-036
 Sources: Income-tax Act 2025 (Gazette of India Extraordinary, 21 Aug 2025), s.2 [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]
 
@@ -518,7 +518,7 @@ Facts: WS9-311, WS9-026, WS9-027, WS9-028, WS9-029, WS9-030
 Sources: Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]
 
 #### Form 26 affidavit (assets, cases, education, social media accounts) (`req:form-26-affidavit-assets-cases-education-social-me`)
-Candidate | phase phase:c-election | authority Returning Officer | due: With nomination | fee: Notary/stamp Rs 100-500 | professional cost: Rs 5,000-30,000 lawyer (estimate) | penalty (criminal): Incomplete affidavit can lead to rejection; false info: up to 6 months jail, RP Act s.125A | how: Sworn before oath commissioner/magistrate; all columns filled; list social media accounts | basis: SC PUCL/PIF; CE Rules 1961 Rule 4A; RP Act s.33A/125A | filed by: role:election-agent | verified: True
+Candidate | phase phase:c-election | authority Returning Officer | due: With nomination | fee: Notary/stamp Rs 100-500 | professional cost: Rs 5,000-30,000 lawyer (estimate) | penalty (criminal): Incomplete affidavit can lead to rejection; false info: up to 6 months jail, RP Act s.125A | how: Sworn before oath commissioner/magistrate; all columns filled; list social media accounts | basis: CE Rules 1961 Rule 4A; RP Act s.33A/125A; SC PUCL/PIF | filed by: role:election-agent | verified: True
 Facts: WS9-319, WS9-062, WS9-063, WS9-064, WS9-065, WS9-066, WS13-401, WS13-113, WS13-116, WS13-117, WS13-307
 Sources: Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]; Form 26 affidavit (English), CEO Puducherry [A]; Researcher estimate / general legal knowledge [C]; Scrutiny of Nominations (ECI training material, as on 31/08/2024), CEO [A]; Public Interest Foundation & Ors v Union of India, WP (C) 536 of 2011, [A]; The Representation of the People Act, 1951, s.8(1)-(3) (consolidated P [A]
 
@@ -528,7 +528,7 @@ Facts: WS9-320, WS9-072, WS13-206
 Sources: Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]; Researcher estimate / general legal knowledge [C]
 
 #### GST registration (if applicable) (`req:gst-registration-if-applicable`)
-Party finance | phase phase:c-annual | authority GST Council/State GST | due: within 30 days of liability (s.25, not opened) | fee: nil | professional cost: Rs 10,000-30,000 CA opinion (estimate) | penalty (delay): Penalty for unregistered taxable supply | how: gst.gov.in | basis: CGST Act s.22; CGST Act s.24; CGST Act s.23; CGST Act s.2(17)(e) | filed by: role:compliance-ca, role:treasurer | verified: True
+Party finance | phase phase:c-annual | authority GST Council/State GST | due: within 30 days of liability (s.25, not opened) | fee: nil | professional cost: Rs 10,000-30,000 CA opinion (estimate) | penalty (delay): Penalty for unregistered taxable supply | how: gst.gov.in | basis: CGST Act s.23; CGST Act s.2(17)(e); CGST Act s.24; CGST Act s.22 | filed by: role:compliance-ca, role:treasurer | verified: True
 Facts: WS9-416, WS13-402, WS13-212, WS13-213, WS13-317, WS13-318, WS13-319
 Sources: CGST Act 2017 (as on 30.09.2020), s.2(17) [A]
 
@@ -543,7 +543,7 @@ Facts: WS9-405, WS13-409, WS14-205, WS14-213, WS14-214, WS14-215
 Sources: Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]; Citizen Charter - Andhra Pradesh Police [A]; Handbook for Returning Officer 2023, para 18.7 Single Window System (C [A]; Election Permission Application (ECI ICT 2020 note) [A]; Hyderabad City Police Act, 1348 F (Hyderabad City Police copy) [A]
 
 #### MCMC pre-certification of political ads (TV, radio, e-paper, SMS, social media) (`req:mcmc-pre-certification-of-political-ads-tv-radio-e`)
-Election campaign | phase phase:c-election | authority State-level MCMC | due: Per 2026 order: apply within specified timelines (ECI manual says 2 days before; not confirmed from opened page) | fee: none | professional cost: Rs 10,000-50,000 per campaign for scripts/transcripts (estimate) | penalty (delay): Strict action as per ECI; spend counted in candidate account | how: Application with script/transcript to MCMC; certified ad carries certificate number | basis: Cable TV Rules; ECI directions Mar 2026 under Art.324 | filed by: role:social-media-manager | verified: True
+Election campaign | phase phase:c-election | authority State-level MCMC | due: Per 2026 order: apply within specified timelines (ECI manual says 2 days before; not confirmed from opened page) | fee: none | professional cost: Rs 10,000-50,000 per campaign for scripts/transcripts (estimate) | penalty (delay): Strict action as per ECI; spend counted in candidate account | how: Application with script/transcript to MCMC; certified ad carries certificate number | basis: ECI directions Mar 2026 under Art.324; Cable TV Rules | filed by: role:social-media-manager | verified: True
 Facts: WS9-325, WS9-092, WS9-093, WS9-094, WS9-095, WS9-096
 Sources: All India Radio: EC issues order to regulate political advertisements  [B]; ECI mandates pre-certification of political ads (AIR News, 21 Mar 2026 [B]; Researcher estimate / general legal knowledge [C]
 
@@ -553,7 +553,7 @@ Facts: WS9-314, WS9-315, WS9-044, WS9-045, WS9-046, WS9-047, WS9-048, WS9-423
 Sources: Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]; ECI Press Note ECI/PN/02/2024 (4 Jan 2024) [A]; Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]; APSEC Order No.800/SEC-L/2026 dt 16.10.2026 - Allotment of common symb [A]
 
 #### Party election expenditure statement (`req:party-election-expenditure-statement`)
-Election campaign | phase phase:c-election | authority ECI/CEO | due: 75 days after Assembly poll; 90 days after LS poll | fee: none | professional cost: Rs 50,000-3,00,000 CA (estimate) | penalty (delay): ECI action; adverse notice | how: Format per ECI; separate heads for lumpsum paid to candidates | basis: ECI order; RP Act s.77(1) proviso/Explanation | filed by: role:compliance-ca, role:treasurer | verified: True
+Election campaign | phase phase:c-election | authority ECI/CEO | due: 75 days after Assembly poll; 90 days after LS poll | fee: none | professional cost: Rs 50,000-3,00,000 CA (estimate) | penalty (delay): ECI action; adverse notice | how: Format per ECI; separate heads for lumpsum paid to candidates | basis: RP Act s.77(1) proviso/Explanation; ECI order | filed by: role:compliance-ca, role:treasurer | verified: True
 Facts: WS9-313, WS9-042
 Sources: ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]
 
@@ -583,7 +583,7 @@ Facts: WS9-301, WS9-302, WS9-002, WS9-003, WS9-004, WS9-005, WS9-006, WS1-001, W
 Sources: Representation of the People Act 1951 (Sec 29A) [A]; ECI press release 2021: Registration of political parties under s.29A  [A]; Researcher estimate / general legal knowledge [C]; ECI - Political Parties Registration page [A]; SCC Online: Registration of political parties under S.29A ... PPRTMS [B]; ECI Guidelines and Application Format for registration under Sec 29A ( [A] (+5 more)
 
 #### AP Shops and Establishments registration (party office) (`req:shops-and-establishments-registration-andhra-prade`)
-Office & staff | phase phase:c-formation | authority Commissioner of Labour | due: Within 30 days of start, i.e. of the establishment commencing work (AP Shops and Establishments Act 1988 s.3); licence is issued on the spot online | fee: Rs 30 (no employees) to Rs 2,500 (above 100 employees) by employee band: Rs 100 up to 5, Rs 200 for 6-10, Rs 350 for 11-20, Rs 1,000 for 21-50, Rs 2,000 for 51-100 | professional cost: Rs 2,000-5,000 (estimate) | penalty (fine): Fine up to Rs 100 for a first offence and up to Rs 250 per day for a continuing offence of having no valid certificate (AP Shops and Establishments Act 1988 s.61; from a tier C mirror, WS14-221) | how: Apply on the AP Single Desk portal (apindustries.gov.in) or MeeSeva (ap.meeseva.gov.in) choosing AP Shops and Estts Act 1988; documents: Aadhaar, PAN, authorisation letter | basis: AP Shops and Establishments Act 1988 s.61; AP Shops and Establishments Act 1988 s.3 | filed by: role:compliance-ca | verified: True
+Office & staff | phase phase:c-formation | authority Commissioner of Labour | due: Within 30 days of start, i.e. of the establishment commencing work (AP Shops and Establishments Act 1988 s.3); licence is issued on the spot online | fee: Rs 30 (no employees) to Rs 2,500 (above 100 employees) by employee band: Rs 100 up to 5, Rs 200 for 6-10, Rs 350 for 11-20, Rs 1,000 for 21-50, Rs 2,000 for 51-100 | professional cost: Rs 2,000-5,000 (estimate) | penalty (fine): Fine up to Rs 100 for a first offence and up to Rs 250 per day for a continuing offence of having no valid certificate (AP Shops and Establishments Act 1988 s.61; from a tier C mirror, WS14-221) | how: Apply on the AP Single Desk portal (apindustries.gov.in) or MeeSeva (ap.meeseva.gov.in) choosing AP Shops and Estts Act 1988; documents: Aadhaar, PAN, authorisation letter | basis: AP Shops and Establishments Act 1988 s.3; AP Shops and Establishments Act 1988 s.61 | filed by: role:compliance-ca | verified: True
 Facts: WS14-220, WS14-221, WS14-222
 Sources: Registration under AP Shops & Establishments Act, 1988 (AP Single Desk [A]; Andhra Pradesh Shops and Establishments Act, 1988 ss.3 and 61 (Indian  [C]; Government Makes the Four Labour Codes effective (PIB, 21 Nov 2025) an [A]
 
@@ -603,7 +603,7 @@ Facts: WS9-316, WS9-050, WS9-051, WS9-052, WS9-053, WS9-054
 Sources: Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]
 
 #### State Election Commission registration/symbol for local body polls (TG SEC / AP SEC) (`req:state-election-commission-registration-symbol-for-`)
-Local body | phase phase:c-local | authority Telangana SEC | due: before local-body election notification (symbol notification per election) | fee: Rs 10,000 demand draft processing fee in favour of Secretary, SEC Telangana (checklist para 3(4)(a)(i)) | professional cost: Rs 10,000-50,000 lawyer (estimate) | penalty (delay): No party symbol; contest as independent | how: Letter to SEC; ECI-registered party can request symbol per SEC order | basis: TG Municipalities Act 2019; AP Panchayat Raj Act 1994; TG Panchayat Raj Act 2018 | filed by: - | verified: True
+Local body | phase phase:c-local | authority Telangana SEC | due: before local-body election notification (symbol notification per election) | fee: Rs 10,000 demand draft processing fee in favour of Secretary, SEC Telangana (checklist para 3(4)(a)(i)) | professional cost: Rs 10,000-50,000 lawyer (estimate) | penalty (delay): No party symbol; contest as independent | how: Letter to SEC; ECI-registered party can request symbol per SEC order | basis: AP Panchayat Raj Act 1994; TG Panchayat Raj Act 2018; TG Municipalities Act 2019 | filed by: - | verified: True
 Facts: WS9-422, WS13-207, WS13-208, WS13-410
 Sources: TSEC application form and checklist for registration of political part [A]; Telangana Panchayat Raj Act 2018 (Act No.5 of 2018), s.200 (Telangana  [A]
 
@@ -623,7 +623,7 @@ Facts: WS9-418, WS13-106, WS13-107
 Sources: IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, [A]; IP India: Basics of Copyright; Forms & Official Fees [A]
 
 #### Vehicle permits for campaign (`req:vehicle-permits-for-campaign`)
-Election campaign | phase phase:c-election | authority RO/DEO | due: before campaign use | fee: nominal | professional cost: nil | penalty (delay): seizure/MCC action (not stated in opened text) | how: Suvidha; copies on windscreen | basis: Motor Vehicles Act; MCC | filed by: role:event-manager | verified: True
+Election campaign | phase phase:c-election | authority RO/DEO | due: before campaign use | fee: nominal | professional cost: nil | penalty (delay): seizure/MCC action (not stated in opened text) | how: Suvidha; copies on windscreen | basis: MCC; Motor Vehicles Act | filed by: role:event-manager | verified: True
 Facts: WS9-406
 Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
 

@@ -79,10 +79,11 @@ export interface RoleNodeProps {
   onSelect: (id: string) => void
   onToggle: (id: string) => void
   onFocusItem: (id: string) => void
+  noId?: boolean
 }
 
 /** One outline row: chevron, wrapped name, team dot + label, headcount, AI mini-bar + range. */
-export function RoleNode({ role, level, stage, selected, tabbable, expanded, dimmed, onSelect, onToggle, onFocusItem }: RoleNodeProps) {
+export function RoleNode({ role, level, stage, selected, tabbable, expanded, dimmed, onSelect, onToggle, onFocusItem, noId }: RoleNodeProps) {
   const [state] = useAppState()
   const hc = stageHeadcount(role, stage, state)
   const range = aiRange(role)
@@ -108,13 +109,14 @@ export function RoleNode({ role, level, stage, selected, tabbable, expanded, dim
           <button
             type="button"
             role="treeitem"
-            id={slug(role.id)}
+            id={noId ? undefined : slug(role.id)}
             aria-level={level}
             aria-expanded={expanded}
             aria-selected={selected}
             aria-label={`${role.name}, ${teamLabel}${range ? `, AI share ${range}, estimate` : ', no AI estimate yet'}`}
             tabIndex={tabbable ? 0 : -1}
-            data-role-id={role.id}
+            data-role-id={noId ? undefined : role.id}
+            data-tree-node={role.id}
             onClick={() => onSelect(role.id)}
             onFocus={() => onFocusItem(role.id)}
             className={cn(

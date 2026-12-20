@@ -1,3 +1,4 @@
+import { useRef, useState } from 'react'
 import { Crown, Flag, GitMerge, Handshake, Hourglass, Timer, type LucideIcon } from 'lucide-react'
 import { FactChip } from '@/components/FactChip'
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
@@ -27,11 +28,15 @@ export const OutcomeBadge = ({ outcome }: { outcome: CaseStudy['outcome'] }) => 
 /** Years to power as a bar; `maxMonths` is the longest bar in the grid so bars compare. */
 export function CaseStudyCard({ study, maxMonths = 180 }: { study: CaseStudy; maxMonths?: number }) {
   const m = study.time_to_power_months
+  const [detail, setDetail] = useState(false)
+  const opener = useRef<HTMLButtonElement>(null)
   return (
-    <article className="flex h-full flex-col gap-3 rounded-2xl border bg-card p-5 shadow-card transition-shadow duration-150 hover:shadow-hover dark:shadow-none">
+    <article className="relative flex h-full flex-col gap-3 rounded-2xl border bg-card p-5 shadow-card transition-shadow duration-150 hover:shadow-hover dark:shadow-none">
       <header className="flex flex-wrap items-start justify-between gap-2">
         <div>
-          <h3 className="text-lg font-semibold">{study.label}</h3>
+          <h3 className="text-lg font-semibold">
+            <button ref={opener} type="button" onClick={() => setDetail(true)} aria-haspopup="dialog" title="Open full case" className="rounded-md text-left after:absolute after:inset-0 after:rounded-2xl hover:underline hover:underline-offset-4 focus-visible:outline-2 focus-visible:outline-ring focus-visible:after:ring-2 focus-visible:after:ring-ring">{study.label}</button>
+          </h3>
           <p className="text-xs text-muted-foreground">Founded {study.founded}</p>
         </div>
         <OutcomeBadge outcome={study.outcome} />
@@ -63,10 +68,10 @@ export function CaseStudyCard({ study, maxMonths = 180 }: { study: CaseStudy; ma
       <footer className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-1">
         <span className="flex items-center gap-1">
           {study.badge === 'reported' && <ConfidenceBadge kind="reported" />}
-          <FactChip ids={study.fact_ids} />
+          <span className="relative z-10"><FactChip ids={study.fact_ids} /></span>
         </span>
         <Dialog>
-          <DialogTrigger asChild><Button variant="outline" size="sm" className="min-h-11 rounded-xl">Timeline</Button></DialogTrigger>
+          <DialogTrigger asChild><Button variant="outline" size="sm" className="relative z-10 min-h-11 rounded-xl">Timeline</Button></DialogTrigger>
           <DialogContent className="max-h-[85vh] overflow-y-auto rounded-2xl sm:max-w-md">
             <DialogTitle>{study.label}: timeline</DialogTitle>
             <DialogDescription className="sr-only">Key years for {study.label}</DialogDescription>
@@ -83,6 +88,42 @@ export function CaseStudyCard({ study, maxMonths = 180 }: { study: CaseStudy; ma
           </DialogContent>
         </Dialog>
       </footer>
+      <Dialog open={detail} onOpenChange={setDetail}>
+        <DialogContent onCloseAutoFocus={(e) => { e.preventDefault(); opener.current?.focus() }} className="max-h-[88vh] overflow-y-auto rounded-2xl sm:max-w-2xl">
+          <DialogTitle>{study.label}</DialogTitle>
+          <DialogDescription>Founded {study.founded}. Full case: first test, results, outcome, lessons and timeline.</DialogDescription>
+          <div className="flex flex-wrap items-center gap-2">
+            <OutcomeBadge outcome={study.outcome} />
+            {study.badge === 'reported' && <ConfidenceBadge kind="reported" />}
+          </div>
+          <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
+            <dt className="text-muted-foreground">Founded</dt><dd>{study.founded}</dd>
+            <dt className="text-muted-foreground">First test</dt><dd>{study.first_election}</dd>
+            <dt className="text-muted-foreground">Results</dt>
+            <dd><ul className="list-disc pl-4 tabular-nums">{study.results.map((r) => <li key={r}>{r}</li>)}</ul></dd>
+            <dt className="text-muted-foreground">Outcome</dt><dd>{study.outcome_text}</dd>
+            <dt className="text-muted-foreground">Time to power</dt>
+            <dd className="tabular-nums">{m == null ? 'Not reached' : `${m} months (${(m / 12).toFixed(1)} years)`}</dd>
+          </dl>
+          <div>
+            <h4 className="text-sm font-semibold">Lessons</h4>
+            <ul className="mt-1 list-disc space-y-1 pl-5 text-sm">{study.takeaways.map((t) => <li key={t}>{t}</li>)}</ul>
+          </div>
+          <div>
+            <h4 className="text-sm font-semibold">Timeline</h4>
+            <ol className="mt-2 space-y-3 border-l-2 border-primary/30 pl-4">
+              {study.timeline.map((t) => (
+                <li key={`${t.year}-${t.event}`} className="relative">
+                  <span className="absolute -left-[1.4rem] top-1.5 size-2.5 rounded-full bg-primary" aria-hidden />
+                  <p className="text-sm font-semibold tabular-nums">{t.year}</p>
+                  <p className="text-sm text-muted-foreground">{t.event}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div className="flex justify-end"><FactChip ids={study.fact_ids} /></div>
+        </DialogContent>
+      </Dialog>
     </article>
   )
 }

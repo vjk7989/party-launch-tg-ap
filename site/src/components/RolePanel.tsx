@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button'
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '@/components/ui/sheet'
 import { cn } from '@/lib/utils'
 import { useAppState } from '@/hooks/useAppState'
-import { COST_KIND_LABEL, costKind, describeRule, formatMoney, requirementsForRole, rolePath, slug, STATE_NAME, type Role } from '@/lib/data'
+import { COST_KIND_LABEL, costKind, describeRule, formatMoney, requirementsForRole, roles, rolePath, slug, STATE_NAME, type Role } from '@/lib/data'
 
 const STAGES: readonly [Stage, string][] = [
   ['lean', 'Lean'],
@@ -34,6 +34,7 @@ function Staffing({ role, stage }: { role: Role; stage: Stage }) {
     )
   }
   const rule = describeRule(role, stage)
+  const sharedWith = role.shared_cost_group ? roles.filter((x) => x.shared_cost_group === role.shared_cost_group && x.id !== role.id).map((x) => x.name) : []
   return (
     <div className="space-y-2">
     <div className="overflow-hidden rounded-2xl border text-sm">
@@ -67,6 +68,7 @@ function Staffing({ role, stage }: { role: Role; stage: Stage }) {
       {role.headcount_basis && <p>Headcount basis: {role.headcount_basis}</p>}
       {role.headcount_note && <p>{role.headcount_note}</p>}
       {role.units_note && <p>{role.units_note}</p>}
+      {role.shared_cost_group && sharedWith.length > 0 && <p>Cost is a shared team figure (with {sharedWith.join(', ')}); team totals count it once.</p>}
       {role.cost_note && <p>Cost: {role.cost_note}</p>}
     </div>
     </div>

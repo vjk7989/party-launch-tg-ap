@@ -108,6 +108,7 @@ export interface Role extends Node {
   team?: string // "team:front-end"
   team_label?: string
   cost_kind?: CostKind
+  shared_cost_group?: string | null // one team figure copied onto several roles; count once per sum
   units_note?: string | null
   cost_note?: string | null
   headcount_rule?: HeadcountRule | null

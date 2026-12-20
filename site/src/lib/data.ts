@@ -106,7 +106,20 @@ export const requirementsForRole = (id: string) => requirements.filter((q) => q.
 // ---- phases ----
 export const growthPhases = phases.filter((p) => p.kind === 'growth').sort((a, b) => a.order - b.order)
 export const compliancePhases = phases.filter((p) => p.kind === 'compliance').sort((a, b) => a.order - b.order)
+/** Requirements carry compliance-phase ids; each growth phase draws on these (judgement from the phase goals). */
+export const GROWTH_COMPLIANCE: Record<string, string[]> = {
+  'phase:register': ['phase:c-formation'],
+  'phase:symbol': ['phase:c-annual', 'phase:c-election', 'phase:c-polling', 'phase:c-local'],
+  'phase:recognition': ['phase:c-annual', 'phase:c-election', 'phase:c-polling'],
+  'phase:opposition': ['phase:c-annual'],
+  'phase:power': ['phase:c-annual', 'phase:c-election', 'phase:c-polling'],
+}
 export const requirementsByPhase = (phaseId: string) => requirements.filter((q) => q.phase === phaseId)
+/** Requirements a growth phase draws on, through GROWTH_COMPLIANCE (each requirement once). */
+export const requirementsForGrowthPhase = (growthId: string) => {
+  const ids = GROWTH_COMPLIANCE[growthId] ?? []
+  return requirements.filter((q) => ids.includes(q.phase))
+}
 
 // ---- thresholds / seats ----
 export const getThreshold = (id: string) => thresholds.find((t) => t.id === id)
@@ -292,6 +305,7 @@ export function summarise(list: Role[], stage: Stage, state: StateCode): StageSu
   let headcountRoles = 0
   let costedRoles = 0
   let paidRoles = 0
+  const seenGroups = new Set<string>()
   const byKind: Record<CostKind, Range | null> = { paid: null, volunteer: null, 'office-bearer': null, outsourced: null }
   for (const r of list) {
     const h = roleHeadcount(r, stage, state)
@@ -304,7 +318,9 @@ export function summarise(list: Role[], stage: Stage, state: StateCode): StageSu
       paidRoles++
       const c = roleCost(r, stage)
       if (c) {
-        payroll = payroll ? addRange(payroll, c) : c
+        const g = r.shared_cost_group
+        if (!g || !seenGroups.has(g)) payroll = payroll ? addRange(payroll, c) : c
+        if (g) seenGroups.add(g)
         costedRoles++
       }
     }

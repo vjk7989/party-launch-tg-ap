@@ -2,6 +2,7 @@ import { TriangleAlert } from 'lucide-react'
 import { BentoGrid, BentoTile } from '@/components/BentoGrid'
 import { SeverityBadge } from '@/components/ComplianceCard'
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
+import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
 import { Button } from '@/components/ui/button'
 import { formatINRRange, slug, type Cost, type Requirement } from '@/lib/data'
@@ -26,7 +27,13 @@ export interface CostRollupProps {
 const range = (r: { min: number; max: number }, n: number) => (n === 0 ? 'n/a' : formatINRRange(r.min, r.max))
 
 /** Bento of computed year totals (itemised fee + professional cost) next to the KG's sourced phase estimate. */
-export function CostRollup({ rollup, items, costs, onSeeItems }: CostRollupProps) {
+export function CostRollup(p: CostRollupProps) {
+  return (
+    <Expandable title="Compliance cost roll-up" description="Itemised year totals next to the sourced phase estimate, and the heaviest penalties." render={(_, close) => <Rollup {...p} onSeeItems={(ph) => { close(); p.onSeeItems(ph) }} onNavigate={close} />} />
+  )
+}
+
+function Rollup({ rollup, items, costs, onSeeItems, onNavigate }: CostRollupProps & { onNavigate: () => void }) {
   const heavy = heaviestPenalties(items)
   return (
     <BentoGrid>
@@ -72,7 +79,7 @@ export function CostRollup({ rollup, items, costs, onSeeItems }: CostRollupProps
                   <TriangleAlert className="size-4 shrink-0 text-destructive" aria-hidden />
                   <SeverityBadge severity={r.penalty!.severity} />
                 </div>
-                <a href={`#${slug(r.id)}`} className="font-medium underline-offset-4 hover:underline">{r.name}</a>
+                <a href={`#${slug(r.id)}`} onClick={onNavigate} className="font-medium underline-offset-4 hover:underline">{r.name}</a>
                 <p className="text-muted-foreground">{r.penalty!.text}</p>
               </li>
             ))}

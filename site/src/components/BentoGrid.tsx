@@ -3,7 +3,7 @@ import { cn } from '@/lib/utils'
 
 export type BentoSize = 'sm' | 'md' | 'lg' | 'wide' | 'full'
 
-const SPAN: Record<BentoSize, string> = {
+export const SPAN: Record<BentoSize, string> = {
   sm: 'col-span-12 sm:col-span-6 md:col-span-4 lg:col-span-3',
   md: 'col-span-12 sm:col-span-6 md:col-span-4 lg:col-span-4',
   lg: 'col-span-12 md:col-span-8 lg:col-span-6',

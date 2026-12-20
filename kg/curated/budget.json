@@ -1,0 +1,120 @@
+{
+ "_note": "Assumptions and benchmark numbers for the budget rollup in kg/build_kg.py (build_budget). Every figure that is not a multiplier is read from KG nodes or research facts; numbers copied here carry the fact id and are checked against the fact text at build time.",
+ "horizon_text": "Operational budget: register, run the party for two years, and run its first Assembly campaign (lawful, declared spending)",
+ "years_of_building": 2,
+ "election_staff_months": 3,
+ "scenarios": [
+  {
+   "id": "recognition",
+   "label": "Recognition path",
+   "description": "Contest 30 to 60 Assembly seats, enough to chase State-party recognition; candidates spend up to the legal cap."
+  },
+  {
+   "id": "full-slate",
+   "label": "Full slate",
+   "description": "Contest every Assembly and Lok Sabha seat in the state; candidates spend up to the legal cap."
+  }
+ ],
+ "recognition_seats_fact": "WS5-043",
+ "candidate_cap_fact": "WS5-021",
+ "deposit_facts": {
+  "assembly": "WS2-015",
+  "lok_sabha": "WS2-014"
+ },
+ "full_slate_check_facts": {
+  "TG": "WS2-017",
+  "AP": "WS2-018"
+ },
+ "deposit_check_facts": {
+  "TG": "WS2-019",
+  "AP": "WS2-019"
+ },
+ "campaign_split": {
+  "fact_id": "WS5-016",
+  "total_crore": 3766,
+  "total_text": "Total categorised Rs 3,766 cr (includes overlaps with other heads)",
+  "publicity_crore": 2008.3,
+  "travel_crore": 795.4,
+  "candidate_lumpsum_crore": 402.2,
+  "assumption": "The central campaign is split by the share each category had in all parties' declared 2024 spend (ADR). The categories overlap, so the split is indicative; 'other' is the remainder."
+ },
+ "assumptions": {
+  "running": "Two years of the lean-party running cost (symbol/office upkeep band per year from WS5-042) multiplied by 2; the band assumes a lean new party at 20-100 percent of a mature party's administrative cost.",
+  "campaign": "Party-level central campaign band from WS5-043 for a partial slate; it is not scaled with the number of seats contested because no source gives that scaling.",
+  "candidates_recognition": "30-60 seats at the legal cap of Rs 40 lakh each (WS5-043). Candidates may spend less; reported real spend is far higher (see context). The buffered figure exceeds the per-candidate legal cap (Rs 40 lakh) and covers party-side support for candidates, not more declared candidate spending.",
+  "candidates_full": "Every Assembly seat at the Assembly cap plus every Lok Sabha seat at the Lok Sabha cap (WS5-021); equals WS2-017/018.",
+  "deposits": "Security deposit at the general-category rate for every seat contested; SC/ST rates are half. Cash needed up front; not counted inside the legal expenditure cap.",
+  "payroll": "Monthly staff cost per role is the launch-stage figure for the whole team in that role; figures shared by roles with the same supporting fact and the same range are counted once. Volunteers and office-bearers carry no pay."
+ },
+ "benchmarks": {
+  "spent": [
+   {
+    "label": "TVK, Tamil Nadu Assembly 2026 (first election)",
+    "crore": 19.8,
+    "fact_id": "WS5-039"
+   },
+   {
+    "label": "YSRCP, Andhra Pradesh 2019 (Assembly + Lok Sabha)",
+    "crore": 85.65,
+    "fact_id": "WS5-017"
+   },
+   {
+    "label": "TDP, Andhra Pradesh 2019 (Assembly + Lok Sabha)",
+    "crore": 77.75,
+    "fact_id": "WS5-018"
+   },
+   {
+    "label": "BRS, Telangana Assembly 2023",
+    "crore": 175.19,
+    "fact_id": "WS5-019"
+   }
+  ],
+  "income": [
+   {
+    "label": "Jana Sena FY2024-25 income",
+    "crore": 64.107,
+    "fact_id": "WS5-034"
+   },
+   {
+    "label": "TDP FY2024-25 income",
+    "crore": 228.315,
+    "fact_id": "WS5-031"
+   },
+   {
+    "label": "YSRCP FY2024-25 income",
+    "crore": 140.386,
+    "fact_id": "WS5-032"
+   },
+   {
+    "label": "BRS FY2024-25 income",
+    "crore": 123.675,
+    "fact_id": "WS5-033"
+   }
+  ]
+ },
+ "reported_spend_warning": {
+  "text": "Reported real spend per competitive Telangana Assembly candidate is Rs 15-50 crore, far above the legal cap; the plan above counts only the legal cap.",
+  "min_crore": 15,
+  "max_crore": 50,
+  "fact_ids": [
+   "WS5-024",
+   "WS5-025"
+  ]
+ },
+ "win_power": {
+  "cost_id": "cost:power",
+  "note": "Reported-spend scenario to win power (60-88 seats), not a plan. A central add-on of Rs 100-330 crore (WS5-011, WS5-019) is excluded from this band.",
+  "fact_ids": [
+   "WS5-044"
+  ]
+ },
+ "gaps": [
+  "Office rent, utilities and vehicles",
+  "Cost of one rally or public meeting",
+  "Booth-day logistics per booth",
+  "Membership drive unit cost (per member enrolled)",
+  "Technology stack cost (website, app, CRM) beyond staff pay"
+ ],
+ "planning_uplift": 0.65,
+ "planning_uplift_assumption": "65% planning buffer on every sourced estimate, set by the client, because real spending runs far above declared and sourced figures."
+}

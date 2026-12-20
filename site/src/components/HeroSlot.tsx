@@ -17,7 +17,7 @@ const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-r
 export function HeroSlot({ children, fallback }: { children?: ReactNode; fallback: ReactNode }) {
   const live = children && !reduced()
   return (
-    <div data-slot="hero-3d" aria-hidden="true" className="relative aspect-square min-h-[320px] w-full overflow-hidden rounded-3xl border bg-accent lg:aspect-[4/3] lg:min-h-[420px]">
+    <div data-slot="hero-3d" aria-hidden="true" className="relative h-[320px] w-full md:h-[400px] lg:h-auto overflow-hidden rounded-3xl border bg-accent lg:aspect-[4/3] lg:min-h-[420px]">
       {live ? (
         <Boundary fallback={fallback}>
           <Suspense fallback={fallback}>{children}</Suspense>

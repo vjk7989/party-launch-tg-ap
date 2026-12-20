@@ -1,4 +1,5 @@
 import { BentoGrid, BentoTile } from '@/components/BentoGrid'
+import { BoothMath } from '@/components/BoothMath'
 import { FactChip } from '@/components/FactChip'
 import { phaseHighlight } from '@/components/PhaseLadder'
 import { SeatField, StateToggle, type SeatMark } from '@/components/SeatField'
@@ -40,7 +41,7 @@ export default function Seats() {
         />
         <div className="mb-4"><StateToggle state={state} onChange={setState} /></div>
         <BentoGrid>
-          <BentoTile size="lg" tall className="flex flex-col justify-between gap-3">
+          <BentoTile size="lg" className="flex flex-col justify-between gap-3">
             <SeatField total={assembly.seats[state]} state={state} thresholds={marks} legend />
             <div className="flex justify-end"><FactChip ids={assembly.fact_ids} /></div>
           </BentoTile>
@@ -73,6 +74,8 @@ export default function Seats() {
               </TableBody>
             </Table>
           </BentoTile>
+
+          <BentoTile size="full"><BoothMath state={state} /></BentoTile>
 
           <BentoTile size="full">
             <h3 className="mb-3 text-xl font-semibold">Local bodies</h3>

@@ -135,8 +135,63 @@ function Costs() {
             </TableBody>
           </Table>
         </div>
+      <Consultancy />
       </div>
     </section>
+  )
+}
+
+// ---- political consultancy fees ----
+const FEES: { id: string; who: string; kind: ConfidenceKind }[] = [
+  { id: 'WS4-022', who: 'I-PAC, paid by YSRCP (2019)', kind: 'reported' },
+  { id: 'WS4-022v', who: 'YSRCP audit, consultancy category (2019-20)', kind: 'reported' },
+  { id: 'WS4-023', who: 'I-PAC share of YSRCP declared spend', kind: 'estimate' },
+  { id: 'WS4-024', who: 'Prashant Kishor, stated minimum fee (2024)', kind: 'reported' },
+  { id: 'WS4-027', who: 'Consultancy market and contract sizes', kind: 'estimate' },
+  { id: 'WS4-028', who: 'Inclusive Minds team size', kind: 'reported' },
+]
+
+function Consultancy() {
+  return (
+    <div className="mt-12">
+      <h3 className="mb-1 text-h3 font-semibold">Political consultancy fees</h3>
+      <p className="mb-4 max-w-[68ch] text-sm text-muted-foreground">What professional campaign firms are reported to charge. Figures come from press reports, party filings as reported, or the consultant's own statement. They are not audited price lists.</p>
+      <div className="hidden overflow-x-auto rounded-2xl border bg-card sm:block">
+        <Table>
+          <TableHeader>
+            <TableRow><TableHead>Who</TableHead><TableHead>Figure</TableHead><TableHead>Basis</TableHead><TableHead className="text-right">Source</TableHead></TableRow>
+          </TableHeader>
+          <TableBody>
+            {FEES.map(({ id, who, kind }) => {
+              const f = getFact(id)
+              if (!f) return null
+              return (
+                <TableRow key={id}>
+                  <TableCell className="max-w-xs whitespace-normal"><p className="font-semibold">{who}</p><p className="text-sm text-muted-foreground">{f.claim}</p></TableCell>
+                  <TableCell className="whitespace-normal font-semibold tabular-nums">{fmt(f)}</TableCell>
+                  <TableCell><ConfidenceBadge level={f.confidence} kind={kind} /></TableCell>
+                  <TableCell className="text-right"><FactChip ids={id} /></TableCell>
+                </TableRow>
+              )
+            })}
+          </TableBody>
+        </Table>
+      </div>
+      <ul className="grid gap-3 sm:hidden">
+        {FEES.map(({ id, who, kind }) => {
+          const f = getFact(id)
+          if (!f) return null
+          return (
+            <li key={id} className="flex flex-col gap-2 rounded-2xl border bg-card p-4 shadow-card dark:shadow-none">
+              <p className="font-semibold">{who}</p>
+              <p className="text-lg font-extrabold tabular-nums">{fmt(f)}</p>
+              <p className="text-sm text-muted-foreground">{f.claim}</p>
+              <div className="flex items-center justify-between gap-2"><ConfidenceBadge level={f.confidence} kind={kind} /><FactChip ids={id} /></div>
+            </li>
+          )
+        })}
+      </ul>
+    </div>
   )
 }
 

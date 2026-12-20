@@ -5,6 +5,7 @@ import { ConfidenceBadge } from '@/components/ConfidenceBadge'
 import { FactChip } from '@/components/FactChip'
 import { SectionHeader } from '@/components/SectionHeader'
 import { StatTile } from '@/components/StatTile'
+import { TrustBadge } from '@/components/TrustBadge'
 import { Badge } from '@/components/ui/badge'
 import { useAppState } from '@/hooks/useAppState'
 import { formatINR, getFact, getThreshold, thresholdValue, type StateCode } from '@/lib/data'
@@ -39,6 +40,10 @@ const CHECKLIST: { title: string; ids: string[] }[] = [
 ]
 
 const ROUTES = ['thr:para6a-i', 'thr:para6a-ii', 'thr:para6a-iii', 'thr:para6a-iv', 'thr:para6a-v'] as const
+const MCC = [
+  { id: 'WS2-059', title: 'When it starts and what it covers' },
+  { id: 'WS2-060', title: 'What is barred' },
+]
 const BENEFITS = ['WS1-043', 'WS1-044', 'WS1-045', 'WS1-046', 'WS1-047']
 
 function StateTag({ state }: { state: StateCode }) {
@@ -145,6 +150,30 @@ function Recognition() {
               </BentoTile>
             )
           })}
+        </BentoGrid>
+        <h3 className="mb-3 mt-12 text-h3 font-semibold">What changes once the Model Code of Conduct applies</h3>
+        <BentoGrid>
+          {MCC.map((m) => {
+            const f = getFact(m.id)
+            return (
+              <BentoTile key={m.id} size="lg" className="flex flex-col gap-2">
+                <h4 className="font-semibold">{m.title}</h4>
+                <p className="text-sm">{f?.claim}</p>
+                <p className="text-sm text-muted-foreground">{f?.notes?.split(' | ')[0]}</p>
+                <div className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-1">
+                  <span className="inline-flex flex-wrap items-center gap-1">
+                    <ConfidenceBadge level={f?.confidence} kind="reported" />
+                    {f?.trust_tier && <TrustBadge tier={f.trust_tier} compact />}
+                  </span>
+                  <FactChip ids={m.id} />
+                </div>
+              </BentoTile>
+            )
+          })}
+          <BentoTile size="full" className="flex flex-wrap items-center justify-between gap-2 text-sm">
+            <p>The MCC is not a statute. Breaches are pursued through ECI directions and election-law offences, for example RP Act s.125 (promoting enmity): {getFact('WS7-039')?.value}.</p>
+            <FactChip ids={['WS7-039']} />
+          </BentoTile>
         </BentoGrid>
         <p className="mt-4 max-w-[68ch] text-sm text-muted-foreground">Precedents: Jana Sena in AP and TVK in Tamil Nadu were recognised after their first elections (reported). <FactChip ids={['WS1-055', 'WS1-056']} /></p>
       </div>

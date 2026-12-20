@@ -13,7 +13,7 @@
 - Site: BudgetSummary first in Hero; Expandable (corner full-screen) and DetailDialog everywhere; white-and-blue tokens in site/src/index.css. Tests: site 551, kg 385 + 2 xfail, dossier 81.
 - Deck: https://claude.ai/artifact/4M1Y1NbA9NTKnThufcqHqb (slug 1b169eef-087f-46de-96a3-ce008a44c0b2), source in the session scratchpad deck/project.
 - Design system "Party brief": https://claude.ai/artifact/PEUMvmLaupEwrCa8yhsoEo (slug b40a94cb-5afc-482d-8f4d-2cd603511c28).
-- Not done: dossier/PDF has no budget chapter yet.
+- Dossier: ch.2 Operational budget generated from budget.json; 16 chapters; PDF 74 pages, white-and-blue; dossier artifact version 1797794172-a996. scripts/tests 113.
 
 ## Open items
 - AP household count unsourced, so household leaders are not counted in either state (role note says TG alone would need ~92k at launch).

@@ -160,7 +160,10 @@ def test_ac4_head():
 
 def test_ac4_chapter_sections():
     ids = re.findall(r'<section[^>]*\bid="(ch-\d+)"', page())
-    assert ids == [f"ch-{i}" for i in range(1, 16)], ids   # 12 prose chapters + 3 generated before methods
+    assert ids == [f"ch-{i}" for i in range(1, 17)], ids   # 12 prose chapters + 4 generated (budget at 2; 3 before methods)
+    # the number in each chapter heading matches its section id
+    heads = re.findall(r'(?s)<section class="band" id="ch-(\d+)"><div class="wrap prose">\s*<h2[^>]*>(\d+)\.', page())
+    assert len(heads) == 16 and all(a == b for a, b in heads), [h for h in heads if h[0] != h[1]]
 
 def test_ac4_chip_ids_exist():
     missing = sorted(chips() - fact_ids())
@@ -284,7 +287,8 @@ def test_ac8_no_howto_phrasing():
         assert not m, f"{name}: {m.group(0)}"
 
 def test_ac8_disclaimer_rendered_in_html():
-    m = re.search(r'(?s)<section[^>]*id="ch-10".*?</section>', page())
+    # spending-risk chapter, located by title (its number moved from 10 to 11 when the budget chapter was added)
+    m = re.search(r'(?s)<section[^>]*id="ch-\d+"><div class="wrap prose">\s*<h2[^>]*>\d+\. Illegal election spending.*?</section>', page())
     assert m and re.search(r"not\s+guidance", m.group(0), re.I)
 
 if __name__ == "__main__":

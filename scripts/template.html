@@ -9,10 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#111;--accent:#4b2a91;--grey:#6b6b6b;--rule:#ddd;--soft:#f5f2fa;--on-accent:#fff;
+:root{color-scheme:light dark;--bg:#fff;--fg:#0B1F44;--accent:#1F5FD6;--grey:#5F6C85;--rule:#D3DCEA;--soft:#EEF3FB;--on-accent:#fff;--deep:#163E8C;--tint:#DCE8FB;--body:#3E4C66;--warn:#B8500F;
 --font:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121014;--fg:#eee;--accent:#a68cf0;--grey:#a29fa8;--rule:#3a3640;--soft:#1c1822;--on-accent:#121014}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#121014;--fg:#eee;--accent:#a68cf0;--grey:#a29fa8;--rule:#3a3640;--soft:#1c1822;--on-accent:#121014}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0B1F44;--fg:#EEF3FB;--accent:#8DB2F5;--grey:#A9B5CC;--rule:#2A3D66;--soft:#12285A;--on-accent:#0B1F44;--deep:#DCE8FB;--tint:#163E8C;--body:#C5D0E4;--warn:#F0A066}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0B1F44;--fg:#EEF3FB;--accent:#8DB2F5;--grey:#A9B5CC;--rule:#2A3D66;--soft:#12285A;--on-accent:#0B1F44;--deep:#DCE8FB;--tint:#163E8C;--body:#C5D0E4;--warn:#F0A066}
 :root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:60px;-webkit-text-size-adjust:100%}
@@ -134,6 +134,11 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 .tree .resp{list-style:disc;border-left:0;padding-left:1.3em;font-size:15px;color:var(--grey);margin:2px 0}
 .tree .resp li{margin:0}
 table.ctab{font-size:14px}
+.prose h4{font-size:1.05em;margin:22px 0 4px;break-after:avoid}
+.bbar{display:flex;height:22px;border:1.5px solid var(--accent);border-radius:4px;overflow:hidden;margin:12px 0 8px;max-width:70ch}
+.bseg{display:block;background:#1F5FD6;height:100%;border-right:1.5px solid var(--bg)}
+.bleg{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;max-width:70ch}
+.bsw{display:inline-block;width:12px;height:12px;margin-right:6px;border:1px solid #0B1F44}
 
 /* print */
 .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -141,7 +146,7 @@ table.ctab{font-size:14px}
 .pfield h2{font-size:18px;margin:0 0 4px}
 @media print{
  @page{size:A4;margin:14mm}
- :root{--bg:#fff;--fg:#111;--accent:#4b2a91;--grey:#6b6b6b;--rule:#ddd;--soft:#f5f2fa;--on-accent:#fff;color-scheme:light}
+ :root{--bg:#fff;--fg:#0B1F44;--accent:#1F5FD6;--grey:#5F6C85;--rule:#D3DCEA;--soft:#EEF3FB;--on-accent:#fff;--deep:#163E8C;--tint:#DCE8FB;--body:#3E4C66;--warn:#B8500F;color-scheme:light}
  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
  body{font-size:10.5pt;line-height:1.45}
  .nav,#live,.seg,.reg-ctl,#register-live,dialog,.how .tgl{display:none!important}
@@ -156,6 +161,8 @@ table.ctab{font-size:14px}
  .tw{overflow:visible}
  table{font-size:9pt;table-layout:auto}
  table.ctab{font-size:7.5pt}
+ table.btab{font-size:8.5pt}
+ .bbar,.bleg li{break-inside:avoid}
  .callout,.tree li{break-inside:avoid}
  .tw table{min-width:0}
  th,td{padding:4pt 6pt;overflow-wrap:break-word}

@@ -63,5 +63,5 @@
 - Site: white-and-blue palette from the "Party brief" design system [x]
 - Design system artifact "Party brief" (tokens, README, cover) [x]
 - Pitch deck artifact, 14 slides, white-and-blue, operational budget with buffer [x]
-- Dossier/PDF budget chapter [ ]
+- Dossier/PDF budget chapter (ch.2, generated from budget.json), chapters renumbered 1-16, PDF in white-and-blue; scripts/tests 113 [x] PDF 74 pp
 - Open: AP household count (household leaders not counted), IT Act s.79 text, 5 verified-open requirements, Reddit/X sentiment, unsourced pay for 11 paid roles [ ]

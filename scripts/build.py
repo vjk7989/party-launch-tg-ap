@@ -40,7 +40,12 @@ assert not unmapped, unmapped
 parts = re.split(r"(?m)^(?=## )", md_text)
 pre_md, chap_md = parts[0], parts[1:]
 assert len(chap_md) == 12, len(chap_md)
-METHODS_CH = 15   # 12 prose chapters minus methods, plus 3 generated chapters, then methods
+BUDGET_CH = 2     # generated "Operational budget" chapter sits right after the answer chapter
+METHODS_CH = 16   # 12 prose chapters minus methods, plus 4 generated chapters, then methods
+def renum(c):
+    """Prose chapters 2..11 move down one place to make room for the budget chapter (headings and 'Chapter N' references)."""
+    c = re.sub(r"(?m)^(#{2,3} )(\d+)(?=[.\s])", lambda m: m[1] + str(int(m[2]) + 1), c)
+    return re.sub(r"\bChapter (\d+)\b", lambda m: f"Chapter {int(m[1]) + 1}" if int(m[1]) >= 2 else m[0], c)
 MD = lambda s: markdown.markdown(prep(re.sub(r"(?m)^---\s*$", "", s)), extensions=["tables"])
 
 missing = set()
@@ -97,10 +102,10 @@ def bare(h):
 def conv(md_chunk):
     return bare(REF.sub(refs, tables(MD(md_chunk))))
 
-pre_html = conv(pre_md.replace("{{METHODS_CH}}", str(METHODS_CH)))
+pre_html = conv(pre_md.replace("{{METHODS_CH}}", str(METHODS_CH)).replace("{{BUDGET_CH}}", str(BUDGET_CH)))
 pre_html = re.sub(r"<h1>.*?</h1>", "", pre_html, flags=re.S)
 
-NAV = ["Answer", "Registration", "Recognition", "Money law", "Seat maths", "Organisation", "Team", "Costs", "Cases", "Spending risk", "Sentiment", "Compliance", "Organisation and AI", "Lessons", "Sources"]
+NAV = ["Answer", "Operational budget", "Registration", "Recognition", "Money law", "Seat maths", "Organisation", "Team", "Costs", "Cases", "Spending risk", "Sentiment", "Compliance", "Organisation and AI", "Lessons", "Sources"]
 REGISTER = """
 <div id="register-live" class="reg">
 <h3>Search the register</h3>
@@ -258,19 +263,112 @@ KG_TEXT = {
     "{{KG_WEAK}}": (f'{len(WEAK)} laws or requirements have no opened tier A or B fact behind them: ' + "; ".join(w["label"] for w in WEAK) + ".") if WEAK else "0. Every law, requirement and threshold in the knowledge graph has at least one opened tier A or B fact behind it.",
     "{{KG_LINKS}}": f'all {len(data["sources"])} sources were link-checked: {LS["ok"]} opened (ok), {LS["blocked"]} blocked automated access (bot-blocked; shown as "blocked" in the register), {LS["error"]} returned an error, {LS["dead"]} are dead links, and {LS["none"]} have no URL (our own estimates). {sum(1 for s in data["sources"] if s.get("archive_url"))} sources also have an archive copy, linked in the register.' + "".join(f' {k}: {v}.' for k, v in LS.items() if k not in ("ok", "blocked", "error", "dead", "none")),
 }
+BUD = EX("budget")
+SC = {x["id"]: x["label"] for x in BUD["scenarios"]}
+UP = BUD["uplift"]["rate"]
+def cr(v):
+    """Indian money, buffered figures included: crore to 2 places, lakh to 2 places."""
+    if v >= 1e7: return f"{round(v / 1e7, 2):,g} crore"
+    if v >= 1e5: return f"{round(v / 1e5, 2):,g} lakh"
+    return f"{v:,.0f}"
+def brng(a, z):
+    if a == z: return f"Rs {cr(a)}"
+    ca, cz = cr(a), cr(z)
+    if ca.split()[-1] == cz.split()[-1] and " " in ca: return f"Rs {ca.rsplit(' ', 1)[0]} to {cz}"
+    return f"Rs {ca} to {cz}"
+def bv(x): return brng(x["min"], x["max"])
+def mid(x): return (x["min"] + x["max"]) / 2
+TF = {"A": "A (official, legal or peer-reviewed)", "B": "B (major outlet or think tank)", "C": "C (regional, social or our own estimate)"}
+_PH = {p["id"]: p["label"] for p in PHASES}
+def _clab(c):
+    lab = c["label"]
+    if lab.startswith("COST TABLE"): return f'{_PH.get(c["phase"], c["phase"])} stage cost'
+    return re.sub(r"\s*\(.*$", "", lab)
+_LAB = {c["id"]: _clab(c) for c in COSTS}
+def readable(l):
+    """Replace cost:<id> tokens with the cost item or phase label; fall back to the description."""
+    f = l["formula_text"]
+    def one(m):
+        k = m[1]
+        lab = _LAB.get(f"cost:{k}") or _LAB.get(f"phase:{k}")
+        if not lab: raise KeyError(k)
+        return lab
+    try:
+        f = re.sub(r"cost:([\w-]+)", one, f)
+    except KeyError:
+        return l["description"]
+    f = re.sub(r"\(min-max\)", "(low to high)", f)
+    f = re.sub(r"\(per year\) x (\d+) years", r"per year × \1 years", f)
+    return re.sub(r" x (\d+)\b", r" × \1", f)
+def ch_budget(n):
+    L, T, TB = BUD["lines"], BUD["totals"], BUD["totals_base"]
+    pct = int(round(UP * 100))
+    out = [f"<h2>{n}. Operational budget</h2>", "<h3>The answer</h3>"]
+    rows = [[esc(SC[sc]), st, f"<b>{bv(T[sc][st])}</b>", bv(TB[sc][st])] for sc in SC for st in BUD["states"]]
+    out.append(table(["Scenario", "State", f"Operational budget (with {pct}% buffer)", "Sourced base (no buffer)"], rows, "btab"))
+    ctx = BUD["context"]
+    sd = lambda i: (lambda d: d[:1].lower() + d[1:])(next(x["description"] for x in BUD["scenarios"] if x["id"] == i).rstrip("."))
+    out.append(f"<p>The operational budget is the cost of registering the party, running it for two years and fighting its first Assembly campaign. It counts lawful, declared spending only. Every sourced estimate carries a {pct}% planning buffer, set by the client, because real spending runs far above the figures sources give. The budget is <b>not</b> the cost of winning power, which is reported at {brng(ctx['win_power']['min'], ctx['win_power']['max'])} and sits outside it (see the context section below). The two scenarios are the recognition path ({esc(sd('recognition'))}) and a full slate ({esc(sd('full-slate'))}).</p>")
+    out.append(f'<aside class="callout"><b>How to read the buffer.</b> {esc(BUD["uplift"]["assumption"])} The base column shows what the sources support; the buffered column is the planning figure. The buffer is applied to every line, every "of which" item and the totals; the context figures further down are not buffered.</aside>')
+
+    out.append("<h3>Where it goes</h3>")
+    rec = "recognition"; ref = BUD["states"][0]
+    tot_mid = sum(mid(l["by"][rec][ref]) for l in L)
+    def shr(l):
+        v = 100 * mid(l["by"][rec][ref]) / tot_mid
+        return f"{v:.0f}%" if v >= 1 else "under 1%"
+    rows = [[f'<a href="#bl-{l["id"]}">{esc(l["label"])}</a>', bv(l["base"][rec][ref]), f"<b>{bv(l['by'][rec][ref])}</b>",
+             shr(l), esc(TF.get(l["trust_floor"], l["trust_floor"]))] for l in L]
+    out.append(f"<p>Recognition path. Telangana and Andhra Pradesh share these values. Shares are of the midpoint of each range.</p>" + table(["Line", "Sourced base", f"With {pct}% buffer", "Share at midpoint", "Weakest source tier"], rows, "btab"))
+    COL = {"campaign": "#1F5FD6", "running": "#163E8C", "candidates": "#0B1F44"}
+    colr = lambda l: COL.get(l["id"], "#9DB4DA")
+    segs = "".join(f'<span class="bseg" style="width:{100 * mid(l["by"][rec][ref]) / tot_mid:.2f}%;background:{colr(l)}" title="{esc(l["label"])}"></span>' for i, l in enumerate(L))
+    leg = "".join(f'<li><span class="bsw" style="background:{colr(l)}"></span>{esc(l["label"])} {shr(l)}</li>' for i, l in enumerate(L))
+    out.append(f'<div class="bbar" role="img" aria-label="Share of the recognition-path budget by line">{segs}</div><ul class="bleg">{leg}</ul>')
+    diff = [l for l in L if any(l["by"]["full-slate"][st] != l["by"][rec][st] for st in BUD["states"])]
+    if diff:
+        rows = [[esc(l["label"])] + [bv(l["by"]["full-slate"][st]) for st in BUD["states"]] + [bv(l["by"][rec][ref])] for l in diff]
+        out.append(f"<p><b>Full slate.</b> Every line is the same as on the recognition path except {', '.join(esc(l['label'].lower()) for l in diff)}, which scale with the number of seats and differ by state.</p>"
+                   + table(["Line"] + [f"Full slate, {st}" for st in BUD["states"]] + ["Recognition path, both states"], rows, "btab"))
+
+    out.append("<h3>Line by line</h3>")
+    for l in L:
+        out.append(f'<h4 id="bl-{l["id"]}">{esc(l["label"])}</h4><p>{esc(l["description"])} {chips(l["fact_ids"])}</p>'
+                   f'<p><b>Formula:</b> {esc(readable(l))}.<br><b>Assumption:</b> {bare(esc(l["assumption"]))}<br>'
+                   f'<b>Recognition path:</b> {bv(l["by"][rec][ref])} with buffer; sourced base {bv(l["base"][rec][ref])}. Weakest source tier: {esc(TF.get(l["trust_floor"], l["trust_floor"]))}{"; includes our own estimates" if l["is_estimate"] else ""}.</p>')
+        if l["of_which"]:
+            rows = [[esc(o["label"]) + (' <span class="badge low">Indicative</span>' if o["indicative"] else ""), esc(readable(o)), bv(o["base"][rec][ref]), bv(o["by"][rec][ref]), chips(o["fact_ids"])] for o in l["of_which"]]
+            out.append('<p class="grey">Of which (explains the line; never added on top).</p>' + table(["Item", "Formula", "Sourced base", f"With {pct}% buffer", "Facts"], rows, "btab"))
+    cap = 4_000_000
+    out.append(f'<h3>Candidates: legal cap and party-side support</h3><p>The legal cap on declared Assembly candidate spending is Rs 40 lakh a seat (Chapter 5). With the {pct}% buffer the per-seat figure is Rs {cr(cap * (1 + UP))}, which is above that cap. The excess is not candidates declaring more. It stands for party-side support for candidates, which has no cap, and candidates are still expected to stay within their legal limit.</p>')
+
+    out.append("<h3>Context: not in the budget</h3>")
+    w, rs, bm = ctx["win_power"], ctx["reported_spend_per_candidate"], ctx["benchmarks"]
+    out.append(f'<aside class="callout"><b>Winning power is a different number.</b> Reported all-in spend to win power (60 to 88 seats) is {brng(w["min"], w["max"])}. {esc(w["note"])} {chips(w["fact_ids"])}</aside>')
+    out.append(f'<aside class="callout"><b>Risk, documented only.</b> Reported real spend per competitive Telangana Assembly candidate is Rs {rs["min_crore"]} to {rs["max_crore"]} crore, far above the legal cap. This is a documented risk of the environment a new party enters. It is not guidance, and nothing in the operational budget assumes or recommends it. {chips(rs["fact_ids"])}</aside>')
+    for key, title in (("spent", "What parties reported spending (benchmarks, unbuffered)"), ("income", "What parties reported earning (benchmarks, unbuffered)")):
+        out.append(f"<p><b>{title}</b></p>" + table(["Party and period", "Amount", "Fact"], [[esc(b["label"]), f"Rs {round(b['crore'], 2):g} crore", chips([b["fact_id"]])] for b in bm[key]], "btab"))
+
+    out.append("<h3>Not costed yet</h3><p>These items have no sourced figure, so they are not in the budget. Treat the totals as excluding them.</p><ul>" + "".join(f"<li>{esc(g)}</li>" for g in BUD["gaps"]) + "</ul>")
+    return "".join(out)
+
 sections = []
 STAFF = ch_staffing()
 def add_section(n, h):
     extra = REGISTER if n == METHODS_CH else ""
     sections.append(f'<section class="band" id="ch-{n}"><div class="wrap prose">{h}{extra}</div></section>')
-for n, c in enumerate(chap_md[:11], 1):
-    h = conv(c)
-    if n == 10:
+PROSE = {1: chap_md[0]}
+PROSE.update({k + 1: renum(c) for k, c in enumerate(chap_md[1:11], 2)})
+for n, c in PROSE.items():
+    h = conv(c.replace("{{BUDGET_CH}}", str(BUDGET_CH)))
+    if n == 11:   # spending-risk chapter (was 10)
         h = h.replace("<p><em>", '<p class="note"><em>', 1)
     add_section(n, h.replace("<p>@@STAFF@@</p>", STAFF))
-for n, f in ((12, ch_compliance), (13, ch_org), (14, ch_lessons)):
+    if n == 1:
+        add_section(BUDGET_CH, bare(ch_budget(BUDGET_CH)))
+for n, f in ((13, ch_compliance), (14, ch_org), (15, ch_lessons)):
     add_section(n, bare(f(n)))
-_m = chap_md[11]
+_m = re.sub(r"\bChapter (\d+)\b", lambda m: f"Chapter {int(m[1]) + 1}" if int(m[1]) >= 2 else m[0], chap_md[11])
 for k, v in KG_TEXT.items(): _m = _m.replace(k, v)
 add_section(METHODS_CH, conv(re.sub(r"(?m)^## 12\.", f"## {METHODS_CH}.", _m)))
 

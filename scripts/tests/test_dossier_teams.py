@@ -33,6 +33,15 @@ def section(n):
     m = re.search(rf'(?s)<section class="band" id="ch-{n}">(.*?)</section>', page())
     assert m, f"ch-{n} section missing"
     return m.group(1)
+# Chapters are located by their h2 title, not by a fixed number (a generated chapter can shift the numbering).
+TEAM, COMPLIANCE, ORG_AI, METHODS = ("The professional backend team", "Compliance by phase",
+                                     "Organisation and AI share", "Source register and method")
+def chap(title):
+    """Inner HTML of the chapter section whose h2 reads 'N. <title>...'."""
+    hits = [m.group(2) for m in re.finditer(r'(?s)<section class="band" id="ch-(\d+)">(.*?)</section>', page())
+            if re.match(rf"\s*(?:<div[^>]*>\s*)?<h2[^>]*>\s*\d+\.\s*{re.escape(title)}", m.group(2))]
+    assert len(hits) == 1, f"chapter titled {title!r}: {len(hits)} sections"
+    return hits[0]
 def text(h):
     """Visible text of an HTML fragment: tags dropped, entities decoded, whitespace collapsed."""
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
@@ -45,7 +54,7 @@ def rows(table_html): return [r for r in re.findall(r"(?s)<tr>(.*?)</tr>", table
 def ch13_teams():
     """[(label, description_html, role_table_html, stage_table_html)] in page order."""
     def load():
-        s = section(13)
+        s = chap(ORG_AI)
         out = []
         for blk in re.split(r"<h3>", s)[1:]:
             label, rest = blk.split("</h3>", 1)
@@ -91,7 +100,7 @@ def stage_table(tbl):
         out[m.group(1)] = [text(c) for c in re.findall(r"(?s)<td>(.*?)</td>", m.group(2))]
     return out
 def ch7_staff():
-    s = section(7)
+    s = chap(TEAM)
     m = re.search(r'(?s)<table class="stack[^"]*"><thead><tr><th>Team</th><th>TG: lean / launch / election</th><th>AP: lean / launch / election</th></tr></thead><tbody>(.*?)</tbody>', s)
     assert m, "ch.7 staffing table (@@STAFF@@) not rendered"
     out = []
@@ -109,7 +118,7 @@ def test_ac1_eight_teams_in_order_with_descriptions():
     for (label, desc, _, _), t in zip(got, teams):
         assert t["description"].strip(), f"{t['id']}: empty description in teams.json"
         assert norm(t["description"]) in norm(text(desc)), label
-    assert "organised into 8 teams" in text(section(13))
+    assert "organised into 8 teams" in text(chap(ORG_AI))
 
 def test_ac1_team_heading_count_matches_export_not_more():
     # every h3 with a staffing summary is a team; no stray/duplicate team blocks
@@ -317,7 +326,7 @@ def test_ac2_no_leftover_placeholders():
 
 # ================= AC3: ch.12 new requirements =================
 def _req_row(name):
-    s = section(12)
+    s = chap(COMPLIANCE)
     for r in rows(s):
         c = cells(r)
         if "Requirement" in c and text(c["Requirement"]).replace(" Unverified", "") == name: return c
@@ -334,18 +343,18 @@ def test_ac3_new_requirements_with_fee_text():
         c = _req_row(r["name"])
         assert text(c["Official fee"]) == re.sub(r"\s+", " ", r["fee_text"]).strip(), (r["id"], text(c["Official fee"]))
         assert "Unverified" not in text(c["Requirement"]), r["id"]
-    assert "AP Shops and Establishments" in text(section(12))
-    assert ".IN domain" in text(section(12))
+    assert "AP Shops and Establishments" in text(chap(COMPLIANCE))
+    assert ".IN domain" in text(chap(COMPLIANCE))
 
 def test_ac3_every_requirement_listed_once():
     names = Counter(r["name"] for r in ex("requirements") if r["phase"] in {p["id"] for p in ex("phases") if p["kind"] == "compliance"})
-    s = section(12)
+    s = chap(COMPLIANCE)
     got = Counter(text(cells(r)["Requirement"]).replace(" Unverified", "") for r in rows(s) if "Requirement" in cells(r))
     assert got == names, (got - names, names - got)
 
 # ================= AC4: ch.15 =================
 def _li(label):
-    m = re.search(rf"(?s)<li><strong>{re.escape(label)}</strong>(.*?)</li>\s*(?=<li><strong>|</ul>)", section(15))
+    m = re.search(rf"(?s)<li><strong>{re.escape(label)}</strong>(.*?)</li>\s*(?=<li><strong>|</ul>)", chap(METHODS))
     assert m, label
     return text(m.group(1))
 
@@ -374,7 +383,7 @@ def test_ac4_data_sources_match_export_status():
     assert [k for k in e if (d[k].get("link_status"), d[k].get("archive_url") or "") != (e[k].get("link_status"), e[k].get("archive_url") or "")] == []
 
 def _open_list():
-    m = re.search(r"(?s)<strong>Not verified from primary text \(still open\):</strong>(.*?)</ul>", section(15))
+    m = re.search(r"(?s)<strong>Not verified from primary text \(still open\):</strong>(.*?)</ul>", chap(METHODS))
     assert m, "still-open list missing"
     return text(m.group(1))
 
@@ -492,7 +501,7 @@ def test_ac7_every_chip_in_data():
 
 def test_ac7_ch13_chips_cover_role_and_team_facts():
     ids = {f["id"] for f in data()["facts"]}
-    s = section(13)
+    s = chap(ORG_AI)
     chips = set(re.findall(r'data-id="([^"]+)"', s))
     want = {i for t in ex("teams") for i in t["fact_ids"]} | {i for r in ex("roles") for i in (r["fact_ids"] or []) + ((r.get("ai") or {}).get("fact_ids") or [])}
     assert not (want & ids) - chips, sorted((want & ids) - chips)[:20]

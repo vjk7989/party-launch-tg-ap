@@ -294,11 +294,11 @@ describe('ThemeToggle', () => {
     expect(btn().getAttribute('aria-label')).toBe('Switch to dark theme')
   })
 
-  it('no stored value + prefers dark -> dark', () => {
+  it('no stored value + prefers dark -> light (default theme is light)', () => {
     mockMatchMedia(true)
     render(<ThemeToggle />)
-    expect(document.documentElement.dataset.theme).toBe('dark')
-    expect(btn().getAttribute('aria-label')).toBe('Switch to light theme')
+    expect(document.documentElement.dataset.theme).toBe('light')
+    expect(btn().getAttribute('aria-label')).toBe('Switch to dark theme')
   })
 
   it('stored "light" wins over prefers dark', () => {
@@ -315,11 +315,11 @@ describe('ThemeToggle', () => {
     expect(document.documentElement.dataset.theme).toBe('dark')
   })
 
-  it.each(['', 'DARK', 'Light', 'blue', 'null', ' dark'])('invalid stored value %j falls back to matchMedia', (v) => {
+  it.each(['', 'DARK', 'Light', 'blue', 'null', ' dark'])('invalid stored value %j falls back to light', (v) => {
     localStorage.setItem('kp-theme', v)
     mockMatchMedia(true)
     render(<ThemeToggle />)
-    expect(document.documentElement.dataset.theme).toBe('dark')
+    expect(document.documentElement.dataset.theme).toBe('light')
   })
 
   it('click toggles dataset.theme, persists, and flips the aria-label (both directions)', () => {
@@ -349,13 +349,13 @@ describe('ThemeToggle', () => {
     expect(document.documentElement.dataset.theme).toBe('dark')
   })
 
-  it('localStorage.getItem throwing (private mode) falls back to matchMedia without crashing', () => {
+  it('localStorage.getItem throwing (private mode) falls back to light without crashing', () => {
     vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => {
       throw new DOMException('denied', 'SecurityError')
     })
     mockMatchMedia(true)
     render(<ThemeToggle />)
-    expect(document.documentElement.dataset.theme).toBe('dark')
+    expect(document.documentElement.dataset.theme).toBe('light')
   })
 
   it('localStorage.setItem throwing still toggles the theme', () => {

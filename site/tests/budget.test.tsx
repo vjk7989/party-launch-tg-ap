@@ -7,7 +7,7 @@ import BudgetSummary from '@/components/BudgetSummary'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { setAppState } from '@/hooks/useAppState'
 import {
-  budget, bufferPct, croreRange, croreText, lineRange, mid, money, moneyRange, pct, totalRange, type BudgetLine, type OfWhich,
+  budget, bufferPct, croreRange, croreText, lineRange, mid, money, moneyRange, pct, pctText, totalRange, type BudgetLine, type OfWhich,
 } from '@/lib/budget'
 import { getFact } from '@/lib/data'
 import Hero from '@/sections/Hero'
@@ -78,6 +78,9 @@ describe('lib/budget helpers', () => {
     expect(pct(5, 5)).toBe(100)
     expect(pct(0, 10)).toBe(0)
     expect(pct(5, 0)).toBe(0)
+    expect(pctText(1, 1000)).toBe('<1%')
+    expect(pctText(0, 10)).toBe('0%')
+    expect(pctText(5, 10)).toBe('50%')
   })
 
   it('money: below 1 lakh is plain rupees with Indian grouping', () => {
@@ -331,7 +334,7 @@ describe('BudgetSummary stacked bar and legend', () => {
       expect(b.getAttribute('aria-haspopup')).toBe('dialog')
       expect(name).toContain(ls[i].label)
       expect(name).toContain(moneyRange(r.min, r.max))
-      expect(name).toContain(`${pct(mid(r), midTotal)}%`)
+      expect(name).toContain(pctText(mid(r), midTotal))
     })
   })
 
@@ -345,7 +348,7 @@ describe('BudgetSummary stacked bar and legend', () => {
       const btn = tr.querySelector('button')!
       expect(btn.textContent).toContain(ls[i].label)
       expect(tr.cells[1].textContent).toBe(moneyRange(r.min, r.max))
-      expect(tr.cells[2].textContent).toMatch(/^\d+%$/)
+      expect(tr.cells[2].textContent).toMatch(/^(<1|\d+)%$/)
     })
   })
 
@@ -362,13 +365,23 @@ describe('BudgetSummary stacked bar and legend', () => {
     })
   })
 
+  it('a share above 0 that rounds to 0 shows "<1%" in the legend, bar label and aria-label', async () => {
+    await mount()
+    const ls = linesFor('recognition', 'TG')
+    const midTotal = ls.reduce((a, l) => a + mid(l.by.recognition.TG), 0)
+    const i = ls.findIndex((l) => pctText(mid(l.by.recognition.TG), midTotal) === '<1%')
+    expect(i).toBeGreaterThanOrEqual(0)
+    expect(legendRows()[i].cells[2].textContent).toBe('<1%')
+    expect(segments()[i].getAttribute('aria-label')).toContain('<1% of the total')
+  })
+
   it('legend shares sum to ~100% in every scenario and state', async () => {
     await mount()
     for (const s of budget.scenarios) {
       await pickScenario(s.label)
       for (const st of STATES) {
         await pickState(st)
-        const sum = legendRows().reduce((a, tr) => a + parseInt(tr.cells[2].textContent!, 10), 0)
+        const sum = legendRows().reduce((a, tr) => a + (tr.cells[2].textContent === '<1%' ? 0 : parseInt(tr.cells[2].textContent!, 10)), 0)
         expect(sum).toBeGreaterThanOrEqual(97)
         expect(sum).toBeLessThanOrEqual(103)
       }

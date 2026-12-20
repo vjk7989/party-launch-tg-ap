@@ -12,7 +12,7 @@ function initialTheme(): Theme {
   } catch {
     /* storage unavailable */
   }
-  return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  return 'light'
 }
 
 /** Sun/moon button. Sets html[data-theme] and persists to localStorage "kp-theme". */

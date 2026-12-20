@@ -9,7 +9,7 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { useAppState } from '@/hooks/useAppState'
 import {
-  budget, bufferPct, croreRange, croreText, lineRange, mid, money, moneyRange, pct, SEG_COLORS, totalRange,
+  budget, bufferPct, croreRange, croreText, lineRange, mid, money, moneyRange, pctText, SEG_COLORS, totalRange,
   type BenchmarkItem, type BudgetLine, type OfWhich,
 } from '@/lib/budget'
 import { cn } from '@/lib/utils'
@@ -49,7 +49,7 @@ function LineDetail({ line, sc, st, base }: { line: BudgetLine; sc: string; st: 
       {cats.length > 0 && (
         <section>
           <h4 className="mb-1.5 text-sm font-semibold">Campaign split (midpoints)</h4>
-          <MiniBars items={cats.map((o) => ({ label: sub(o).replace(/\s*\(.*\)$/, ''), value: mid(lineRange(o, sc, st, base)!), text: `${pct(mid(lineRange(o, sc, st, base)!), catTotal)}%` }))} />
+          <MiniBars items={cats.map((o) => ({ label: sub(o).replace(/\s*\(.*\)$/, ''), value: mid(lineRange(o, sc, st, base)!), text: `${pctText(mid(lineRange(o, sc, st, base)!), catTotal)}` }))} />
           <p className="mt-1.5 text-xs text-muted-foreground">Categories overlap; shown as shares of the split, not added to the total.</p>
         </section>
       )}
@@ -118,7 +118,7 @@ export default function BudgetSummary() {
               key={l.id}
               type="button"
               aria-haspopup="dialog"
-              aria-label={`${l.label}: ${moneyRange(r.min, r.max)}, ${pct(mid(r), midTotal)}% of the total. Open details`}
+              aria-label={`${l.label}: ${moneyRange(r.min, r.max)}, ${pctText(mid(r), midTotal)} of the total. Open details`}
               title={`${l.label}: ${moneyRange(r.min, r.max)}`}
               onClick={() => setOpenLine(l.id)}
               style={{ width: `${share * 100}%`, background: color, minWidth: 6 }}
@@ -126,7 +126,7 @@ export default function BudgetSummary() {
             >
               {share > 0.1 && (
                 <span className="hidden max-w-full truncate rounded-md bg-background/90 px-1.5 py-0.5 text-xs font-semibold text-foreground sm:block">
-                  {mode === 'full' ? l.label : l.label.split(' ').slice(0, 2).join(' ')} {pct(mid(r), midTotal)}%
+                  {mode === 'full' ? l.label : l.label.split(' ').slice(0, 2).join(' ')} {pctText(mid(r), midTotal)}
                 </span>
               )}
             </button>
@@ -154,7 +154,7 @@ export default function BudgetSummary() {
                   </button>
                 </td>
                 <td className="px-2 py-1 text-right tabular-nums">{moneyRange(r.min, r.max)}</td>
-                <td className="px-2 py-1 text-right font-semibold tabular-nums">{pct(mid(r), midTotal)}%</td>
+                <td className="px-2 py-1 text-right font-semibold tabular-nums">{pctText(mid(r), midTotal)}</td>
                 <td className="py-1 pl-2"><TrustBadge tier={l.trust_floor} compact /></td>
               </tr>
             ))}

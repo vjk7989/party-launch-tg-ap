@@ -83,5 +83,8 @@ export function croreRange(min: number, max: number): string {
 export const croreText = (c: number) => `Rs ${fmtNum(c)} crore`
 export const pct = (part: number, whole: number) => (whole ? Math.round((part / whole) * 100) : 0)
 
-/** Chart tokens (--chart-1..5); a sixth line wraps to --muted-foreground. Every use is paired with a text label. */
-export const SEG_COLORS = ['var(--chart-1)', 'var(--chart-2)', 'var(--chart-3)', 'var(--chart-4)', 'var(--chart-5)', 'var(--muted-foreground)']
+/** Share as text: "<1%" for a share above 0 that rounds to 0, else "N%". */
+export const pctText = (part: number, whole: number) => (part > 0 && whole > 0 && pct(part, whole) === 0 ? '<1%' : `${pct(part, whole)}%`)
+
+/** Chart tokens (--chart-1..5); a sixth line uses --chart-6. Every use is paired with a text label. */
+export const SEG_COLORS = ['var(--chart-1)', 'var(--chart-2)', 'var(--chart-3)', 'var(--chart-4)', 'var(--chart-5)', 'var(--chart-6)']

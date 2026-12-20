@@ -113,9 +113,9 @@ describe('no-flash theme script', () => {
     expect(document.documentElement.dataset.theme).toBe('light')
   })
 
-  it.each([[null], [''], ['Dark'], ['DARK'], [' dark'], ['system'], ['"dark"'], ['undefined']])('kp-theme=%j -> no data-theme', (v) => {
+  it.each([[null], [''], ['Dark'], ['DARK'], [' dark'], ['system'], ['"dark"'], ['undefined']])('kp-theme=%j -> light', (v) => {
     runWith(store(v))
-    expect(document.documentElement.hasAttribute('data-theme')).toBe(false)
+    expect(document.documentElement.dataset.theme).toBe('light')
   })
 
   it('also works against the real jsdom localStorage', () => {
@@ -128,7 +128,7 @@ describe('no-flash theme script', () => {
     }
   })
 
-  it('localStorage.getItem throwing (privacy mode) does not throw and sets nothing', () => {
+  it('localStorage.getItem throwing (privacy mode) does not throw and sets light', () => {
     expect(() =>
       runWith({
         getItem: () => {
@@ -136,13 +136,13 @@ describe('no-flash theme script', () => {
         },
       }),
     ).not.toThrow()
-    expect(document.documentElement.hasAttribute('data-theme')).toBe(false)
+    expect(document.documentElement.dataset.theme).toBe('light')
   })
 
   it('localStorage itself undefined/null does not throw', () => {
     expect(() => new Function('localStorage', code)(undefined)).not.toThrow()
     expect(() => new Function('localStorage', code)(null)).not.toThrow()
-    expect(document.documentElement.hasAttribute('data-theme')).toBe(false)
+    expect(document.documentElement.dataset.theme).toBe('light')
   })
 })
 

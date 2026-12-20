@@ -15,6 +15,15 @@
 - Design system "Party brief": https://claude.ai/artifact/PEUMvmLaupEwrCa8yhsoEo (slug b40a94cb-5afc-482d-8f4d-2cd603511c28).
 - Dossier: ch.2 Operational budget generated from budget.json; 16 chapters; PDF 74 pages, white-and-blue; dossier artifact version 1797794172-a996. scripts/tests 113.
 
+## Phase 9 (2026-12-21): dossier polish, TG/AP pitch PDF, client proposals
+- Dossier: light only, bright blue, cover page, 6 SVG diagrams (ch-1, 2, 3, 4, 7, 13), visible small budget slices. 73 pages. scripts/tests 169. Commit d79a6a6, deployed.
+- TG vs AP pitch PDF: deck/Party-Pitch-TG-AP.pdf (17 slides, 83 source links), built from the scratch deck project; site offers it beside the dossier PDF (sync-data copies it).
+- Site: light-by-default and bright-blue palette pass in progress (see todo).
+- Proposals (git-excluded, proposals/):
+  - pavii/Pavii-Private-AI-Proposal.pdf, 12 slides; design system ds.css/ds.html with themes pavii (orange, from the Hyper-Gen deck) and buckleson (blue);
+  - chitfund/Buckleson-Tokenized-Chit-Funds.pdf, 12 slides; research.md holds the sourced facts.
+- Generators for the proposals sit in the session scratchpad (pavii/, chit/); copy them into proposals/ if they need to survive.
+
 ## Open items
 - AP household count unsourced, so household leaders are not counted in either state (role note says TG alone would need ~92k at launch).
 - 5 verified-open requirements: candidate bank account timing, GST on donations, ITR-7 form number, PAN fee, Sec 29A fee/payee.

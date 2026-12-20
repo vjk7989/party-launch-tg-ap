@@ -36,6 +36,6 @@
 - Site foundation + sections A–D (tsc clean, build ok) [x]
 - Site tests (130, vitest) + browser check; overflow, org tree, notes, deep links, nav fixed [x]
 - Public repo github.com/vjk7989/party-launch-tg-ap + Vercel https://party-launch-tg-ap.vercel.app [x]
-- Move hosting to GitHub Pages https://vjk7989.github.io/party-launch-tg-ap/ (Actions deploy) [.] deploying
+- Move hosting to GitHub Pages https://vjk7989.github.io/party-launch-tg-ap/ (Actions deploy; tests run in CI) [x]
 - Regenerate dossier/PDF (63 pp) + artifact from KG [x]
 - Remaining weak nodes (8): AP professional tax, Noise Rules gazette, PAN form (403), ESI rates, police acts, loudspeaker, RP Act 33A/125A unopened [ ]

@@ -40,3 +40,7 @@ Why: user asked for a team-by-team chart (front end, back end, technical, market
 ## ADR-010 — Source repair policy (2026-12-20)
 Decision: kg/check_links.py checks every source; kg/curated/source-fixes.json corrects URLs, adds Wayback archive links, and drops sources that can't be verified. A fact whose source is dropped is re-sourced (research fact with `replaces`) or removed. A corrected URL equal to an existing source merges into it. link_status and archive_url are exported and shown on the site.
 Why: user asked for sources "added perfectly, completely, in a verified way".
+
+## ADR-011 — Staffing by state, cost kinds and requirement status (2026-12-20)
+Decision: every role carries `cost_kind` (paid / volunteer / office-bearer / outsourced); unpaid roles show their kind instead of "not sourced". Field roles get a `headcount_rule` (unit × per-unit × stage coverage: lean 0, launch 1/3, election 1) computed per state from kg/curated/units.json; a rule whose unit count is missing for either state is computed for neither, so TG and AP totals stay comparable (household leaders are excluded for this reason). Requirements get `status`: verified (opened tier-A/B own fact, no open notes), verified-open (A/B fact but open notes, listed as open_questions), unverified. A note is closed only via `resolved_by` naming a live fact, which is then attached.
+Why: the site showed "1 person" for the front-end team and "Not sourced" for unpaid posts; a plain verified flag either hid open questions or ignored new primary sources.

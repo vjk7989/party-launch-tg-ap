@@ -47,12 +47,13 @@
 - Source weak nodes batch B (police acts, TG/AP professional tax, loudspeaker, para 6A(iii) cause, AP Shops & Est., IT/DPDP rules) -> research/ws14-weak-b.json [x] weak nodes 0
 - Link check of all 348 sources (kg/check_links.py): 314 ok, 14 bot-blocked, 4 dead, 13 error, 3 empty URL [x]
 - Replacement/archive URLs for broken sources -> kg/curated/source-fixes.json [x] 3 facts re-sourced (ws14-resource), 3 dead sources dropped, 1 merged
-- Team-based org chart (front end, back end, technical, marketing, sales/outreach, analysis, legal, finance): teams, new roles, AI share, sources -> research/ws15-teams*.json [.] researching
+- Team-based org chart (front end, back end, technical, marketing, sales/outreach, analysis, legal, finance): teams, new roles, AI share, sources -> research/ws15-teams*.json [x]
 - KG builder: merge ws14, replaces chains, source fixes + archive links, link status, 2 new requirements, cost parser; kg/tests 198 pass [x]
-- KG: teams from ws15 + new roles [ ]
+- KG: teams from ws15 + new roles; cost_kind, state-aware headcount rules (units.json, WS16-001), accountant pay band, legal/CA split; requirement status + open questions, resolved_by checked; PT fee 0-2,500 [x] kg/tests 323
 - UX audit of live site (3 widths) -> site/ux-audit-2026-12-20.md [x]
 - Site: light + dark theme with toggle, design tokens (AA contrast), mobile nav, meta/OG, PDF download, method + footer, print, compliance/sources/money fixes; 306 tests [x]
-- Site: Teams section (team bento + tree by team, responsibilities, AI share, sources) [ ]
+- Site: Teams section (Teams bento + sheet, outline Hierarchy, RoleDetail, TG/AP-aware staffing/payroll, compliance status badges; focus-loop + malformed-hash fixes) [x] 425 tests
 - Site: audit P0/P1 wave 1 + flaky deep-link test (timer leak in useHashTarget) [x]
-- Site: audit P1-4/P1-5/P1-6 (org tree clipping, stray tiles, MCC/booth math/backend team/consultancy) [ ]
-- Regenerate PDF + artifact, deploy, verify live [ ]
+- Site: audit P1-4/P1-5/P1-6 (org tree clipping, stray tiles, MCC/booth math/backend team/consultancy) [x]
+- Regenerate PDF (68 pp, ch.13 by team, generated staffing tables, status badges, link stats) + artifact, deploy, verify live [x] commit 1c7bdc2
+- Open: AP household count (household leaders not counted), IT Act s.79 text, 5 verified-open requirements, Reddit/X sentiment, unsourced pay for 11 paid roles [ ]

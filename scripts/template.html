@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Party launch dossier</title>
+<meta name="claude:search" content="An interactive research dossier on what it takes to start a regional political party in Telangana and Andhra Pradesh: registration steps, recognition thresholds, seat maths, team roles, costs, case studies and documented election-money risks, with every figure linked to its source. Looks like a clean white report with a violet seat-field chart and phase ladder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#111;--accent:#4b2a91;--grey:#6b6b6b;--rule:#ddd;--soft:#f5f2fa;--on-accent:#fff;
+--font:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121014;--fg:#eee;--accent:#a68cf0;--grey:#a29fa8;--rule:#3a3640;--soft:#1c1822;--on-accent:#121014}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121014;--fg:#eee;--accent:#a68cf0;--grey:#a29fa8;--rule:#3a3640;--soft:#1c1822;--on-accent:#121014}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:60px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--font);overflow-wrap:break-word}
+a{color:var(--accent)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.grey{color:var(--grey)}
+.sr{display:block}
+.print-only{display:none!important}
+
+/* hero */
+.hero{padding:clamp(28px,5vw,56px) 0 clamp(24px,4vw,44px)}
+.hero-grid{display:grid;gap:clamp(24px,4vw,56px);grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.hero-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}}
+h1{font-weight:800;font-stretch:92%;font-size:clamp(32px,5.2vw,52px);line-height:1.05;margin:0 0 20px;letter-spacing:-.01em}
+.lede{font-size:clamp(18px,2vw,21px);line-height:1.4;margin:0 0 20px;max-width:34em}
+.meta{color:var(--grey);font-size:15px;margin:0}
+.pic{min-width:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;min-width:44px;padding:0 18px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
+.pic-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.pic-head .t{font-weight:600}
+#field{min-width:0;width:100%}
+#field svg,.pfield svg{display:block;max-width:100%;height:auto;margin:0 auto}
+.d{fill:var(--accent)}.t1{opacity:1}.t2{opacity:.82}.t3{opacity:.6}.t4{opacity:.4}
+.t0{fill:none;stroke:var(--grey);stroke-opacity:.55;stroke-width:1}
+.ring{fill:none;stroke:var(--accent);stroke-width:1.6}
+svg text{font-family:var(--font);fill:var(--fg)}
+svg .lbl{font-size:13px;font-weight:600;fill:var(--accent)}
+.legend{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:2px 16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));font-size:14px}
+.legend li{display:flex;align-items:center;gap:8px;min-width:0}
+.sw{flex:none;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.sw.ring{background:none;border:1.6px solid var(--accent)}
+.ladder{margin:12px 0 0;padding:0;list-style:none}
+.step{padding:7px 0;border-top:1px solid var(--rule);min-width:0;display:grid;grid-template-columns:112px minmax(0,1fr);gap:0 12px;align-items:start}
+.step .b{min-width:0}
+.step .n{font-weight:800;font-size:16px}
+.step .bar{height:8px;background:var(--accent);margin:7px 0 5px;border-radius:2px;transition:width .4s}
+.step .m{font-size:14px;color:var(--grey);line-height:1.35}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+.figs{margin:28px 0 0;display:grid;gap:18px}
+.figs dt{font-weight:800;font-stretch:92%;font-size:clamp(36px,4.6vw,52px);line-height:1.05;color:var(--accent)}
+.figs dd{margin:4px 0 0;font-size:16px;color:var(--fg)}
+/* nav */
+.nav{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--bg);z-index:20}
+@media (min-width:900px){.nav{position:sticky;top:0}}
+.nav .wrap{display:flex;align-items:center;gap:8px}
+.scroll{display:flex;gap:2px;overflow-x:auto;white-space:nowrap;flex:1;min-width:0;scrollbar-width:thin}
+.scroll a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--fg);font-size:15px;font-weight:600;border-bottom:3px solid transparent}
+.scroll a[aria-current=true]{color:var(--accent);border-bottom-color:var(--accent)}
+.scroll a:hover{color:var(--accent)}
+
+/* read note */
+.how{padding:28px 0;background:var(--soft)}
+.how h2{font-size:22px;margin:0 0 8px;line-height:1.1}
+.how .cols{display:grid;gap:16px 32px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.how p{margin:0 0 8px;font-size:15px;line-height:1.5;max-width:70ch}
+.how .intro em{font-style:normal}
+
+/* chapters */
+.band{padding:clamp(32px,6vw,72px) 0;border-top:1px solid var(--rule)}
+.prose h2{font-weight:800;font-stretch:94%;font-size:clamp(28px,4vw,42px);line-height:1.05;margin:0 0 24px;max-width:24em}
+.prose h3{font-size:22px;line-height:1.2;margin:36px 0 12px;font-weight:800}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:70ch}
+.prose ul,.prose ol{padding-left:1.3em}
+.prose li{margin:4px 0}
+.prose code{font:14px ui-monospace,Consolas,monospace;background:var(--soft);padding:1px 5px;border-radius:4px}
+.prose hr{border:0;border-top:1px solid var(--rule)}
+.note{border-left:3px solid var(--grey);padding:4px 0 4px 16px;color:var(--grey);margin:0 0 24px}
+.note em{font-style:italic}
+.tw{overflow-x:auto;margin:16px 0 24px;max-width:100%}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+th{text-align:left;font-weight:600;background:var(--soft);white-space:normal}
+th,td{padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top;min-width:0}
+@media (min-width:601px){.tw table{min-width:620px}}
+@media (max-width:600px){
+ table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.stack,table.stack tbody{display:block}
+ table.stack tr{display:block;padding:8px 0;border-bottom:1px solid var(--rule)}
+ table.stack td{display:grid;grid-template-columns:minmax(72px,30%) minmax(0,1fr);gap:8px;border:0;padding:4px 0;overflow-wrap:anywhere}
+ table.stack td::before{content:attr(data-l);color:var(--grey);font-weight:600}
+ body{font-size:16px}
+}
+
+/* chips */
+.refs{display:inline;white-space:normal}
+.chip{font:600 13px/1.3 var(--font);border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:999px;padding:0 7px;margin:1px 2px;vertical-align:baseline}
+.chip:hover{background:var(--accent);color:var(--on-accent)}
+dialog{border:1px solid var(--accent);border-radius:12px;background:var(--bg);color:var(--fg);padding:0;width:min(560px,calc(100vw - 24px));max-height:calc(100vh - 32px)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.dlg{padding:20px 22px;display:grid;gap:10px;font-size:16px;line-height:1.45}
+.dlg h3{margin:0;font-size:18px;line-height:1.3}
+.dlg .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dlg .v{font-size:24px;font-weight:800}
+.dlg dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}
+.dlg dt{color:var(--grey)}.dlg dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.badge{display:inline-block;font-size:13px;font-weight:600;border-radius:999px;padding:1px 10px;border:1px solid var(--accent)}
+.badge.high{background:var(--accent);color:var(--on-accent)}
+.badge.medium{color:var(--accent)}
+.badge.low{border-style:dashed;border-color:var(--grey);color:var(--grey)}
+.dlg .close{justify-self:end;min-height:44px;padding:0 18px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;font-weight:600}
+
+/* register */
+.reg{margin-top:32px}
+.reg-ctl{display:flex;gap:12px 16px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.reg-ctl input{min-height:44px;padding:0 12px;border:1.5px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit;width:min(360px,100%)}
+#sources td a{overflow-wrap:anywhere}
+
+/* print */
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pfield{min-width:0}
+.pfield h2{font-size:18px;margin:0 0 4px}
+@media print{
+ @page{size:A4;margin:14mm}
+ :root{--bg:#fff;--fg:#111;--accent:#4b2a91;--grey:#6b6b6b;--rule:#ddd;--soft:#f5f2fa;--on-accent:#fff;color-scheme:light}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{font-size:10.5pt;line-height:1.45}
+ .nav,#live,.seg,.reg-ctl,#register-live,dialog,.how .tgl{display:none!important}
+ .print-only{display:block!important}
+ #pfields.print-only{display:grid!important}
+ .hero{padding:0}
+ .hero-grid{display:block}
+ h1{font-size:30pt;margin-bottom:10pt}
+ .lede{font-size:13pt}
+ .how{padding:12pt 0;margin-top:12pt;break-inside:avoid}
+ .band{break-before:page;padding:0;border:0}
+ .tw{overflow:visible}
+ table{font-size:9pt;table-layout:auto}
+ .tw table{min-width:0}
+ th,td{padding:4pt 6pt;overflow-wrap:break-word}
+ tr,.step,li{break-inside:avoid}
+ thead{display:table-header-group}
+ h2,h3{break-after:avoid}
+ .chip{border:0;padding:0;margin:0 3pt 0 0;font-size:7pt;font-weight:600;vertical-align:super;line-height:1;color:var(--accent)}
+ .refs::before{content:" "}
+ .prose a[href^=http]::after{content:" (" attr(href) ")";font-size:8pt;word-break:break-all}
+ .regl{font-size:8pt;line-height:1.3;padding-left:0;list-style:none;columns:1;max-width:none}
+ .regl li{margin:0 0 4pt}
+ .regl .u{color:var(--accent);word-break:break-all}
+ .regl .pub{color:var(--grey)}
+ .legend{grid-template-columns:1fr;font-size:8.5pt}
+ .step .m{font-size:8.5pt}
+ .figs{display:none}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap hero-grid">
+<div>
+<h1>Starting a party in Telangana and Andhra Pradesh</h1>
+<p class="lede">Registration costs about Rs 10,000 and 100 members; recognition needs 1 MP or 2 MLAs with 6% votes; power needs 60 (TG) or 88 (AP) MLAs.</p>
+<p class="meta">Research dossier as of 20 December 2026. __NF__ facts from __NS__ sources, each one linked.</p>
+<dl class="figs">
+<div><dt>Rs 10,000</dt><dd>ECI registration fee, 100 member affidavits <button class="chip" type="button" data-id="WS1-010">WS1-010</button></dd></div>
+<div><dt>6–12 months</dt><dd>Realistic registration time <button class="chip" type="button" data-id="WS1-028">WS1-028</button></dd></div>
+<div><dt>808</dt><dd>Unrecognised parties ECI delisted in 2025 <button class="chip" type="button" data-id="WS1-032">WS1-032</button></dd></div>
+</dl>
+</div>
+<div class="pic">
+<div id="live">
+<div class="pic-head"><span class="t" id="ptitle">Assembly seat field</span>
+<div class="seg" role="group" aria-label="Choose state"><button type="button" data-s="TG" aria-pressed="true">TG</button><button type="button" data-s="AP" aria-pressed="false">AP</button></div></div>
+<div id="field"></div>
+<ol class="ladder" id="ladder" aria-label="Phase ladder"></ol>
+</div>
+<div id="pfields" class="pgrid print-only"><div class="pfield" id="pTG"></div><div class="pfield" id="pAP"></div></div>
+</div>
+</div>
+</header>
+<nav class="nav" aria-label="Chapters"><div class="wrap"><div class="scroll">__NAV__</div></div></nav>
+<section class="how" aria-labelledby="how-h"><div class="wrap">
+<h2 id="how-h">How to read this</h2>
+<div class="cols">
+<div><p>Each figure carries a small id chip such as <button class="chip" type="button" data-id="WS1-010">WS1-010</button>. Select it to see the claim, value, source and notes.</p>
+<p>Confidence badges: <span class="badge high">High</span> a primary or official source, <span class="badge medium">Medium</span> a reliable secondary source, <span class="badge low">Low</span> anecdotal or unchecked.</p></div>
+<div class="intro">__PRE__</div>
+</div></div></section>
+__SECTIONS__
+__PRINTREG__
+<dialog id="dlg" aria-labelledby="dlg-t"></dialog>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const DATA=JSON.parse($("#data").textContent);
+const FACTS=new Map(DATA.facts.map(f=>[f.id,f]));
+const el=(t,a,...k)=>{const e=document.createElement(t);for(const n in a||{})e.setAttribute(n,a[n]);for(const c of k)e.append(c);return e};
+const NS="http://www.w3.org/2000/svg";
+const sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const n in a||{})e.setAttribute(n,a[n]);return e};
+
+/* ---- seat field ---- */
+const ST={
+ TG:{name:"Telangana",n:119,two:2,rec:4,contest:6,lop:12,maj:60,rows:6},
+ AP:{name:"Andhra Pradesh",n:175,two:2,rec:5,contest:9,lop:18,maj:88,rows:8}};
+const LAD=s=>{const t=ST[s];return[
+ {n:"Register",w:20,seats:"No elected people needed",money:"Rs 1\u20135 lakh",time:"6\u201312 months"},
+ {n:"Common symbol",w:40,seats:"Contest "+t.contest+" seats (5%) or 2 Lok Sabha seats",money:"Rs 5\u201325 crore a year",time:"1\u20133 years"},
+ {n:"Recognition",w:60,seats:"1 MP, or 2 MLAs with 6% votes, or "+t.rec+" MLAs",money:"Rs 20\u201390 crore plus candidates",time:"First general election"},
+ {n:"Opposition",w:80,seats:t.lop+" MLAs (10% of the House)",money:"Not estimated",time:"1\u20132 elections"},
+ {n:"Power",w:100,seats:t.maj+" of "+t.n+" MLAs",money:"Rs 900\u20134,400 crore reported",time:"8\u201313 years typical"}]};
+function seats(t,w){
+ const R=w/2-30,rin=R*.42,rows=t.rows,cx=w/2,cy=R+40;
+ const rad=i=>rin+(R-rin)*i/(rows-1),sum=[...Array(rows)].reduce((a,_,i)=>a+rad(i),0);
+ let cnt=[...Array(rows)].map((_,i)=>Math.floor(t.n*rad(i)/sum));
+ let rem=t.n-cnt.reduce((a,b)=>a+b,0);
+ const fr=[...Array(rows)].map((_,i)=>[t.n*rad(i)/sum-cnt[i],i]).sort((a,b)=>b[0]-a[0]);
+ for(let k=0;k<rem;k++)cnt[fr[k%rows][1]]++;
+ const pts=[];
+ cnt.forEach((k,i)=>{for(let j=0;j<k;j++)pts.push({a:Math.PI-Math.PI*j/(k-1),r:rad(i),i})});
+ pts.sort((p,q)=>q.a-p.a||p.i-q.i);
+ const dr=Math.min((R-rin)/(rows-1),Math.PI*R/cnt[rows-1])*.4;
+ return{pts,R,cx,cy,dr};
+}
+function field(key,w){
+ const t=ST[key],{pts,R,cx,cy,dr}=seats(t,w);
+ const svg=sv("svg",{viewBox:`0 0 ${w} ${cy+dr+8}`,width:w,height:cy+dr+8,role:"img","aria-label":`${t.name}: ${t.n} Assembly seats. Recognition at ${t.two} to ${t.rec} MLAs, Leader of Opposition at ${t.lop}, majority at ${t.maj}.`});
+ pts.forEach((p,k)=>{
+  const n=k+1,c=n<=t.two?"t1":n<=t.rec?"t2":n<=t.lop?"t3":n<=t.maj?"t4":"t0";
+  const x=cx+p.r*Math.cos(p.a),y=cy-p.r*Math.sin(p.a);
+  svg.append(sv("circle",{cx:x.toFixed(1),cy:y.toFixed(1),r:dr.toFixed(1),class:"d "+c}));
+  if(n===t.contest)svg.append(sv("circle",{cx:x.toFixed(1),cy:y.toFixed(1),r:(dr+3.5).toFixed(1),class:"ring"}));
+  const lab=n===t.lop?String(t.lop):n===t.maj?t.maj+" majority":null;
+  if(lab){const lx=cx+(R+dr+8)*Math.cos(p.a),ly=cy-(R+dr+8)*Math.sin(p.a),co=Math.cos(p.a);
+   const tx=sv("text",{x:lx.toFixed(1),y:(ly+(Math.sin(p.a)>.8?-2:4)).toFixed(1),class:"lbl","text-anchor":co>.3?"start":co<-.3?"end":"middle"});tx.textContent=lab;svg.append(tx)}
+ });
+ const a=sv("text",{x:cx,y:cy-14,"text-anchor":"middle","font-size":26,"font-weight":800});a.textContent=t.n;
+ const b=sv("text",{x:cx,y:cy+4,"text-anchor":"middle","font-size":14});b.textContent="seats, "+key;
+ svg.append(a,b);
+ const items=[["t1",t.two+" MLAs with 6% votes: recognition"],["t2",t.rec+" MLAs: recognition alone"],["ring",t.contest+" seats contested: common symbol"],["t3",t.lop+" MLAs: Leader of Opposition"],["t4",t.maj+" MLAs: majority"]];
+ const ul=el("ul",{class:"legend"});
+ items.forEach(([c,s])=>{const sw=el("span",{class:"sw "+(c==="ring"?"ring":"")});if(c!=="ring")sw.style.opacity={t1:1,t2:.82,t3:.6,t4:.4}[c];ul.append(el("li",{},sw,el("span",{},s)))});
+ return[svg,ul];
+}
+function ladder(key){
+ const ol=el("ol",{class:"ladder"});
+ LAD(key).forEach(s=>{const b=el("div",{class:"bar"});b.style.width=s.w+"%";
+  ol.append(el("li",{class:"step"},el("div",{class:"n"},s.n),el("div",{class:"b"},b,el("div",{class:"m"},`${s.seats}. ${s.money}. ${s.time}.`))))});
+ return ol;
+}
+let cur="TG";
+const fieldEl=$("#field");
+function drawLive(){
+ const w=Math.max(280,Math.min(520,Math.floor(fieldEl.clientWidth)));
+ fieldEl.replaceChildren(...field(cur,w));
+ const old=$("#ladder");const nl=ladder(cur);nl.id="ladder";old.replaceWith(nl);
+ $("#ptitle").textContent=ST[cur].name+" seat field";
+}
+$$("#live .seg button").forEach(b=>b.addEventListener("click",()=>{cur=b.dataset.s;$$("#live .seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawLive()}));
+let lastW=0;
+new ResizeObserver(()=>{const w=Math.floor(fieldEl.clientWidth);if(w&&w!==lastW){lastW=w;drawLive()}}).observe(fieldEl);
+drawLive();
+["TG","AP"].forEach(k=>{const p=$("#p"+k);p.append(el("h2",{},ST[k].name),...field(k,340),ladder(k))});
+
+/* ---- fact dialog ---- */
+const dlg=$("#dlg");
+function openFact(id){
+ const f=FACTS.get(id);dlg.replaceChildren();
+ const box=el("div",{class:"dlg"});
+ if(!f){box.append(el("h3",{id:"dlg-t"},"Fact "+id+" not found"))}
+ else{
+  const c=(f.confidence||"").toLowerCase();
+  box.append(el("div",{class:"row"},el("strong",{},f.id),el("span",{class:"badge "+c},(c||"unrated")+" confidence")));
+  box.append(el("h3",{id:"dlg-t"},f.claim||""));
+  const v=[f.value,f.unit&&f.unit!=="text"?f.unit:""].filter(x=>x!==""&&x!=null).join(" ");
+  if(v)box.append(el("div",{class:"v"},v));
+  const dl=el("dl");const add=(k,x)=>{if(x)dl.append(el("dt",{},k),el("dd",{},String(x)))};
+  add("Source",f.source_title);add("Publisher",f.publisher);add("Type",f.source_type);add("Year",f.year);add("Notes",f.notes);
+  box.append(dl);
+  if(/^https?:\/\//i.test(f.source_url||"")){const a=el("a",{href:f.source_url,target:"_blank",rel:"noopener"},"Open the source");box.append(a)}
+ }
+ const x=el("button",{type:"button",class:"close"},"Close");x.addEventListener("click",()=>dlg.close());box.append(x);
+ dlg.append(box);dlg.setAttribute("aria-labelledby","dlg-t");dlg.showModal();
+}
+document.addEventListener("click",e=>{const c=e.target.closest(".chip");if(c)openFact(c.dataset.id);else if(e.target===dlg)dlg.close()});
+
+/* ---- register ---- */
+const rows=DATA.sources.map(s=>({sid:s.sid,source:s.title,url:s.url,publisher:s.publisher,domain:s.domain,type:s.type,facts:s.facts.length}));
+const tb=$("#sources tbody");let type="",q="";
+function renderReg(){
+ const qq=q.trim().toLowerCase();
+ const list=rows.filter(r=>(!type||r.type===type)&&(!qq||(r.source+" "+r.publisher+" "+r.domain).toLowerCase().includes(qq)));
+ tb.replaceChildren(...list.map(r=>{
+  const tr=el("tr"),mk=(l,...k)=>{const d=el("td",{"data-l":l},...k);tr.append(d)};
+  const a=/^https?:\/\//i.test(r.url)?el("a",{href:r.url,target:"_blank",rel:"noopener"},r.source):document.createTextNode(r.source);
+  mk("Source",el("span",{class:"grey"},r.sid+" "),a);mk("Publisher",r.publisher+" ("+r.domain+")");mk("Type",r.type);mk("Facts cited",String(r.facts));
+  return tr}));
+ $("#count").textContent="Showing "+list.length+" of "+rows.length;
+}
+$("#q").addEventListener("input",e=>{q=e.target.value;renderReg()});
+$$(".reg .seg button").forEach(b=>b.addEventListener("click",()=>{type=b.dataset.t;$$(".reg .seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderReg()}));
+renderReg();
+addEventListener("claude:export",e=>e.detail.setRows("#sources",rows));
+
+/* ---- nav, theme ---- */
+const links=$$(".scroll a");
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.setAttribute("aria-current",a.getAttribute("href")==="#"+en.target.id))}),{rootMargin:"-30% 0px -65% 0px"});
+$$("section.band").forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>

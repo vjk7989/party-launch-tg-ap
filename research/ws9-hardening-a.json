@@ -1,0 +1,495 @@
+[
+ {
+  "id": "WS9-301",
+  "section": "compliance",
+  "claim": "ITEM: Sec 29A registration application - time limit, signatory, mandatory constitution clause",
+  "value": "Apply within 30 days of formation; signed by chief executive officer (Secretary etc.); presented to Secretary, ECI, or sent by registered post; memorandum must carry true-faith-and-allegiance clause (Constitution, socialism, secularism, democracy, sovereignty, unity, integrity)",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Representation of the People Act 1951 s.29A (CEO Telangana copy)",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+  "publisher": "CEO Telangana / Legislative text",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:RPA 1951 PDF, s.29A(1)-(9) text read in full | s.29A(2)(b) '30 days next following the date of its formation'; (3) signed by CEO, presented to Secretary to Commission or registered post; (5) allegiance clause; (7) hearing then decision; (8) final; (9) report changes without delay. Penalty/consequence: no registration -> no s.29B donations, no Sch VIII tax exemption (opened ITA 2025 Sch VIII). Note: this CEO copy is an older consolidation; s.29A(5)/(7) wording unchanged in current Act as far as known.",
+  "supersedes": [
+   "WS9-001"
+  ]
+ },
+ {
+  "id": "WS9-302",
+  "section": "compliance",
+  "claim": "ITEM: Sec 29A registration - public notice and objection period (ECI practice)",
+  "value": "Publish proposed name in 2 national + 2 local dailies (on 2 days); objections within 30 days of publication; application within 30 days of formation",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "ECI press release 2021: Registration of political parties under s.29A - public notice period",
+  "source_url": "https://old.eci.gov.in/files/file/12951-registration-of-political-parties-under-section-29a-of-the-representation-of-the-people-act-1951-public-notice-period-regarding/",
+  "publisher": "Election Commission of India",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:old.eci.gov.in press release 12951 (2021) | quotes 'two national daily news papers and two local daily newspapers'; objections 'within 30 days from such publication'; ECI has in election seasons relaxed notice period 30->7 days for parties that published by a cut-off date (one-off, not standard). Fee not on this page.",
+  "supersedes": [
+   "WS9-001"
+  ]
+ },
+ {
+  "id": "WS9-303",
+  "section": "compliance",
+  "claim": "UNVERIFIED: Sec 29A registration fee Rs 10,000 by demand draft (ECI)",
+  "value": "",
+  "unit": "INR",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "",
+  "source_url": "",
+  "publisher": "",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "low",
+  "notes": "Tried: WebSearch (snippets repeat Rs 10,000 DD, payee wording conflicts: 'Under Secretary' vs 'Secretary'); ECI guidelines PDF 404; PIB pages 403; eci.gov.in new-site pages return only heading; ceoharyana PDF failed SSL. No opened trusted page states the fee. Keep WS1 figure as unverified until ECI 2019 guidelines PDF is opened.",
+  "supersedes": []
+ },
+ {
+  "id": "WS9-304",
+  "section": "compliance",
+  "claim": "ITEM: Party PAN - correct application form and legal basis",
+  "value": "Form No. 94 (Indian company / entity incorporated or unincorporated entity formed in India) under Rule 158 Income-tax Rules 2026, for fresh applications on/after 1 Apr 2026; Form 49A/49AA discontinued; Form 93 is for individual Indian citizens only",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + Income Tax Dept forms FAQ",
+  "source_url": "https://www.khaitanco.com/sites/default/files/2026-04/ERGO%20-%20Decoding%20PAN%20ammendments%20-%2013%20April%202026.pdf",
+  "publisher": "Khaitan & Co (law firm); forms FAQ at incometax.gov.in",
+  "source_type": "research",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:Khaitan PDF text (table Form 93/94/95/96) + incometax.gov.in income-tax-forms FAQ ('new forms 93,94,95,96,134 and 135 only for fresh applications on/after 01.04.2026') | CORRECTION of WS9-007: PAN for a party is applied on Form 94 not 93 or 49A. A party is an unincorporated body (AOP/AJP-type) so Form 94 category; no source names political parties explicitly -> medium. Rule 158 per Khaitan; Rules text not opened.",
+  "supersedes": [
+   "WS9-007"
+  ]
+ },
+ {
+  "id": "WS9-305",
+  "section": "compliance",
+  "claim": "Party must have PAN: statutory triggers and penalty",
+  "value": "PAN mandatory if required to file return under s.263 (a political party must file, see WS9-308) or if non-individual makes financial transaction of Rs 2,50,000+ in a tax year; penalty Rs 10,000 for non-compliance (s.467(1))",
+  "unit": "INR",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Income-tax Act 2025 (Gazette) s.262, s.467",
+  "source_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "publisher": "Gazette of India (egazette.gov.in)",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:egazette PDF 265620 pp.288-289 (s.262(1)(c),(d)) and p.463 (s.467(1) 'penalty of Rs 10000'). Act in force 1 Apr 2026.",
+  "supersedes": [
+   "WS9-007"
+  ]
+ },
+ {
+  "id": "WS9-306",
+  "section": "compliance",
+  "claim": "UNVERIFIED: PAN application fee for party (about Rs 91-110 + GST per vendors)",
+  "value": "",
+  "unit": "INR",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "",
+  "source_url": "",
+  "publisher": "",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "low",
+  "notes": "Tried: incometaxindia/incometax.gov.in pages (403 or no fee text); taxguru (secondary) quotes Rs 66-107 incl. taxes depending on mode but no official rule page opened. Do not use vendor figures as official.",
+  "supersedes": [
+   "WS9-007"
+  ]
+ },
+ {
+  "id": "WS9-307",
+  "section": "compliance",
+  "claim": "ITEM: TAN - legal basis, form and penalty",
+  "value": "Apply under s.397(1) Income-tax Act 2025 if deducting/collecting tax; new TAN forms: Form 135 (non-government) / Form 134 (government) from 1 Apr 2026 replacing Form 49B; penalty Rs 10,000 for failing s.397 (s.468(1))",
+  "unit": "INR",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Income-tax Act 2025 s.397, s.468 (Gazette); incometax.gov.in forms FAQ",
+  "source_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "publisher": "Gazette of India; Income Tax Dept",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:egazette PDF p.420 s.397(1)(a) 'apply for allotment of a TAN'; p.463 s.468(1) 'penalty of Rs 10000'; incometax.gov.in FAQ confirms forms 134/135 for fresh applications on/after 01.04.2026. Form 134 vs 135 mapping from search summaries (incometaxindia FAQ pdf returned 403) -> medium on form number. Corrects WS9-013 (old Form 49B / s.272BB). Only needed if party pays salaries/rent/fees above TDS thresholds.",
+  "supersedes": [
+   "WS9-013"
+  ]
+ },
+ {
+  "id": "WS9-308",
+  "section": "compliance",
+  "claim": "ITEM: Party income-tax return - obligation and due date under Income-tax Act 2025",
+  "value": "Party must file return (s.263(1)(a)(iii)); exemption of voluntary contributions under s.12 + Schedule VIII conditional on filing by due date; due date 31 October after the tax year if accounts are audited (s.263(1)(c) Table row 3)",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Income-tax Act 2025 s.12, s.263, Schedule VIII (Gazette)",
+  "source_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "publisher": "Gazette of India",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:egazette PDF 265620 p.539 Schedule VIII item 1 (conditions a-f), p.290-291 s.263(1)(a)(iii) (threshold computed 'without giving effect to Schedule VIII (Table Sl.1)' so exempt parties still must file) and due-date Table (31st October for audited persons). Applies to tax year 2026-27 onwards; FY 2025-26 still under 1961 Act (s.13A/139(4B)) with 31 Oct 2026 due date. Corrects WS9-019 basis ('Sec 12/Sch VIII formerly 139(4B)/13A' now confirmed). ITR-7 form number for the new Act not opened.",
+  "supersedes": [
+   "WS9-019"
+  ]
+ },
+ {
+  "id": "WS9-309",
+  "section": "compliance",
+  "claim": "Schedule VIII conditions for party tax exemption (cash cap, audit, 29C report)",
+  "value": "Books kept; record of donations above Rs 20,000 with donor name/address; accounts audited by an accountant; no donation above Rs 2,000 except account-payee cheque/draft/ECS/electronic/electoral bond; s.29C(3) report submitted; return filed by due date",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Income-tax Act 2025 Schedule VIII item 1",
+  "source_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "publisher": "Gazette of India",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:egazette PDF p.539 Schedule VIII conditions (a)-(f); electoral bond reference retained in text though bonds struck down by SC 15 Feb 2024 (ADR v UoI). If any condition fails, income is taxed for that year (s.12(2)).",
+  "supersedes": [
+   "WS9-019",
+   "WS9-031"
+  ]
+ },
+ {
+  "id": "WS9-310",
+  "section": "compliance",
+  "claim": "UNVERIFIED: ITR-7 form applicability/number for political party under Income-tax Rules 2026",
+  "value": "",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "",
+  "source_url": "",
+  "publisher": "",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "low",
+  "notes": "Tried: incometaxindia.gov.in ITR-7 2026 PDF (403 via WebFetch; curl returned 453-byte error page); incometax.gov.in forms FAQ has no ITR-7 entry. Statutory filing duty is verified (see s.263 fact); only the form label is unconfirmed.",
+  "supersedes": [
+   "WS9-019"
+  ]
+ },
+ {
+  "id": "WS9-311",
+  "section": "compliance",
+  "claim": "ITEM: Form 24A contribution report - law, form and due date",
+  "value": "Report of contributions above Rs 20,000 (incl. company contributions) filed in Form 24A (Rule 85B CE Rules 1961) with the Election Commission before the due date of the party's income-tax return; non-submission = no tax relief (s.29C(4))",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "RP Act 1951 s.29C; Conduct of Elections Rules 1961 r.85B + Form 24A; ECI order 25.05.2022",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+  "publisher": "CEO Telangana / CEO Assam / ECI order",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:RPA PDF s.29C(1)-(4) text; CE Rules PDF (ceoassam) r.85B and Form 24A header; ceotelangana Form-24A.pdf; ECI Order 25.05.2022 para 3(i). Effective due date = ITR due date (31 Oct for audited parties under s.263 Table; 31 Oct under old s.139 too) -> confirms WS9-027 correction. Form text still cites s.139 of 1961 Act; whether Finance Act 2026 amended 29C/Form 24A to s.263 not opened. Filing destination: ECI per statute; ECI 2022 order and CEO Telangana page direct RUPPs to file with CEO of HQ state.",
+  "supersedes": [
+   "WS9-025"
+  ]
+ },
+ {
+  "id": "WS9-312",
+  "section": "compliance",
+  "claim": "ITEM: Audited annual accounts - requirement and standard",
+  "value": "Annual accounts must be audited and certified by a practising chartered accountant, conform to ICAI Guidance Note on Accounting and Auditing of Political Parties, and be filed with ECI/CEO under ECI transparency guidelines of 29.08.2014 (clarified 19.11.2014); also a Schedule VIII audit condition for tax exemption",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII",
+  "source_url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/ECI's%20Order%20dated%2025.05.2022.pdf",
+  "publisher": "Election Commission of India (via CEO Telangana)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:ECI order 25.05.2022 (local pypdf extraction) para 3(ii) quoting 2014 transparency guidelines; ITA 2025 Sch VIII (c). Specific ECI filing deadline for accounts not stated in the order; tax-side due date = ITR due date 31 Oct. Penalty: loss of exemption (Sch VIII/s.12(2)); ECI order 2022 treats non-filing as ground for delisting action.",
+  "supersedes": [
+   "WS9-031"
+  ]
+ },
+ {
+  "id": "WS9-313",
+  "section": "compliance",
+  "claim": "ITEM: Party election expenditure statement - deadline",
+  "value": "Within 75 days of Assembly election and 90 days of Lok Sabha election, filed with ECI/CEO of HQ state",
+  "unit": "days",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "ECI Order dated 25 May 2022 (para 3)",
+  "source_url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/ECI's%20Order%20dated%2025.05.2022.pdf",
+  "publisher": "Election Commission of India (via CEO Telangana)",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:ECI order 25.05.2022 pypdf text: 'election expenditure statement within 75 days, in case of Assembly elections, and within 90 days, in case of Lok Sabha elections'. Statutory anchor for party spending: RP Act s.77(1) Expl.1 (opened) - leaders' travel exempt; no cap on party spend. AIR report (newsonair 20 Mar 2026) adds internet/social-media spend in the 75-day statement. Existing WS9-037 values confirmed; basis was previously unopened.",
+  "supersedes": [
+   "WS9-037"
+  ]
+ },
+ {
+  "id": "WS9-314",
+  "section": "compliance",
+  "claim": "ITEM: Para 10B common symbol - eligibility and timing",
+  "value": "Registered unrecognised party: candidates in at least 10% of Assembly seats of the State (min 5 seats where State has 40 or fewer; TG 119 -> 12 seats, AP 175 -> 18 seats) or 10% of LS seats; constituency list to ECI at least 3 clear days before election notification; 10 free symbols in order of preference; undertaking; concession is a one-time facility in the 2011 text",
+  "unit": "text",
+  "state": "TG+AP",
+  "year": 2026,
+  "source_title": "Election Symbols (Reservation & Allotment) Order 1968 - ECI 2011 compilation, Para 10B",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+  "publisher": "ECI compilation hosted by CEO Telangana",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:symbols2011 PDF para 10B(A)(i)-(iv),(B), Explanation (i). CAUTION: 2011 text; search summaries say later amendment gave a second opportunity - current para not opened (indiacode upload timed out). Seat counts TG 119 / AP 175 are arithmetic, 10% rounded up. CORRECTS WS9-043 'check window': deadline is 3 clear days before notification of the election, and the proposal of symbols must reach ECI earlier per para text snippets (not verified).",
+  "supersedes": [
+   "WS9-043"
+  ]
+ },
+ {
+  "id": "WS9-315",
+  "section": "compliance",
+  "claim": "Para 10B application prerequisites (ECI press note 4 Jan 2024)",
+  "value": "Party must have filed contribution reports and audited accounts for last 3 financial years and expenditure statements for last 2 elections contested; signed notarised Annexure III declaration from authorised office-bearer from 11 Jan 2024, with proof of service",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "ECI Press Note ECI/PN/02/2024 (4 Jan 2024)",
+  "source_url": "https://old.eci.gov.in/files/file/15582-press-note-regarding-revised-proforma-of-application-for-common-symbol-allotment-under-the-provisions-of-para-10-b-submission-of-annual-audited-accounts-contribution-report-and-election-expenditure-statement/",
+  "publisher": "Election Commission of India",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:old.eci.gov.in press note 15582. A brand-new party cannot satisfy '3 financial years of filings' immediately - this affects first-election strategy (new party may not qualify for 10B concession; candidates would get free symbols individually).",
+  "supersedes": [
+   "WS9-043"
+  ]
+ },
+ {
+  "id": "WS9-316",
+  "section": "compliance",
+  "claim": "ITEM: Star-campaigner list - numbers and deadline",
+  "value": "Recognised party max 40, other parties max 20 persons; names communicated to ECI and CEOs within 7 days of the election notification; substitution allowed on death/ceasing membership until 48 hours before last poll",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "RP Act 1951 s.77(1) Explanation 2 (CEO Telangana copy)",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+  "publisher": "CEO Telangana / Legislative text",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:RPA PDF s.77(1) Explanation 2 (i) 'not exceeding forty', (ii) 'not exceeding twenty', 'within a period of seven days from the date of the notification'; proviso on substitution. Effect: travel expense of listed leaders not added to candidate account (Expl.1(a)). Form/letter format not opened.",
+  "supersedes": [
+   "WS9-049"
+  ]
+ },
+ {
+  "id": "WS9-317",
+  "section": "compliance",
+  "claim": "ITEM: Candidate nomination - timing, form, proposers",
+  "value": "Last date for nominations is the 7th day after the election notification; nomination delivered 11am-3pm to RO; Form 2A (Lok Sabha) / Form 2B (Assembly); candidate not set up by a recognised party needs 10 proposers (recognised party: 1); no delivery on public holidays",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "RP Act 1951 ss.30, 33; CE Rules 1961 r.4 and Forms 2A/2B",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+  "publisher": "CEO Telangana / CEO Assam",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:RPA PDF s.30(a) 'seventh day', s.33(1) and first proviso 'ten proposers'; CE Rules PDF r.4 and Form 2A/2B headings. NEW CORRECTION: a newly registered (unrecognised) party's candidates need ten electors as proposers each. Part I of the form is for recognised-party candidates, so Part II applies to others (inferred from form headings).",
+  "supersedes": [
+   "WS9-055"
+  ]
+ },
+ {
+  "id": "WS9-318",
+  "section": "compliance",
+  "claim": "Security deposit and forfeiture",
+  "value": "Assembly: Rs 10,000 (Rs 5,000 SC/ST); Lok Sabha: Rs 25,000 (Rs 12,500 SC/ST); forfeited if not elected and votes <= 1/6 of valid votes polled",
+  "unit": "INR",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "RP Act 1951 s.34(1), s.158(4)",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+  "publisher": "CEO Telangana / Legislative text",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:RPA PDF s.34(1)(a),(b) and s.158(4) one-sixth rule. Replaces the earlier snippet-based WS9-055 deposit figures (now confirmed from statute).",
+  "supersedes": [
+   "WS9-055"
+  ]
+ },
+ {
+  "id": "WS9-319",
+  "section": "compliance",
+  "claim": "ITEM: Form 26 affidavit - law, content, deadline",
+  "value": "Affidavit in Form 26 under Rule 4A, filed with nomination (note on form: by 3.00 pm on last day of nominations); includes candidate's social media accounts; sworn before Magistrate 1st class / Notary (Rule 4A); form note also lists Oath Commissioner; false/concealed info punishable up to 6 months and/or fine (s.125A)",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act s.125A",
+  "source_url": "https://ceoassam.nic.in/handbook/the-conduct-of-elections-rules-1961.pdf",
+  "publisher": "CEO Puducherry; CEO Assam; CEO Telangana",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:form_26_english.pdf (ceopuducherry) text incl. 'social media account(s) (if any)' and notes 1-2; CE Rules PDF r.4A; RPA PDF s.125A. Wrinkle: Rule 4A says Magistrate/Notary while form note adds Oath Commissioner. Rejection of nomination for incomplete affidavit is case-law/ECI instruction - not opened; treat as unverified.",
+  "supersedes": [
+   "WS9-061"
+  ]
+ },
+ {
+  "id": "WS9-320",
+  "section": "compliance",
+  "claim": "ITEM: Party authorisation of candidates - Form A and Form B deadline CORRECTION",
+  "value": "Form B notice (signed by authorised office-bearer) must reach the RO by 3 pm on the LAST DATE FOR MAKING NOMINATIONS (not withdrawal); specimen signature of authorised person in Form A to RO and CEO by same time; candidate must be a party member on its rolls",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Election Symbols Order 1968 Para 13 (ECI 2011 compilation)",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+  "publisher": "ECI compilation hosted by CEO Telangana",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:symbols2011 text, Para 13(a),(aa),(b),(c),(d) 'not later than 3 p.m. on the last date for making nominations'; paras on rescinding/revised Form B. CORRECTS WS9-067 which said last date for withdrawal. 2011 text; later amendments not opened -> medium. Consequence: candidate not deemed set up by party, treated as independent.",
+  "supersedes": [
+   "WS9-067"
+  ]
+ },
+ {
+  "id": "WS9-321",
+  "section": "compliance",
+  "claim": "ITEM: Candidate election account - maintenance and lodging",
+  "value": "Candidate/election agent keeps separate daily account from date of nomination to declaration of result (s.77); lodge true copy with DEO within 30 days of result (s.78); contents per Rule 86 (date, nature, amount, payee, voucher no.); failure: ECI may disqualify 3 years (s.10A)",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "RP Act 1951 ss.77,78,10A; CE Rules r.86",
+  "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+  "publisher": "CEO Telangana / CEO Assam",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:RPA PDF s.77(1), s.78(1) 'within thirty days', s.10A 'three years'; CE Rules PDF r.86(1)-(3). Confirms WS9-073 timeline and penalty.",
+  "supersedes": [
+   "WS9-073"
+  ]
+ },
+ {
+  "id": "WS9-322",
+  "section": "compliance",
+  "claim": "UNVERIFIED: Separate candidate bank account to be opened before nomination (ECI expenditure instructions)",
+  "value": "",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "",
+  "source_url": "",
+  "publisher": "",
+  "source_type": "official",
+  "accessed": "2026-12-20",
+  "confidence": "low",
+  "notes": "Tried: RP Act PDF, CE Rules PDF (no bank-account requirement in either), Manual of Election Law Vol II (only Form 26 asset 'bank account' hits). The separate-account rule sits in ECI expenditure-monitoring instructions/handbook, which could not be opened. Do not cite as statutory.",
+  "supersedes": [
+   "WS9-073"
+  ]
+ },
+ {
+  "id": "WS9-323",
+  "section": "compliance",
+  "claim": "ITEM: Party publication of candidates' criminal antecedents - current SC rule",
+  "value": "Publish within 48 hours of selecting the candidate and NOT earlier than two weeks before first date of nominations; in one local vernacular + one national newspaper and on party's official social media/website; reasons for selection by merit not winnability; compliance report to ECI within 72 hours of selection (Form C8; reasons in C7); non-compliance reported to SC as contempt",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Supreme Court, Brajesh Singh v Sunil Arora (10 Aug 2021) modifying Rambabu Singh Thakur order 13 Feb 2020",
+  "source_url": "https://api.sci.gov.in/supremecourt/2020/24482/24482_2020_32_1502_29152_Judgement_10-Aug-2021.pdf",
+  "publisher": "Supreme Court of India",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:SC judgment PDF (local pypdf): quotes 13.2.2020 directions 4.1-4.6 (48h, 72h compliance) and final para 73(v) 'within 48 hours ... and not prior to two weeks before the first date of filing of nominations'; para 7 ECI letter 6.3.2020 introducing C7/C8; para 9 ECI letter 16.9.2020 three publication blocks for candidates (days 1-4, 5-8, 9 to 2 days before poll) after withdrawal date; ECI to set up monitoring cell. CORRECTS WS9-079: 'whichever earlier' was the 2020 wording, superseded in 2021. Candidate-level C1 newspaper/TV publication three times: seen via ECI 2020 letter described in judgment, form text not opened.",
+  "supersedes": [
+   "WS9-079"
+  ]
+ },
+ {
+  "id": "WS9-324",
+  "section": "compliance",
+  "claim": "ITEM: Election agent, polling agent, counting agent - forms and rules",
+  "value": "Election agent: Form 8 in duplicate to RO (r.12); polling agents: one agent + two relief agents per station, Form 10, handed to presiding officer at the station (r.13); counting agents: max 16 per counting place, Form 18 in duplicate, delivered to RO not later than one hour before counting starts (r.52)",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "Conduct of Elections Rules 1961 rr.12,13,52; RP Act ss.40,46,47",
+  "source_url": "https://ceoassam.nic.in/handbook/the-conduct-of-elections-rules-1961.pdf",
+  "publisher": "CEO Assam (handbook copy of CE Rules)",
+  "source_type": "legal",
+  "accessed": "2026-12-20",
+  "confidence": "high",
+  "notes": "opened:CE Rules PDF r.12(1) 'Form 8', r.13(1)-(3) 'one agent and two relief agents' Form 10, r.52(1)-(2) 'not exceed sixteen' Form 18 'one hour before'; RPA PDF ss.46-47. CORRECTIONS to WS9-085: counting agent rule is 52 (not 51); the '3 days before poll / 3 days before counting' deadlines are NOT in the rules and should be dropped (instrument is handed in at the polling station/counting hall).",
+  "supersedes": [
+   "WS9-085"
+  ]
+ },
+ {
+  "id": "WS9-325",
+  "section": "compliance",
+  "claim": "ITEM: MCMC pre-certification of political advertisements (2026 ECI order)",
+  "value": "Pre-certification mandatory for TV, radio, public display screens, e-papers, bulk SMS/voice messages, internet/social media ads; parties HQ'd in a State apply to State-level MCMC, candidates/individuals to District MCMC; print ads: apply at least 2 days before publication; polling day and day before need pre-certified ads",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "All India Radio: EC issues order to regulate political advertisements (20 Mar 2026) and print-media pre-certification (6 Apr 2026)",
+  "source_url": "https://www.newsonair.gov.in/ec-issues-order-to-regulate-political-advertisements-across-electronic-digital-media",
+  "publisher": "All India Radio / Prasar Bharati (govt broadcaster; second source to ECI order)",
+  "source_type": "news",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:newsonair 20 Mar 2026 (scope, who applies where, 'specified timelines' not given, no fee stated) and newsonair 6 Apr 2026 ('at least two days prior to the intended publication date'). Primary ECI order text not opened (PIB 403, eci.gov.in blank). Timeline for electronic/digital ads unspecified -> treat as unverified; confirm at campaign time with CEO TG/AP MCMC cell. No fee or penalty stated other than 'strict action'.",
+  "supersedes": [
+   "WS9-091"
+  ]
+ },
+ {
+  "id": "WS9-326",
+  "section": "compliance",
+  "claim": "ITEM: AI/synthetic campaign content - labelling and takedown (ECI advisory Oct 2025)",
+  "value": "Label AI-generated/digitally enhanced/synthetic content ('AI-Generated', 'Digitally Enhanced' or 'Synthetic Content') covering at least 10% of visible area (audio: first 10% of duration); remove misleading content within 3 hours of notice; keep internal records of AI campaign material; applies to parties, candidates and campaign representatives",
+  "unit": "text",
+  "state": "IN",
+  "year": 2026,
+  "source_title": "All India Radio: EC issues fresh guidelines on AI and synthetic content (25 Oct 2025)",
+  "source_url": "https://www.newsonair.gov.in/ec-issues-fresh-guidelines-on-ai-and-synthetic-content-use-in-bihar-poll-campaigns",
+  "publisher": "All India Radio / Prasar Bharati (second source)",
+  "source_type": "news",
+  "accessed": "2026-12-20",
+  "confidence": "medium",
+  "notes": "opened:newsonair 25 Oct 2025 (10% label, audio first 10%, 3 hours, internal records). Search result for PIB PRID 2176611 (9 Oct 2025) and later PIB 2026 release could not be opened (403), so primary ECI text is still unseen; those summaries say the labelling duty was repeated for 2026 polls and that the 3-hour takedown dates from the May 2024 ECI direction. Treat as ongoing practice for all elections, subject to reissue.",
+  "supersedes": [
+   "WS9-097"
+  ]
+ }
+]

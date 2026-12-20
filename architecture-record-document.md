@@ -1,0 +1,26 @@
+# Architecture / decision record (append-only)
+
+## ADR-001 — Research tooling (2026-12-20)
+- **Decision:** Use agent-reach `web search` (Exa) + `web read` (Jina) and the built-in WebSearch/WebFetch as primary research tools. Firecrawl CLI 1.32.0 + firecrawl-py 4.63.0 installed but unauthenticated.
+- **Why:** Firecrawl cloud needs the user's own login/API key (`firecrawl login --browser`) — account actions are the user's; self-hosting needs Docker daemon (not running). agent-reach `reddit` channel needs an OpenCLI browser extension the user must add; the user's Chrome (Claude in Chrome) was not connected; the built-in browser is not permitted to open reddit.com.
+- **Consequence:** Reddit/X sentiment comes only via search-engine-indexed snippets and is labelled `social` / low confidence.
+
+## ADR-002 — Orchestration (2026-12-20)
+- **Decision:** Opus main thread orchestrates; Fable writes the research plan/outline; a Workflow fans out Sonnet research agents (one per workstream) each writing structured JSON facts + markdown, followed by a Sonnet verifier per workstream; Opus synthesises.
+- **Why:** User explicitly asked for a custom multi-agent workflow with Sonnet/Haiku fetchers, Opus orchestrator, Fable for big decisions.
+
+## ADR-003 — "Bribe" content (2026-12-20)
+- **Decision:** Illegal spending is covered only as documented reality (ECI seizures, research/press estimates of cash-for-votes, legal penalties) in a "Risk & compliance" chapter; no operational guidance.
+- **Why:** Factual reporting is useful to the client; operational advice on bribing voters would facilitate a crime (RP Act s.123, BNS s.170–171).
+
+## ADR-005 — Knowledge graph as single source of truth (2026-12-20, supersedes ADR-004's source)
+- **Decision:** kg/graph.json (schema kg/SCHEMA.md) is the single source of truth; research → trust debate → graph → exports → site/dossier/PDF. Sources carry trust tiers A/B/C/X decided by an advocate-vs-skeptic agent debate judged by Opus.
+- **Why:** User asked for a detailed knowledge graph first, documented so future PDFs in other templates come from it, with every item traceable to a vetted source.
+
+## ADR-006 — Website stack and hosting (2026-12-20)
+- **Decision:** Vite + React + TS + Tailwind + shadcn/ui, single-file build (vite-plugin-singlefile) so it also works as a claude.ai artifact; public GitHub repo under vjk7989, hosted on Vercel (CLI logged in).
+- **Why:** User asked for shadcn, bento grids, public repo + Vercel.
+
+## ADR-004 — Single source for PDF and site (2026-12-20)
+- **Decision:** dossier.md + data.json are the source of truth; scripts/build.py renders one self-contained index.html (artifact) and prints the PDF from it with headless Chrome.
+- **Why:** PDF and interactive page can never drift; the later 3D website reuses data.json.

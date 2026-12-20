@@ -1,0 +1,16 @@
+{
+ "growth": [
+  {"id":"phase:register","order":1,"name":"Register (ECI, Sec 29A)","goal":"100 member affidavits, constitution, office, Rs 10,000 DD, newspaper notice","seats_needed":{"TG":0,"AP":0},"seats_alt":"","money_range":"Rs 1-5 lakh (estimate)","time_range":"6-12 months","fact_ids":["WS1-010","WS1-011","WS1-028","WS5-041"]},
+  {"id":"phase:symbol","order":2,"name":"Build and get a common symbol (Para 10B)","goal":"Contest at least 5% of Assembly seats (TG about 6, AP about 9) or 2 LS seats; file accounts every year","seats_needed":{"TG":0,"AP":0},"seats_alt":"contesting is enough","money_range":"Rs 5-25 crore a year to run a state organisation (estimate)","time_range":"1-3 years","fact_ids":["WS1-049","WS1-050","WS1-051","WS5-042"]},
+  {"id":"phase:recognition","order":3,"name":"State-party recognition (Para 6A)","goal":"Any one of: 1 Lok Sabha MP; or 2 MLAs plus 6% of votes; or 3% of Assembly seats; or 8% of votes","seats_needed":{"TG":4,"AP":5},"seats_alt":"or 1 MP, or 2 MLAs with 6% votes","money_range":"First election: party central spend Rs 20-90 crore plus candidates (estimate)","time_range":"First general election after registration","fact_ids":["WS3-028","WS3-029","WS3-030","WS3-031","WS3-032","WS3-033","WS3-034","WS3-035","WS3-036","WS3-037","WS3-038","WS5-043"]},
+  {"id":"phase:opposition","order":4,"name":"Opposition relevance","goal":"Leader of Opposition by convention needs 10% of the House","seats_needed":{"TG":12,"AP":18},"seats_alt":"","money_range":"not estimated","time_range":"1-2 elections","fact_ids":["WS3-026","WS3-027"]},
+  {"id":"phase:power","order":5,"name":"Power","goal":"Majority of the Assembly","seats_needed":{"TG":60,"AP":88},"seats_alt":"","money_range":"Reported all-in spend Rs 900-4,400 crore across competitive seats (estimate built on press figures)","time_range":"8-13 years for most regional parties; 13-27 months for outliers","fact_ids":["WS3-024","WS3-025","WS5-044","WS6-059"]}
+ ],
+ "compliance": [
+  {"id":"phase:c-formation","order":1,"name":"Formation","goal":"Register the party and open the legal and tax identity"},
+  {"id":"phase:c-annual","order":2,"name":"Every year","goal":"Annual returns, accounts, contribution reports, office and staff registrations"},
+  {"id":"phase:c-election","order":3,"name":"Election time","goal":"Campaign approvals, candidate filings and expenditure accounts"},
+  {"id":"phase:c-polling","order":4,"name":"Polling and counting day","goal":"Agents, forms and disclosures on polling and counting day"},
+  {"id":"phase:c-local","order":5,"name":"Local bodies","goal":"State Election Commission registration and symbols for local polls"}
+ ]
+}

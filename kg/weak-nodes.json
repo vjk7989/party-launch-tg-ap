@@ -1,0 +1,699 @@
+[
+ {
+  "id": "body:council",
+  "label": "Legislative Council",
+  "claim_summary": "seats {'TG': 40, 'AP': 58}; majority None",
+  "current_fact_ids": [
+   "WS3-008",
+   "WS3-009"
+  ],
+  "current_domains": [
+   "en.wikipedia.org"
+  ]
+ },
+ {
+  "id": "body:ghmc",
+  "label": "GHMC (Hyderabad)",
+  "claim_summary": "seats {'TG': 300, 'AP': None}; majority None",
+  "current_fact_ids": [
+   "WS3-039",
+   "WS3-041"
+  ],
+  "current_domains": [
+   "thehansindia.com"
+  ]
+ },
+ {
+  "id": "body:rajya-sabha",
+  "label": "Rajya Sabha",
+  "claim_summary": "seats {'TG': 7, 'AP': 11}; majority None",
+  "current_fact_ids": [
+   "WS3-006",
+   "WS3-007"
+  ],
+  "current_domains": [
+   "en.wikipedia.org"
+  ]
+ },
+ {
+  "id": "law:2016-eci-view-that-omission-not-a-ground-to-reject-snippet-c",
+  "label": "2016 ECI view that omission not a ground to reject (snippet) - check current",
+  "claim_summary": "2016 ECI view that omission not a ground to reject (snippet) - check current . ",
+  "current_fact_ids": [
+   "WS9-062"
+  ],
+  "current_domains": [
+   "ceopuducherry.py.gov.in"
+  ]
+ },
+ {
+  "id": "law:ap-panchayat-raj-act-1994",
+  "label": "AP Panchayat Raj Act 1994",
+  "claim_summary": "AP Panchayat Raj Act 1994 . ",
+  "current_fact_ids": [
+   "WS9-422"
+  ],
+  "current_domains": [
+   "tsec.gov.in"
+  ]
+ },
+ {
+  "id": "law:bnss",
+  "label": "BNSS",
+  "claim_summary": "BNSS . ",
+  "current_fact_ids": [
+   "WS9-404"
+  ],
+  "current_domains": [
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "law:ce-rules-1961-rule-4a",
+  "label": "CE Rules 1961 Rule 4A",
+  "claim_summary": "CE Rules 1961 Rule 4A . ",
+  "current_fact_ids": [
+   "WS9-062"
+  ],
+  "current_domains": [
+   "ceopuducherry.py.gov.in"
+  ]
+ },
+ {
+  "id": "law:cgst-act-s-22-s-23-1-a-any-person-engaged-exclusively-in-sup",
+  "label": "CGST Act s.22, s.23(1)(a) 'any person engaged exclusively in ... supplies that are not liable to tax or wholly exempt', s.2(17)(e) business includes 'provision by a club, association, society, or any such body (for a subscription or any other consideration) of the facilities or benefits to its members'. ANALYSIS (not a quoted rule): donations/voluntary contributions are not consideration for a supply, so a party with only donations has no taxable supply",
+  "claim_summary": "CGST Act s.22, s.23(1)(a) 'any person engaged exclusively in ... supplies that are not liable to tax or wholly exempt', s.2(17)(e) business includes 'provision by a club, association, society, or any such body (for a subscription or any other consideration) of the facilities or benefits to its membe",
+  "current_fact_ids": [
+   "WS9-416"
+  ],
+  "current_domains": [
+   "cbic-gst.gov.in"
+  ]
+ },
+ {
+  "id": "law:copyright-act-1957",
+  "label": "Copyright Act 1957",
+  "claim_summary": "Copyright Act 1957 . ",
+  "current_fact_ids": [
+   "WS9-418"
+  ],
+  "current_domains": [
+   "ipindia.gov.in"
+  ]
+ },
+ {
+  "id": "law:deposit-amounts-search-snippet",
+  "label": "Deposit amounts search snippet",
+  "claim_summary": "Deposit amounts search snippet . ",
+  "current_fact_ids": [
+   "WS9-056"
+  ],
+  "current_domains": [
+   "ceodelhi.gov.in"
+  ]
+ },
+ {
+  "id": "law:dpdp-act-2023",
+  "label": "DPDP Act 2023",
+  "claim_summary": "DPDP Act 2023 . ",
+  "current_fact_ids": [
+   "WS9-421"
+  ],
+  "current_domains": [
+   "static.pib.gov.in"
+  ]
+ },
+ {
+  "id": "law:dpdp-rules-2025",
+  "label": "DPDP Rules 2025",
+  "claim_summary": "DPDP Rules 2025 . ",
+  "current_fact_ids": [
+   "WS9-421"
+  ],
+  "current_domains": [
+   "static.pib.gov.in"
+  ]
+ },
+ {
+  "id": "law:epf-act-1952-code-on-social-security-2020-in-force-21-nov-20",
+  "label": "EPF Act 1952 / Code on Social Security 2020 (in force 21 Nov 2025)",
+  "claim_summary": "EPF Act 1952 / Code on Social Security 2020 (in force 21 Nov 2025) . ",
+  "current_fact_ids": [
+   "WS9-414"
+  ],
+  "current_domains": [
+   "static.pib.gov.in"
+  ]
+ },
+ {
+  "id": "law:esi-act-1948-code-on-social-security-2020",
+  "label": "ESI Act 1948 / Code on Social Security 2020",
+  "claim_summary": "ESI Act 1948 / Code on Social Security 2020 . ",
+  "current_fact_ids": [
+   "WS9-415"
+  ],
+  "current_domains": [
+   "roharyana.esic.gov.in"
+  ]
+ },
+ {
+  "id": "law:exemption-for-electoral-rolls-not-assumed",
+  "label": "Exemption for electoral rolls not assumed",
+  "claim_summary": "Exemption for electoral rolls not assumed . ",
+  "current_fact_ids": [
+   "WS9-421"
+  ],
+  "current_domains": [
+   "static.pib.gov.in"
+  ]
+ },
+ {
+  "id": "law:gap",
+  "label": "GAP",
+  "claim_summary": "GAP . ",
+  "current_fact_ids": [
+   "WS9-422"
+  ],
+  "current_domains": [
+   "tsec.gov.in"
+  ]
+ },
+ {
+  "id": "law:general-knowledge",
+  "label": "General knowledge",
+  "claim_summary": "General knowledge . ",
+  "current_fact_ids": [
+   "WS9-320",
+   "WS9-405"
+  ],
+  "current_domains": [
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "law:income-tax-act-2025-pan-provisions",
+  "label": "Income-tax Act 2025 (PAN provisions)",
+  "claim_summary": "Income-tax Act 2025 (PAN provisions) . ",
+  "current_fact_ids": [
+   "WS9-008"
+  ],
+  "current_domains": [
+   "incometaxindia.gov.in"
+  ]
+ },
+ {
+  "id": "law:income-tax-act-2025-sec-12-sch-viii-formerly-139-4b-13a",
+  "label": "Income-tax Act 2025 Sec 12/Sch VIII (formerly 139(4B)/13A)",
+  "claim_summary": "Income-tax Act 2025 Sec 12/Sch VIII (formerly 139(4B)/13A) . ",
+  "current_fact_ids": [
+   "WS9-308"
+  ],
+  "current_domains": [
+   "egazette.gov.in"
+  ]
+ },
+ {
+  "id": "law:indiacode-gov-in-redirect",
+  "label": "indiacode.gov.in redirect",
+  "claim_summary": "indiacode.gov.in redirect . ",
+  "current_fact_ids": [
+   "WS9-407"
+  ],
+  "current_domains": [
+   "adrindia.org"
+  ]
+ },
+ {
+  "id": "law:later-amendments-not-checked-penalty-for-unregistered-taxabl",
+  "label": "later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement)",
+  "claim_summary": "later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement) . ",
+  "current_fact_ids": [
+   "WS9-416"
+  ],
+  "current_domains": [
+   "cbic-gst.gov.in"
+  ]
+ },
+ {
+  "id": "law:membership-subscriptions-for-member-benefits-could-be-argued",
+  "label": "membership subscriptions for member benefits could be argued 'business' under s.2(17)(e) but are likely below Rs 20 lakh and no CBIC circular specific to political parties was found. Opened statute is the 2020 consolidation",
+  "claim_summary": "membership subscriptions for member benefits could be argued 'business' under s.2(17)(e) but are likely below Rs 20 lakh and no CBIC circular specific to political parties was found. Opened statute is the 2020 consolidation . ",
+  "current_fact_ids": [
+   "WS9-416"
+  ],
+  "current_domains": [
+   "cbic-gst.gov.in"
+  ]
+ },
+ {
+  "id": "law:noise-pollution-rules-2000",
+  "label": "Noise Pollution Rules 2000",
+  "claim_summary": "Noise Pollution Rules 2000 . ",
+  "current_fact_ids": [
+   "WS9-405"
+  ],
+  "current_domains": [
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "law:not-re-opened",
+  "label": "Not re-opened",
+  "claim_summary": "Not re-opened . ",
+  "current_fact_ids": [
+   "WS9-407"
+  ],
+  "current_domains": [
+   "adrindia.org"
+  ]
+ },
+ {
+  "id": "law:optional",
+  "label": "Optional",
+  "claim_summary": "Optional . ",
+  "current_fact_ids": [
+   "WS9-418"
+  ],
+  "current_domains": [
+   "ipindia.gov.in"
+  ]
+ },
+ {
+  "id": "law:outside-election-period-apply-at-local-police",
+  "label": "Outside election period apply at local police",
+  "claim_summary": "Outside election period apply at local police . ",
+  "current_fact_ids": [
+   "WS9-404"
+  ],
+  "current_domains": [
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "law:rbi-kyc",
+  "label": "RBI KYC",
+  "claim_summary": "RBI KYC . ",
+  "current_fact_ids": [
+   "WS9-008"
+  ],
+  "current_domains": [
+   "incometaxindia.gov.in"
+  ]
+ },
+ {
+  "id": "law:rp-act-123",
+  "label": "Representation of the People Act 1951 s.123",
+  "claim_summary": "Representation of the People Act 1951 s.123. Corrupt practices: bribery (1), hiring vehicles for electors (5), expenditure in breach of s.77 (6), booth capturing (8)",
+  "current_fact_ids": [
+   "WS7-034",
+   "WS7-035"
+  ],
+  "current_domains": [
+   "indiacode.ecourtsindia.com"
+  ]
+ },
+ {
+  "id": "law:rp-act-8",
+  "label": "Representation of the People Act 1951 s.8(1)",
+  "claim_summary": "Representation of the People Act 1951 s.8(1). Conviction for election offences disqualifies; 6 years from conviction, or until 6 years after release from jail",
+  "current_fact_ids": [
+   "WS7-038"
+  ],
+  "current_domains": [
+   "indiacode.ecourtsindia.com"
+  ]
+ },
+ {
+  "id": "law:rp-act-s-127a",
+  "label": "RP Act s.127A",
+  "claim_summary": "RP Act s.127A . ",
+  "current_fact_ids": [
+   "WS9-407"
+  ],
+  "current_domains": [
+   "adrindia.org"
+  ]
+ },
+ {
+  "id": "law:rp-act-s-33-s-34-s-158-4",
+  "label": "RP Act s.33, s.34, s.158(4)",
+  "claim_summary": "RP Act s.33, s.34, s.158(4) . ",
+  "current_fact_ids": [
+   "WS9-056"
+  ],
+  "current_domains": [
+   "ceodelhi.gov.in"
+  ]
+ },
+ {
+  "id": "law:rp-act-s-33a-125a",
+  "label": "RP Act s.33A/125A",
+  "claim_summary": "RP Act s.33A/125A . ",
+  "current_fact_ids": [
+   "WS9-062"
+  ],
+  "current_domains": [
+   "ceopuducherry.py.gov.in"
+  ]
+ },
+ {
+  "id": "law:sc-pucl-pif",
+  "label": "SC PUCL/PIF",
+  "claim_summary": "SC PUCL/PIF . ",
+  "current_fact_ids": [
+   "WS9-062"
+  ],
+  "current_domains": [
+   "ceopuducherry.py.gov.in"
+  ]
+ },
+ {
+  "id": "law:sec-orders-not-opened",
+  "label": "SEC orders not opened",
+  "claim_summary": "SEC orders not opened . ",
+  "current_fact_ids": [
+   "WS9-422"
+  ],
+  "current_domains": [
+   "tsec.gov.in"
+  ]
+ },
+ {
+  "id": "law:social-media-field-is-in-form-26",
+  "label": "Social media field is in Form 26",
+  "claim_summary": "Social media field is in Form 26 . ",
+  "current_fact_ids": [
+   "WS9-062"
+  ],
+  "current_domains": [
+   "ceopuducherry.py.gov.in"
+  ]
+ },
+ {
+  "id": "law:state-police-acts",
+  "label": "State Police Acts",
+  "claim_summary": "State Police Acts . ",
+  "current_fact_ids": [
+   "WS9-404"
+  ],
+  "current_domains": [
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "law:symbols-order-1968-para-13",
+  "label": "Symbols Order 1968 Para 13",
+  "claim_summary": "Symbols Order 1968 Para 13 . ",
+  "current_fact_ids": [
+   "WS9-320"
+  ],
+  "current_domains": [
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "law:symbols-order-para-6a",
+  "label": "Election Symbols (Reservation and Allotment) Order 1968 Para 6A",
+  "claim_summary": "Election Symbols (Reservation and Allotment) Order 1968 Para 6A. Conditions for recognition as a State party",
+  "current_fact_ids": [
+   "WS3-028",
+   "WS3-029",
+   "WS3-030",
+   "WS3-031",
+   "WS3-032"
+  ],
+  "current_domains": [
+   "casemine.com"
+  ]
+ },
+ {
+  "id": "law:symbols-order-para-6c",
+  "label": "Election Symbols (Reservation and Allotment) Order 1968 Para 6C",
+  "claim_summary": "Election Symbols (Reservation and Allotment) Order 1968 Para 6C. Newly recognised party failing the test at the next general election keeps recognition for one cycle",
+  "current_fact_ids": [
+   "WS3-033"
+  ],
+  "current_domains": [
+   "casemine.com"
+  ]
+ },
+ {
+  "id": "law:telangana-tax-on-professions-trades-callings-and-employments",
+  "label": "Telangana Tax on Professions, Trades, Callings and Employments Act 1987",
+  "claim_summary": "Telangana Tax on Professions, Trades, Callings and Employments Act 1987 . ",
+  "current_fact_ids": [
+   "WS9-412"
+  ],
+  "current_domains": [
+   "tgct.gov.in"
+  ]
+ },
+ {
+  "id": "law:tg-municipalities-act-2019",
+  "label": "TG Municipalities Act 2019",
+  "claim_summary": "TG Municipalities Act 2019 . ",
+  "current_fact_ids": [
+   "WS9-422"
+  ],
+  "current_domains": [
+   "tsec.gov.in"
+  ]
+ },
+ {
+  "id": "law:tg-panchayat-raj-act-2018",
+  "label": "TG Panchayat Raj Act 2018",
+  "claim_summary": "TG Panchayat Raj Act 2018 . ",
+  "current_fact_ids": [
+   "WS9-422"
+  ],
+  "current_domains": [
+   "tsec.gov.in"
+  ]
+ },
+ {
+  "id": "law:threshold-not-confirmed-from-page",
+  "label": "Threshold not confirmed from page",
+  "claim_summary": "Threshold not confirmed from page . ",
+  "current_fact_ids": [
+   "WS9-414"
+  ],
+  "current_domains": [
+   "static.pib.gov.in"
+  ]
+ },
+ {
+  "id": "law:threshold-unconfirmed",
+  "label": "Threshold unconfirmed",
+  "claim_summary": "Threshold unconfirmed . ",
+  "current_fact_ids": [
+   "WS9-415"
+  ],
+  "current_domains": [
+   "roharyana.esic.gov.in"
+  ]
+ },
+ {
+  "id": "law:trade-marks-act-1999",
+  "label": "Trade Marks Act 1999",
+  "claim_summary": "Trade Marks Act 1999 . ",
+  "current_fact_ids": [
+   "WS9-418"
+  ],
+  "current_domains": [
+   "ipindia.gov.in"
+  ]
+ },
+ {
+  "id": "req:dpdp-act-2023-rules-2025-for-member-voter-data",
+  "label": "DPDP Act 2023 + Rules 2025 for member/voter data",
+  "claim_summary": "Office & staff; due Core duties phased; Board complaint mechanism about 18 months after Nov 2025 (to about May 2027); fee none; penalty Up to Rs 250 crore (statute; not opened)",
+  "current_fact_ids": [
+   "WS9-421"
+  ],
+  "current_domains": [
+   "static.pib.gov.in"
+  ]
+ },
+ {
+  "id": "req:epf-registration-20-employees",
+  "label": "EPF registration (20+ employees)",
+  "claim_summary": "Office & staff; due on reaching 20 employees; fee 12 percent contribution each (S.O. 3582(E) dated 1 Jul 2026 under s.16(1)(a) first proviso, deemed in force from 21 Nov 2025, 'Employees Provident Funds Scheme, 2026'); penalty Damages up to 100 percent of arrears",
+  "current_fact_ids": [
+   "WS9-414"
+  ],
+  "current_domains": [
+   "static.pib.gov.in"
+  ]
+ },
+ {
+  "id": "req:esi-registration-10-employees-wages-up-to-rs-21-00",
+  "label": "ESI registration (10+ employees, wages up to Rs 21,000)",
+  "claim_summary": "Office & staff; due on reaching 10 employees; fee 3.25 percent employer contribution; penalty Prosecution/damages",
+  "current_fact_ids": [
+   "WS9-415"
+  ],
+  "current_domains": [
+   "roharyana.esic.gov.in"
+  ]
+ },
+ {
+  "id": "req:form-26-affidavit-assets-cases-education-social-me",
+  "label": "Form 26 affidavit (assets, cases, education, social media accounts)",
+  "claim_summary": "Candidate; due With nomination; fee Notary/stamp Rs 100-500; penalty Incomplete affidavit can lead to rejection; false info: up to 6 months jail, RP Act s.125A",
+  "current_fact_ids": [
+   "WS9-319",
+   "WS9-062",
+   "WS9-063",
+   "WS9-064",
+   "WS9-065",
+   "WS9-066"
+  ],
+  "current_domains": [
+   "(estimate, no URL)",
+   "ceoassam.nic.in",
+   "ceopuducherry.py.gov.in"
+  ]
+ },
+ {
+  "id": "req:form-a-b-party-authorisation-of-candidate-to-ro",
+  "label": "Form A/B party authorisation of candidate to RO",
+  "claim_summary": "Candidate; due By 3 pm on last date for withdrawal; fee none; penalty Candidate treated as independent, symbol not allotted",
+  "current_fact_ids": [
+   "WS9-320",
+   "WS9-072"
+  ],
+  "current_domains": [
+   "(estimate, no URL)",
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "req:gst-registration-if-applicable",
+  "label": "GST registration (if applicable)",
+  "claim_summary": "Party finance; due within 30 days of liability (s.25, not opened); fee nil; penalty Penalty for unregistered taxable supply",
+  "current_fact_ids": [
+   "WS9-416"
+  ],
+  "current_domains": [
+   "cbic-gst.gov.in"
+  ]
+ },
+ {
+  "id": "req:loudspeaker-permission",
+  "label": "Loudspeaker permission",
+  "claim_summary": "Election campaign; due before the meeting; fee nominal; penalty not opened",
+  "current_fact_ids": [
+   "WS9-405"
+  ],
+  "current_domains": [
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "req:police-permission-for-public-meetings-rallies",
+  "label": "Police permission for public meetings/rallies",
+  "claim_summary": "Election campaign; due well before event; fee nil in MCC text; penalty MCC action; unlawful-assembly/prohibitory-order provisions (BNSS) not opened",
+  "current_fact_ids": [
+   "WS9-404"
+  ],
+  "current_domains": [
+   "ceotelangana.nic.in"
+  ]
+ },
+ {
+  "id": "req:printer-publisher-details-on-pamphlets-sec-127a",
+  "label": "Printer/publisher details on pamphlets (Sec 127A)",
+  "claim_summary": "Election campaign; due declaration before printing; copies within 3 days of printing; fee nil; penalty imprisonment up to six months or fine up to Rs 2,000 (stated in compendium; statute text on indiacode not openable - indiacode.nic.in redirects/blocks)",
+  "current_fact_ids": [
+   "WS9-407"
+  ],
+  "current_domains": [
+   "adrindia.org"
+  ]
+ },
+ {
+  "id": "req:professional-tax-registration-and-deduction-tg-ap",
+  "label": "Professional tax registration and deduction (TG/AP)",
+  "claim_summary": "Office & staff; due enrolled assessees pay before 30 June (or within 1 month of enrolment if enrolled after 31 May); employer as collecting agent credits tax to treasury by 10th of next month; fee Slab: nil to Rs 15,000; Rs 150 for 15,001-20,000; Rs 200/month above (vendor); penalty interest and pen",
+  "current_fact_ids": [
+   "WS9-412"
+  ],
+  "current_domains": [
+   "tgct.gov.in"
+  ]
+ },
+ {
+  "id": "req:state-election-commission-registration-symbol-for-",
+  "label": "State Election Commission registration/symbol for local body polls (TG SEC / AP SEC)",
+  "claim_summary": "Local body; due before local-body election notification (symbol notification per election); fee Rs 10,000 demand draft processing fee in favour of Secretary, SEC Telangana (checklist para 3(4)(a)(i)); penalty No party symbol; contest as independent",
+  "current_fact_ids": [
+   "WS9-422"
+  ],
+  "current_domains": [
+   "tsec.gov.in"
+  ]
+ },
+ {
+  "id": "req:trademark-copyright-for-party-name-logo-song-optio",
+  "label": "Trademark/copyright for party name, logo, song (optional)",
+  "claim_summary": "Formation; due any time; fee Rs 4,500-9,000 per class (general knowledge, unverified); penalty Infringement exposure only",
+  "current_fact_ids": [
+   "WS9-418"
+  ],
+  "current_domains": [
+   "ipindia.gov.in"
+  ]
+ },
+ {
+  "id": "thr:lop",
+  "label": "Leader of Opposition by convention: 10% of the House",
+  "claim_summary": "Mavalankar direction (convention): {'TG': 12, 'AP': 18} MLAs",
+  "current_fact_ids": [
+   "WS3-026",
+   "WS3-027"
+  ],
+  "current_domains": [
+   "telanganatoday.com"
+  ]
+ },
+ {
+  "id": "thr:para6a-ii",
+  "label": "State party: 1 Lok Sabha member and 6% of valid LS votes in the State",
+  "claim_summary": "Para 6A(ii): {'TG': '1 MP + 6% votes', 'AP': '1 MP + 6% votes'} seats plus votes",
+  "current_fact_ids": [
+   "WS3-029",
+   "WS3-038"
+  ],
+  "current_domains": [
+   "casemine.com"
+  ]
+ },
+ {
+  "id": "thr:para6a-iii",
+  "label": "State party: 3% of Assembly seats or 3 seats, whichever is more",
+  "claim_summary": "Para 6A(iii): {'TG': 4, 'AP': 5} MLAs",
+  "current_fact_ids": [
+   "WS3-030",
+   "WS3-034",
+   "WS3-035",
+   "WS1-041",
+   "WS1-042"
+  ],
+  "current_domains": [
+   "casemine.com",
+   "indiankanoon.org"
+  ]
+ },
+ {
+  "id": "thr:para6a-iv",
+  "label": "State party: 1 Lok Sabha member per 25 LS seats of the State",
+  "claim_summary": "Para 6A(iv): {'TG': 1, 'AP': 1} MPs",
+  "current_fact_ids": [
+   "WS3-031",
+   "WS3-038"
+  ],
+  "current_domains": [
+   "casemine.com"
+  ]
+ }
+]

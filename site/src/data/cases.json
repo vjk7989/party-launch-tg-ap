@@ -1,0 +1,500 @@
+[
+ {
+  "id": "party:aap",
+  "label": "AAP (Delhi)",
+  "fact_ids": [
+   "WS6-035",
+   "WS6-036",
+   "WS6-037",
+   "WS6-039"
+  ],
+  "state": "Delhi",
+  "founded": "2012-11-26",
+  "first_election": "Dec 2013",
+  "results": [
+   "2013: 28/70, 29.5%",
+   "2015: 67/70"
+  ],
+  "outcome": "power",
+  "outcome_text": "Lost Delhi in 2025",
+  "time_to_power_months": 13,
+  "takeaways": [
+   "An anti-corruption movement was the pre-existing network"
+  ],
+  "timeline": [
+   {
+    "year": 2012,
+    "event": "Founded"
+   },
+   {
+    "year": 2013,
+    "event": "28 of 70 seats"
+   },
+   {
+    "year": 2015,
+    "event": "67 of 70 seats"
+   },
+   {
+    "year": 2025,
+    "event": "Lost Delhi"
+   }
+  ],
+  "party": "AAP (Delhi)",
+  "lessons": [
+   "lesson:ws11-027",
+   "lesson:ws12-014",
+   "lesson:ws11-028",
+   "lesson:ws11-026",
+   "lesson:ws12-007"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "party:jan-suraaj",
+  "label": "Jan Suraaj (Bihar)",
+  "fact_ids": [
+   "WS6-040",
+   "WS6-042",
+   "WS6-043"
+  ],
+  "state": "Bihar",
+  "founded": "2024-10-02",
+  "first_election": "2025",
+  "results": [
+   "0 of 238, 3.4%"
+  ],
+  "outcome": "ongoing",
+  "outcome_text": "First seat via a 2026 bypoll",
+  "time_to_power_months": null,
+  "takeaways": [
+   "Money and strategy alone did not buy seats"
+  ],
+  "timeline": [
+   {
+    "year": 2024,
+    "event": "Founded"
+   },
+   {
+    "year": 2025,
+    "event": "0 of 238 seats, 3.4%"
+   },
+   {
+    "year": 2026,
+    "event": "First seat in a bypoll"
+   }
+  ],
+  "party": "Jan Suraaj (Bihar)",
+  "lessons": [
+   "lesson:ws12-012",
+   "lesson:ws12-013",
+   "lesson:ws12-014"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "party:jana-sena",
+  "label": "Jana Sena Party",
+  "fact_ids": [
+   "WS6-022",
+   "WS6-023",
+   "WS6-024"
+  ],
+  "state": "AP",
+  "founded": "2014-03-14",
+  "first_election": "2019",
+  "results": [
+   "2019: 1 seat, 5.5% from 137-140 contested",
+   "2024 alliance: 21 of 21"
+  ],
+  "outcome": "junior-ally",
+  "outcome_text": "Entered government in 2024 as a junior partner",
+  "time_to_power_months": 120,
+  "takeaways": [
+   "Alliance is the fast path in AP",
+   "Contest few seats in a pact and win most"
+  ],
+  "timeline": [
+   {
+    "year": 2014,
+    "event": "Founded"
+   },
+   {
+    "year": 2019,
+    "event": "1 seat, 5.5%"
+   },
+   {
+    "year": 2024,
+    "event": "21 of 21 in alliance"
+   }
+  ],
+  "party": "Jana Sena Party",
+  "lessons": [
+   "lesson:ws11-023",
+   "lesson:ws11-025",
+   "lesson:ws11-045",
+   "lesson:ws11-024"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "party:kavitha",
+  "label": "K. Kavitha's party (Telangana)",
+  "fact_ids": [
+   "WS6-055",
+   "WS6-056"
+  ],
+  "state": "TG",
+  "founded": "2026-04",
+  "first_election": "Not yet tested",
+  "results": [],
+  "outcome": "ongoing",
+  "outcome_text": "Launched Apr 2026 after an ECI name dispute",
+  "time_to_power_months": null,
+  "takeaways": [
+   "New entrant; party name dispute with ECI"
+  ],
+  "timeline": [
+   {
+    "year": 2026,
+    "event": "Launched"
+   }
+  ],
+  "party": "K. Kavitha's party (Telangana)",
+  "lessons": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "party:lok-satta",
+  "label": "Lok Satta",
+  "fact_ids": [
+   "WS6-027",
+   "WS6-028",
+   "WS6-030",
+   "WS1-036"
+  ],
+  "state": "AP",
+  "founded": "2006-10-02",
+  "first_election": "2009",
+  "results": [
+   "2009: 1 of 246"
+  ],
+  "outcome": "zero-seats",
+  "outcome_text": "Left electoral politics 2016; delisted 2025",
+  "time_to_power_months": null,
+  "takeaways": [
+   "Ideas without a booth network won one seat",
+   "Inactive parties are now delisted by ECI"
+  ],
+  "timeline": [
+   {
+    "year": 2006,
+    "event": "Founded"
+   },
+   {
+    "year": 2009,
+    "event": "1 of 246 seats"
+   },
+   {
+    "year": 2016,
+    "event": "Left electoral politics"
+   },
+   {
+    "year": 2025,
+    "event": "Delisted by ECI"
+   }
+  ],
+  "party": "Lok Satta",
+  "lessons": [
+   "lesson:ws11-022",
+   "lesson:ws11-046",
+   "lesson:ws11-021",
+   "lesson:ws11-044"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "party:parivartana",
+  "label": "Parivartana Rajaneethi Party (AP)",
+  "fact_ids": [
+   "WS6-057"
+  ],
+  "state": "AP",
+  "founded": "2026-11",
+  "first_election": "Not yet tested",
+  "results": [],
+  "outcome": "ongoing",
+  "outcome_text": "Launched Nov 2026 by Vijayasai Reddy",
+  "time_to_power_months": null,
+  "takeaways": [
+   "New entrant, untested at the polls"
+  ],
+  "timeline": [
+   {
+    "year": 2026,
+    "event": "Launched"
+   }
+  ],
+  "party": "Parivartana Rajaneethi Party (AP)",
+  "lessons": [],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "party:prp",
+  "label": "Praja Rajyam Party",
+  "fact_ids": [
+   "WS6-001",
+   "WS6-002",
+   "WS6-003",
+   "WS6-004",
+   "WS6-005",
+   "WS6-007"
+  ],
+  "state": "AP",
+  "founded": "2008-08-26",
+  "first_election": "2009 united AP",
+  "results": [
+   "18 of 288 contested, 16.32%",
+   "165 deposits lost"
+  ],
+  "outcome": "merged",
+  "outcome_text": "Merged into Congress (2011)",
+  "time_to_power_months": null,
+  "takeaways": [
+   "Vote share without concentration won few seats: 16% became 18 seats",
+   "Celebrity launch without booth organisation"
+  ],
+  "timeline": [
+   {
+    "year": 2008,
+    "event": "Launched at Tirupati"
+   },
+   {
+    "year": 2009,
+    "event": "16.32% votes, 18 seats"
+   },
+   {
+    "year": 2011,
+    "event": "Merged into Congress"
+   }
+  ],
+  "party": "Praja Rajyam Party",
+  "lessons": [
+   "lesson:ws11-025"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "party:tgrp",
+  "label": "Telangana Rajyadhikara Party",
+  "fact_ids": [
+   "WS6-054"
+  ],
+  "state": "TG",
+  "founded": "2025-09",
+  "first_election": "Not yet tested",
+  "results": [],
+  "outcome": "ongoing",
+  "outcome_text": "BC platform launched Sep 2025 by Teenmar Mallanna",
+  "time_to_power_months": null,
+  "takeaways": [
+   "New entrant, untested at the polls"
+  ],
+  "timeline": [
+   {
+    "year": 2025,
+    "event": "Launched"
+   }
+  ],
+  "party": "Telangana Rajyadhikara Party",
+  "lessons": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "party:trs-brs",
+  "label": "TRS / BRS",
+  "fact_ids": [
+   "WS6-010",
+   "WS6-011",
+   "WS6-012",
+   "WS6-014",
+   "WS6-016"
+  ],
+  "state": "TG",
+  "founded": "2001-04-27",
+  "first_election": "Local polls within 3 months",
+  "results": [
+   "2004: 26 seats (ally)",
+   "2014: 63/119, 33.8%"
+  ],
+  "outcome": "power",
+  "outcome_text": "Ruled TG 2014-23; 0 of 17 LS seats in 2024",
+  "time_to_power_months": 156,
+  "takeaways": [
+   "Movement-based identity gave a pre-existing network",
+   "About 13 years to power"
+  ],
+  "timeline": [
+   {
+    "year": 2001,
+    "event": "Founded"
+   },
+   {
+    "year": 2004,
+    "event": "26 seats as ally"
+   },
+   {
+    "year": 2014,
+    "event": "63 of 119 seats, 33.8%"
+   },
+   {
+    "year": 2024,
+    "event": "0 of 17 LS seats"
+   }
+  ],
+  "party": "TRS / BRS",
+  "lessons": [
+   "lesson:ws11-039"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "party:tvk",
+  "label": "TVK (Tamil Nadu)",
+  "fact_ids": [
+   "WS6-048",
+   "WS6-051"
+  ],
+  "state": "Tamil Nadu",
+  "founded": "2024-02-02",
+  "first_election": "Apr 2026",
+  "results": [
+   "108 of 234, 34.92%"
+  ],
+  "outcome": "power",
+  "outcome_text": "Recognised Sep 2026; reported to lead government (verify)",
+  "time_to_power_months": 27,
+  "takeaways": [
+   "A fan-club network was the pre-existing mass network",
+   "Booth-agent drive before polling"
+  ],
+  "timeline": [
+   {
+    "year": 2024,
+    "event": "Founded"
+   },
+   {
+    "year": 2026,
+    "event": "108 of 234 seats, 34.92%"
+   },
+   {
+    "year": 2026,
+    "event": "Recognised as state party"
+   }
+  ],
+  "party": "TVK (Tamil Nadu)",
+  "lessons": [
+   "lesson:ws12-016",
+   "lesson:ws12-015"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "party:ysrcp",
+  "label": "YSRCP",
+  "fact_ids": [
+   "WS6-017",
+   "WS6-018",
+   "WS6-019",
+   "WS6-020",
+   "WS6-021"
+  ],
+  "state": "AP",
+  "founded": "2011-03-12",
+  "first_election": "Bypolls 2011-12: 15 of 18",
+  "results": [
+   "2014: 67/175",
+   "2019: 151/175, 49.95%",
+   "2024: 11 seats on 39.4%"
+  ],
+  "outcome": "power",
+  "outcome_text": "Ruled AP 2019-24; 11 seats in 2024",
+  "time_to_power_months": 96,
+  "takeaways": [
+   "A brand plus a pre-existing network beats ideas alone",
+   "39% of votes became only 11 seats in 2024"
+  ],
+  "timeline": [
+   {
+    "year": 2011,
+    "event": "Founded; bypoll wins"
+   },
+   {
+    "year": 2014,
+    "event": "67 of 175 seats"
+   },
+   {
+    "year": 2019,
+    "event": "151 of 175 seats"
+   },
+   {
+    "year": 2024,
+    "event": "11 seats on 39.4%"
+   }
+  ],
+  "party": "YSRCP",
+  "lessons": [
+   "lesson:ws11-039"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "party:ysrtp",
+  "label": "YSR Telangana Party",
+  "fact_ids": [
+   "WS6-031",
+   "WS6-032",
+   "WS6-033"
+  ],
+  "state": "TG",
+  "founded": "2021-07-08",
+  "first_election": "None",
+  "results": [
+   "Fielded 0 candidates in 2023"
+  ],
+  "outcome": "merged",
+  "outcome_text": "Merged into Congress Jan 2024",
+  "time_to_power_months": null,
+  "takeaways": [
+   "Failures end in merger or hibernation"
+  ],
+  "timeline": [
+   {
+    "year": 2021,
+    "event": "Founded"
+   },
+   {
+    "year": 2023,
+    "event": "Fielded no candidates"
+   },
+   {
+    "year": 2024,
+    "event": "Merged into Congress"
+   }
+  ],
+  "party": "YSR Telangana Party",
+  "lessons": [],
+  "trust_floor": "B",
+  "badge": null
+ }
+]

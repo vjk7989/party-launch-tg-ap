@@ -1,0 +1,11 @@
+node_modules/
+site/dist/
+research/_pdf/
+.firecrawl/
+dossier/shot*.png
+__pycache__/
+.pytest_cache/
+*.log
+.vercel/
+.env*
+site/shot*.png

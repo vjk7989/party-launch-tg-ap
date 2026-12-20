@@ -1,0 +1,233 @@
+[
+ {
+  "id": "thr:lop",
+  "label": "Leader of Opposition by convention: 10% of the House",
+  "fact_ids": [
+   "WS3-026",
+   "WS3-027"
+  ],
+  "rule": "Mavalankar direction (convention)",
+  "value": {
+   "TG": 12,
+   "AP": 18
+  },
+  "unit": "MLAs",
+  "unlocks": [
+   "phase:opposition"
+  ],
+  "applies_to": [
+   "body:assembly"
+  ],
+  "law_ids": [],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "thr:majority",
+  "label": "Majority of the Assembly",
+  "fact_ids": [
+   "WS3-024",
+   "WS3-025"
+  ],
+  "rule": "Simple majority",
+  "value": {
+   "TG": 60,
+   "AP": 88
+  },
+  "unit": "MLAs",
+  "unlocks": [
+   "phase:power"
+  ],
+  "applies_to": [
+   "body:assembly"
+  ],
+  "law_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "thr:para10b-contest",
+  "label": "Common symbol: contest 5% of Assembly seats (or 2 LS seats)",
+  "fact_ids": [
+   "WS1-049",
+   "WS1-050",
+   "WS1-051"
+  ],
+  "rule": "Para 10B",
+  "value": {
+   "TG": 6,
+   "AP": 9
+  },
+  "unit": "Assembly seats to contest",
+  "unlocks": [
+   "phase:symbol"
+  ],
+  "applies_to": [
+   "body:assembly"
+  ],
+  "law_ids": [
+   "law:symbols-order-para-10b"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "thr:para10b-limit",
+  "label": "Common-symbol concession limited to two general elections",
+  "fact_ids": [
+   "WS1-052",
+   "WS1-053"
+  ],
+  "rule": "Para 10B",
+  "value": {
+   "TG": 2,
+   "AP": 2
+  },
+  "unit": "elections",
+  "unlocks": [
+   "phase:symbol"
+  ],
+  "applies_to": [
+   "body:lok-sabha",
+   "body:assembly"
+  ],
+  "law_ids": [
+   "law:symbols-order-para-10b"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "thr:para6a-i",
+  "label": "State party: 2 MLAs and 6% of valid Assembly votes",
+  "fact_ids": [
+   "WS3-028",
+   "WS3-036",
+   "WS3-037",
+   "WS3-038"
+  ],
+  "rule": "Para 6A(i)",
+  "value": {
+   "TG": "2 MLAs + 13.96 lakh votes",
+   "AP": "2 MLAs + 20.02 lakh votes"
+  },
+  "unit": "seats plus votes",
+  "unlocks": [
+   "phase:recognition"
+  ],
+  "applies_to": [
+   "body:assembly"
+  ],
+  "law_ids": [
+   "law:symbols-order-para-6a"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "thr:para6a-ii",
+  "label": "State party: 1 Lok Sabha member and 6% of valid LS votes in the State",
+  "fact_ids": [
+   "WS3-029",
+   "WS3-038"
+  ],
+  "rule": "Para 6A(ii)",
+  "value": {
+   "TG": "1 MP + 6% votes",
+   "AP": "1 MP + 6% votes"
+  },
+  "unit": "seats plus votes",
+  "unlocks": [
+   "phase:recognition"
+  ],
+  "applies_to": [
+   "body:lok-sabha"
+  ],
+  "law_ids": [
+   "law:symbols-order-para-6a"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "thr:para6a-iii",
+  "label": "State party: 3% of Assembly seats or 3 seats, whichever is more",
+  "fact_ids": [
+   "WS3-030",
+   "WS3-034",
+   "WS3-035",
+   "WS1-041",
+   "WS1-042"
+  ],
+  "rule": "Para 6A(iii)",
+  "value": {
+   "TG": 4,
+   "AP": 5
+  },
+  "unit": "MLAs",
+  "unlocks": [
+   "phase:recognition"
+  ],
+  "applies_to": [
+   "body:assembly"
+  ],
+  "law_ids": [
+   "law:symbols-order-para-6a"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "thr:para6a-iv",
+  "label": "State party: 1 Lok Sabha member per 25 LS seats of the State",
+  "fact_ids": [
+   "WS3-031",
+   "WS3-038"
+  ],
+  "rule": "Para 6A(iv)",
+  "value": {
+   "TG": 1,
+   "AP": 1
+  },
+  "unit": "MPs",
+  "unlocks": [
+   "phase:recognition"
+  ],
+  "applies_to": [
+   "body:lok-sabha"
+  ],
+  "law_ids": [
+   "law:symbols-order-para-6a"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "thr:para6a-v",
+  "label": "State party: 8% of valid votes in the last LS or Assembly election",
+  "fact_ids": [
+   "WS3-032",
+   "WS3-036",
+   "WS3-037",
+   "WS3-038"
+  ],
+  "rule": "Para 6A(v)",
+  "value": {
+   "TG": "18.61 lakh votes",
+   "AP": "26.70 lakh votes"
+  },
+  "unit": "votes",
+  "unlocks": [
+   "phase:recognition"
+  ],
+  "applies_to": [
+   "body:lok-sabha",
+   "body:assembly"
+  ],
+  "law_ids": [
+   "law:symbols-order-para-6a"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ }
+]

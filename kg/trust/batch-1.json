@@ -1,0 +1,294 @@
+[
+ {
+  "domain": "ceotelangana.nic.in",
+  "tier": "A",
+  "reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "arxiv.org",
+  "tier": "C",
+  "reason": "The skeptic wins: preprints are not peer-reviewed, and corporate authorship from Microsoft Research does not substitute for review, especially where the lab has a commercial stake in the AI claims.",
+  "condition": "Upgrade to A only when the peer-reviewed published version is cited.",
+  "advocate_tier": "B",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "ambitionbox.com",
+  "tier": "B",
+  "reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "condition": "Salary bands only; not precise per-employer figures.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "deccanherald.com",
+  "tier": "B",
+  "reason": "Both sides agree it is an established daily with editorial standards, and that its analyst-view pieces are opinion.",
+  "condition": "B for news and PTI reports; C for analyst-view and opinion pieces.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "thehansindia.com",
+  "tier": "C",
+  "reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "condition": "Use as a pointer to official notices.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "siasat.com",
+  "tier": "C",
+  "reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "thehindu.com",
+  "tier": "B",
+  "reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "condition": "B for news; C for opinion and editorials.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "incometaxindia.gov.in",
+  "tier": "A",
+  "reason": "It is the department's official portal for the statute, rules and circulars; the skeptic's caveat is that FAQ pages are not law and pages may lag amendments.",
+  "condition": "Cross-check FAQ pages and amended sections against India Code or the Finance Act.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "deccanchronicle.com",
+  "tier": "B",
+  "reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "indiankanoon.org",
+  "tier": "C",
+  "reason": "Both sides agree it is an unofficial mirror that disclaims accuracy, so gazetted ECI or India Code text should be preferred.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "ceopuducherry.py.gov.in",
+  "tier": "A",
+  "reason": "It is an official CEO site on a .gov.in domain; the skeptic notes that ECI-wide rules such as Form 26 should still be cited to the ECI or rules source.",
+  "condition": "For ECI-wide rules, cite eci.gov.in or the Conduct of Election Rules.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "zoho.com",
+  "tier": "C",
+  "reason": "The rubric puts vendor content at C; both sides agree to use it for procedural how-to only and to take rates from state acts.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "theprint.in",
+  "tier": "B",
+  "reason": "The rubric lists it and it publishes an ethics policy; for ADR-based analysis, the original ADR report should be pulled.",
+  "condition": "B for reports; C for opinion.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "electionsofindia.org",
+  "tier": "C",
+  "reason": "Both sides agree it is a private aggregator of unclear ownership that may contain transcription errors, so ECI statistical reports or TCPD should be used.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "drishtiias.com",
+  "tier": "C",
+  "reason": "Both sides agree it is a secondary exam-prep digest; the skeptic's warning that absence claims go stale is decisive for citing PIB or ECI instead.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "m9.news",
+  "tier": "X",
+  "reason": "The skeptic wins: it has no identifiable masthead, ownership or corrections policy, and the sample claims are an unconfirmed rumour (the I-PAC fee) and unverifiable village-level claims, so it adds no reliable factual value.",
+  "condition": "Use as a rumour signal only, never as a factual source.",
+  "advocate_tier": "C",
+  "skeptic_tier": "X"
+ },
+ {
+  "domain": "newindianexpress.com",
+  "tier": "B",
+  "reason": "Both sides agree it is a major daily; the police figures it carries are attributed DGP claims and should be labelled as such.",
+  "condition": "Attribute DGP and police figures as official claims, not audited data.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "etvbharat.com",
+  "tier": "C",
+  "reason": "Both sides rate it C; its Ramoji/Eenadu ownership and perceived pro-TDP tilt mean AP political facts need ECI or SEC confirmation.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "assets.publishing.service.gov.uk",
+  "tier": "B",
+  "reason": "Checked: the document is ODI Working Paper 180 by K.C. Suri (2002), a DFID-hosted think-tank working paper that is not peer-reviewed, so it sits at the rubric's established-think-tank level (B) rather than A, and its 'lessons' are the author's interpretation.",
+  "condition": "B for factual description; C for interpretive 'lessons', which should be attributed to Suri/ODI.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A/C"
+ },
+ {
+  "domain": "ideas.repec.org",
+  "tier": "A",
+  "reason": "Both sides agree A applies to the indexed peer-reviewed BJPS article and not to the index; the generalised lessons should be cited to the journal DOI.",
+  "condition": "A only when the indexed item is the published BJPS article; C for working-paper versions; cite the journal DOI.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "freepressjournal.in",
+  "tier": "C",
+  "reason": "Both sides rate it a regional, wire-heavy outlet; Jan Suraaj figures should come from ECI results.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "newsmeter.in",
+  "tier": "C",
+  "reason": "Both sides agree it is a small regional outlet and a secondary source for vote shares and seizure figures, despite its IFCN fact-check work.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "scroll.in",
+  "tier": "B",
+  "reason": "The rubric lists it; its CMS citations are secondhand, so CMS should be cited directly for figures.",
+  "condition": "B for news; C for opinion and explainers.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "thefederal.com",
+  "tier": "C",
+  "reason": "The advocate wins: it is a young digital outlet that is not in the rubric's B list, and the sample claims are a candidate anecdote and a partisan quote, which are C-grade evidence whatever the outlet.",
+  "condition": "B possible for reports of verifiable documents; attribute politicians' quotes.",
+  "advocate_tier": "C",
+  "skeptic_tier": "B/C"
+ },
+ {
+  "domain": "tnexplorer.com",
+  "tier": "X",
+  "reason": "The skeptic wins: it has no identifiable ownership or editorial standards, and its only claims are widely documented by ECI and The Hindu, so it should be replaced rather than cited.",
+  "advocate_tier": "C",
+  "skeptic_tier": "X"
+ },
+ {
+  "domain": "ncrb.mha.gov.in",
+  "tier": "A",
+  "reason": "It is an MHA government body, and the Sankalan portal hosts statute text, but the skeptic is right that India Code or the Gazette is the authoritative source for BNS section mapping.",
+  "condition": "A for crime statistics; for BNS/IPC section text, verify against indiacode.nic.in.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A/C"
+ },
+ {
+  "domain": "nishithdesai.com",
+  "tier": "B",
+  "reason": "Both sides agree it is competent law-firm commentary that is not primary text; the MeitY gazette notification is the authority.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "loksatta.org",
+  "tier": "C",
+  "reason": "Both sides agree it is the party's own site, valid only as an attributed first-party statement.",
+  "condition": "Use only for what the party said, labelled as an interested party's view; X for general facts.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "newslaundry.com",
+  "tier": "C",
+  "reason": "The skeptic wins on the claim at hand: 'reportedly 9 lakh members' is an unverified secondhand figure, and Newslaundry is not in the rubric's B list.",
+  "condition": "B for its own documented investigative reports; C for relayed figures and opinion shows.",
+  "advocate_tier": "B",
+  "skeptic_tier": "C/B"
+ },
+ {
+  "domain": "mmg.mpg.de",
+  "tier": "A",
+  "reason": "Both sides agree it is Max Planck Institute scholarly research; the finding is a single-city ethnography and should be treated as a hypothesis for Telangana and AP.",
+  "condition": "Do not generalise the Mumbai findings without other evidence.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "idea.int",
+  "tier": "A",
+  "reason": "Both sides agree it is an intergovernmental research organisation whose Political Finance Database is a standard reference; the questionnaire data can be dated.",
+  "condition": "Check database entry dates, and note that India has no direct public funding.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "theindiaforum.in",
+  "tier": "C",
+  "reason": "The claim in use is an interpretive argument and not measured data, so C as attributed analysis decides it, though data-backed essays can reach B.",
+  "condition": "B when the essay cites the author's own data; cite the author.",
+  "advocate_tier": "C",
+  "skeptic_tier": "B/C"
+ },
+ {
+  "domain": "caclubindia.com",
+  "tier": "C",
+  "reason": "Both sides agree it is a commercial and community mirror without editorial verification; the high-stakes Schedule VIII claim must be checked on India Code.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "indiacode.nic.in",
+  "tier": "A",
+  "reason": "Both sides agree it is the Legislative Department's official repository; the skeptic notes that its 'updated' dates are not enactment or commencement dates.",
+  "condition": "Take enactment and commencement dates from the gazette, not from the update date.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "hindustantimes.com",
+  "tier": "B",
+  "reason": "The rubric lists it at B; the CM's figures are a reported claim and should be verified against SEC results.",
+  "condition": "B for reporting what was said; check claimed figures against SEC data.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "timesnownews.com",
+  "tier": "C",
+  "reason": "Both sides agree it is a TV-first, sensational brand; ECI statistical reports are stronger for the historical alliance facts.",
+  "condition": "B for PTI wire copy.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "ndtvprofit.com",
+  "tier": "C",
+  "reason": "The advocate's view wins: the outlet only relays a CEC quote that must be anchored to the ECI press note anyway, and a business outlet with ownership conflicts is not in the rubric's B list.",
+  "condition": "Cite the ECI press note or PIB for seizure figures.",
+  "advocate_tier": "C",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "newsgram.com",
+  "tier": "C",
+  "reason": "Both sides agree it is a minor outlet whose ownership is not named on its About page and which relays an ECI figure secondhand, so the ECI press release should be cited instead.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ }
+]

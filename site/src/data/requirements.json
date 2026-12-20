@@ -1,0 +1,2133 @@
+[
+ {
+  "id": "req:ai-synthetic-content-labelling-and-3-hour-takedown",
+  "label": "AI/synthetic content labelling and 3-hour takedown",
+  "fact_ids": [
+   "WS9-326",
+   "WS9-401",
+   "WS9-402"
+  ],
+  "name": "AI/synthetic content labelling and 3-hour takedown",
+  "category": "Election campaign",
+  "form": null,
+  "due": "continuous from MCC",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 20000.0,
+   "max": 100000.0,
+   "note": "Rs 20,000-1,00,000 legal/social desk policy (estimate)"
+  },
+  "pro_cost_text": "Rs 20,000-1,00,000 legal/social desk policy (estimate)",
+  "how": [
+   "Label at least 10 percent of image/video area or first 10 percent of audio",
+   "keep internal record of AI materials"
+  ],
+  "penalty": {
+   "text": "content removal, FIR, MCC action (PIB: 11,000+ posts acted on incl. FIR)",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-326 AI/synthetic campaign content - labelling and takedown (ECI advisory Oct 2025): Label AI-generated/digitally enhanced/synthetic content ('AI-Generated', 'Digitally Enhanced' or 'Synthetic Content') covering at least 10% of visible area (audio: first 10% of duration); remove misleading content within 3 hours of notice; ",
+   "WS9-401 AI/synthetic content labelling and 3-hour takedown: label AI content as 'AI-Generated'/'Digitally Enhanced'/'Synthetic Content' with originating-entity disclosure; misleading AI content acted on within 3 hours of notice",
+   "WS9-402 AI label size spec (10 percent area / first tenth of audio) is reported by AIR only, not in ECI/PIB text: visual label >= 10% of visible area; audio label in first 10% of duration"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "medium",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-326"
+  ],
+  "phase": "phase:c-election",
+  "authority": "ECI",
+  "authority_id": "auth:eci",
+  "legal_basis": [
+   "ECI directions under Art.324 + MCC + IT Act 2000/IT Rules 2021"
+  ],
+  "legal_basis_ids": [
+   "law:eci-directions-under-art-324-mcc-it-act-2000-it-rules-2021"
+  ],
+  "filed_by": [
+   "role:social-media-manager"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:audited-annual-accounts-and-auditor-s-report",
+  "label": "Audited annual accounts and auditor's report",
+  "fact_ids": [
+   "WS9-309",
+   "WS9-312",
+   "WS9-036"
+  ],
+  "name": "Audited annual accounts and auditor's report",
+  "category": "Party finance",
+  "form": null,
+  "due": "31 October each year",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 40000.0,
+   "max": 300000.0,
+   "note": "Rs 40,000-3,00,000 CA audit by turnover (estimate)"
+  },
+  "pro_cost_text": "Rs 40,000-3,00,000 CA audit by turnover (estimate)",
+  "how": [
+   "Appoint a practising CA",
+   "file with ECI/CEO"
+  ],
+  "penalty": {
+   "text": "Show-cause, delisting risk, loss of exemption",
+   "severity": "loss-of-benefit"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-309 Schedule VIII conditions for party tax exemption (cash cap, audit, 29C report): Books kept; record of donations above Rs 20,000 with donor name/address; accounts audited by an accountant; no donation above Rs 2,000 except account-payee cheque/draft/ECS/electronic/electoral bond; s.29C(3) report submitted; return filed ",
+   "WS9-312 Audited annual accounts - requirement and standard: Annual accounts must be audited and certified by a practising chartered accountant, conform to ICAI Guidance Note on Accounting and Auditing of Political Parties, and be filed with ECI/CEO under ECI transparency guidelines of 29.08.2014 (cl"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-309"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "CEO/ECI + IT Dept",
+  "authority_id": "auth:ceo-eci-it-dept",
+  "legal_basis": [
+   "ECI guideline 2014 on accounts",
+   "IT Act"
+  ],
+  "legal_basis_ids": [
+   "law:eci-guideline-2014-on-accounts",
+   "law:it-act"
+  ],
+  "filed_by": [
+   "role:compliance-ca",
+   "role:treasurer"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:bla-appointment-booth-level-agents",
+  "label": "BLA appointment (booth level agents)",
+  "fact_ids": [
+   "WS9-424"
+  ],
+  "name": "BLA appointment (booth level agents)",
+  "category": "Polling & counting",
+  "form": null,
+  "due": "Anytime; recognised parties only per ECI scheme",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "pro_cost_text": "nil",
+  "how": [
+   "Recognised parties nominate BLA-2 in Form",
+   "ECI instruction"
+  ],
+  "penalty": {
+   "text": "Unrecognised party cannot appoint",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-424 BLA appointment (booth level agents) - recognised parties: recognised political parties appoint one BLA per polling station; CEO requests this during roll revision; BLA continues until party revokes and informs DEO"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "low",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-polling",
+  "authority": "CEO/DEO/ERO",
+  "authority_id": "auth:ceo-deo-ero",
+  "legal_basis": [
+   "ECI SIR/roll revision instructions",
+   "Unrecognised parties may still observe rolls",
+   "not confirmed"
+  ],
+  "legal_basis_ids": [
+   "law:eci-sir-roll-revision-instructions",
+   "law:unrecognised-parties-may-still-observe-rolls",
+   "law:not-confirmed"
+  ],
+  "filed_by": [
+   "role:polling-agent"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:candidate-bank-account-expenditure-register-accoun",
+  "label": "Candidate bank account, expenditure register, account to DEO",
+  "fact_ids": [
+   "WS9-321",
+   "WS9-074",
+   "WS9-075",
+   "WS9-076",
+   "WS9-077",
+   "WS9-078"
+  ],
+  "name": "Candidate bank account, expenditure register, account to DEO",
+  "category": "Candidate",
+  "form": null,
+  "due": "Account opened before nomination; account within 30 days of result",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 20000.0,
+   "max": 60000.0,
+   "note": "Rs 20,000-60,000 CA per candidate (estimate)"
+  },
+  "pro_cost_text": "Rs 20,000-60,000 CA per candidate (estimate)",
+  "how": [
+   "Open new account, daily register, shadow observation register check by DEO"
+  ],
+  "penalty": {
+   "text": "3-year disqualification s.10A",
+   "severity": "disqualification"
+  },
+  "applies_to": "candidate",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": false,
+  "unverified_notes": [
+   "WS9-322 Separate candidate bank account to be opened before nomination (ECI expenditure instructions): Tried: RP Act PDF, CE Rules PDF (no bank-account requirement in either), Manual of Election Law Vol II (only Form 26 asset 'bank account' hits). The separate-account rule sits in ECI expenditure-monitoring instructions/handbook, which could not be opened. Do not cite as statutory."
+  ],
+  "updates": [
+   "WS9-321 Candidate election account - maintenance and lodging: Candidate/election agent keeps separate daily account from date of nomination to declaration of result (s.77); lodge true copy with DEO within 30 days of result (s.78); contents per Rule 86 (date, nature, amount, payee, voucher no.); failur"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "medium",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-321"
+  ],
+  "phase": "phase:c-election",
+  "authority": "DEO",
+  "authority_id": "auth:deo",
+  "legal_basis": [
+   "RP Act s.77, s.78, s.10A"
+  ],
+  "legal_basis_ids": [
+   "law:rp-act-s-77-s-78-s-10a"
+  ],
+  "filed_by": [
+   "role:election-agent"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:candidate-nomination-form-2b-assembly-2a-ls-securi",
+  "label": "Candidate nomination (Form 2B Assembly / 2A LS) + security deposit",
+  "fact_ids": [
+   "WS9-317",
+   "WS9-318",
+   "WS9-056",
+   "WS9-057",
+   "WS9-058",
+   "WS9-059",
+   "WS9-060"
+  ],
+  "name": "Candidate nomination (Form 2B Assembly / 2A LS) + security deposit",
+  "category": "Candidate",
+  "form": "Form 2B",
+  "due": "Within nomination window of notification (about 7 days)",
+  "fee_inr": {
+   "min": 10000.0,
+   "max": 10000.0,
+   "note": "Deposit Rs 10,000 Assembly / Rs 25,000 LS; half for SC/ST"
+  },
+  "fee_text": "Deposit Rs 10,000 Assembly / Rs 25,000 LS; half for SC/ST",
+  "pro_cost_inr": {
+   "min": 5000.0,
+   "max": 25000.0,
+   "note": "Rs 5,000-25,000 agent/lawyer per candidate (estimate)"
+  },
+  "pro_cost_text": "Rs 5,000-25,000 agent/lawyer per candidate (estimate)",
+  "how": [
+   "Paper in person to RO with proposers",
+   "Suvidha pre-filing of forms",
+   "deposit by cash/challan"
+  ],
+  "penalty": {
+   "text": "Rejection of nomination; deposit forfeited if under 1/6 votes",
+   "severity": "delay"
+  },
+  "applies_to": "candidate",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-317 Candidate nomination - timing, form, proposers: Last date for nominations is the 7th day after the election notification; nomination delivered 11am-3pm to RO; Form 2A (Lok Sabha) / Form 2B (Assembly); candidate not set up by a recognised party needs 10 proposers (recognised party: 1); no",
+   "WS9-318 Security deposit and forfeiture: Assembly: Rs 10,000 (Rs 5,000 SC/ST); Lok Sabha: Rs 25,000 (Rs 12,500 SC/ST); forfeited if not elected and votes <= 1/6 of valid votes polled"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "medium",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-317"
+  ],
+  "phase": "phase:c-election",
+  "authority": "Returning Officer",
+  "authority_id": "auth:returning-officer",
+  "legal_basis": [
+   "RP Act s.33, s.34, s.158(4)",
+   "Deposit amounts search snippet"
+  ],
+  "legal_basis_ids": [
+   "law:rp-act-s-33-s-34-s-158-4",
+   "law:deposit-amounts-search-snippet"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:criminal-antecedents-publication-c1-c2-candidate-c",
+  "label": "Criminal antecedents publication (C1/C2 candidate; C7/C8 party)",
+  "fact_ids": [
+   "WS9-323",
+   "WS9-080",
+   "WS9-081",
+   "WS9-082",
+   "WS9-083",
+   "WS9-084"
+  ],
+  "name": "Criminal antecedents publication (C1/C2 candidate; C7/C8 party)",
+  "category": "Polling & counting",
+  "form": null,
+  "due": "Publish within 48 h of selection or at least 2 weeks before nomination, whichever earlier; compliance report within 72 h (snippet)",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none (newspaper ad cost Rs 20,000-2 lakh per candidate, estimate)"
+  },
+  "fee_text": "none (newspaper ad cost Rs 20,000-2 lakh per candidate, estimate)",
+  "pro_cost_inr": {
+   "min": 5000.0,
+   "max": 20000.0,
+   "note": "Rs 5,000-20,000 per candidate for ad layout (estimate)"
+  },
+  "pro_cost_text": "Rs 5,000-20,000 per candidate for ad layout (estimate)",
+  "how": [
+   "Publish in local+national paper, social media and party site",
+   "submit C8 to ECI"
+  ],
+  "penalty": {
+   "text": "Contempt of SC order; ECI can report to SC",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-323 Party publication of candidates' criminal antecedents - current SC rule: Publish within 48 hours of selecting the candidate and NOT earlier than two weeks before first date of nominations; in one local vernacular + one national newspaper and on party's official social media/website; reasons for selection by meri"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-323"
+  ],
+  "phase": "phase:c-polling",
+  "authority": "ECI/CEO",
+  "authority_id": "auth:eci-ceo",
+  "legal_basis": [
+   "RK 2020 order",
+   "sources word it slightly differently",
+   "SC Lok Prahari 2018",
+   "PIF 2018"
+  ],
+  "legal_basis_ids": [
+   "law:rk-2020-order",
+   "law:sources-word-it-slightly-differently",
+   "law:sc-lok-prahari-2018",
+   "law:pif-2018"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:dpdp-act-2023-rules-2025-for-member-voter-data",
+  "label": "DPDP Act 2023 + Rules 2025 for member/voter data",
+  "fact_ids": [
+   "WS9-421"
+  ],
+  "name": "DPDP Act 2023 + Rules 2025 for member/voter data",
+  "category": "Office & staff",
+  "form": null,
+  "due": "Core duties phased; Board complaint mechanism about 18 months after Nov 2025 (to about May 2027)",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 100000.0,
+   "max": 500000.0,
+   "note": "Rs 1-5 lakh policy, consent tools (estimate)"
+  },
+  "pro_cost_text": "Rs 1-5 lakh policy, consent tools (estimate)",
+  "how": [
+   "Notice, consent, security safeguards, breach reporting"
+  ],
+  "penalty": {
+   "text": "Up to Rs 250 crore (statute; not opened)",
+   "severity": "delay"
+  },
+  "applies_to": "office",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-421 DPDP Act 2023 and Rules 2025 for member/voter data: Rules notified 14 Nov 2025; 18-month phased compliance (to about mid-May 2027); penalties up to Rs 250 crore / 200 crore / 50 crore"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-421"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "Data Protection Board of India",
+  "authority_id": "auth:data-protection-board-of-india",
+  "legal_basis": [
+   "DPDP Rules 2025",
+   "DPDP Act 2023",
+   "Exemption for electoral rolls not assumed"
+  ],
+  "legal_basis_ids": [
+   "law:dpdp-rules-2025",
+   "law:dpdp-act-2023",
+   "law:exemption-for-electoral-rolls-not-assumed"
+  ],
+  "filed_by": [
+   "role:web-dev"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:election-agent-form-8-polling-agent-form-10-counti",
+  "label": "Election agent (Form 8), polling agent (Form 10), counting agent (Form 18)",
+  "fact_ids": [
+   "WS9-324",
+   "WS9-090"
+  ],
+  "name": "Election agent (Form 8), polling agent (Form 10), counting agent (Form 18)",
+  "category": "Polling & counting",
+  "form": "Form 8",
+  "due": "Election agent at nomination; polling agent 3 days before poll; counting agent 3 days before counting",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "pro_cost_text": "nil",
+  "how": [
+   "Forms filled by candidate",
+   "photos required for polling agents"
+  ],
+  "penalty": {
+   "text": "Agent not admitted",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-324 Election agent, polling agent, counting agent - forms and rules: Election agent: Form 8 in duplicate to RO (r.12); polling agents: one agent + two relief agents per station, Form 10, handed to presiding officer at the station (r.13); counting agents: max 16 per counting place, Form 18 in duplicate, deliv"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "low",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-polling",
+  "authority": "Returning Officer / Presiding Officer",
+  "authority_id": "auth:returning-officer-presiding-officer",
+  "legal_basis": [
+   "RP Act s.40/46",
+   "CE Rules 1961 Rules 12, 13, 51",
+   "not opened",
+   "Form numbers per task list"
+  ],
+  "legal_basis_ids": [
+   "law:rp-act-s-40-46",
+   "law:ce-rules-1961-rules-12-13-51",
+   "law:not-opened",
+   "law:form-numbers-per-task-list"
+  ],
+  "filed_by": [
+   "role:counting-agent",
+   "role:election-agent",
+   "role:polling-agent"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:epf-registration-20-employees",
+  "label": "EPF registration (20+ employees)",
+  "fact_ids": [
+   "WS9-414"
+  ],
+  "name": "EPF registration (20+ employees)",
+  "category": "Office & staff",
+  "form": null,
+  "due": "on reaching 20 employees",
+  "fee_inr": null,
+  "fee_text": "12 percent contribution each (S.O. 3582(E) dated 1 Jul 2026 under s.16(1)(a) first proviso, deemed in force from 21 Nov 2025, 'Employees Provident Funds Scheme, 2026')",
+  "pro_cost_inr": {
+   "min": 10000.0,
+   "max": 30000.0,
+   "note": "Rs 10,000-30,000 per year (estimate)"
+  },
+  "pro_cost_text": "Rs 10,000-30,000 per year (estimate)",
+  "how": [
+   "unified.epfindia.gov.in"
+  ],
+  "penalty": {
+   "text": "Damages up to 100 percent of arrears",
+   "severity": "delay"
+  },
+  "applies_to": "office",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-414 EPF coverage - Code on Social Security 2020: establishments with 20 or more employees: 20 or more employees, all industries (Schedule-1 list removed); employer and employee contribution 12 percent each"
+  ],
+  "is_estimate": true,
+  "portal_url": "unified.epfindia.gov.in",
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-414"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "EPFO",
+  "authority_id": "auth:epfo",
+  "legal_basis": [
+   "Threshold not confirmed from page",
+   "EPF Act 1952 / Code on Social Security 2020 (in force 21 Nov 2025)"
+  ],
+  "legal_basis_ids": [
+   "law:threshold-not-confirmed-from-page",
+   "law:epf-act-1952-code-on-social-security-2020-in-force-21-nov-20"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:esi-registration-10-employees-wages-up-to-rs-21-00",
+  "label": "ESI registration (10+ employees, wages up to Rs 21,000)",
+  "fact_ids": [
+   "WS9-415"
+  ],
+  "name": "ESI registration (10+ employees, wages up to Rs 21,000)",
+  "category": "Office & staff",
+  "form": null,
+  "due": "on reaching 10 employees",
+  "fee_inr": null,
+  "fee_text": "3.25 percent employer contribution",
+  "pro_cost_inr": {
+   "min": 10000.0,
+   "max": 25000.0,
+   "note": "Rs 10,000-25,000 per year (estimate)"
+  },
+  "pro_cost_text": "Rs 10,000-25,000 per year (estimate)",
+  "how": [
+   "esic.gov.in"
+  ],
+  "penalty": {
+   "text": "Prosecution/damages",
+   "severity": "delay"
+  },
+  "applies_to": "office",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-415 ESI coverage under Code on Social Security 2020: 10 or more employees; wage ceiling Rs 21,000: 10 or more employees; voluntary for fewer than 10; wage ceiling Rs 21,000/month (Rs 25,000 persons with disability); employer 3.25 percent, employee 0.75 percent"
+  ],
+  "is_estimate": true,
+  "portal_url": "esic.gov.in",
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-415"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "ESIC",
+  "authority_id": "auth:esic",
+  "legal_basis": [
+   "ESI Act 1948 / Code on Social Security 2020",
+   "Threshold unconfirmed"
+  ],
+  "legal_basis_ids": [
+   "law:esi-act-1948-code-on-social-security-2020",
+   "law:threshold-unconfirmed"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:form-24a-contribution-report-donations-rs-20-000",
+  "label": "Form 24A contribution report (donations > Rs 20,000)",
+  "fact_ids": [
+   "WS9-311",
+   "WS9-026",
+   "WS9-027",
+   "WS9-028",
+   "WS9-029",
+   "WS9-030"
+  ],
+  "name": "Form 24A contribution report (donations > Rs 20,000)",
+  "category": "Party finance",
+  "form": "Form 24A",
+  "due": "31 October each year (corrected from 30 Sep, see WS9-027)",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 10000.0,
+   "max": 30000.0,
+   "note": "Rs 10,000-30,000 CA (estimate)"
+  },
+  "pro_cost_text": "Rs 10,000-30,000 CA (estimate)",
+  "how": [
+   "Submit hard copy + soft copy to ECI/CEO",
+   "list donor name, PAN, address"
+  ],
+  "penalty": {
+   "text": "Loss of tax exemption; ECI show-cause; ADR found 72% TG/AP unrecognised parties defaulted (dossier WS2-039)",
+   "severity": "loss-of-benefit"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-311 Form 24A contribution report - law, form and due date: Report of contributions above Rs 20,000 (incl. company contributions) filed in Form 24A (Rule 85B CE Rules 1961) with the Election Commission before the due date of the party's income-tax return; non-submission = no tax relief (s.29C(4))"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "medium",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-311"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "CEO of HQ state / ECI",
+  "authority_id": "auth:ceo-of-hq-state-eci",
+  "legal_basis": [
+   "Income-tax exemption conditions",
+   "RP Act s.29C"
+  ],
+  "legal_basis_ids": [
+   "law:income-tax-exemption-conditions",
+   "law:rp-act-s-29c"
+  ],
+  "filed_by": [
+   "role:compliance-ca",
+   "role:treasurer"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:form-26-affidavit-assets-cases-education-social-me",
+  "label": "Form 26 affidavit (assets, cases, education, social media accounts)",
+  "fact_ids": [
+   "WS9-319",
+   "WS9-062",
+   "WS9-063",
+   "WS9-064",
+   "WS9-065",
+   "WS9-066"
+  ],
+  "name": "Form 26 affidavit (assets, cases, education, social media accounts)",
+  "category": "Candidate",
+  "form": "Form 26",
+  "due": "With nomination",
+  "fee_inr": {
+   "min": 100.0,
+   "max": 500.0,
+   "note": "Notary/stamp Rs 100-500"
+  },
+  "fee_text": "Notary/stamp Rs 100-500",
+  "pro_cost_inr": {
+   "min": 5000.0,
+   "max": 30000.0,
+   "note": "Rs 5,000-30,000 lawyer (estimate)"
+  },
+  "pro_cost_text": "Rs 5,000-30,000 lawyer (estimate)",
+  "how": [
+   "Sworn before oath commissioner/magistrate",
+   "all columns filled",
+   "list social media accounts"
+  ],
+  "penalty": {
+   "text": "Incomplete affidavit can lead to rejection; false info: up to 6 months jail, RP Act s.125A",
+   "severity": "criminal"
+  },
+  "applies_to": "candidate",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-319 Form 26 affidavit - law, content, deadline: Affidavit in Form 26 under Rule 4A, filed with nomination (note on form: by 3.00 pm on last day of nominations); includes candidate's social media accounts; sworn before Magistrate 1st class / Notary (Rule 4A); form note also lists Oath Com"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-319"
+  ],
+  "phase": "phase:c-election",
+  "authority": "Returning Officer",
+  "authority_id": "auth:returning-officer",
+  "legal_basis": [
+   "RP Act s.33A/125A",
+   "SC PUCL/PIF",
+   "CE Rules 1961 Rule 4A",
+   "Social media field is in Form 26",
+   "2016 ECI view that omission not a ground to reject (snippet) - check current"
+  ],
+  "legal_basis_ids": [
+   "law:rp-act-s-33a-125a",
+   "law:sc-pucl-pif",
+   "law:ce-rules-1961-rule-4a",
+   "law:social-media-field-is-in-form-26",
+   "law:2016-eci-view-that-omission-not-a-ground-to-reject-snippet-c"
+  ],
+  "filed_by": [
+   "role:election-agent"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:form-a-b-party-authorisation-of-candidate-to-ro",
+  "label": "Form A/B party authorisation of candidate to RO",
+  "fact_ids": [
+   "WS9-320",
+   "WS9-072"
+  ],
+  "name": "Form A/B party authorisation of candidate to RO",
+  "category": "Candidate",
+  "form": "Form A/B",
+  "due": "By 3 pm on last date for withdrawal",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "pro_cost_text": "nil",
+  "how": [
+   "Signed by authorised party office-bearer",
+   "specimen signatures given to ECI/CEO beforehand"
+  ],
+  "penalty": {
+   "text": "Candidate treated as independent, symbol not allotted",
+   "severity": "delay"
+  },
+  "applies_to": "candidate",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-320 Party authorisation of candidates - Form A and Form B deadline CORRECTION: Form B notice (signed by authorised office-bearer) must reach the RO by 3 pm on the LAST DATE FOR MAKING NOMINATIONS (not withdrawal); specimen signature of authorised person in Form A to RO and CEO by same time; candidate must be a party m"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "low",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-election",
+  "authority": "Returning Officer",
+  "authority_id": "auth:returning-officer",
+  "legal_basis": [
+   "Symbols Order 1968 Para 13",
+   "General knowledge"
+  ],
+  "legal_basis_ids": [
+   "law:symbols-order-1968-para-13",
+   "law:general-knowledge"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:gst-registration-if-applicable",
+  "label": "GST registration (if applicable)",
+  "fact_ids": [
+   "WS9-416"
+  ],
+  "name": "GST registration (if applicable)",
+  "category": "Party finance",
+  "form": null,
+  "due": "within 30 days of liability (s.25, not opened)",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "fee_text": "nil",
+  "pro_cost_inr": {
+   "min": 10000.0,
+   "max": 30000.0,
+   "note": "Rs 10,000-30,000 CA opinion (estimate)"
+  },
+  "pro_cost_text": "Rs 10,000-30,000 CA opinion (estimate)",
+  "how": [
+   "gst.gov.in"
+  ],
+  "penalty": {
+   "text": "Penalty for unregistered taxable supply",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": false,
+  "unverified_notes": [
+   "WS9-417 GST applicability to political-party donations and membership fees (circular/ruling): Tried: CBIC FAQ/search, cbic-gst.gov.in notification pages (JS), AAR rulings only on clubs. No CBIC circular or AAR on political parties found on an opened page. Take a CA opinion before registering or not."
+  ],
+  "updates": [
+   "WS9-416 GST registration - threshold and applicability (party): registration only if aggregate turnover of taxable supplies exceeds Rs 20 lakh (Rs 10 lakh special category); persons dealing only in non-taxable/exempt supplies are not liable"
+  ],
+  "is_estimate": true,
+  "portal_url": "gst.gov.in",
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-416"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "GST Council/State GST",
+  "authority_id": "auth:gst-council-state-gst",
+  "legal_basis": [
+   "later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement)",
+   "CGST Act s.22, s.23(1)(a) 'any person engaged exclusively in ... supplies that are not liable to tax or wholly exempt', s.2(17)(e) business includes 'provision by a club, association, society, or any such body (for a subscription or any other consideration) of the facilities or benefits to its members'. ANALYSIS (not a quoted rule): donations/voluntary contributions are not consideration for a supply, so a party with only donations has no taxable supply",
+   "membership subscriptions for member benefits could be argued 'business' under s.2(17)(e) but are likely below Rs 20 lakh and no CBIC circular specific to political parties was found. Opened statute is the 2020 consolidation"
+  ],
+  "legal_basis_ids": [
+   "law:later-amendments-not-checked-penalty-for-unregistered-taxabl",
+   "law:cgst-act-s-22-s-23-1-a-any-person-engaged-exclusively-in-sup",
+   "law:membership-subscriptions-for-member-benefits-could-be-argued"
+  ],
+  "filed_by": [
+   "role:compliance-ca",
+   "role:treasurer"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:itr-7-political-party-return",
+  "label": "ITR-7 (political party return)",
+  "fact_ids": [
+   "WS9-308",
+   "WS9-309",
+   "WS9-024",
+   "WS2-032",
+   "WS2-033",
+   "WS2-034",
+   "WS2-035",
+   "WS2-036",
+   "WS2-037",
+   "WS2-038"
+  ],
+  "name": "ITR-7 (political party return)",
+  "category": "Party finance",
+  "form": "ITR-7",
+  "due": "31 Oct (audited) each year, per dossier WS2",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 15000.0,
+   "max": 50000.0,
+   "note": "Rs 15,000-50,000 CA (estimate)"
+  },
+  "pro_cost_text": "Rs 15,000-50,000 CA (estimate)",
+  "how": [
+   "e-filing portal, DSC of party treasurer"
+  ],
+  "penalty": {
+   "text": "Loss of exemption; late fee and prosecution",
+   "severity": "loss-of-benefit"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": false,
+  "unverified_notes": [
+   "WS9-310 ITR-7 form applicability/number for political party under Income-tax Rules 2026: Tried: incometaxindia.gov.in ITR-7 2026 PDF (403 via WebFetch; curl returned 453-byte error page); incometax.gov.in forms FAQ has no ITR-7 entry. Statutory filing duty is verified (see s.263 fact); only the form label is unconfirmed."
+  ],
+  "updates": [
+   "WS9-308 Party income-tax return - obligation and due date under Income-tax Act 2025: Party must file return (s.263(1)(a)(iii)); exemption of voluntary contributions under s.12 + Schedule VIII conditional on filing by due date; due date 31 October after the tax year if accounts are audited (s.263(1)(c) Table row 3)",
+   "WS9-309 Schedule VIII conditions for party tax exemption (cash cap, audit, 29C report): Books kept; record of donations above Rs 20,000 with donor name/address; accounts audited by an accountant; no donation above Rs 2,000 except account-payee cheque/draft/ECS/electronic/electoral bond; s.29C(3) report submitted; return filed "
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-308"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "Income Tax Dept",
+  "authority_id": "auth:income-tax-dept",
+  "legal_basis": [
+   "Income-tax Act 2025 Sec 12/Sch VIII (formerly 139(4B)/13A)"
+  ],
+  "legal_basis_ids": [
+   "law:income-tax-act-2025-sec-12-sch-viii-formerly-139-4b-13a"
+  ],
+  "filed_by": [
+   "role:compliance-ca",
+   "role:treasurer"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:loudspeaker-permission",
+  "label": "Loudspeaker permission",
+  "fact_ids": [
+   "WS9-405"
+  ],
+  "name": "Loudspeaker permission",
+  "category": "Election campaign",
+  "form": null,
+  "due": "before the meeting",
+  "fee_inr": null,
+  "fee_text": "nominal",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "pro_cost_text": "nil",
+  "how": [
+   "Suvidha or police station"
+  ],
+  "penalty": {
+   "text": "not opened",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-405 Loudspeaker permission: apply to the authority concerned well in advance and obtain permission/licence for loudspeakers at meetings"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "low",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-election",
+  "authority": "police / authority concerned under local law",
+  "authority_id": "auth:police-authority-concerned-under-local-law",
+  "legal_basis": [
+   "Noise Pollution Rules 2000",
+   "General knowledge"
+  ],
+  "legal_basis_ids": [
+   "law:noise-pollution-rules-2000",
+   "law:general-knowledge"
+  ],
+  "filed_by": [
+   "role:event-manager"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:mcmc-pre-certification-of-political-ads-tv-radio-e",
+  "label": "MCMC pre-certification of political ads (TV, radio, e-paper, SMS, social media)",
+  "fact_ids": [
+   "WS9-325",
+   "WS9-092",
+   "WS9-093",
+   "WS9-094",
+   "WS9-095",
+   "WS9-096"
+  ],
+  "name": "MCMC pre-certification of political ads (TV, radio, e-paper, SMS, social media)",
+  "category": "Election campaign",
+  "form": null,
+  "due": "Per 2026 order: apply within specified timelines (ECI manual says 2 days before; not confirmed from opened page)",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 10000.0,
+   "max": 50000.0,
+   "note": "Rs 10,000-50,000 per campaign for scripts/transcripts (estimate)"
+  },
+  "pro_cost_text": "Rs 10,000-50,000 per campaign for scripts/transcripts (estimate)",
+  "how": [
+   "Application with script/transcript to MCMC",
+   "certified ad carries certificate number"
+  ],
+  "penalty": {
+   "text": "Strict action as per ECI; spend counted in candidate account",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-325 MCMC pre-certification of political advertisements (2026 ECI order): Pre-certification mandatory for TV, radio, public display screens, e-papers, bulk SMS/voice messages, internet/social media ads; parties HQ'd in a State apply to State-level MCMC, candidates/individuals to District MCMC; print ads: apply at"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "medium",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-325"
+  ],
+  "phase": "phase:c-election",
+  "authority": "State-level MCMC",
+  "authority_id": "auth:state-level-mcmc",
+  "legal_basis": [
+   "ECI directions Mar 2026 under Art.324",
+   "Print ads covered by separate Apr 2026 directive (snippet)",
+   "Cable TV Rules"
+  ],
+  "legal_basis_ids": [
+   "law:eci-directions-mar-2026-under-art-324",
+   "law:print-ads-covered-by-separate-apr-2026-directive-snippet",
+   "law:cable-tv-rules"
+  ],
+  "filed_by": [
+   "role:social-media-manager"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "req:para-10b-common-symbol-application-registered-unre",
+  "label": "Para 10B common-symbol application (registered unrecognised party)",
+  "fact_ids": [
+   "WS9-314",
+   "WS9-315",
+   "WS9-044",
+   "WS9-045",
+   "WS9-046",
+   "WS9-047",
+   "WS9-048",
+   "WS9-423"
+  ],
+  "name": "Para 10B common-symbol application (registered unrecognised party)",
+  "category": "Formation",
+  "form": null,
+  "due": "Before notification of election; ECI guideline gives window (check)",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 20000.0,
+   "max": 100000.0,
+   "note": "Rs 20,000-1,00,000 lawyer (estimate)"
+  },
+  "pro_cost_text": "Rs 20,000-1,00,000 lawyer (estimate)",
+  "how": [
+   "Letter to ECI with seats to contest",
+   "dossier ch3"
+  ],
+  "penalty": {
+   "text": "No common symbol: candidates get free symbols, no party identity",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-314 Para 10B common symbol - eligibility and timing: Registered unrecognised party: candidates in at least 10% of Assembly seats of the State (min 5 seats where State has 40 or fewer; TG 119 -> 12 seats, AP 175 -> 18 seats) or 10% of LS seats; constituency list to ECI at least 3 clear days be",
+   "WS9-315 Para 10B application prerequisites (ECI press note 4 Jan 2024): Party must have filed contribution reports and audited accounts for last 3 financial years and expenditure statements for last 2 elections contested; signed notarised Annexure III declaration from authorised office-bearer from 11 Jan 2024, ",
+   "WS9-423 Andhra Pradesh SEC: registered parties without reserved symbol may get a common symbol if they field candidates in at least 10 percent of seats; Rs 1 lakh deposit; one-time concession: SEC-registered party: DD Rs 1,00,000 + undertaking; contest >=10% of total seats; one-time facility"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "medium",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-314"
+  ],
+  "phase": "phase:c-formation",
+  "authority": "ECI",
+  "authority_id": "auth:eci",
+  "legal_basis": [
+   "Symbols Order 1968 Para 10B"
+  ],
+  "legal_basis_ids": [
+   "law:symbols-order-1968-para-10b"
+  ],
+  "filed_by": [
+   "role:general-secretary",
+   "role:legal-counsel"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:party-election-expenditure-statement",
+  "label": "Party election expenditure statement",
+  "fact_ids": [
+   "WS9-313",
+   "WS9-042"
+  ],
+  "name": "Party election expenditure statement",
+  "category": "Election campaign",
+  "form": null,
+  "due": "75 days after Assembly poll; 90 days after LS poll",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 50000.0,
+   "max": 300000.0,
+   "note": "Rs 50,000-3,00,000 CA (estimate)"
+  },
+  "pro_cost_text": "Rs 50,000-3,00,000 CA (estimate)",
+  "how": [
+   "Format per ECI",
+   "separate heads for lumpsum paid to candidates"
+  ],
+  "penalty": {
+   "text": "ECI action; adverse notice",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-313 Party election expenditure statement - deadline: Within 75 days of Assembly election and 90 days of Lok Sabha election, filed with ECI/CEO of HQ state"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-313"
+  ],
+  "phase": "phase:c-election",
+  "authority": "ECI/CEO",
+  "authority_id": "auth:eci-ceo",
+  "legal_basis": [
+   "RP Act s.77(1) proviso/Explanation",
+   "ECI order"
+  ],
+  "legal_basis_ids": [
+   "law:rp-act-s-77-1-proviso-explanation",
+   "law:eci-order"
+  ],
+  "filed_by": [
+   "role:compliance-ca",
+   "role:treasurer"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:party-pan-entity-pan-form-49a-is-for-individuals-e",
+  "label": "Party PAN (entity PAN; Form 49A is for individuals, entities use Form 93/94 per IT dept snippet) and party bank account",
+  "fact_ids": [
+   "WS9-304",
+   "WS9-305",
+   "WS9-008",
+   "WS9-009",
+   "WS9-010",
+   "WS9-011",
+   "WS9-012"
+  ],
+  "name": "Party PAN (entity PAN; Form 49A is for individuals, entities use Form 93/94 per IT dept snippet) and party bank account",
+  "category": "Formation",
+  "form": "Form 49A",
+  "due": "At formation, before first donation",
+  "fee_inr": {
+   "min": 91.0,
+   "max": 110.0,
+   "note": "about Rs 91-110 plus GST (vendor-reported, conflicting)"
+  },
+  "fee_text": "about Rs 91-110 plus GST (vendor-reported, conflicting)",
+  "pro_cost_inr": {
+   "min": 2000.0,
+   "max": 10000.0,
+   "note": "Rs 2,000-10,000 agent/CA (estimate)"
+  },
+  "pro_cost_text": "Rs 2,000-10,000 agent/CA (estimate)",
+  "how": [
+   "Apply online via Protean or UTIITSL",
+   "resolution of office-bearers, constitution, registration proof",
+   "open current account with PAN"
+  ],
+  "penalty": {
+   "text": "No PAN: no tax exemption, no TDS credits, bank KYC fails",
+   "severity": "loss-of-benefit"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": false,
+  "unverified_notes": [
+   "WS9-306 PAN application fee for party (about Rs 91-110 + GST per vendors): Tried: incometaxindia/incometax.gov.in pages (403 or no fee text); taxguru (secondary) quotes Rs 66-107 incl. taxes depending on mode but no official rule page opened. Do not use vendor figures as official."
+  ],
+  "updates": [
+   "WS9-304 Party PAN - correct application form and legal basis: Form No. 94 (Indian company / entity incorporated or unincorporated entity formed in India) under Rule 158 Income-tax Rules 2026, for fresh applications on/after 1 Apr 2026; Form 49A/49AA discontinued; Form 93 is for individual Indian citiz",
+   "WS9-305 Party must have PAN: statutory triggers and penalty: PAN mandatory if required to file return under s.263 (a political party must file, see WS9-308) or if non-individual makes financial transaction of Rs 2,50,000+ in a tax year; penalty Rs 10,000 for non-compliance (s.467(1))"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-304"
+  ],
+  "phase": "phase:c-formation",
+  "authority": "Income Tax Dept via Protean/UTIITSL",
+  "authority_id": "auth:income-tax-dept-via-protean-utiitsl",
+  "legal_basis": [
+   "RBI KYC",
+   "Income-tax Act 2025 (PAN provisions)"
+  ],
+  "legal_basis_ids": [
+   "law:rbi-kyc",
+   "law:income-tax-act-2025-pan-provisions"
+  ],
+  "filed_by": [
+   "role:general-secretary",
+   "role:legal-counsel"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:police-permission-for-public-meetings-rallies",
+  "label": "Police permission for public meetings/rallies",
+  "fact_ids": [
+   "WS9-404"
+  ],
+  "name": "Police permission for public meetings/rallies",
+  "category": "Election campaign",
+  "form": null,
+  "due": "well before event",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil in MCC text"
+  },
+  "fee_text": "nil in MCC text",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "pro_cost_text": "nil",
+  "how": [
+   "Via Suvidha during elections",
+   "local police station otherwise"
+  ],
+  "penalty": {
+   "text": "MCC action; unlawful-assembly/prohibitory-order provisions (BNSS) not opened",
+   "severity": "criminal"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-404 Police permission/intimation for public meetings and rallies: party or candidate must inform local police of venue and time of any proposed meeting well in time; check for prohibitory orders; processions need advance intimation to police"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "low",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-election",
+  "authority": "local police / district authority",
+  "authority_id": "auth:local-police-district-authority",
+  "legal_basis": [
+   "Outside election period apply at local police",
+   "State Police Acts",
+   "BNSS"
+  ],
+  "legal_basis_ids": [
+   "law:outside-election-period-apply-at-local-police",
+   "law:state-police-acts",
+   "law:bnss"
+  ],
+  "filed_by": [
+   "role:event-manager"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:printer-publisher-details-on-pamphlets-sec-127a",
+  "label": "Printer/publisher details on pamphlets (Sec 127A)",
+  "fact_ids": [
+   "WS9-407"
+  ],
+  "name": "Printer/publisher details on pamphlets (Sec 127A)",
+  "category": "Election campaign",
+  "form": null,
+  "due": "declaration before printing; copies within 3 days of printing",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "fee_text": "nil",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "pro_cost_text": "nil",
+  "how": [
+   "Print name and address of printer/publisher",
+   "publisher declaration",
+   "send copies"
+  ],
+  "penalty": {
+   "text": "imprisonment up to six months or fine up to Rs 2,000 (stated in compendium; statute text on indiacode not openable - indiacode.nic.in redirects/blocks)",
+   "severity": "criminal"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-407 Printer/publisher details on pamphlets (RP Act s.127A): printer and publisher name and address on every election pamphlet/poster; publisher declaration attested by two persons; printer sends copy + declaration to DEO (CEO if in state capital) within 3 days of printing"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "low",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-election",
+  "authority": "Printer, publisher",
+  "authority_id": "auth:printer-publisher",
+  "legal_basis": [
+   "RP Act s.127A",
+   "Not re-opened",
+   "indiacode.gov.in redirect"
+  ],
+  "legal_basis_ids": [
+   "law:rp-act-s-127a",
+   "law:not-re-opened",
+   "law:indiacode-gov-in-redirect"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:professional-tax-registration-and-deduction-tg-ap",
+  "label": "Professional tax registration and deduction (TG/AP)",
+  "fact_ids": [
+   "WS9-412"
+  ],
+  "name": "Professional tax registration and deduction (TG/AP)",
+  "category": "Office & staff",
+  "form": null,
+  "due": "enrolled assessees pay before 30 June (or within 1 month of enrolment if enrolled after 31 May); employer as collecting agent credits tax to treasury by 10th of next month",
+  "fee_inr": {
+   "min": 15000.0,
+   "max": 15000.0,
+   "note": "Slab: nil to Rs 15,000; Rs 150 for 15,001-20,000; Rs 200/month above (vendor)"
+  },
+  "fee_text": "Slab: nil to Rs 15,000; Rs 150 for 15,001-20,000; Rs 200/month above (vendor)",
+  "pro_cost_inr": {
+   "min": 5000.0,
+   "max": 15000.0,
+   "note": "Rs 5,000-15,000 CA per year (estimate)"
+  },
+  "pro_cost_text": "Rs 5,000-15,000 CA per year (estimate)",
+  "how": [
+   "State CTD portals"
+  ],
+  "penalty": {
+   "text": "interest and penalty on late payment under assessing authority (rate not extracted)",
+   "severity": "delay"
+  },
+  "applies_to": "office",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": false,
+  "unverified_notes": [
+   "WS9-413 Professional tax slab - Andhra Pradesh (employee salary): Tried: apct.gov.in AP Professional Tax portal pages (Act/Schedule pages are JS shells with only site metadata), indiacode AP Act PDF (blocked). AP slab figures not read from an opened official page; do not use Zoho vendor slab without checking apct.gov.in schedule."
+  ],
+  "updates": [
+   "WS9-412 Professional tax - Telangana enrolment and salary deduction: Rs 150/month for salary Rs 15,001-20,000; Rs 200/month above Rs 20,000 (nil up to Rs 15,000); collecting-agent remits by 10th of each month"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-412"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "Commercial Taxes Dept Telangana",
+  "authority_id": "auth:commercial-taxes-dept-telangana",
+  "legal_basis": [
+   "Telangana Tax on Professions, Trades, Callings and Employments Act 1987"
+  ],
+  "legal_basis_ids": [
+   "law:telangana-tax-on-professions-trades-callings-and-employments"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:sec-29a-registration-application-annexures-public-",
+  "label": "Sec 29A registration application + annexures + public notice",
+  "fact_ids": [
+   "WS9-301",
+   "WS9-302",
+   "WS9-002",
+   "WS9-003",
+   "WS9-004",
+   "WS9-005",
+   "WS9-006",
+   "WS1-001",
+   "WS1-002",
+   "WS1-003",
+   "WS1-004",
+   "WS1-005",
+   "WS1-006",
+   "WS1-007",
+   "WS1-008",
+   "WS1-009",
+   "WS1-010",
+   "WS1-011",
+   "WS1-012",
+   "WS1-013",
+   "WS1-014",
+   "WS1-015",
+   "WS1-016",
+   "WS1-017",
+   "WS1-018",
+   "WS1-019",
+   "WS1-020",
+   "WS1-021",
+   "WS1-022",
+   "WS1-023",
+   "WS1-024",
+   "WS1-025",
+   "WS1-026",
+   "WS1-027",
+   "WS1-028"
+  ],
+  "name": "Sec 29A registration application + annexures + public notice",
+  "category": "Formation",
+  "form": null,
+  "due": "Within 30 days of party formation; notice objections 30 days",
+  "fee_inr": {
+   "min": 10000.0,
+   "max": 10000.0,
+   "note": "Rs 10,000 DD (non-refundable)"
+  },
+  "fee_text": "Rs 10,000 DD (non-refundable)",
+  "pro_cost_inr": {
+   "min": 150000.0,
+   "max": 500000.0,
+   "note": "Rs 50,000-2,00,000 lawyer + Rs 1-3 lakh for 2 national+2 local daily notices (estimate)"
+  },
+  "pro_cost_text": "Rs 50,000-2,00,000 lawyer + Rs 1-3 lakh for 2 national+2 local daily notices (estimate)",
+  "how": [
+   "Hand/registered post to ECI per 2019 guidelines",
+   "track on pprtms.eci.gov.in",
+   "see dossier ch.2 WS1-003..028"
+  ],
+  "penalty": {
+   "text": "Application time-barred if late; no registration = no Sec 29B donations, tax exemption or common symbol",
+   "severity": "loss-of-benefit"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": false,
+  "unverified_notes": [
+   "WS9-303 Sec 29A registration fee Rs 10,000 by demand draft (ECI): Tried: WebSearch (snippets repeat Rs 10,000 DD, payee wording conflicts: 'Under Secretary' vs 'Secretary'); ECI guidelines PDF 404; PIB pages 403; eci.gov.in new-site pages return only heading; ceoharyana PDF failed SSL. No opened trusted page states the fee. Keep WS1 figure as unverified until ECI "
+  ],
+  "updates": [
+   "WS9-301 Sec 29A registration application - time limit, signatory, mandatory constitution clause: Apply within 30 days of formation; signed by chief executive officer (Secretary etc.); presented to Secretary, ECI, or sent by registered post; memorandum must carry true-faith-and-allegiance clause (Constitution, socialism, secularism, dem",
+   "WS9-302 Sec 29A registration - public notice and objection period (ECI practice): Publish proposed name in 2 national + 2 local dailies (on 2 days); objections within 30 days of publication; application within 30 days of formation"
+  ],
+  "is_estimate": true,
+  "portal_url": "pprtms.eci.gov.in",
+  "confidence": "medium",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-301"
+  ],
+  "phase": "phase:c-formation",
+  "authority": "ECI",
+  "authority_id": "auth:eci",
+  "legal_basis": [
+   "RP Act s.29A",
+   "ECI Guidelines 2 Dec 2019"
+  ],
+  "legal_basis_ids": [
+   "law:rp-act-s-29a",
+   "law:eci-guidelines-2-dec-2019"
+  ],
+  "filed_by": [
+   "role:general-secretary",
+   "role:legal-counsel"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:shops-and-establishments-registration-telangana-pa",
+  "label": "Shops and Establishments registration - Telangana (party office)",
+  "fact_ids": [
+   "WS9-408",
+   "WS9-409",
+   "WS9-410"
+  ],
+  "name": "Shops and Establishments registration - Telangana (party office)",
+  "category": "Office & staff",
+  "form": null,
+  "due": "s.3: within 30 days of the establishment commencing work; certificate valid to 31 Dec, annual fee to keep valid",
+  "fee_inr": {
+   "min": 100.0,
+   "max": 100.0,
+   "note": "Rs 100 (0 staff) to Rs 10,000+ by slab"
+  },
+  "fee_text": "Rs 100 (0 staff) to Rs 10,000+ by slab",
+  "pro_cost_inr": {
+   "min": 2000.0,
+   "max": 5000.0,
+   "note": "Rs 2,000-5,000 CA (estimate)"
+  },
+  "pro_cost_text": "Rs 2,000-5,000 CA (estimate)",
+  "how": [
+   "labour.telangana.gov.in / TS-iPASS Form I"
+  ],
+  "penalty": {
+   "text": "Rs 1,000 per day without certificate (vendor); surcharge 25-50 percent late renewal",
+   "severity": "delay"
+  },
+  "applies_to": "office",
+  "states": [
+   "TG"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-408 Shops and Establishments registration - Telangana (party office): registration within 30 days of commencement; annual fee 1 Nov-1 Dec; applicability to a party office doubtful",
+   "WS9-409 Telangana S&E registration fee schedule (official) and annual-fee penalties: 0 emp Rs 100; 1-5 Rs 500; 6-10 Rs 1,000; 11-20 Rs 2,000; 21-50 Rs 5,000; 51-100 Rs 10,000; 101+ Rs 10,000 + Rs 5,000 per additional 50",
+   "WS9-410 Telangana S&E Act penalty for no registration is a fine of Rs 100 first offence, Rs 250 per day if continuing (not Rs 1,000/day): Rs 100 first offence; Rs 250-500 second; up to 3 months jail + Rs 500-1,000 third; continuing offence further fine up to Rs 250 per day"
+  ],
+  "is_estimate": true,
+  "portal_url": "labour.telangana.gov.in",
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-408"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "Telangana Labour Dept",
+  "authority_id": "auth:telangana-labour-dept",
+  "legal_basis": [
+   "Applicability to a party office not confirmed (non-commercial)",
+   "Telangana Shops and Establishments Act 1988"
+  ],
+  "legal_basis_ids": [
+   "law:applicability-to-a-party-office-not-confirmed-non-commercial",
+   "law:telangana-shops-and-establishments-act-1988"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:social-media-online-campaign-content-is-subject-to",
+  "label": "Social media/online campaign content is subject to IT Act 2000, IT Rules 2021 and MCC",
+  "fact_ids": [
+   "WS9-419"
+  ],
+  "name": "Social media/online campaign content is subject to IT Act 2000, IT Rules 2021 and MCC",
+  "category": "Office & staff",
+  "form": null,
+  "due": "",
+  "fee_inr": null,
+  "fee_text": "",
+  "pro_cost_inr": null,
+  "pro_cost_text": "",
+  "how": [],
+  "penalty": {
+   "text": "No penalty stated in the sources opened",
+   "severity": "delay"
+  },
+  "applies_to": "office",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-419 Social media/online campaign content is subject to IT Act 2000, IT Rules 2021 and MCC: IT Act 2000, IT Rules 2021 and MCC apply to party/candidate online content"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "medium",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-annual",
+  "authority": "Unspecified",
+  "authority_id": "auth:unspecified",
+  "legal_basis": [],
+  "legal_basis_ids": [],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:star-campaigner-list",
+  "label": "Star-campaigner list",
+  "fact_ids": [
+   "WS9-316",
+   "WS9-050",
+   "WS9-051",
+   "WS9-052",
+   "WS9-053",
+   "WS9-054"
+  ],
+  "name": "Star-campaigner list",
+  "category": "Election campaign",
+  "form": null,
+  "due": "Within 7 days of notification",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "none"
+  },
+  "fee_text": "none",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "pro_cost_text": "nil",
+  "how": [
+   "Letter to CEO/ECI",
+   "max 20 unrecognised / 40 recognised"
+  ],
+  "penalty": {
+   "text": "Expenses of unlisted persons added to candidate account",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-316 Star-campaigner list - numbers and deadline: Recognised party max 40, other parties max 20 persons; names communicated to ECI and CEOs within 7 days of the election notification; substitution allowed on death/ceasing membership until 48 hours before last poll"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "medium",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-election",
+  "authority": "ECI/CEO",
+  "authority_id": "auth:eci-ceo",
+  "legal_basis": [
+   "RP Act s.77(1) Explanation 1"
+  ],
+  "legal_basis_ids": [
+   "law:rp-act-s-77-1-explanation-1"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:state-election-commission-registration-symbol-for-",
+  "label": "State Election Commission registration/symbol for local body polls (TG SEC / AP SEC)",
+  "fact_ids": [
+   "WS9-422"
+  ],
+  "name": "State Election Commission registration/symbol for local body polls (TG SEC / AP SEC)",
+  "category": "Local body",
+  "form": null,
+  "due": "before local-body election notification (symbol notification per election)",
+  "fee_inr": {
+   "min": 10000.0,
+   "max": 10000.0,
+   "note": "Rs 10,000 demand draft processing fee in favour of Secretary, SEC Telangana (checklist para 3(4)(a)(i))"
+  },
+  "fee_text": "Rs 10,000 demand draft processing fee in favour of Secretary, SEC Telangana (checklist para 3(4)(a)(i))",
+  "pro_cost_inr": {
+   "min": 10000.0,
+   "max": 50000.0,
+   "note": "Rs 10,000-50,000 lawyer (estimate)"
+  },
+  "pro_cost_text": "Rs 10,000-50,000 lawyer (estimate)",
+  "how": [
+   "Letter to SEC",
+   "ECI-registered party can request symbol per SEC order"
+  ],
+  "penalty": {
+   "text": "No party symbol; contest as independent",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-422 State Election Commission registration/common symbol for local-body polls - Telangana: separate registration with TSEC under Registration of Political Parties and Allotment of Symbols Order 2018: application with Rs 10,000 DD to Secretary TSEC, electoral-roll extracts of at least 25 members, president/GS affidavit (Annexure V"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-422"
+  ],
+  "phase": "phase:c-local",
+  "authority": "Telangana SEC",
+  "authority_id": "auth:telangana-sec",
+  "legal_basis": [
+   "SEC orders not opened",
+   "TG Municipalities Act 2019",
+   "TG Panchayat Raj Act 2018",
+   "AP Panchayat Raj Act 1994",
+   "GAP"
+  ],
+  "legal_basis_ids": [
+   "law:sec-orders-not-opened",
+   "law:tg-municipalities-act-2019",
+   "law:tg-panchayat-raj-act-2018",
+   "law:ap-panchayat-raj-act-1994",
+   "law:gap"
+  ],
+  "filed_by": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:suvidha-portal-permissions-rallies-loudspeaker-veh",
+  "label": "Suvidha portal permissions (rallies, loudspeaker, vehicles, helicopter, temporary offices, pamphlets)",
+  "fact_ids": [
+   "WS9-403"
+  ],
+  "name": "Suvidha portal permissions (rallies, loudspeaker, vehicles, helicopter, temporary offices, pamphlets)",
+  "category": "Election campaign",
+  "form": null,
+  "due": "before the event/campaign, after poll announcement",
+  "fee_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil; small local body fees may apply"
+  },
+  "fee_text": "nil; small local body fees may apply",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil to Rs 5,000 per permit (estimate)"
+  },
+  "pro_cost_text": "nil to Rs 5,000 per permit (estimate)",
+  "how": [
+   "Online at suvidha.eci.gov.in or Suvidha 2.0 app",
+   "first come first served"
+  ],
+  "penalty": {
+   "text": "permission refused / action under MCC",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-403 Suvidha portal permissions (rallies, vehicles, temporary offices etc.): candidates/parties obtain rally and vehicle permissions from DEO/RO; Suvidha is the online route; vehicle permit displayed on windscreen; rally application must carry expenditure plan (Annexure-16)"
+  ],
+  "is_estimate": true,
+  "portal_url": "suvidha.eci.gov.in",
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-403"
+  ],
+  "phase": "phase:c-election",
+  "authority": "DEO/RO",
+  "authority_id": "auth:deo-ro",
+  "legal_basis": [
+   "Helipad not named",
+   "Loudspeaker rules",
+   "ECI instructions",
+   "helicopter permission is the category",
+   "Police Acts"
+  ],
+  "legal_basis_ids": [
+   "law:helipad-not-named",
+   "law:loudspeaker-rules",
+   "law:eci-instructions",
+   "law:helicopter-permission-is-the-category",
+   "law:police-acts"
+  ],
+  "filed_by": [
+   "role:event-manager"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:tan-only-if-deducting-tds-on-salaries-rent-fees",
+  "label": "TAN (only if deducting TDS on salaries/rent/fees)",
+  "fact_ids": [
+   "WS9-307",
+   "WS9-018"
+  ],
+  "name": "TAN (only if deducting TDS on salaries/rent/fees)",
+  "category": "Party finance",
+  "form": null,
+  "due": "Before first TDS deduction",
+  "fee_inr": {
+   "min": 65.0,
+   "max": 75.0,
+   "note": "about Rs 65-75 (vendor, unverified)"
+  },
+  "fee_text": "about Rs 65-75 (vendor, unverified)",
+  "pro_cost_inr": {
+   "min": 1000.0,
+   "max": 3000.0,
+   "note": "Rs 1,000-3,000 (estimate)"
+  },
+  "pro_cost_text": "Rs 1,000-3,000 (estimate)",
+  "how": [
+   "Form 49B online"
+  ],
+  "penalty": {
+   "text": "Penalty Rs 10,000 for not having TAN where required (old Sec 272BB; check Act 2025 equivalent)",
+   "severity": "fine"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-307 TAN - legal basis, form and penalty: Apply under s.397(1) Income-tax Act 2025 if deducting/collecting tax; new TAN forms: Form 135 (non-government) / Form 134 (government) from 1 Apr 2026 replacing Form 49B; penalty Rs 10,000 for failing s.397 (s.468(1))"
+  ],
+  "is_estimate": true,
+  "portal_url": null,
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-307"
+  ],
+  "phase": "phase:c-annual",
+  "authority": "Income Tax Dept",
+  "authority_id": "auth:income-tax-dept",
+  "legal_basis": [
+   "Income-tax Act 2025 TDS chapter"
+  ],
+  "legal_basis_ids": [
+   "law:income-tax-act-2025-tds-chapter"
+  ],
+  "filed_by": [
+   "role:compliance-ca",
+   "role:treasurer"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:trademark-copyright-for-party-name-logo-song-optio",
+  "label": "Trademark/copyright for party name, logo, song (optional)",
+  "fact_ids": [
+   "WS9-418"
+  ],
+  "name": "Trademark/copyright for party name, logo, song (optional)",
+  "category": "Formation",
+  "form": null,
+  "due": "any time",
+  "fee_inr": {
+   "min": 4500.0,
+   "max": 9000.0,
+   "note": "Rs 4,500-9,000 per class (general knowledge, unverified)"
+  },
+  "fee_text": "Rs 4,500-9,000 per class (general knowledge, unverified)",
+  "pro_cost_inr": {
+   "min": 10000.0,
+   "max": 30000.0,
+   "note": "Rs 10,000-30,000 attorney per mark (estimate)"
+  },
+  "pro_cost_text": "Rs 10,000-30,000 attorney per mark (estimate)",
+  "how": [
+   "ipindiaonline.gov.in"
+  ],
+  "penalty": {
+   "text": "Infringement exposure only",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-418 Trademark registration for party name/logo (optional) - official fee: Rs 9,000 per class e-filing (others); Rs 4,500 for individual/startup/small enterprise"
+  ],
+  "is_estimate": true,
+  "portal_url": "ipindiaonline.gov.in",
+  "confidence": "low",
+  "method": "researcher estimate; see support facts",
+  "input_fact_ids": [
+   "WS9-418"
+  ],
+  "phase": "phase:c-formation",
+  "authority": "Trade Marks Registry",
+  "authority_id": "auth:trade-marks-registry",
+  "legal_basis": [
+   "Trade Marks Act 1999",
+   "Copyright Act 1957",
+   "Optional"
+  ],
+  "legal_basis_ids": [
+   "law:trade-marks-act-1999",
+   "law:copyright-act-1957",
+   "law:optional"
+  ],
+  "filed_by": [
+   "role:general-secretary",
+   "role:legal-counsel"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "req:vehicle-permits-for-campaign",
+  "label": "Vehicle permits for campaign",
+  "fact_ids": [
+   "WS9-406"
+  ],
+  "name": "Vehicle permits for campaign",
+  "category": "Election campaign",
+  "form": null,
+  "due": "before campaign use",
+  "fee_inr": null,
+  "fee_text": "nominal",
+  "pro_cost_inr": {
+   "min": 0,
+   "max": 0,
+   "note": "nil"
+  },
+  "pro_cost_text": "nil",
+  "how": [
+   "Suvidha",
+   "copies on windscreen"
+  ],
+  "penalty": {
+   "text": "seizure/MCC action (not stated in opened text)",
+   "severity": "delay"
+  },
+  "applies_to": "party",
+  "states": [
+   "TG",
+   "AP"
+  ],
+  "verified": true,
+  "unverified_notes": [],
+  "updates": [
+   "WS9-406 Vehicle permits for campaign: vehicle permit obtained from the concerned RO must be displayed on the front windscreen; use of video-vans must follow Motor Vehicles Act"
+  ],
+  "is_estimate": false,
+  "portal_url": null,
+  "confidence": "low",
+  "method": null,
+  "input_fact_ids": null,
+  "phase": "phase:c-election",
+  "authority": "RO/DEO",
+  "authority_id": "auth:ro-deo",
+  "legal_basis": [
+   "MCC",
+   "Motor Vehicles Act"
+  ],
+  "legal_basis_ids": [
+   "law:mcc",
+   "law:motor-vehicles-act"
+  ],
+  "filed_by": [
+   "role:event-manager"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ }
+]

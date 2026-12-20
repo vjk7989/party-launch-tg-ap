@@ -1,0 +1,87 @@
+[
+ {
+  "id": "risk:bribery-bns",
+  "label": "Bribery of voters (BNS ss.170, 173)",
+  "fact_ids": [
+   "WS7-040",
+   "WS7-041",
+   "WS7-042"
+  ],
+  "description": "Giving and accepting gratification for an electoral right is an offence; BNS Chapter IX replaced IPC 171A-171I",
+  "law_ids": [
+   "law:bns-170",
+   "law:bns-173"
+  ],
+  "penalty": {
+   "text": "Up to 1 year imprisonment, or fine, or both",
+   "severity": "criminal"
+  },
+  "laws": [
+   "Bharatiya Nyaya Sanhita 2023 s.170(1)",
+   "Bharatiya Nyaya Sanhita 2023 s.173"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "risk:conviction",
+  "label": "Conviction for election offences",
+  "fact_ids": [
+   "WS7-038"
+  ],
+  "description": "Bribery and undue influence convictions carry disqualification even for fine-only sentences",
+  "law_ids": [
+   "law:rp-act-8"
+  ],
+  "penalty": {
+   "text": "6 years from conviction, or until 6 years after release",
+   "severity": "disqualification"
+  },
+  "laws": [
+   "Representation of the People Act 1951 s.8(1)"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "risk:corrupt-practice",
+  "label": "Corrupt practice (bribery, vehicles for electors, over-cap spending)",
+  "fact_ids": [
+   "WS7-034",
+   "WS7-035"
+  ],
+  "description": "Cash or gifts for votes, hiring vehicles to carry electors, or spending beyond the s.77 account are corrupt practices under s.123",
+  "law_ids": [
+   "law:rp-act-123"
+  ],
+  "penalty": {
+   "text": "Election can be set aside and the candidate disqualified",
+   "severity": "disqualification"
+  },
+  "laws": [
+   "Representation of the People Act 1951 s.123"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "risk:expense-account",
+  "label": "Failure to lodge the election expense account",
+  "fact_ids": [
+   "WS7-037"
+  ],
+  "description": "A candidate who does not file the account in time without good reason can be disqualified",
+  "law_ids": [
+   "law:rp-act-10a"
+  ],
+  "penalty": {
+   "text": "3-year disqualification under s.10A",
+   "severity": "disqualification"
+  },
+  "laws": [
+   "Representation of the People Act 1951 s.10A"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ }
+]

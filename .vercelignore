@@ -1,0 +1,5 @@
+research/_pdf
+**/node_modules
+site/dist
+dossier/*.png
+site/shot*.png

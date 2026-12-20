@@ -1,0 +1,951 @@
+[
+ {
+  "id": "lesson:ws11-001",
+  "label": "Clientelism makes national party-building costly, so state-rooted parties thrive",
+  "fact_ids": [
+   "WS11-001"
+  ],
+  "statement": "Clientelism makes national party-building costly, so state-rooted parties thrive",
+  "evidence": "Ziegfeld 2016 (via search-result summary of book page/review; full text not read)",
+  "implication": "a TG/AP-only party fits the structural advantage; do not plan a national footprint early",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-002",
+  "label": "National coalition government helps regional parties persist",
+  "fact_ids": [
+   "WS11-002"
+  ],
+  "statement": "National coalition government helps regional parties persist",
+  "evidence": "Ziegfeld 2016",
+  "implication": "bargaining value at the centre is a medium-term goal, only after winning seats",
+  "theme": "alliance",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-003",
+  "label": "Regional parties arise from elite/faction alignments, not just voter disappointment",
+  "fact_ids": [
+   "WS11-003"
+  ],
+  "statement": "Regional parties arise from elite/faction alignments, not just voter disappointment",
+  "evidence": "Ziegfeld 2016 as summarised in a Pacific Affairs review",
+  "implication": "recruiting local factional leaders matters as much as messaging; caveat: reviewer notes institutions may matter more than clientelism",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-004",
+  "label": "Voters in patronage democracies judge a party by its co-ethnic head count among personnel",
+  "fact_ids": [
+   "WS11-004"
+  ],
+  "statement": "Voters in patronage democracies judge a party by its co-ethnic head count among personnel",
+  "evidence": "Chandra 2004 (publisher abstract/excerpt via search)",
+  "implication": "candidate and office-bearer slates must visibly include target castes/communities (e.g. BC, SC, Kapu, Reddy, Kamma balance); open ticket-allocation rules help",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-005",
+  "label": "A target group that is too small for the electoral system's winning threshold leads to fai",
+  "fact_ids": [
+   "WS11-005"
+  ],
+  "statement": "A target group that is too small for the electoral system's winning threshold leads to failure",
+  "evidence": "Chandra 2004",
+  "implication": "with FPTP, a niche identity party needs concentrated pockets of seats, not thin statewide spread",
+  "theme": "entry",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-006",
+  "label": "Indian party competition has an ideological dimension, not just patronage",
+  "fact_ids": [
+   "WS11-006"
+  ],
+  "statement": "Indian party competition has an ideological dimension, not just patronage",
+  "evidence": "Chhibber & Verma 2018 (library/publisher summaries via search; a reviewer says scope is limited)",
+  "implication": "an agenda on welfare-state scope and social justice gives identity; pure anti-corruption plus nice-person branding is thin",
+  "theme": "entry",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-007",
+  "label": "Election costs rank India among the most expensive democracies",
+  "fact_ids": [
+   "WS11-007"
+  ],
+  "statement": "Election costs rank India among the most expensive democracies",
+  "evidence": "Kapur & Vaishnav 2018 (page opened)",
+  "implication": "a lean party cannot out-spend incumbents; must pick fights where money matters least",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-008",
+  "label": "Illicit gifts are not the main driver of campaign cost; worker and crowd wages matter abou",
+  "fact_ids": [
+   "WS11-008"
+  ],
+  "statement": "Illicit gifts are not the main driver of campaign cost; worker and crowd wages matter about as much",
+  "evidence": "Chauchard in Kapur & Vaishnav 2018 (Mumbai municipal data)",
+  "implication": "volunteer-run organisation cuts a large cost line; paid-crowd rallies are the avoidable cost",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-009",
+  "label": "Candidate personal wealth materially raises win chances",
+  "fact_ids": [
+   "WS11-009"
+  ],
+  "statement": "Candidate personal wealth materially raises win chances",
+  "evidence": "Sircar in Kapur & Vaishnav 2018",
+  "implication": "rich-candidate dependence is the default model; a lean party must offset with organisation, or accept self-finance risks",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-010",
+  "label": "At lower offices candidates fund campaigns mostly from personal resources; party money mat",
+  "fact_ids": [
+   "WS11-010"
+  ],
+  "statement": "At lower offices candidates fund campaigns mostly from personal resources; party money matters at higher levels",
+  "evidence": "Bussell in Kapur & Vaishnav 2018",
+  "implication": "for ward/mandal/local-body entry, expect candidates to pay their own way; party central funds should target a few top-tier seats",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-011",
+  "label": "Smaller parties are pushed by fiscal constraints into alliances with larger parties",
+  "fact_ids": [
+   "WS11-011"
+  ],
+  "statement": "Smaller parties are pushed by fiscal constraints into alliances with larger parties",
+  "evidence": "Collins in Kapur & Vaishnav 2018",
+  "implication": "alliance is the lean default; plan seat-sharing terms early",
+  "theme": "alliance",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-012",
+  "label": "Builders fund campaigns in election cycles",
+  "fact_ids": [
+   "WS11-012"
+  ],
+  "statement": "Builders fund campaigns in election cycles",
+  "evidence": "Kapur & Vaishnav 2018",
+  "implication": "real-estate donors (strong in Hyderabad/Amaravati) bring compliance and capture risk; document all donations",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-013",
+  "label": "Regulating and disclosing party finances is proposed as an exit from the corrupt equilibri",
+  "fact_ids": [
+   "WS11-013"
+  ],
+  "statement": "Regulating and disclosing party finances is proposed as an exit from the corrupt equilibrium",
+  "evidence": "Sridharan & Vaishnav in Kapur & Vaishnav 2018",
+  "implication": "publishing voluntary accounts can be a differentiator and lowers legal risk",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-014",
+  "label": "Rising competition, not falling morals, is a main driver of costlier elections",
+  "fact_ids": [
+   "WS11-014"
+  ],
+  "statement": "Rising competition, not falling morals, is a main driver of costlier elections",
+  "evidence": "Kapur/Vaishnav commentary",
+  "implication": "a new entrant raises local competition and will face escalating spend from incumbents in target seats",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-015",
+  "label": "Parties court self-funding candidates because campaigns are expensive",
+  "fact_ids": [
+   "WS11-015"
+  ],
+  "statement": "Parties court self-funding candidates because campaigns are expensive",
+  "evidence": "Vaishnav 2017 (page opened, dated 16 Jan 2017)",
+  "implication": "self-financed candidates are a short-term answer to cash shortage but erode brand if criminally tainted",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-016",
+  "label": "Candidates facing serious criminal charges were about three times as likely to win",
+  "fact_ids": [
+   "WS11-016"
+  ],
+  "statement": "Candidates facing serious criminal charges were about three times as likely to win",
+  "evidence": "Vaishnav 2017",
+  "implication": "a clean-candidate brand has an electoral cost; pair with strong local organisation; use affidavit data (2003 rule) to vet own candidates",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-017",
+  "label": "Transparency alone has not stopped tainted candidates; voters may back them for protection",
+  "fact_ids": [
+   "WS11-017"
+  ],
+  "statement": "Transparency alone has not stopped tainted candidates; voters may back them for protection",
+  "evidence": "Vaishnav 2017",
+  "implication": "'honest politics' pitch must be bundled with service delivery and grievance redress",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-018",
+  "label": "Voters weigh personal trust in leader (vishwas) over economic accountability",
+  "fact_ids": [
+   "WS11-018"
+  ],
+  "statement": "Voters weigh personal trust in leader (vishwas) over economic accountability",
+  "evidence": "Sircar 2020 (via search summary; 'believer politics' as such not found)",
+  "implication": "a new party is basically a leader-trust product; founder credibility is the main asset",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-019",
+  "label": "TDP rose in 9 months without a long social movement",
+  "fact_ids": [
+   "WS11-019"
+  ],
+  "statement": "TDP rose in 9 months without a long social movement",
+  "evidence": "Suri 2002 and ThePrint as summarised by search",
+  "implication": "a charismatic leader plus a salient grievance (here, humiliation of Telugu pride) can compress timelines; this is the outlier, not the base rate",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-020",
+  "label": "TDP's breakthrough used populism and confrontation with the Congress centre",
+  "fact_ids": [
+   "WS11-020"
+  ],
+  "statement": "TDP's breakthrough used populism and confrontation with the Congress centre",
+  "evidence": "Suri 2002 table of contents (via search)",
+  "implication": "a regional-identity grievance against Delhi is the historically proven TG/AP entry theme; check relevance today",
+  "theme": "alliance",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-021",
+  "label": "Lok Satta won 1 seat and about 2% vote in AP 2009, then quit electoral politics",
+  "fact_ids": [
+   "WS11-021"
+  ],
+  "statement": "Lok Satta won 1 seat and about 2% vote in AP 2009, then quit electoral politics",
+  "evidence": "The Wire and Hans India via search summaries",
+  "implication": "a clean-governance party with no caste or money machine got a seat but not scale; vote share needs concentration",
+  "theme": "money",
+  "case_ids": [
+   "party:lok-satta"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-022",
+  "label": "Lok Satta's own leader blamed vote-buying, liquor, caste polarisation and a 'wasted vote' ",
+  "fact_ids": [
+   "WS11-022"
+  ],
+  "statement": "Lok Satta's own leader blamed vote-buying, liquor, caste polarisation and a 'wasted vote' narrative",
+  "evidence": "party-published statement (self-interested); notes: 'Rs 40 crore' claim is JP's own, is_estimate:true",
+  "implication": "budget a floor of tens of crores for a credible statewide attempt; wasted-vote framing is the main barrier for third forces",
+  "theme": "leadership",
+  "case_ids": [
+   "party:lok-satta"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws11-023",
+  "label": "Jana Sena won 1 seat in 2019 (about 6% statewide vote, contested independently) and won 21",
+  "fact_ids": [
+   "WS11-023"
+  ],
+  "statement": "Jana Sena won 1 seat in 2019 (about 6% statewide vote, contested independently) and won 21 of 21 in 2024 in NDA alliance",
+  "evidence": "search summaries of Outlook/Wikipedia-style pages; 2019 seat results conflict between sources (0 vs 1 seat) so verify in ECI data",
+  "implication": "alliance with a dominant party converted a decade of brand-building into seats; ten years to get there",
+  "theme": "alliance",
+  "case_ids": [
+   "party:jana-sena"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-024",
+  "label": "Jana Sena's fan base did not translate into an organisation across 175 constituencies",
+  "fact_ids": [
+   "WS11-024"
+  ],
+  "statement": "Jana Sena's fan base did not translate into an organisation across 175 constituencies",
+  "evidence": "press analysis via search; one report says Pawan discouraged formal fan clubs",
+  "implication": "fandom is an audience, not a booth network; budget for building booth structures separately",
+  "theme": "organisation",
+  "case_ids": [
+   "party:jana-sena"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-025",
+  "label": "Pawan Kalyan left Praja Rajyam after its 2011 merger with Congress and founded Jana Sena 1",
+  "fact_ids": [
+   "WS11-025"
+  ],
+  "statement": "Pawan Kalyan left Praja Rajyam after its 2011 merger with Congress and founded Jana Sena 14 March 2014",
+  "evidence": "Wikipedia summary; mark: low confidence encyclopedia",
+  "implication": "PRP's merger shows star-led parties without organisation tend to be absorbed",
+  "theme": "organisation",
+  "case_ids": [
+   "party:jana-sena",
+   "party:prp"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws11-026",
+  "label": "AAP crowdfunding raised Rs 20 crore target before the 2013 Delhi poll",
+  "fact_ids": [
+   "WS11-026"
+  ],
+  "statement": "AAP crowdfunding raised Rs 20 crore target before the 2013 Delhi poll",
+  "evidence": "LSE blog via search summary; party-reported figures",
+  "implication": "small-donor model works when a novel, trusted cause is on a national stage; one-time spike",
+  "theme": "money",
+  "case_ids": [
+   "party:aap"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws11-027",
+  "label": "AAP crowdfunding fell sharply later",
+  "fact_ids": [
+   "WS11-027"
+  ],
+  "statement": "AAP crowdfunding fell sharply later",
+  "evidence": "ThePrint via search summary",
+  "implication": "do not base the budget on crowdfunding; treat as supplement and trust signal",
+  "theme": "money",
+  "case_ids": [
+   "party:aap"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-028",
+  "label": "ADR reported a little over Rs 85 crore AAP donations 2012-2018",
+  "fact_ids": [
+   "WS11-028"
+  ],
+  "statement": "ADR reported a little over Rs 85 crore AAP donations 2012-2018",
+  "evidence": "ADR (snippet only; page not fetched)",
+  "implication": "even the best crowdfunded Indian party raised about Rs 12 crore a year on average (is_estimate:true, 85/7); far below big-party corporate flows",
+  "theme": "money",
+  "case_ids": [
+   "party:aap"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-029",
+  "label": "BJP IT cell reportedly reached 9 lakh members in UP 2017, run through thousands of WhatsAp",
+  "fact_ids": [
+   "WS11-029"
+  ],
+  "statement": "BJP IT cell reportedly reached 9 lakh members in UP 2017, run through thousands of WhatsApp groups",
+  "evidence": "press report; party-claimed numbers",
+  "implication": "volunteer digital cadres are cheap in cash but need paid coordination and content guardrails",
+  "theme": "digital",
+  "case_ids": [],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws11-030",
+  "label": "WhatsApp political groups can raise political knowledge, field experiment in Tamil Nadu",
+  "fact_ids": [
+   "WS11-030"
+  ],
+  "statement": "WhatsApp political groups can raise political knowledge, field experiment in Tamil Nadu",
+  "evidence": "search-result description; PDF text could not be extracted",
+  "implication": "WhatsApp channels are an effective, cheap way to talk to supporters; verify paper before citing",
+  "theme": "digital",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-031",
+  "label": "Partisan WhatsApp groups carry misinformation and hateful content",
+  "fact_ids": [
+   "WS11-031"
+  ],
+  "statement": "Partisan WhatsApp groups carry misinformation and hateful content",
+  "evidence": "Chauchard & Garimella 2022 (search summary)",
+  "implication": "legal and reputational risk (IT Act, MCC) for any party running groups; set moderation rules",
+  "theme": "digital",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-032",
+  "label": "Village WhatsApp groups are organised along caste lines",
+  "fact_ids": [
+   "WS11-032"
+  ],
+  "statement": "Village WhatsApp groups are organised along caste lines",
+  "evidence": "Garimella et al 2023 (search summary)",
+  "implication": "digital outreach mirrors social networks; build groups by local community, not blast broadcasts",
+  "theme": "digital",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-033",
+  "label": "Technology is transforming campaigns only partly",
+  "fact_ids": [
+   "WS11-033"
+  ],
+  "statement": "Technology is transforming campaigns only partly",
+  "evidence": "title/listing only seen in search results; page not read",
+  "implication": "do not skip door-to-door work; check article before citing",
+  "theme": "entry",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-034",
+  "label": "Vote-buying effectiveness is contested; mixed evidence",
+  "fact_ids": [
+   "WS11-034"
+  ],
+  "statement": "Vote-buying effectiveness is contested; mixed evidence",
+  "evidence": "search snippet only",
+  "implication": "a lean party should not assume it can win a cash auction, nor that cash is useless; explicitly avoid it legally",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-035",
+  "label": "Ethnography of Mumbai finds cash did not buy votes but mobilised local networks",
+  "fact_ids": [
+   "WS11-035"
+  ],
+  "statement": "Ethnography of Mumbai finds cash did not buy votes but mobilised local networks",
+  "evidence": "Bjorkman 2013 WP / 2014 journal",
+  "implication": "local brokers and community relationships matter more than raw handouts; invest in trusted local intermediaries",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-036",
+  "label": "New parties form where entry is cheap, office is attractive and success looks likely",
+  "fact_ids": [
+   "WS11-036"
+  ],
+  "statement": "New parties form where entry is cheap, office is attractive and success looks likely",
+  "evidence": "Tavits 2008 abstract (opened)",
+  "implication": "India has low entry cost (Rs 10,000 fee plus 100 members) so entrants are plentiful; viability signals (alliances, defectors) decide survival",
+  "theme": "alliance",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-037",
+  "label": "Voter dissatisfaction with established parties increases support for newcomers",
+  "fact_ids": [
+   "WS11-037"
+  ],
+  "statement": "Voter dissatisfaction with established parties increases support for newcomers",
+  "evidence": "Tavits 2008 abstract",
+  "implication": "time launch to visible discontent (e.g., post-defeat, anti-incumbency); and in TG/AP cycles, the opposition slot is already crowded",
+  "theme": "entry",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-038",
+  "label": "New-party success relates to electoral system; formation is not explained by structure",
+  "fact_ids": [
+   "WS11-038"
+  ],
+  "statement": "New-party success relates to electoral system; formation is not explained by structure",
+  "evidence": "abstract via search",
+  "implication": "FPTP is a hard system for new parties, so concentrate seats or ally",
+  "theme": "alliance",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-039",
+  "label": "Established parties' strategic response and institutional access rules shape new-party eme",
+  "fact_ids": [
+   "WS11-039"
+  ],
+  "statement": "Established parties' strategic response and institutional access rules shape new-party emergence",
+  "evidence": "publisher blurb and review via search",
+  "implication": "incumbents (TDP, BRS, YSRCP, INC) will co-opt popular issues; plan for imitation of your signature promise",
+  "theme": "entry",
+  "case_ids": [
+   "party:trs-brs",
+   "party:ysrcp"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-040",
+  "label": "Surviving new parties face a leadership-structure dilemma",
+  "fact_ids": [
+   "WS11-040"
+  ],
+  "statement": "Surviving new parties face a leadership-structure dilemma",
+  "evidence": "Bolleyer 2013 as summarised via search (book page fetch returned no abstract)",
+  "implication": "build institutions (rules, finance, local units) beyond the founder early; personalist parties often fade",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-041",
+  "label": "Party families that fully institutionalise endure; partially institutionalised ones declin",
+  "fact_ids": [
+   "WS11-041"
+  ],
+  "statement": "Party families that fully institutionalise endure; partially institutionalised ones decline",
+  "evidence": "inferred from chapter titles in search summary; not read",
+  "implication": "treat as hypothesis",
+  "theme": "alliance",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-042",
+  "label": "Public-funding access differs by country; thresholds based on registration, votes or seats",
+  "fact_ids": [
+   "WS11-042"
+  ],
+  "statement": "Public-funding access differs by country; thresholds based on registration, votes or seats",
+  "evidence": "IDEA search listing; India has no direct public funding to parties (verify in WS2)",
+  "implication": "expect no state subsidy; recognition gives free broadcast time and rolls instead (WS1)",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-043",
+  "label": "OSCE/ODIHR guidelines treat minimum-support and fee rules as potential barriers to party r",
+  "fact_ids": [
+   "WS11-043"
+  ],
+  "statement": "OSCE/ODIHR guidelines treat minimum-support and fee rules as potential barriers to party registration",
+  "evidence": "search listing only",
+  "implication": "India's low barriers are by international comparison open; the hard part is post-registration recognition",
+  "theme": "entry",
+  "case_ids": [],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws11-044",
+  "label": "Lean playbook 1 - concentrate on a small number of winnable seats",
+  "fact_ids": [
+   "WS11-044"
+  ],
+  "statement": "Lean playbook 1 - concentrate on a small number of winnable seats",
+  "evidence": "Chandra 2004; Harmel & Robertson 1985; Lok Satta case",
+  "implication": "pick 5-15 seats with a target-community plurality and a weak incumbent; ignore the rest",
+  "theme": "entry",
+  "case_ids": [
+   "party:lok-satta"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws11-045",
+  "label": "Lean playbook 2 - ally with a dominant party for seat conversion",
+  "fact_ids": [
+   "WS11-045"
+  ],
+  "statement": "Lean playbook 2 - ally with a dominant party for seat conversion",
+  "evidence": "Collins 2018; Jana Sena 2014-2024 pattern",
+  "implication": "seek seat-sharing before nominations; the price is autonomy",
+  "theme": "alliance",
+  "case_ids": [
+   "party:jana-sena"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws11-046",
+  "label": "Lean playbook 3 - start with local bodies or an issue campaign to test the brand",
+  "fact_ids": [
+   "WS11-046"
+  ],
+  "statement": "Lean playbook 3 - start with local bodies or an issue campaign to test the brand",
+  "evidence": "Bolleyer 2013 on organisation first; Lok Satta movement origins",
+  "implication": "ward and panchayat wins cost less, build cadre, and show viability signals",
+  "theme": "organisation",
+  "case_ids": [
+   "party:lok-satta"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws11-047",
+  "label": "Lean playbook 4 - volunteers and digital for communication, paid staff for coordination an",
+  "fact_ids": [
+   "WS11-047"
+  ],
+  "statement": "Lean playbook 4 - volunteers and digital for communication, paid staff for coordination and compliance",
+  "evidence": "Chauchard in Costs of Democracy; Chauchard & Garimella",
+  "implication": "cut crowd-wage spend; invest in a small paid core",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws11-048",
+  "label": "Lean playbook 5 - do not rely on candidate self-finance as strategy",
+  "fact_ids": [
+   "WS11-048"
+  ],
+  "statement": "Lean playbook 5 - do not rely on candidate self-finance as strategy",
+  "evidence": "Sircar/Bussell 2018; Vaishnav 2017",
+  "implication": "self-financers win more but bring cost-recovery expectations, patronage demands, criminal-tainting risk and weak loyalty",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws12-001",
+  "label": "Parties decline from disconnect with voters, not history; remaking one needs power consoli",
+  "fact_ids": [
+   "WS12-001"
+  ],
+  "statement": "Parties decline from disconnect with voters, not history; remaking one needs power consolidation, new organisation and new messaging",
+  "evidence": "Substack (Ruchi Gupta) (2023): Ruchi Gupta / Substack 'India: Power, Politics & Public Discourse'",
+  "implication": "",
+  "theme": "organisation",
+  "case_ids": [],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws12-002",
+  "label": "Indian parties are now dominated by their public-office wing; centralised, election-first,",
+  "fact_ids": [
+   "WS12-002"
+  ],
+  "statement": "Indian parties are now dominated by their public-office wing; centralised, election-first, using professional agencies and wealthy candidates",
+  "evidence": "The India Forum (2022): K K Kailash (Univ. of Hyderabad) / The India Forum",
+  "implication": "",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws12-003",
+  "label": "Leader-centred 'vishwas' (trust) politics grew from regional parties; centralisation prote",
+  "fact_ids": [
+   "WS12-003"
+  ],
+  "statement": "Leader-centred 'vishwas' (trust) politics grew from regional parties; centralisation protects parties from legislator defections",
+  "evidence": "CASI, Univ. of Pennsylvania (2024): Neelanjan Sircar / CASI India in Transition interview",
+  "implication": "",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-004",
+  "label": "Direct benefit transfers let leaders claim credit personally, weakening local party interm",
+  "fact_ids": [
+   "WS12-004"
+  ],
+  "statement": "Direct benefit transfers let leaders claim credit personally, weakening local party intermediaries",
+  "evidence": "CASI, Univ. of Pennsylvania (2024): Neelanjan Sircar / CASI interview",
+  "implication": "",
+  "theme": "alliance",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-005",
+  "label": "Money does not guarantee victory but buys entry to the contest; share of crorepati MPs ros",
+  "fact_ids": [
+   "WS12-005"
+  ],
+  "statement": "Money does not guarantee victory but buys entry to the contest; share of crorepati MPs rose 30% (2004) to 82% (2014)",
+  "evidence": "Carnegie Endowment (2018): Milan Vaishnav and Devesh Kapur (Costs of Democracy), Business Standard interview via Carnegie",
+  "implication": "",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-006",
+  "label": "Land and building regulation creates rents that fund politics; cement use dips in election",
+  "fact_ids": [
+   "WS12-006"
+  ],
+  "statement": "Land and building regulation creates rents that fund politics; cement use dips in election months, read as builders funnelling cash",
+  "evidence": "Carnegie Endowment (2018): Vaishnav and Kapur",
+  "implication": "",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-007",
+  "label": "AAP started with internal democracy and funding transparency but, per the authors, abandon",
+  "fact_ids": [
+   "WS12-007"
+  ],
+  "statement": "AAP started with internal democracy and funding transparency but, per the authors, abandoned both",
+  "evidence": "Carnegie Endowment (2018): Vaishnav and Kapur",
+  "implication": "",
+  "theme": "money",
+  "case_ids": [
+   "party:aap"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-008",
+  "label": "An AP legislature candidate's 2014 campaign was estimated at 30-40x the legal limit (limit",
+  "fact_ids": [
+   "WS12-008"
+  ],
+  "statement": "An AP legislature candidate's 2014 campaign was estimated at 30-40x the legal limit (limit about USD 47,000)",
+  "evidence": "Carnegie Endowment (2017): Milan Vaishnav / Foreign Policy via Carnegie",
+  "implication": "",
+  "theme": "leadership",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-009",
+  "label": "Cash handouts act as a 'price of admission' to elections, not a direct vote purchase; spen",
+  "fact_ids": [
+   "WS12-009"
+  ],
+  "statement": "Cash handouts act as a 'price of admission' to elections, not a direct vote purchase; spending caps are unrealistic and hard to enforce",
+  "evidence": "Carnegie Endowment (2017): Milan Vaishnav",
+  "implication": "",
+  "theme": "money",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-010",
+  "label": "I-PAC runs on young contract field staff, owns the voter data it collects, and put about 4",
+  "fact_ids": [
+   "WS12-010"
+  ],
+  "statement": "I-PAC runs on young contract field staff, owns the voter data it collects, and put about 400 staff on the 2019 AP campaign",
+  "evidence": "Tactical Tech (2023): Vasudevan Sridharan / Tactical Tech Influence Industry Explorer",
+  "implication": "",
+  "theme": "digital",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-011",
+  "label": "Consultancies now supply data, volunteers and online campaigns; Sharma's book covers IT ce",
+  "fact_ids": [
+   "WS12-011"
+  ],
+  "statement": "Consultancies now supply data, volunteers and online campaigns; Sharma's book covers IT cells and strategists",
+  "evidence": "Carnegie Endowment (2025): Amogh Dhar Sharma (Oxford) on Grand Tamasha, host Milan Vaishnav",
+  "implication": "",
+  "theme": "digital",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-012",
+  "label": "Jan Suraaj drew a blank in Bihar 2025: heavy messaging, little ground organisation, no soc",
+  "fact_ids": [
+   "WS12-012"
+  ],
+  "statement": "Jan Suraaj drew a blank in Bihar 2025: heavy messaging, little ground organisation, no social coalition, founder not contesting",
+  "evidence": "Business Today (2025): Business Today (Mehak Agarwal)",
+  "implication": "",
+  "theme": "alliance",
+  "case_ids": [
+   "party:jan-suraaj"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-013",
+  "label": "Jan Suraaj contested 238 of 243 seats, won none, 2-3% vote; crowds did not convert to vote",
+  "fact_ids": [
+   "WS12-013"
+  ],
+  "statement": "Jan Suraaj contested 238 of 243 seats, won none, 2-3% vote; crowds did not convert to votes",
+  "evidence": "Free Press Journal (2025): S Murlidharan / Free Press Journal",
+  "implication": "",
+  "theme": "entry",
+  "case_ids": [
+   "party:jan-suraaj"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws12-014",
+  "label": "AAP rose where voters were disillusioned with incumbents; Jan Suraaj faced a strong incumb",
+  "fact_ids": [
+   "WS12-014"
+  ],
+  "statement": "AAP rose where voters were disillusioned with incumbents; Jan Suraaj faced a strong incumbent (Nitish) and an alliance contest",
+  "evidence": "Free Press Journal (2025): S Murlidharan / Free Press Journal",
+  "implication": "",
+  "theme": "alliance",
+  "case_ids": [
+   "party:aap",
+   "party:jan-suraaj"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "lesson:ws12-015",
+  "label": "TVK reportedly built booth-level structures via fan clubs and welfare networks for years b",
+  "fact_ids": [
+   "WS12-015"
+  ],
+  "statement": "TVK reportedly built booth-level structures via fan clubs and welfare networks for years before contesting",
+  "evidence": "Business Today (2026): Business Today Desk",
+  "implication": "",
+  "theme": "organisation",
+  "case_ids": [
+   "party:tvk"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-016",
+  "label": "TVK contested all 234 seats alone with a targeted jobs-and-women-transfer manifesto; analy",
+  "fact_ids": [
+   "WS12-016"
+  ],
+  "statement": "TVK contested all 234 seats alone with a targeted jobs-and-women-transfer manifesto; analyst says a new entrant may get only one cycle of disruption",
+  "evidence": "Open Magazine (2026): V Shoba / Open Magazine",
+  "implication": "",
+  "theme": "entry",
+  "case_ids": [
+   "party:tvk"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "lesson:ws12-017",
+  "label": "Voter research finds party attachment is stable, welfare is increasingly rule-based, incum",
+  "fact_ids": [
+   "WS12-017"
+  ],
+  "statement": "Voter research finds party attachment is stable, welfare is increasingly rule-based, incumbents often lose; identity voting persists",
+  "evidence": "Carnegie Endowment (2025): Milan Vaishnav (ed.), Carnegie series",
+  "implication": "",
+  "theme": "entry",
+  "case_ids": [],
+  "trust_floor": "B",
+  "badge": null
+ }
+]

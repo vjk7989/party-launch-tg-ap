@@ -1,0 +1,173 @@
+import { Fragment, useEffect, useMemo, useState } from 'react'
+import { ChevronDown, ChevronRight, ExternalLink, Search } from 'lucide-react'
+import { ConfidenceBadge } from '@/components/ConfidenceBadge'
+import { FactChip } from '@/components/FactChip'
+import { SectionHeader } from '@/components/SectionHeader'
+import { TrustBadge } from '@/components/TrustBadge'
+import { Button } from '@/components/ui/button'
+import { Input } from '@/components/ui/input'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
+import { facts, getFact, sources, tierCounts, type Source, type Tier } from '@/lib/data'
+
+const PAGE = 25
+const sel = 'min-h-11 rounded-xl border bg-background px-3 text-sm focus-visible:outline-2 focus-visible:outline-ring'
+
+interface Row { s: Source; sections: string[]; opened: boolean; text: string }
+
+const rows: Row[] = sources.map((s) => {
+  const fs = s.facts.map((id) => getFact(id)).filter((f) => !!f)
+  return {
+    s,
+    sections: [...new Set(fs.map((f) => f.section))],
+    opened: fs.some((f) => f.opened),
+    text: [s.title, s.publisher, s.domain, s.sid, ...fs.map((f) => `${f.id} ${f.claim}`)].join(' ').toLowerCase(),
+  }
+})
+const SECTIONS = [...new Set(facts.map((f) => f.section))].sort()
+const TYPES = [...new Set(sources.map((s) => s.type))].sort()
+
+export default function SourceRegister() {
+  const [q, setQ] = useState('')
+  const [tier, setTier] = useState<'all' | Tier>('all')
+  const [type, setType] = useState('all')
+  const [section, setSection] = useState('all')
+  const [opened, setOpened] = useState<'all' | 'opened' | 'snippet'>('all')
+  const [page, setPage] = useState(0)
+  const [open, setOpen] = useState<string | null>(null)
+
+  const filtered = useMemo(() => {
+    const terms = q.toLowerCase().split(/\s+/).filter(Boolean)
+    return rows.filter((r) =>
+      (tier === 'all' || r.s.trust_tier === tier) &&
+      (type === 'all' || r.s.type === type) &&
+      (section === 'all' || r.sections.includes(section)) &&
+      (opened === 'all' || (opened === 'opened') === r.opened) &&
+      terms.every((t) => r.text.includes(t)),
+    )
+  }, [q, tier, type, section, opened])
+
+  useEffect(() => setPage(0), [q, tier, type, section, opened])
+
+  // The export hook gets every row, not just the visible page.
+  useEffect(() => {
+    const h = (e: Event) => {
+      const d = (e as CustomEvent<{ setRows?: (sel: string, rows: unknown[]) => void }>).detail
+      d?.setRows?.('#sources-table', rows.map(({ s, sections, opened: o }) => ({
+        sid: s.sid, title: s.title, publisher: s.publisher, domain: s.domain, type: s.type, tier: s.trust_tier,
+        reason: s.trust_reason, sections: sections.join('; '), opened: o ? 'opened' : 'snippet', facts: s.facts.length, url: s.url,
+      })))
+    }
+    window.addEventListener('claude:export', h)
+    return () => window.removeEventListener('claude:export', h)
+  }, [])
+
+  const pages = Math.max(1, Math.ceil(filtered.length / PAGE))
+  const cur = Math.min(page, pages - 1)
+  const visible = filtered.slice(cur * PAGE, cur * PAGE + PAGE)
+  const counts = tierCounts(sources)
+  const factTotal = filtered.reduce((n, r) => n + r.s.facts.length, 0)
+
+  return (
+    <section id="sources" className="scroll-mt-16 py-16 md:py-24">
+      <div className="mx-auto max-w-7xl px-4 md:px-8">
+        <SectionHeader id="sources" eyebrow="Register" title="Sources and facts" lede={`Every figure on this page traces to one of ${sources.length} sources and ${facts.length} facts. Search, filter, and open a row to see its facts.`} />
+        <div className="mb-4 flex flex-wrap items-center gap-2" aria-label="Sources by trust tier">
+          {(['A', 'B', 'C'] as const).map((t) => (
+            <span key={t} className="inline-flex items-center gap-2"><TrustBadge tier={t} /><span className="text-sm font-semibold tabular-nums">{counts[t]}</span></span>
+          ))}
+        </div>
+        <div className="mb-4 grid gap-3 md:grid-cols-2 lg:grid-cols-5">
+          <label className="relative lg:col-span-2">
+            <span className="sr-only">Search sources and facts</span>
+            <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
+            <Input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search title, publisher, fact id or claim" className="min-h-11 rounded-xl pl-9" />
+          </label>
+          <label className="flex flex-col gap-1 text-xs font-medium">Trust tier
+            <select className={sel} value={tier} onChange={(e) => setTier(e.target.value as typeof tier)}>
+              <option value="all">All tiers</option><option value="A">A</option><option value="B">B</option><option value="C">C</option>
+            </select>
+          </label>
+          <label className="flex flex-col gap-1 text-xs font-medium">Source type
+            <select className={sel} value={type} onChange={(e) => setType(e.target.value)}>
+              <option value="all">All types</option>{TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
+            </select>
+          </label>
+          <label className="flex flex-col gap-1 text-xs font-medium">Section
+            <select className={sel} value={section} onChange={(e) => setSection(e.target.value)}>
+              <option value="all">All sections</option>{SECTIONS.map((t) => <option key={t} value={t}>{t}</option>)}
+            </select>
+          </label>
+          <label className="flex flex-col gap-1 text-xs font-medium">Page read
+            <select className={sel} value={opened} onChange={(e) => setOpened(e.target.value as typeof opened)}>
+              <option value="all">Opened or snippet</option><option value="opened">Page opened</option><option value="snippet">Search snippet only</option>
+            </select>
+          </label>
+        </div>
+        <p className="mb-2 text-sm text-muted-foreground" role="status" aria-live="polite">{filtered.length} of {sources.length} sources, {factTotal} facts</p>
+        <div className="overflow-x-auto rounded-2xl border bg-card">
+          <Table id="sources-table">
+            <TableHeader>
+              <TableRow>
+                <TableHead className="w-10"><span className="sr-only">Expand</span></TableHead>
+                <TableHead>Source</TableHead><TableHead>Type</TableHead><TableHead>Trust</TableHead><TableHead className="text-right">Facts</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {visible.map(({ s, opened: o }) => {
+                const isOpen = open === s.sid
+                return (
+                  <Fragment key={s.sid}>
+                    <TableRow>
+                      <TableCell>
+                        <button type="button" aria-expanded={isOpen} aria-controls={`src-${s.sid}`} aria-label={`${isOpen ? 'Hide' : 'Show'} facts of ${s.title}`} onClick={() => setOpen(isOpen ? null : s.sid)} className="inline-flex size-11 items-center justify-center rounded-xl hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring">
+                          {isOpen ? <ChevronDown className="size-4" aria-hidden /> : <ChevronRight className="size-4" aria-hidden />}
+                        </button>
+                      </TableCell>
+                      <TableCell className="max-w-md whitespace-normal">
+                        <p className="font-semibold">{s.title}</p>
+                        <p className="text-xs text-muted-foreground">{s.publisher} · {s.domain} · {o ? 'page opened' : 'snippet only'}</p>
+                      </TableCell>
+                      <TableCell>{s.type}</TableCell>
+                      <TableCell className="max-w-xs whitespace-normal">
+                        <TrustBadge tier={s.trust_tier} />
+                        <p className="mt-1 text-xs text-muted-foreground">{s.trust_reason}</p>
+                      </TableCell>
+                      <TableCell className="text-right tabular-nums">{s.facts.length}</TableCell>
+                    </TableRow>
+                    {isOpen && (
+                      <TableRow id={`src-${s.sid}`} className="bg-muted/40">
+                        <TableCell />
+                        <TableCell colSpan={4} className="whitespace-normal">
+                          <a href={s.url} target="_blank" rel="noopener noreferrer" className="mb-2 inline-flex items-center gap-1 text-sm text-primary underline-offset-2 hover:underline">Open source <ExternalLink className="size-3.5" aria-hidden /></a>
+                          <ul className="space-y-2">
+                            {s.facts.map((id) => {
+                              const f = getFact(id)
+                              if (!f) return null
+                              return (
+                                <li key={id} className="flex flex-wrap items-start gap-2 text-sm">
+                                  <FactChip ids={id} />
+                                  <span className="min-w-0 flex-1">{f.claim} <strong className="tabular-nums">{f.value}{f.unit && f.unit !== 'text' ? ` ${f.unit}` : ''}</strong></span>
+                                  <ConfidenceBadge level={f.confidence} />
+                                </li>
+                              )
+                            })}
+                          </ul>
+                        </TableCell>
+                      </TableRow>
+                    )}
+                  </Fragment>
+                )
+              })}
+              {visible.length === 0 && <TableRow><TableCell colSpan={5} className="py-8 text-center text-muted-foreground">No sources match. Clear a filter or shorten the search.</TableCell></TableRow>}
+            </TableBody>
+          </Table>
+        </div>
+        <nav aria-label="Register pages" className="mt-4 flex items-center justify-between gap-2">
+          <Button variant="outline" className="min-h-11 rounded-xl" disabled={cur === 0} onClick={() => setPage(cur - 1)}>Previous</Button>
+          <span className="text-sm tabular-nums text-muted-foreground">Page {cur + 1} of {pages}</span>
+          <Button variant="outline" className="min-h-11 rounded-xl" disabled={cur >= pages - 1} onClick={() => setPage(cur + 1)}>Next</Button>
+        </nav>
+      </div>
+    </section>
+  )
+}

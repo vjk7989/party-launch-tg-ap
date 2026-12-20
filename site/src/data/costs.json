@@ -1,0 +1,128 @@
+[
+ {
+  "id": "cost:c-annual",
+  "label": "Total compliance cost estimate, non-election year",
+  "fact_ids": [
+   "WS9-200"
+  ],
+  "phase": "phase:c-annual",
+  "min_inr": 300000.0,
+  "max_inr": 1200000.0,
+  "is_estimate": true,
+  "basis": "3-12 lakh INR; is_estimate:true method: sum of item ranges above; assumptions CA audit+ITR-7+24A 1-3 lakh; legal retainer 1-3 lakh; DPDP/tools 1-5 lakh; PT/S&E/EPF-ESI admin 0.2-1 lakh | No page opened for this item",
+  "method": "is_estimate:true method: sum of item ranges above; assumptions CA audit+ITR-7+24A 1-3 lakh; legal retainer 1-3 lakh; DPDP/tools 1-5 lakh; PT/S&E/EPF-ESI admin 0.2-1 lakh | No page opened for this item",
+  "input_fact_ids": [
+   "WS9-200"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "cost:c-election",
+  "label": "Total compliance cost estimate, election year (about 50 Assembly candidates, compliance on",
+  "fact_ids": [
+   "WS9-201"
+  ],
+  "phase": "phase:c-election",
+  "min_inr": 3000000.0,
+  "max_inr": 9500000.0,
+  "is_estimate": true,
+  "basis": "30-95 lakh INR; is_estimate:true method: sum of item ranges above; assumptions Deposits 50 x Rs 10,000 (less SC/ST) ~4-5 lakh; candidate CA 50 x 20-60k = 10-30 lakh; criminal-antecedent ads 10-40 lakh (50 x Rs 20-80k",
+  "method": "is_estimate:true method: sum of item ranges above; assumptions Deposits 50 x Rs 10,000 (less SC/ST) ~4-5 lakh; candidate CA 50 x 20-60k = 10-30 lakh; criminal-antecedent ads 10-40 lakh (50 x Rs 20-80k",
+  "input_fact_ids": [
+   "WS9-201"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "cost:c-formation",
+  "label": "Total compliance cost estimate, formation year",
+  "fact_ids": [
+   "WS9-199"
+  ],
+  "phase": "phase:c-formation",
+  "min_inr": 300000.0,
+  "max_inr": 800000.0,
+  "is_estimate": true,
+  "basis": "3-8 lakh INR; is_estimate:true method: sum of item ranges above; assumptions 10,000 ECI fee + notices Rs 1-3 lakh + lawyer 0.5-2 lakh + CA/PAN/bank/S&E ~0.5 lakh + optional TM 0.2 lakh; DPDP basics 1 lakh | No page",
+  "method": "is_estimate:true method: sum of item ranges above; assumptions 10,000 ECI fee + notices Rs 1-3 lakh + lawyer 0.5-2 lakh + CA/PAN/bank/S&E ~0.5 lakh + optional TM 0.2 lakh; DPDP basics 1 lakh | No page",
+  "input_fact_ids": [
+   "WS9-199"
+  ],
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "cost:power",
+  "label": "COST TABLE phase 4 - Win power: reported all-in candidate spend to contest enough competit",
+  "fact_ids": [
+   "WS5-044"
+  ],
+  "phase": "phase:power",
+  "min_inr": 9000000000.0,
+  "max_inr": 44000000000.0,
+  "is_estimate": true,
+  "basis": "900-4400 INR crore; is_estimate:true. Method: 60 seats x Rs 15 cr (low) to 88 seats x Rs 50 cr (high), using reported Rs 15-50 cr per competitive candidate (WS5-024,025). Plus party central declared Rs 100-330 cr (WS5-01",
+  "method": "is_estimate:true. Method: 60 seats x Rs 15 cr (low) to 88 seats x Rs 50 cr (high), using reported Rs 15-50 cr per competitive candidate (WS5-024,025). Plus party central declared Rs 100-330 cr (WS5-01",
+  "input_fact_ids": [
+   "WS5-044"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "cost:recognition",
+  "label": "COST TABLE phase 3 - First election: party-level (central) declared spend plus legal-cap c",
+  "fact_ids": [
+   "WS5-043"
+  ],
+  "phase": "phase:recognition",
+  "min_inr": 2000000.0,
+  "max_inr": 9000000.0,
+  "is_estimate": true,
+  "basis": "party central 20-90; candidates on paper 12-24 (30-60 seats x 40 lakh) INR crore; is_estimate:true. Method: declared central spend benchmarks TVK 19.8 cr (first election, full TN), TDP 77.7 cr and YSRCP 85.7 cr (2019); candidate figure = seats x legal cap. Reported real candidate s",
+  "method": "is_estimate:true. Method: declared central spend benchmarks TVK 19.8 cr (first election, full TN), TDP 77.7 cr and YSRCP 85.7 cr (2019); candidate figure = seats x legal cap. Reported real candidate s",
+  "input_fact_ids": [
+   "WS5-043"
+  ],
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "cost:register",
+  "label": "COST TABLE phase 1 - Register: estimated out-of-pocket cost to register and set up the leg",
+  "fact_ids": [
+   "WS5-041"
+  ],
+  "phase": "phase:register",
+  "min_inr": 100000.0,
+  "max_inr": 500000.0,
+  "is_estimate": true,
+  "basis": "0.01-0.05 INR crore (Rs 1-5 lakh); is_estimate:true. Method: ECI application fee (WS1 to confirm, about Rs 10,000) + two newspaper notices, CA/lawyer, bank account, stationery, small office deposit; no source found for these line items",
+  "method": "is_estimate:true. Method: ECI application fee (WS1 to confirm, about Rs 10,000) + two newspaper notices, CA/lawyer, bank account, stationery, small office deposit; no source found for these line items",
+  "input_fact_ids": [
+   "WS5-041"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "cost:symbol",
+  "label": "COST TABLE phase 2 - Build: running cost per year of a state party with HQ, district units",
+  "fact_ids": [
+   "WS5-042"
+  ],
+  "phase": "phase:symbol",
+  "min_inr": 50000000.0,
+  "max_inr": 250000000.0,
+  "is_estimate": true,
+  "basis": "5-25 INR crore per year; is_estimate:true. Method: mature parties TDP and BRS book administrative and general cost of Rs 24-25 cr a year (WS5-031, 033); Jana Sena spent Rs 56.9 cr in a year of mostly meetings and membership d",
+  "method": "is_estimate:true. Method: mature parties TDP and BRS book administrative and general cost of Rs 24-25 cr a year (WS5-031, 033); Jana Sena spent Rs 56.9 cr in a year of mostly meetings and membership d",
+  "input_fact_ids": [
+   "WS5-042"
+  ],
+  "trust_floor": "A",
+  "badge": null
+ }
+]

@@ -1,0 +1,227 @@
+import { Info, TriangleAlert } from 'lucide-react'
+import { BentoGrid, BentoTile } from '@/components/BentoGrid'
+import { ConfidenceBadge, type ConfidenceKind } from '@/components/ConfidenceBadge'
+import { FactChip } from '@/components/FactChip'
+import { SectionHeader } from '@/components/SectionHeader'
+import { StatTile } from '@/components/StatTile'
+import { Badge } from '@/components/ui/badge'
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
+import { useAppState } from '@/hooks/useAppState'
+import { costs, formatINRRange, getFact, getPhase, risks, type Fact, type PenaltySeverity, type StateCode } from '@/lib/data'
+
+/** "10106.20" + "INR crore" -> "10,106.2 INR crore"; ranges and text pass through. */
+function fmt(f: Fact | undefined): string {
+  if (!f) return ''
+  const n = Number(f.value)
+  const v = f.value !== '' && Number.isFinite(n) ? n.toLocaleString('en-IN', { maximumFractionDigits: 2 }) : f.value
+  return f.unit && f.unit !== 'text' ? `${v} ${f.unit}` : v
+}
+const v = (id: string) => fmt(getFact(id))
+const n = (id: string) => Number(getFact(id)?.value).toLocaleString('en-IN', { maximumFractionDigits: 2 })
+
+// ---- log scale: Rs 1 lakh to Rs 10,000 crore ----
+const LOG_MIN = 5
+const LOG_MAX = 11
+const pos = (x: number) => ((Math.log10(x) - LOG_MIN) / (LOG_MAX - LOG_MIN)) * 100
+const TICKS = [1e5, 1e6, 1e7, 1e8, 1e9, 1e10, 1e11]
+const tickLabel = (x: number) => (x >= 1e7 ? `${x / 1e7 >= 1000 ? (x / 1e7).toLocaleString('en-IN') : x / 1e7} cr` : `${x / 1e5} lakh`)
+const COST_ORDER = ['cost:register', 'cost:symbol', 'cost:recognition', 'cost:power', 'cost:c-formation', 'cost:c-annual', 'cost:c-election']
+
+function CostBars() {
+  const rows = COST_ORDER.map((id) => costs.find((c) => c.id === id)).filter((c) => !!c)
+  return (
+    <div className="rounded-3xl border bg-card p-5 shadow-card dark:shadow-none md:p-6">
+      <h3 className="text-h3 font-semibold">Cost ranges by phase, on a log scale</h3>
+      <p className="mt-1 max-w-[68ch] text-sm text-muted-foreground">Each gridline is ten times the one before, so a bar twice as long is not twice the money. All ranges are estimates built from the cited facts.</p>
+      <div className="mt-5 overflow-x-auto">
+        <div className="min-w-[640px]">
+          <div className="relative ml-52 h-6 text-xs text-muted-foreground" aria-hidden>
+            {TICKS.map((t) => (
+              <span key={t} className="absolute -translate-x-1/2 tabular-nums" style={{ left: `${pos(t)}%` }}>{tickLabel(t)}</span>
+            ))}
+          </div>
+          <ul className="space-y-3">
+            {rows.map((c) => (
+              <li key={c.id} className="flex items-center gap-3">
+                <div className="w-52 shrink-0">
+                  <p className="text-sm font-semibold">{getPhase(c.phase)?.name ?? c.label}</p>
+                  <p className="text-xs tabular-nums text-muted-foreground">{formatINRRange(c.min_inr, c.max_inr)}</p>
+                </div>
+                <div className="relative h-7 flex-1" role="img" aria-label={`${getPhase(c.phase)?.name}: ${formatINRRange(c.min_inr, c.max_inr)}, estimate`}>
+                  {TICKS.map((t) => (
+                    <span key={t} className="absolute inset-y-0 w-px bg-border" style={{ left: `${pos(t)}%` }} aria-hidden />
+                  ))}
+                  <span
+                    className="absolute top-1 h-5 rounded-full bg-primary"
+                    style={{ left: `${pos(c.min_inr)}%`, width: `${Math.max(pos(c.max_inr) - pos(c.min_inr), 1.5)}%` }}
+                  />
+                </div>
+                <div className="flex w-28 shrink-0 items-center justify-end gap-1">
+                  <FactChip ids={c.fact_ids} />
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div className="mt-4 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+        <ConfidenceBadge kind="estimate" />
+        Compliance rows are the cost of forms, audits and legal work only, not of campaigning.
+      </div>
+    </div>
+  )
+}
+
+const BENCH: Record<StateCode, string[]> = {
+  TG: ['WS5-007', 'WS5-013', 'WS5-019', 'WS5-024', 'WS5-033'],
+  AP: ['WS5-005', 'WS5-011', 'WS5-012', 'WS5-027', 'WS5-031', 'WS5-032'],
+}
+const BENCH_COMMON = ['WS5-021', 'WS5-022']
+const KIND: Record<string, ConfidenceKind | undefined> = { 'WS5-024': 'reported', 'WS5-027': 'reported' }
+
+function Costs() {
+  const [state] = useAppState()
+  const ids = [...BENCH[state], ...BENCH_COMMON]
+  return (
+    <section id="costs" className="scroll-mt-16 py-16 md:py-24">
+      <div className="mx-auto max-w-7xl px-4 md:px-8">
+        <SectionHeader id="costs" eyebrow="Costs" title="Cost model by phase" lede="Registering is cheap. Running a state organisation costs crores a year. Competing for a majority is a different order of magnitude." />
+        <CostBars />
+        <h3 className="mb-1 mt-12 text-h3 font-semibold">Three numbers people confuse</h3>
+        <p className="mb-4 max-w-[68ch] text-sm text-muted-foreground">Election spending is quoted at three different levels. They measure different things and cannot be compared directly.</p>
+        <BentoGrid>
+          <BentoTile size="md" className="flex flex-col gap-2">
+            <Badge variant="secondary" className="w-fit rounded-full">1 · All actors (CMS estimate)</Badge>
+            <p className="text-3xl font-extrabold tabular-nums">{v('WS5-008')}</p>
+            <p className="text-sm text-muted-foreground">Lok Sabha 2024, estimated by the Centre for Media Studies. The 2019 estimate was {v('WS5-001')}. Includes unreported and informal spending.</p>
+            <div className="mt-auto flex justify-end gap-1"><FactChip ids={['WS5-001', 'WS5-008']} /></div>
+          </BentoTile>
+          <BentoTile size="md" className="flex flex-col gap-2">
+            <Badge variant="secondary" className="w-fit rounded-full">2 · Party-declared</Badge>
+            <p className="text-3xl font-extrabold tabular-nums">{v('WS5-009')}</p>
+            <p className="text-sm text-muted-foreground">Declared by 32 parties for 2024, roughly {v('WS5-010')} of the CMS figure.</p>
+            <div className="mt-auto flex justify-end"><FactChip ids={['WS5-009', 'WS5-010']} /></div>
+          </BentoTile>
+          <BentoTile size="md" className="flex flex-col gap-2">
+            <Badge variant="secondary" className="w-fit rounded-full">3 · Candidate-declared</Badge>
+            <p className="text-3xl font-extrabold tabular-nums">{v('WS5-021')}</p>
+            <p className="text-sm text-muted-foreground">The legal cap per candidate (Lok Sabha; Assembly). Marquee candidates in Kamareddy declared far less than the Assembly cap ({v('WS5-026')}). Reported real campaign costs are much higher.</p>
+            <div className="mt-auto flex justify-end"><FactChip ids={['WS5-021', 'WS5-026']} /></div>
+          </BentoTile>
+        </BentoGrid>
+        <h3 className="mb-3 mt-12 text-h3 font-semibold">{state === 'TG' ? 'Telangana' : 'Andhra Pradesh'} benchmarks</h3>
+        <div className="overflow-x-auto rounded-2xl border bg-card">
+          <Table>
+            <TableHeader>
+              <TableRow><TableHead>Benchmark</TableHead><TableHead>Value</TableHead><TableHead>Basis</TableHead><TableHead className="text-right">Source</TableHead></TableRow>
+            </TableHeader>
+            <TableBody>
+              {ids.map((id) => {
+                const f = getFact(id)
+                if (!f) return null
+                return (
+                  <TableRow key={id}>
+                    <TableCell className="max-w-md whitespace-normal">{f.claim}</TableCell>
+                    <TableCell className="whitespace-normal font-semibold tabular-nums">{fmt(f)}</TableCell>
+                    <TableCell><ConfidenceBadge level={f.confidence} kind={KIND[id]} /></TableCell>
+                    <TableCell className="text-right"><FactChip ids={id} /></TableCell>
+                  </TableRow>
+                )
+              })}
+            </TableBody>
+          </Table>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+// ---- risk ----
+const SEVERITY: Record<PenaltySeverity, string> = {
+  disqualification: 'Disqualification',
+  criminal: 'Criminal',
+  'loss-of-benefit': 'Loss of benefit',
+  fine: 'Fine',
+  delay: 'Delay',
+}
+
+const CLAIMS: { id: string; kind: ConfidenceKind }[] = [
+  { id: 'WS7-024', kind: 'reported' },
+  { id: 'WS7-027', kind: 'reported' },
+  { id: 'WS7-028', kind: 'reported' },
+  { id: 'WS7-025', kind: 'allegation' },
+  { id: 'WS7-029', kind: 'allegation' },
+  { id: 'WS7-030', kind: 'allegation' },
+]
+
+function Risk() {
+  const [state] = useAppState()
+  const st = state === 'TG' ? { cash: 'WS7-010', name: 'Telangana' } : { cash: 'WS7-009', name: 'Andhra Pradesh' }
+  return (
+    <section id="risk" className="scroll-mt-16 py-16 md:py-24">
+      <div className="mx-auto max-w-7xl px-4 md:px-8">
+        <SectionHeader id="risk" eyebrow="Risk" title="Illegal spending: the record and the law" lede="What enforcement agencies seized, what has been claimed about cash for votes, and what the law says about it." />
+        <div role="note" className="mb-6 flex gap-3 rounded-2xl border border-warn/50 bg-warn/10 p-4 text-sm">
+          <Info className="mt-0.5 size-5 shrink-0 text-warn" aria-hidden />
+          <p><strong>Documented risk, not guidance.</strong> This section records what is public about seizures, claims and penalties. It does not suggest that any party or person did, or should, break the law. Allegations and press reports are labelled as such and are not findings.</p>
+        </div>
+        <h3 className="mb-3 text-h3 font-semibold">Seizures recorded by the Election Commission</h3>
+        <BentoGrid>
+          <StatTile label="All of India, Lok Sabha 2024" value={n('WS7-001')} unit="INR crore" factIds="WS7-001" size="md">Drugs were the largest category: {v('WS7-004')}</StatTile>
+          <StatTile label="Cash seized, all of India, 2024" value={n('WS7-002')} unit="INR crore" factIds="WS7-002" size="md" />
+          <StatTile label={`${st.name} seizures, Mar-May 2024`} value={n(st.cash)} unit="INR crore" factIds={st.cash} size="md" tone="feature">Official election seizure system, to 18 May 2024</StatTile>
+        </BentoGrid>
+        <h3 className="mb-1 mt-12 text-h3 font-semibold">Cash-per-vote and spending claims</h3>
+        <p className="mb-4 max-w-[68ch] text-sm text-muted-foreground">Each item is a press report or a claim by an interested party. None is a court finding.</p>
+        <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {CLAIMS.map(({ id, kind }) => {
+            const f = getFact(id)
+            if (!f) return null
+            return (
+              <li key={id} className="flex flex-col gap-2 rounded-2xl border bg-card p-5 shadow-card dark:shadow-none">
+                <ConfidenceBadge kind={kind} level={f.confidence} />
+                <p className="text-sm">{f.claim}</p>
+                <p className="text-lg font-extrabold tabular-nums">{fmt(f)}</p>
+                <div className="mt-auto flex justify-end"><FactChip ids={id} /></div>
+              </li>
+            )
+          })}
+        </ul>
+        <h3 className="mb-3 mt-12 flex items-center gap-2 text-h3 font-semibold"><TriangleAlert className="size-5 text-destructive" aria-hidden />Law and penalties</h3>
+        <div className="overflow-x-auto rounded-2xl border bg-card">
+          <Table>
+            <TableHeader>
+              <TableRow><TableHead>Offence or failure</TableHead><TableHead>Law</TableHead><TableHead>Penalty</TableHead><TableHead className="text-right">Source</TableHead></TableRow>
+            </TableHeader>
+            <TableBody>
+              {risks.map((r) => (
+                <TableRow key={r.id}>
+                  <TableCell className="max-w-sm whitespace-normal">
+                    <p className="font-semibold">{r.label}</p>
+                    <p className="text-sm text-muted-foreground">{r.description}</p>
+                    {r.badge === 'reported' && <ConfidenceBadge kind="reported" className="mt-1" />}
+                  </TableCell>
+                  <TableCell className="whitespace-normal text-sm">{r.laws.map((l) => <p key={l}>{l}</p>)}</TableCell>
+                  <TableCell className="whitespace-normal">
+                    <Badge variant="outline" className="mb-1 rounded-full border-destructive/50 text-destructive">{SEVERITY[r.penalty.severity]}</Badge>
+                    <p className="text-sm">{r.penalty.text}</p>
+                  </TableCell>
+                  <TableCell className="text-right"><FactChip ids={r.fact_ids} /></TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export default function Money() {
+  return (
+    <>
+      <Costs />
+      <Risk />
+    </>
+  )
+}

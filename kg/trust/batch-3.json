@@ -1,0 +1,297 @@
+[
+ {
+  "domain": "eci.gov.in",
+  "tier": "A",
+  "reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "ceodelhi.gov.in",
+  "tier": "A",
+  "reason": "Official state CEO (ECI arm) government site, so its orders are primary; the skeptic's point that training decks are derivative is handled by condition.",
+  "condition": "A for CEO/ECI orders and notices; hosted training decks are B, so verify para 10B thresholds against the Symbols Order text.",
+  "advocate_tier": "A",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "carnegieendowment.org",
+  "tier": "B",
+  "reason": "Both agree: an established think tank listed under B; its 'most expensive democracy' analysis rests on CMS estimates, so cite those underneath.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "ilo.org",
+  "tier": "A",
+  "reason": "Both agree: a UN standard-setting body with documented methodology, though GenAI exposure figures are modelled estimates.",
+  "condition": "Cite the exact edition and label exposure figures as modelled estimates, not measurements.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "thenewsminute.com",
+  "tier": "B",
+  "reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B for reports, C for opinion"
+ },
+ {
+  "domain": "delhihighcourt.nic.in",
+  "tier": "A",
+  "reason": "Both agree: an official court site publishing judgments, which are primary legal texts.",
+  "condition": "Only the court's findings are A; pleadings and counsel submissions recorded in orders (e.g. 'ECI says') are party claims, and processing times are dated snapshots.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "casemine.com",
+  "tier": "C",
+  "reason": "Both agree: a commercial law mirror with AI summaries and no editorial authority.",
+  "condition": "Use only as a pointer; confirm text against India Code or the ECI Symbols Order.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "outlookindia.com",
+  "tier": "B",
+  "reason": "Both agree: an established national magazine with a corrections practice; sponsored content and vendor quotes are not.",
+  "condition": "B for bylined news; C for opinion and sponsored content; vendor-quoted AI-call prices flagged 'not verified' should not be used as facts.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B for reports, C for sponsored/opinion"
+ },
+ {
+  "domain": "indiacode.ecourtsindia.com",
+  "tier": "C",
+  "reason": "Both agree: a third-party private mirror of India Code, so the commercial-mirror rule applies.",
+  "condition": "Cite indiacode.nic.in for A-level statute text.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "indianexpress.com",
+  "tier": "B",
+  "reason": "Both agree: a rubric-listed major national daily with a readers' editor and corrections policy.",
+  "condition": "B for news; C for opinion; tallies are provisional, so verify ward counts and symbol rules against SEC/ECI.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "calcguru.in",
+  "tier": "C",
+  "reason": "Vendor compliance-guide pages are C under the rubric; the skeptic shows no fabricated content or SEO spam, so X is not justified despite the missing authorship.",
+  "condition": "Pointer only; take legal basis and fees from the state labour department.",
+  "advocate_tier": "C",
+  "skeptic_tier": "X"
+ },
+ {
+  "domain": "anthropic.com",
+  "tier": "A",
+  "reason": "Primary source for its own published Economic Index data and methodology; the skeptic's conflict-of-interest point limits scope but does not downgrade first-party data.",
+  "condition": "A only for Anthropic's own usage data and methodology (covers Claude users only, classifier-dependent); B for claims about the wider labour market or AI market.",
+  "advocate_tier": "A",
+  "skeptic_tier": "B (A only for own methodology)"
+ },
+ {
+  "domain": "lokniti.org",
+  "tier": "A",
+  "reason": "Both agree: Lokniti-CSDS is explicitly a rubric-A non-partisan research organisation.",
+  "condition": "For raw seat results, prefer ECI statistical reports; Lokniti is A for its survey data.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "election.rajasthan.gov.in",
+  "tier": "A",
+  "reason": "An official government CEO site republishing ECI orders is primary government text; the skeptic's worry about undated mirroring is handled by condition.",
+  "condition": "A for ECI-originated orders it hosts; take RUPP delisting counts from the ECI press note when they differ or are undated.",
+  "advocate_tier": "A",
+  "skeptic_tier": "B (A only for ECI-originated orders)"
+ },
+ {
+  "domain": "sec.ap.gov.in",
+  "tier": "A",
+  "reason": "Both agree: a constitutional State Election Commission (Art. 243K) and the primary source for AP local-body notifications.",
+  "condition": "Announced schedules are not outcomes; check for later amendments or court-ordered revisions.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "cmsindia.org",
+  "tier": "A",
+  "reason": "CMS is explicitly a rubric-A research organisation; the skeptic accepts A with caveats on the estimates.",
+  "condition": "Spending figures are survey-based estimates; quote them as CMS estimates or ranges, not audited fact.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A (estimates: B)"
+ },
+ {
+  "domain": "elections24.eci.gov.in",
+  "tier": "A",
+  "reason": "Both agree: an official ECI microsite whose instructions come directly from ECI.",
+  "condition": "Time-bound to 2024; the one-time 7-day relaxation must not be generalised, and later circulars may supersede it.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "techpolicy.press",
+  "tier": "B",
+  "reason": "A non-profit outlet with editorial review and named sources meets the B bar for reported pieces; the skeptic's advocacy/opinion point applies to its essays.",
+  "condition": "B for reported pieces; C for guest essays and opinion; AI-spend figures are second-hand estimates, so label them as such.",
+  "advocate_tier": "B",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "users.ics.aalto.fi",
+  "tier": "A",
+  "reason": "It hosts peer-reviewed ICWSM research from a university, so the content is A-grade academic work; the host page itself is not the authority.",
+  "condition": "Cite the published paper and venue, not the page; treat preprints as B; findings are small-sample and region-specific.",
+  "advocate_tier": "A",
+  "skeptic_tier": "B (A if peer-reviewed)"
+ },
+ {
+  "domain": "casi.sas.upenn.edu",
+  "tier": "B",
+  "reason": "Both agree: a university research centre whose essays are interpretive scholarly commentary, not empirical data.",
+  "condition": "Present 'vishwas politics' as attributed interpretation.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B (opinion pieces C)"
+ },
+ {
+  "domain": "onmanorama.com",
+  "tier": "B",
+  "reason": "A digital arm of a major established publisher with named reporters; its delisting counts are checkable against ECI press notes.",
+  "condition": "Confirm counts (and the derived 808 total) against ECI press notes.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B/C"
+ },
+ {
+  "domain": "ceoodisha.nic.in",
+  "tier": "A",
+  "reason": "An official .nic.in CEO site reproducing ECI Handbook procedure is government primary text; the skeptic's staleness worry is a currency check, not a reliability flaw.",
+  "condition": "Confirm against the current ECI Handbook for Candidates and the Conduct of Election Rules 1961.",
+  "advocate_tier": "A",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "uniindia.com",
+  "tier": "B",
+  "reason": "UNI is an established national wire service comparable to PTI (rubric B); the skeptic's unattributed-estimate concern applies to individual items, not the outlet.",
+  "condition": "B for wire news; unattributed 'researcher estimates' and party self-declared spend inside items need their own provenance.",
+  "advocate_tier": "B",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "brsonline.in",
+  "tier": "C",
+  "reason": "Both agree: party-owned and self-serving, so reliable only as the party's own record.",
+  "condition": "C for what BRS says about itself; X for contested factual claims under the partisan-party-channel rule.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C (X for contested claims)"
+ },
+ {
+  "domain": "newsdrum.in",
+  "tier": "C",
+  "reason": "Both agree: a small, ad-funded digital outlet; spending figures it carries are partisan allegations.",
+  "condition": "Use only for 'X alleged Y'.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "compliancecalendar.in",
+  "tier": "C",
+  "reason": "Both agree: a vendor marketing page with a sales incentive.",
+  "condition": "Confirm the Rs 10,000 fee against ECI's registration guidelines.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "publications.ashoka.edu.in",
+  "tier": "A",
+  "reason": "A university repository for Routledge peer-reviewed scholarship counts as university-press content; the 'single-author thesis' objection concerns interpretation, not reliability.",
+  "condition": "A for the peer-reviewed published text; present 'vishwas over accountability' as the author's thesis.",
+  "advocate_tier": "A",
+  "skeptic_tier": "B (A for Routledge text)"
+ },
+ {
+  "domain": "blogs.lse.ac.uk",
+  "tier": "C",
+  "reason": "The rubric places blogs at C; the key fact (AAP's Rs 20 crore target) is party-reported, which supports the skeptic despite LSE's academic curation.",
+  "condition": "Academic-authored analysis can be cited as attributed expert opinion; confirm figures via AAP disclosures, ECI contribution reports or news.",
+  "advocate_tier": "B",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "cesifo.org",
+  "tier": "B",
+  "reason": "The skeptic is right that CESifo working papers are not peer-reviewed, so they sit below A.",
+  "condition": "A only for peer-reviewed final versions (e.g. the CESifo Economic Studies journal); mark working papers as preprints and check whether the setting is India.",
+  "advocate_tier": "A",
+  "skeptic_tier": "B (A if peer-reviewed final)"
+ },
+ {
+  "domain": "press.umich.edu",
+  "tier": "A",
+  "reason": "Both agree: a peer-reviewed university press.",
+  "condition": "Interpretive and possibly dated or comparative; cite the book itself.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ },
+ {
+  "domain": "rgupta.substack.com",
+  "tier": "C",
+  "reason": "Both agree: a single-author Substack, so attributed opinion only.",
+  "condition": "Signal only; never evidence for factual claims.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "openthemagazine.com",
+  "tier": "B",
+  "reason": "Both agree: an established national weekly with named reporters; it has a perceived slant and a heavy opinion mix.",
+  "condition": "B for reporting; C for opinion and cover essays; verify the TVK manifesto against the party document.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B for reporting, C for opinion"
+ },
+ {
+  "domain": "barandbench.com",
+  "tier": "B",
+  "reason": "Both agree: a leading specialist legal news outlet that is secondary to statute text.",
+  "condition": "Where it reports conflicting sources on s.182 caps, go to the Companies Act and Finance Act text.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "telugurise.com",
+  "tier": "C",
+  "reason": "Both agree: a small regional site with opaque editorial standards.",
+  "condition": "Pointer only; take MPTC/ZPTC counts from the Telangana SEC.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "gulte.com",
+  "tier": "C",
+  "reason": "Both agree: a gossip-leaning, partisan-tinged portal whose ad-spend numbers derive from the Google Ads Transparency Report.",
+  "condition": "Cite the Google Ads Transparency Report instead.",
+  "advocate_tier": "C",
+  "skeptic_tier": "C"
+ },
+ {
+  "domain": "business-standard.com",
+  "tier": "B",
+  "reason": "Both agree: a major national daily with a corrections policy; PTI items inherit wire standards.",
+  "condition": "Confirm seat counts against ECI statistical reports.",
+  "advocate_tier": "B",
+  "skeptic_tier": "B"
+ },
+ {
+  "domain": "legislative.gov.in",
+  "tier": "A",
+  "reason": "Both agree: the official Legislative Department publishing enacted Acts.",
+  "condition": "Check the consolidated text against India Code for later amendments.",
+  "advocate_tier": "A",
+  "skeptic_tier": "A"
+ }
+]

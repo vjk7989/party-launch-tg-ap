@@ -1,0 +1,148 @@
+[
+ {
+  "id": "body:assembly",
+  "label": "Legislative Assembly",
+  "fact_ids": [
+   "WS3-001",
+   "WS3-002",
+   "WS3-024",
+   "WS3-025"
+  ],
+  "seats": {
+   "TG": 119,
+   "AP": 175
+  },
+  "majority": {
+   "TG": 60,
+   "AP": 88
+  },
+  "party_symbol": true,
+  "note": "General/SC/ST: TG 88/19/12, AP 139/29/7",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "body:council",
+  "label": "Legislative Council",
+  "fact_ids": [
+   "WS3-008",
+   "WS3-009"
+  ],
+  "seats": {
+   "TG": 40,
+   "AP": 58
+  },
+  "majority": null,
+  "party_symbol": true,
+  "note": "TG 34 elected + 6 nominated; AP 50 elected + 8 nominated",
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "body:ghmc",
+  "label": "GHMC (Hyderabad)",
+  "fact_ids": [
+   "WS3-039",
+   "WS3-041"
+  ],
+  "seats": {
+   "TG": 300,
+   "AP": null
+  },
+  "majority": null,
+  "party_symbol": true,
+  "note": "300 wards after Dec 2025 merger; council term ended 10 Feb 2026, polls pending",
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "body:gram-panchayat",
+  "label": "Gram panchayats (sarpanch)",
+  "fact_ids": [
+   "WS3-044",
+   "WS3-045",
+   "WS3-050",
+   "WS3-053",
+   "WS3-054"
+  ],
+  "seats": {
+   "TG": 12733,
+   "AP": 13143
+  },
+  "majority": null,
+  "party_symbol": false,
+  "note": "Not held on party symbols; run by State Election Commissions",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "body:lok-sabha",
+  "label": "Lok Sabha",
+  "fact_ids": [
+   "WS3-003",
+   "WS3-004",
+   "WS3-005"
+  ],
+  "seats": {
+   "TG": 17,
+   "AP": 25
+  },
+  "majority": null,
+  "party_symbol": true,
+  "note": "Reserved: TG 3 SC + 2 ST, AP 4 SC + 1 ST",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "body:municipal",
+  "label": "Municipalities and corporations",
+  "fact_ids": [
+   "WS3-042",
+   "WS3-049"
+  ],
+  "seats": {
+   "TG": 2994,
+   "AP": null
+  },
+  "majority": null,
+  "party_symbol": true,
+  "note": "TG 2,994 wards in 123 ULBs polled 11 Feb 2026; AP 123 ULBs polled Oct-Nov 2026",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "body:rajya-sabha",
+  "label": "Rajya Sabha",
+  "fact_ids": [
+   "WS3-006",
+   "WS3-007"
+  ],
+  "seats": {
+   "TG": 7,
+   "AP": 11
+  },
+  "majority": null,
+  "party_symbol": true,
+  "note": "Indirectly elected by MLAs",
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "body:zptc-mptc",
+  "label": "ZPTC / MPTC (rural councils)",
+  "fact_ids": [
+   "WS3-046",
+   "WS3-050",
+   "WS3-053"
+  ],
+  "seats": {
+   "TG": "566 ZPTC / 5,773 MPTC",
+   "AP": "659 ZPTC / 9,818 MPTC"
+  },
+  "majority": null,
+  "party_symbol": true,
+  "note": "TG polls pending since 2024; AP polled Nov 2026",
+  "trust_floor": "A",
+  "badge": null
+ }
+]

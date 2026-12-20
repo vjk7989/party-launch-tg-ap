@@ -1,0 +1,4746 @@
+[
+ {
+  "sid": "S0088a4",
+  "url": "https://www.newsonair.gov.in/ec-issues-fresh-guidelines-on-ai-and-synthetic-content-use-in-bihar-poll-campaigns",
+  "title": "EC issues fresh guidelines on AI and synthetic content in Bihar poll campaigns",
+  "publisher": "All India Radio (newsonair)",
+  "type": "news",
+  "domain": "newsonair.gov.in",
+  "trust_tier": "B",
+  "trust_reason": "Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing authority, so cite the ECI/PIB original for A-level backing.",
+  "trust_condition": "B when relaying official orders; corroboration only for non-official reporting.",
+  "facts": [
+   "WS10-014",
+   "WS9-326",
+   "WS9-402"
+  ]
+ },
+ {
+  "sid": "S035bf1",
+  "url": "https://www.youtube.com/watch?v=Ummkxb29pbs",
+  "title": "2028 Next CM KCR Vs CM Revanth Reddy Public Talk",
+  "publisher": "YOYO TV Channel",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-009"
+  ]
+ },
+ {
+  "sid": "S0474a4",
+  "url": "https://www.outlookindia.com/national/indepth-after-its-100-strike-rate-jana-sena-party-must-prove-it-can-evolve-into-a-self-sustaining-political-force",
+  "title": "After its 100% strike rate, Jana Sena must prove it can evolve (Outlook)",
+  "publisher": "Outlook India",
+  "type": "news",
+  "domain": "outlookindia.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established national magazine with a corrections practice; sponsored content and vendor quotes are not.",
+  "trust_condition": "B for bylined news; C for opinion and sponsored content; vendor-quoted AI-call prices flagged 'not verified' should not be used as facts.",
+  "facts": [
+   "WS11-023"
+  ]
+ },
+ {
+  "sid": "S04e7ae",
+  "url": "https://telanganatoday.com/lop-status-cant-be-granted-to-jagan-andhra-assembly-speaker-ayyannapatrudu",
+  "title": "LoP status can't be granted to Jagan: Speaker Ayyannapatrudu",
+  "publisher": "Telangana Today",
+  "type": "news",
+  "domain": "telanganatoday.com",
+  "trust_tier": "C",
+  "trust_reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+  "trust_condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+  "facts": [
+   "WS3-026",
+   "WS3-027"
+  ]
+ },
+ {
+  "sid": "S056cd1",
+  "url": "https://electionsofindia.org/party/ysrcp/vidhan-sabha/andhra-pradesh/2014/",
+  "title": "YSRCP in Andhra Pradesh 2014 - electionsofindia.org",
+  "publisher": "electionsofindia.org",
+  "type": "research",
+  "domain": "electionsofindia.org",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a private aggregator of unclear ownership that may contain transcription errors, so ECI statistical reports or TCPD should be used.",
+  "trust_condition": "",
+  "facts": [
+   "WS6-019"
+  ]
+ },
+ {
+  "sid": "S05deeb",
+  "url": "https://lokniti.org/media/PDF-upload/1586442683_99215700_party_performance.pdf",
+  "title": "Andhra Pradesh Assembly Election Result 2009 (Lokniti party performance)",
+  "publisher": "Lokniti-CSDS",
+  "type": "research",
+  "domain": "lokniti.org",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: Lokniti-CSDS is explicitly a rubric-A non-partisan research organisation.",
+  "trust_condition": "For raw seat results, prefer ECI statistical reports; Lokniti is A for its survey data.",
+  "facts": [
+   "WS6-002",
+   "WS6-003",
+   "WS6-004",
+   "WS6-013"
+  ]
+ },
+ {
+  "sid": "S063cf6",
+  "url": "https://www.eci.gov.in/EBooks/Leap_of_faith_Second_Edition/files/basic-html/page256.html",
+  "title": "ECI Leap of Faith Vol 2, p.256",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS1-030"
+  ]
+ },
+ {
+  "sid": "S068590",
+  "url": "https://theprint.in/india/donations-of-rs-100-each-will-help-jan-suraaj-raise-rs-200-crore-prashant-kishor/2240576",
+  "title": "Donations of Rs 100 each will help Jan Suraaj raise Rs 200 crore",
+  "publisher": "ThePrint",
+  "type": "news",
+  "domain": "theprint.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it and it publishes an ethics policy; for ADR-based analysis, the original ADR report should be pulled.",
+  "trust_condition": "B for reports; C for opinion.",
+  "facts": [
+   "WS6-046"
+  ]
+ },
+ {
+  "sid": "S068919",
+  "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Allotment_of_Symbols.pdf",
+  "title": "ECI/NLMT training slides on Allotment of Symbols (as on 31 Aug 2024)",
+  "publisher": "CEO Delhi hosting ECI training deck",
+  "type": "official",
+  "domain": "ceodelhi.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO (ECI arm) government site, so its orders are primary; the skeptic's point that training decks are derivative is handled by condition.",
+  "trust_condition": "A for CEO/ECI orders and notices; hosted training decks are B, so verify para 10B thresholds against the Symbols Order text.",
+  "facts": [
+   "WS1-049",
+   "WS1-050",
+   "WS1-051"
+  ]
+ },
+ {
+  "sid": "S06e7e0",
+  "url": "https://sec.ap.gov.in/Uploads/Doc26/Allotment%20of%20common%20symbol.pdf",
+  "title": "APSEC Order No.800/SEC-L/2026 dt 16.10.2026 - Allotment of common symbols (Para 6A Part III, Symbols Order 2001)",
+  "publisher": "Andhra Pradesh State Election Commission",
+  "type": "official",
+  "domain": "sec.ap.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: a constitutional State Election Commission (Art. 243K) and the primary source for AP local-body notifications.",
+  "trust_condition": "Announced schedules are not outcomes; check for later amendments or court-ordered revisions.",
+  "facts": [
+   "WS9-423"
+  ]
+ },
+ {
+  "sid": "S07ac8c",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
+  "title": "DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025)",
+  "publisher": "PIB / MeitY",
+  "type": "official",
+  "domain": "static.pib.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official government file host for published PDFs; verify gazetted text on egazette when only a summary is hosted.",
+  "trust_condition": "A for hosted official documents; confirm against e-Gazette for binding text.",
+  "facts": [
+   "WS9-421"
+  ]
+ },
+ {
+  "sid": "S07adc7",
+  "url": "https://www.youtube.com/watch?v=tsYN_YLKWkY",
+  "title": "AP Panchayat Elections | Rs 60,000 For a Single Vote",
+  "publisher": "Its UTV News",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-001"
+  ]
+ },
+ {
+  "sid": "S08240a",
+  "url": "https://carnegieendowment.org/posts/2018/06/elections-without-money-impractical-authors-of-costs-of-democracy",
+  "title": "Elections without money impractical",
+  "publisher": "Carnegie Endowment",
+  "type": "news",
+  "domain": "carnegieendowment.org",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established think tank listed under B; its 'most expensive democracy' analysis rests on CMS estimates, so cite those underneath.",
+  "trust_condition": "",
+  "facts": [
+   "WS12-005",
+   "WS12-006",
+   "WS12-007"
+  ]
+ },
+ {
+  "sid": "S083a22",
+  "url": "https://electionsofindia.org/party/aap/vidhan-sabha/delhi/2013/",
+  "title": "AAAP in Delhi 2013 - electionsofindia.org",
+  "publisher": "electionsofindia.org",
+  "type": "research",
+  "domain": "electionsofindia.org",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a private aggregator of unclear ownership that may contain transcription errors, so ECI statistical reports or TCPD should be used.",
+  "trust_condition": "",
+  "facts": [
+   "WS6-036"
+  ]
+ },
+ {
+  "sid": "S0aab8f",
+  "url": "https://en.wikipedia.org/wiki/Telangana_Legislative_Council",
+  "title": "Telangana Legislative Council (Wikipedia)",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS3-008"
+  ]
+ },
+ {
+  "sid": "S0b30fc",
+  "url": "https://carnegieendowment.org/research/2018/05/costs-of-democracy-political-finance-in-india?lang=en",
+  "title": "Costs of Democracy: Political Finance in India (Kapur and Vaishnav, eds.)",
+  "publisher": "Carnegie Endowment",
+  "type": "research",
+  "domain": "carnegieendowment.org",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established think tank listed under B; its 'most expensive democracy' analysis rests on CMS estimates, so cite those underneath.",
+  "trust_condition": "",
+  "facts": [
+   "WS11-007",
+   "WS11-008",
+   "WS11-009",
+   "WS11-010",
+   "WS11-011",
+   "WS11-012",
+   "WS11-013",
+   "WS11-014"
+  ]
+ },
+ {
+  "sid": "S0b508d",
+  "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Nomination_Process.pdf",
+  "title": "Nomination Process (CEO Delhi training material, 31 Aug 2024)",
+  "publisher": "CEO Delhi",
+  "type": "official",
+  "domain": "ceodelhi.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO (ECI arm) government site, so its orders are primary; the skeptic's point that training decks are derivative is handled by condition.",
+  "trust_condition": "A for CEO/ECI orders and notices; hosted training decks are B, so verify para 10B thresholds against the Symbols Order text.",
+  "facts": [
+   "WS9-056",
+   "WS9-057",
+   "WS9-058",
+   "WS9-059"
+  ]
+ },
+ {
+  "sid": "S0cfd30",
+  "url": "https://www.siasat.com/telangana-sir-final-voter-list-may-have-68-lakh-fewer-names-3602432/amp/",
+  "title": "Telangana SIR: final voter list may have 68 lakh fewer names",
+  "publisher": "Siasat Daily",
+  "type": "news",
+  "domain": "siasat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS3-016"
+  ]
+ },
+ {
+  "sid": "S0d40c9",
+  "url": "https://www.gulte.com/political-news/291612/ysrcp-spent-a-bomb-on-google-ads-campaigning",
+  "title": "YSRCP spent a bomb on Google ads campaigning",
+  "publisher": "Gulte, 10 May 2024",
+  "type": "news",
+  "domain": "gulte.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a gossip-leaning, partisan-tinged portal whose ad-spend numbers derive from the Google Ads Transparency Report.",
+  "trust_condition": "Cite the Google Ads Transparency Report instead.",
+  "facts": [
+   "WS5-029"
+  ]
+ },
+ {
+  "sid": "S0e3e28",
+  "url": "https://ceotelangana.nic.in/GE_2023/Handbook For Polling Agent  13.07.2023.pdf",
+  "title": "Handbook for Polling Agent, Edition-2 (13.07.2023)",
+  "publisher": "Election Commission of India (hosted on CEO Telangana)",
+  "type": "official",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS4-001",
+   "WS4-002",
+   "WS4-003"
+  ]
+ },
+ {
+  "sid": "S10c4b6",
+  "url": "https://www.eci.gov.in/EBooks/eci-atlas/files/basic-html/page101.html",
+  "title": "ECI Atlas (2019) p.101 declared candidate expenditure",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS2-020"
+  ]
+ },
+ {
+  "sid": "S10d12a",
+  "url": "https://incometaxindia.gov.in/pan",
+  "title": "Income Tax Dept PAN page",
+  "publisher": "Income Tax Dept",
+  "type": "official",
+  "domain": "incometaxindia.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "It is the department's official portal for the statute, rules and circulars; the skeptic's caveat is that FAQ pages are not law and pages may lag amendments.",
+  "trust_condition": "Cross-check FAQ pages and amended sections against India Code or the Finance Act.",
+  "facts": [
+   "WS9-008",
+   "WS9-009",
+   "WS9-010",
+   "WS9-011"
+  ]
+ },
+ {
+  "sid": "S10daa7",
+  "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/political-funding-reforms",
+  "title": "Political Funding Reforms (4 Apr 2026)",
+  "publisher": "Drishti IAS",
+  "type": "news",
+  "domain": "drishtiias.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a secondary exam-prep digest; the skeptic's warning that absence claims go stale is decisive for citing PIB or ECI instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS2-037",
+   "WS2-050"
+  ]
+ },
+ {
+  "sid": "S1188f9",
+  "url": "https://www.greatandhra.com/politics/opinion/starting-a-party-is-easy-but-who-will-vote-for-it/",
+  "title": "Starting a Party Is Easy, But Who Will Vote for It?",
+  "publisher": "Great Andhra (opinion)",
+  "type": "news",
+  "domain": "greatandhra.com",
+  "trust_tier": "C",
+  "trust_reason": "Skeptic wins narrowly: a long-running, self-labelled opinion portal with partisan lean fits C 'attributed opinion' rather than X content-farm/fabrication.",
+  "trust_condition": "Attributed opinion only; never for factual claims.",
+  "facts": [
+   "WS7-047"
+  ]
+ },
+ {
+  "sid": "S127a2d",
+  "url": "https://electionsofindia.org/party/trs/vidhan-sabha/telangana/2014/",
+  "title": "TRS in Telangana 2014 - electionsofindia.org",
+  "publisher": "electionsofindia.org",
+  "type": "research",
+  "domain": "electionsofindia.org",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a private aggregator of unclear ownership that may contain transcription errors, so ECI statistical reports or TCPD should be used.",
+  "trust_condition": "",
+  "facts": [
+   "WS6-014"
+  ]
+ },
+ {
+  "sid": "S12fdd4",
+  "url": "https://www.onmanorama.com/news/india/2019/04/16/vellore-elections-cancelled-after-it-raid-money-haul.html",
+  "title": "Vellore elections cancelled after IT raid money haul",
+  "publisher": "Onmanorama",
+  "type": "news",
+  "domain": "onmanorama.com",
+  "trust_tier": "B",
+  "trust_reason": "A digital arm of a major established publisher with named reporters; its delisting counts are checkable against ECI press notes.",
+  "trust_condition": "Confirm counts (and the derived 808 total) against ECI press notes.",
+  "facts": [
+   "WS7-031"
+  ]
+ },
+ {
+  "sid": "S13bba0",
+  "url": "https://www.indiacode.nic.in/show-data?actid=AC_CEN_5_6_00007_195143_1517807322474&sectionId=&sectionno=29C",
+  "title": "India Code home page (recent updated Acts list, accessed 20 Dec 2026)",
+  "publisher": "India Code (Legislative Dept)",
+  "type": "official",
+  "domain": "indiacode.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the Legislative Department's official repository; the skeptic notes that its 'updated' dates are not enactment or commencement dates.",
+  "trust_condition": "Take enactment and commencement dates from the gazette, not from the update date.",
+  "facts": [
+   "WS2-061"
+  ]
+ },
+ {
+  "sid": "S13f1d6",
+  "url": "https://election.rajasthan.gov.in/Publications/Deleted%20RUPPs%20List%20-%20ECI%20order%20and%20P.N.%20dt.%2019.09.2025.pdf",
+  "title": "ECI Order dated 19 Sep 2025 (as hosted by CEO Rajasthan)",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "election.rajasthan.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "An official government CEO site republishing ECI orders is primary government text; the skeptic's worry about undated mirroring is handled by condition.",
+  "trust_condition": "A for ECI-originated orders it hosts; take RUPP delisting counts from the ECI press note when they differ or are undated.",
+  "facts": [
+   "WS1-032",
+   "WS1-033",
+   "WS1-048"
+  ]
+ },
+ {
+  "sid": "S140958",
+  "url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/123/",
+  "title": "RP Act 1951 s.123 Corrupt practices",
+  "publisher": "India Code mirror (ecourtsindia)",
+  "type": "legal",
+  "domain": "indiacode.ecourtsindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a third-party private mirror of India Code, so the commercial-mirror rule applies.",
+  "trust_condition": "Cite indiacode.nic.in for A-level statute text.",
+  "facts": [
+   "WS7-034",
+   "WS7-035"
+  ]
+ },
+ {
+  "sid": "S14db9e",
+  "url": "https://www.ambitionbox.com/profile/social-media-manager-salary",
+  "title": "Social Media Manager salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-030",
+   "WS4-045"
+  ]
+ },
+ {
+  "sid": "S16396c",
+  "url": "https://www.businesstoday.in/amp/india/story/bihar-election-results-2025-prashant-kishor-jan-suraaj-party-nda-jdu-bjp-mahagathbandhan-rjd-congress-502194-2025-11-14",
+  "title": "From master strategist to failed debutant",
+  "publisher": "Business Today",
+  "type": "news",
+  "domain": "businesstoday.in",
+  "trust_tier": "B",
+  "trust_reason": "Major India Today Group outlet with editorial standards; CMS-sourced figures are traceable.",
+  "trust_condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
+  "facts": [
+   "WS12-012"
+  ]
+ },
+ {
+  "sid": "S16861b",
+  "url": "https://www.adrindia.org/sites/default/files/06.03.2020-All%20political%20parties.pdf",
+  "title": "Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 Mar 2020 letter)",
+  "publisher": "ECI via ADR",
+  "type": "official",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS9-080",
+   "WS9-081",
+   "WS9-082",
+   "WS9-083"
+  ]
+ },
+ {
+  "sid": "S18194a",
+  "url": "https://eztax.in/income-tax-act-2025/section-137",
+  "title": "Section 137 Income-tax Act 2025 (eztax.in)",
+  "publisher": "eztax.in (commercial mirror of Act text)",
+  "type": "legal",
+  "domain": "eztax.in",
+  "trust_tier": "C",
+  "trust_reason": "Commercial tax vendor mirroring Act text with lag risk; confirm against incometaxindia.gov.in or India Code.",
+  "trust_condition": "Pointer only.",
+  "facts": [
+   "WS2-030"
+  ]
+ },
+ {
+  "sid": "S1851fe",
+  "url": "https://users.ics.aalto.fi/kiran/content/WhatsApp_groups_misinfo__hate_Jharkand__ICWSM_2023_.pdf",
+  "title": "WhatsApp groups misinfo hate Jharkhand (ICWSM 2023)",
+  "publisher": "Aalto / ICWSM",
+  "type": "research",
+  "domain": "users.ics.aalto.fi",
+  "trust_tier": "A",
+  "trust_reason": "It hosts peer-reviewed ICWSM research from a university, so the content is A-grade academic work; the host page itself is not the authority.",
+  "trust_condition": "Cite the published paper and venue, not the page; treat preprints as B; findings are small-sample and region-specific.",
+  "facts": [
+   "WS11-032"
+  ]
+ },
+ {
+  "sid": "S185477",
+  "url": "https://tsec.gov.in/download.do?fileName=L1VwbG9hZHMvVFNFQy9wZGYvYXBwbGljYXRpb25fZm9ybV9mb3JfcmVnaXN0cmF0aW9uX29mX3BvbGl0aWNhbF9wYXJ0eV8yNDcucGRm",
+  "title": "TSEC Annexure I/II - Application for registration as political party (Symbols Order 2018) and checklist",
+  "publisher": "Telangana State Election Commission",
+  "type": "official",
+  "domain": "tsec.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-422"
+  ]
+ },
+ {
+  "sid": "S18c4a8",
+  "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page135.html",
+  "title": "ECI Atlas 2024 p.135: Analysis on seizure made in GE to Lok Sabha 2024",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS7-001",
+   "WS7-002",
+   "WS7-003",
+   "WS7-004",
+   "WS7-005",
+   "WS7-006"
+  ]
+ },
+ {
+  "sid": "S195111",
+  "url": "https://carnegieendowment.org/podcasts/grand-tamasha/a-new-era-of-electioneering-in-india",
+  "title": "A New Era of Electioneering in India",
+  "publisher": "Carnegie Endowment",
+  "type": "news",
+  "domain": "carnegieendowment.org",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established think tank listed under B; its 'most expensive democracy' analysis rests on CMS estimates, so cite those underneath.",
+  "trust_condition": "",
+  "facts": [
+   "WS12-011"
+  ]
+ },
+ {
+  "sid": "S198c4d",
+  "url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
+  "title": "Telangana Commercial Taxes Dept FAQ - Profession Tax",
+  "publisher": "Commercial Taxes Dept, Government of Telangana",
+  "type": "official",
+  "domain": "tgct.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-412"
+  ]
+ },
+ {
+  "sid": "S1c4bb9",
+  "url": "https://elections.in/results/malkajgiri-ap.html",
+  "title": "Malkajgiri General (Lok Sabha) Election Results",
+  "publisher": "elections.in",
+  "type": "research",
+  "domain": "elections.in",
+  "trust_tier": "C",
+  "trust_reason": "Opaque private ad-driven aggregator mirroring ECI results.",
+  "trust_condition": "Pointer; verify with ECI Form 20/TCPD.",
+  "facts": [
+   "WS6-029"
+  ]
+ },
+ {
+  "sid": "S1cc55f",
+  "url": "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/",
+  "title": "Electoral Bonds Constitution Bench - Judgement Summary",
+  "publisher": "Supreme Court Observer",
+  "type": "research",
+  "domain": "scobserver.in",
+  "trust_tier": "B",
+  "trust_reason": "High-quality non-profit legal journalism but a secondary summary; cite the SC judgment for operative text.",
+  "trust_condition": "Cite sci.gov.in judgment as A for operative holdings.",
+  "facts": [
+   "WS2-048"
+  ]
+ },
+ {
+  "sid": "S1db948",
+  "url": "https://en.wikipedia.org/wiki/YSR_Congress_Party",
+  "title": "YSR Congress Party",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-017",
+   "WS6-018"
+  ]
+ },
+ {
+  "sid": "S1df8c6",
+  "url": "https://www.siasat.com/ex-ips-officer-lakshmi-narayana-floats-new-party-in-andhra-pradesh-2939828/",
+  "title": "Ex-IPS officer Lakshmi Narayana floats new party in Andhra Pradesh",
+  "publisher": "Siasat",
+  "type": "news",
+  "domain": "siasat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS6-058"
+  ]
+ },
+ {
+  "sid": "S210eb6",
+  "url": "https://www.ambitionbox.com/profile/data-analyst-salary",
+  "title": "Data Analyst salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-031",
+   "WS4-047",
+   "WS4-053"
+  ]
+ },
+ {
+  "sid": "S241ac5",
+  "url": "https://www.siasat.com/ec-derecognises-474-parties-26-from-telangana-andhra-pradesh-3273545/",
+  "title": "Siasat: EC derecognises 474 parties, 26 from Telangana, Andhra Pradesh",
+  "publisher": "Siasat Daily",
+  "type": "news",
+  "domain": "siasat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS1-036"
+  ]
+ },
+ {
+  "sid": "S24d245",
+  "url": "https://www.theindiaforum.in/politics/triumph-political-party-public-office",
+  "title": "Triumph of the Political Party in Public Office",
+  "publisher": "The India Forum",
+  "type": "research",
+  "domain": "theindiaforum.in",
+  "trust_tier": "C",
+  "trust_reason": "The claim in use is an interpretive argument and not measured data, so C as attributed analysis decides it, though data-backed essays can reach B.",
+  "trust_condition": "B when the essay cites the author's own data; cite the author.",
+  "facts": [
+   "WS12-002"
+  ]
+ },
+ {
+  "sid": "S261530",
+  "url": "https://www.youtube.com/watch?v=mrFgaWAlD_M",
+  "title": "Teenmaar Mallanna Padyatra Row: Caste Remarks & Threat Claims",
+  "publisher": "Bharat Yuvasena",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-011"
+  ]
+ },
+ {
+  "sid": "S26b4e3",
+  "url": "https://hyderabadmail.com/ghmc-elections-date-delay-explained/",
+  "title": "GHMC Elections Date: Why Hyderabad Polls Are Delayed",
+  "publisher": "Hyderabad Mail",
+  "type": "news",
+  "domain": "hyderabadmail.com",
+  "trust_tier": "C",
+  "trust_reason": "Small local outlet with little ownership/editorial transparency; confirm GHMC split via government order.",
+  "trust_condition": "Pointer only.",
+  "facts": [
+   "WS3-040"
+  ]
+ },
+ {
+  "sid": "S27a109",
+  "url": "https://www.adrindia.org/sites/default/files/Updated_Eng_Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25_0.pdf",
+  "title": "ADR: Analysis of Contribution Reports of Electoral Trusts FY 2024-25 (13 Feb 2026)",
+  "publisher": "Association for Democratic Reforms",
+  "type": "research",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS2-051",
+   "WS2-052",
+   "WS2-053",
+   "WS2-054"
+  ]
+ },
+ {
+  "sid": "S285208",
+  "url": "https://theprint.in/politics/aaps-crowdfunding-effort-a-flop-party-now-plans-door-to-door-campaign-for-election-funds/332661",
+  "title": "AAP's crowdfunding effort a flop (ThePrint)",
+  "publisher": "ThePrint",
+  "type": "news",
+  "domain": "theprint.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it and it publishes an ethics policy; for ADR-based analysis, the original ADR report should be pulled.",
+  "trust_condition": "B for reports; C for opinion.",
+  "facts": [
+   "WS11-027"
+  ]
+ },
+ {
+  "sid": "S29078f",
+  "url": "https://www.deccanchronicle.com/southern-states/telangana/ec-announces-poll-expenditure-limits-for-local-body-candidates-in-telangana-1907550",
+  "title": "EC announces poll expenditure limits for local body candidates in Telangana (2 Oct 2025)",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS2-022"
+  ]
+ },
+ {
+  "sid": "S2a9447",
+  "url": "https://indiacode.ecourtsindia.com/bns/section/173/",
+  "title": "BNS s.173 Punishment for bribery",
+  "publisher": "India Code mirror (ecourtsindia)",
+  "type": "legal",
+  "domain": "indiacode.ecourtsindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a third-party private mirror of India Code, so the commercial-mirror rule applies.",
+  "trust_condition": "Cite indiacode.nic.in for A-level statute text.",
+  "facts": [
+   "WS7-041"
+  ]
+ },
+ {
+  "sid": "S2c2783",
+  "url": "https://carnegieendowment.org/research/2024/03/how-technology-is-and-isnt-transforming-election-campaigns-in-india",
+  "title": "How technology is and isn't transforming election campaigns in India",
+  "publisher": "Carnegie Endowment",
+  "type": "research",
+  "domain": "carnegieendowment.org",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established think tank listed under B; its 'most expensive democracy' analysis rests on CMS estimates, so cite those underneath.",
+  "trust_condition": "",
+  "facts": [
+   "WS11-033"
+  ]
+ },
+ {
+  "sid": "S2d5d24",
+  "url": "https://www.indiavotes.com/vidhan-sabha/bihar/2025/party/jan-suraaj-party/",
+  "title": "Jan Suraaj Party in Bihar 2025 - IndiaVotes",
+  "publisher": "IndiaVotes",
+  "type": "research",
+  "domain": "indiavotes.com",
+  "trust_tier": "C",
+  "trust_reason": "Skeptic wins: private derivative database whose About page names no data source or ABC-India provenance, so it is an aggregator.",
+  "trust_condition": "Pointer; verify against ECI statistical reports or TCPD LokDhaba.",
+  "facts": [
+   "WS6-042"
+  ]
+ },
+ {
+  "sid": "S2e2792",
+  "url": "https://www.deccanherald.com/india/chiru-charisma-failed-strike-chord-2542751",
+  "title": "Chiru charisma failed to strike chord",
+  "publisher": "Deccan Herald",
+  "type": "news",
+  "domain": "deccanherald.com",
+  "trust_tier": "B",
+  "trust_reason": "Both sides agree it is an established daily with editorial standards, and that its analyst-view pieces are opinion.",
+  "trust_condition": "B for news and PTI reports; C for analyst-view and opinion pieces.",
+  "facts": [
+   "WS6-009"
+  ]
+ },
+ {
+  "sid": "S2e789f",
+  "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Telangana",
+  "title": "2024 Indian general election in Telangana (Wikipedia)",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS3-004",
+   "WS3-022",
+   "WS6-016"
+  ]
+ },
+ {
+  "sid": "S2eff7d",
+  "url": "https://www.thehansindia.com/news/cities/vijayawada/poll-panel-doubles-expenditure-limits-1132289",
+  "title": "Poll panel doubles expenditure limits (AP SEC local bodies, 14 Oct 2026)",
+  "publisher": "The Hans India",
+  "type": "news",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS2-021"
+  ]
+ },
+ {
+  "sid": "S30608a",
+  "url": "https://press.umich.edu/Books/A/Altering-Party-Systems",
+  "title": "Altering Party Systems (Hug)",
+  "publisher": "University of Michigan Press",
+  "type": "research",
+  "domain": "press.umich.edu",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: a peer-reviewed university press.",
+  "trust_condition": "Interpretive and possibly dated or comparative; cite the book itself.",
+  "facts": [
+   "WS11-039"
+  ]
+ },
+ {
+  "sid": "S308fb6",
+  "url": "https://www.siasat.com/candidates-shudder-at-poll-expenses-for-ensuing-assembly-and-lok-sabha-polls-2712841/amp/",
+  "title": "Candidates shudder at poll expenses",
+  "publisher": "Siasat",
+  "type": "news",
+  "domain": "siasat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS2-004v"
+  ]
+ },
+ {
+  "sid": "S3093e1",
+  "url": "https://www.ambitionbox.com/profile/web-developer-salary",
+  "title": "Web Developer salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-036",
+   "WS4-044"
+  ]
+ },
+ {
+  "sid": "S30e598",
+  "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/limiting-expenditure-on-elections/print_manually",
+  "title": "Limiting Expenditure on Elections (Drishti IAS, 30 Oct 2024)",
+  "publisher": "Drishti IAS",
+  "type": "news",
+  "domain": "drishtiias.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a secondary exam-prep digest; the skeptic's warning that absence claims go stale is decisive for citing PIB or ECI instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS5-008v"
+  ]
+ },
+ {
+  "sid": "S3166f8",
+  "url": "https://www.youtube.com/watch?v=k5-q-3MTD2o",
+  "title": "Teenmar Mallanna New Party | CM Revanth Reddy | KTR",
+  "publisher": "Achala Digital",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-023"
+  ]
+ },
+ {
+  "sid": "S31a08a",
+  "url": "https://www.businesstoday.in/latest/economy-politics/story/parties-spent-less-than-1-of-their-total-election-funds-on-google-facebook-ads-203029-2019-06-07",
+  "title": "Parties spent less than 1% of total election funds on Google, Facebook ads",
+  "publisher": "Business Today (citing CMS)",
+  "type": "news",
+  "domain": "businesstoday.in",
+  "trust_tier": "B",
+  "trust_reason": "Major India Today Group outlet with editorial standards; CMS-sourced figures are traceable.",
+  "trust_condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
+  "facts": [
+   "WS5-001",
+   "WS5-003",
+   "WS5-030"
+  ]
+ },
+ {
+  "sid": "S33f8c8",
+  "url": "https://www.thenewsminute.com/article/powerstar-pawan-kalyan-films-politics-what-explains-his-hold-over-fans-59103",
+  "title": "Jana Sena commentary (Outlook, Hans India, The News Minute)",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS11-024"
+  ]
+ },
+ {
+  "sid": "S345ec1",
+  "url": "https://www.cesifo.org/DocDL/cesifo1_wp10504.pdf",
+  "title": "Cash for votes: evidence from India (CESifo WP 10504)",
+  "publisher": "CESifo",
+  "type": "research",
+  "domain": "cesifo.org",
+  "trust_tier": "B",
+  "trust_reason": "The skeptic is right that CESifo working papers are not peer-reviewed, so they sit below A.",
+  "trust_condition": "A only for peer-reviewed final versions (e.g. the CESifo Economic Studies journal); mark working papers as preprints and check whether the setting is India.",
+  "facts": [
+   "WS11-034"
+  ]
+ },
+ {
+  "sid": "S34b8ca",
+  "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59217102025CW161212025_222438.pdf",
+  "title": "Delhi HC, W.P.(C) 16121/2025, 17 Oct 2025",
+  "publisher": "Delhi High Court",
+  "type": "legal",
+  "domain": "delhihighcourt.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: an official court site publishing judgments, which are primary legal texts.",
+  "trust_condition": "Only the court's findings are A; pleadings and counsel submissions recorded in orders (e.g. 'ECI says') are party claims, and processing times are dated snapshots.",
+  "facts": [
+   "WS1-023"
+  ]
+ },
+ {
+  "sid": "S3833b5",
+  "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Expenditure_Monitoring.pdf",
+  "title": "ECI Election Expenditure Monitoring training deck (as on 31/08/2024)",
+  "publisher": "Election Commission of India via CEO Delhi",
+  "type": "official",
+  "domain": "ceodelhi.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO (ECI arm) government site, so its orders are primary; the skeptic's point that training decks are derivative is handled by condition.",
+  "trust_condition": "A for CEO/ECI orders and notices; hosted training decks are B, so verify para 10B thresholds against the Symbols Order text.",
+  "facts": [
+   "WS2-001",
+   "WS2-005",
+   "WS2-008",
+   "WS2-009",
+   "WS2-012",
+   "WS2-013",
+   "WS2-017",
+   "WS2-018",
+   "WS2-038",
+   "WS7-007",
+   "WS7-014"
+  ]
+ },
+ {
+  "sid": "S39dcc7",
+  "url": "https://www.tribuneindia.com/news/india/ec-delists-474-political-parties",
+  "title": "Tribune: EC delists 474 political parties",
+  "publisher": "The Tribune",
+  "type": "news",
+  "domain": "tribuneindia.com",
+  "trust_tier": "B",
+  "trust_reason": "Established trust-owned newspaper with editorial standards; RUPP figures trace to ECI press notes.",
+  "trust_condition": "B for news, C for opinion; prefer ECI press note for exact counts.",
+  "facts": [
+   "WS1-035"
+  ]
+ },
+ {
+  "sid": "S39fe71",
+  "url": "https://www.ambitionbox.com/profile/android-developer-salary",
+  "title": "Android Developer salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-037"
+  ]
+ },
+ {
+  "sid": "S3a09ff",
+  "url": "https://timesofindia.indiatimes.com/city/hyderabad/brs-to-begin-membership-drive-from-feb-ahead-of-party-plenary/articleshow/116863755.cms",
+  "title": "BRS to begin membership drive from Feb ahead of party plenary",
+  "publisher": "The Times of India",
+  "type": "news",
+  "domain": "timesofindia.indiatimes.com",
+  "trust_tier": "B",
+  "trust_reason": "Rubric-named national daily with corrections practice; party-supplied membership numbers must be attributed.",
+  "trust_condition": "B for news reports, C for opinion, blogs and Brand Connect/advertorials.",
+  "facts": [
+   "WS4-013"
+  ]
+ },
+ {
+  "sid": "S3c01e0",
+  "url": "https://scroll.in/latest/925882/bjp-spent-nearly-45-or-rs-27000-crore-of-total-expenditure-for-2019-lok-sabha-polls-report",
+  "title": "BJP spent nearly 45% or Rs 27,000 crore of total expenditure for 2019 Lok Sabha polls: Report",
+  "publisher": "Scroll.in (citing CMS)",
+  "type": "news",
+  "domain": "scroll.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it; its CMS citations are secondhand, so CMS should be cited directly for figures.",
+  "trust_condition": "B for news; C for opinion and explainers.",
+  "facts": [
+   "WS5-004"
+  ]
+ },
+ {
+  "sid": "S3c1a7d",
+  "url": "https://www.businesstoday.in/india/story/earned-rs241-cr-in-last-3-yrs-prashant-kishor-makes-big-declaration-ahead-of-bihar-polls-496321-2025-09-30",
+  "title": "Earned Rs 241 cr in last 3 yrs: Prashant Kishor",
+  "publisher": "Business Today, 30 Sep 2025",
+  "type": "news",
+  "domain": "businesstoday.in",
+  "trust_tier": "B",
+  "trust_reason": "Major India Today Group outlet with editorial standards; CMS-sourced figures are traceable.",
+  "trust_condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
+  "facts": [
+   "WS5-038",
+   "WS6-044"
+  ]
+ },
+ {
+  "sid": "S3c1dde",
+  "url": "https://www.thehansindia.com/posts/index/Hyderabad-Tab/2014-05-03/Note-for-vote-1000-2000-per-vote-was-the-norm/93862",
+  "title": "Note for vote: Rs 1000-2000 per vote was the norm",
+  "publisher": "The Hans India",
+  "type": "news",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS7-023",
+   "WS7-024",
+   "WS7-043"
+  ]
+ },
+ {
+  "sid": "S3c9663",
+  "url": "https://www.newsonair.gov.in/ec-mandates-pre-certification-of-political-ads-on-electronic-and-digital-media",
+  "title": "ECI mandates pre-certification of political ads (AIR News, 21 Mar 2026)",
+  "publisher": "All India Radio / PIB report of ECI order",
+  "type": "news",
+  "domain": "newsonair.gov.in",
+  "trust_tier": "B",
+  "trust_reason": "Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing authority, so cite the ECI/PIB original for A-level backing.",
+  "trust_condition": "B when relaying official orders; corroboration only for non-official reporting.",
+  "facts": [
+   "WS9-092",
+   "WS9-093",
+   "WS9-094",
+   "WS9-095"
+  ]
+ },
+ {
+  "sid": "S3cb280",
+  "url": "https://en.wikipedia.org/wiki/Jan_Suraaj_Party",
+  "title": "Jan Suraaj Party",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-040",
+   "WS6-041"
+  ]
+ },
+ {
+  "sid": "S3e4de4",
+  "url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf",
+  "title": "CGST Act 2017 (as on 30.09.2020) s.22, s.23(1)(a), s.2(17)",
+  "publisher": "CBIC",
+  "type": "legal",
+  "domain": "cbic-gst.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-416"
+  ]
+ },
+ {
+  "sid": "S3ecf8f",
+  "url": "https://en.wikipedia.org/wiki/Jana_Sena_Party",
+  "title": "Jana Sena Party",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-022",
+   "WS6-025",
+   "WS6-026"
+  ]
+ },
+ {
+  "sid": "S3f7fc6",
+  "url": "https://www.barandbench.com/view-point/unveiling-the-veil-apex-court-electoral-bonds-corporate-governance-companies-act",
+  "title": "Unveiling the Veil: Apex Court, Electoral Bonds, Companies Act",
+  "publisher": "Bar & Bench",
+  "type": "news",
+  "domain": "barandbench.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: a leading specialist legal news outlet that is secondary to statute text.",
+  "trust_condition": "Where it reports conflicting sources on s.182 caps, go to the Companies Act and Finance Act text.",
+  "facts": [
+   "WS2-049"
+  ]
+ },
+ {
+  "sid": "S402e2b",
+  "url": "https://indiankanoon.org/doc/167836723/",
+  "title": "Election Symbols (Reservation and Allotment) Order 1968, paras 6A-6C (Indian Kanoon copy)",
+  "publisher": "Indian Kanoon (unofficial copy of ECI order)",
+  "type": "legal",
+  "domain": "indiankanoon.org",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is an unofficial mirror that disclaims accuracy, so gazetted ECI or India Code text should be preferred.",
+  "trust_condition": "",
+  "facts": [
+   "WS1-038",
+   "WS1-039",
+   "WS1-040",
+   "WS1-041",
+   "WS1-042"
+  ]
+ },
+ {
+  "sid": "S408434",
+  "url": "https://thesouthfirst.com/telangana/electoral-bonds-bjp-received-%e2%82%b96060-crore-brs-with-%e2%82%b91214-7-crore-tops-in-south/",
+  "title": "Electoral bonds: BJP received Rs 6,060 crore, BRS with Rs 1,214.7 crore tops in South",
+  "publisher": "South First, 15 Mar 2024 (SBI data via ECI)",
+  "type": "news",
+  "domain": "thesouthfirst.com",
+  "trust_tier": "C",
+  "trust_reason": "Small regional digital outlet not named in the rubric; data-led pieces are only as good as the ECI/SBI/CEO disclosures they cite.",
+  "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
+  "facts": [
+   "WS5-035"
+  ]
+ },
+ {
+  "sid": "S4096b8",
+  "url": "https://www.business-standard.com/amp/article/pti-stories/pawan-kalyan-s-jana-sena-fails-to-shine-in-ap-119052301829_1.html",
+  "title": "Pawan Kalyan's Jana Sena fails to shine in AP",
+  "publisher": "Business Standard (PTI)",
+  "type": "news",
+  "domain": "business-standard.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: a major national daily with a corrections policy; PTI items inherit wire standards.",
+  "trust_condition": "Confirm seat counts against ECI statistical reports.",
+  "facts": [
+   "WS6-023v"
+  ]
+ },
+ {
+  "sid": "S40cee1",
+  "url": "https://newsonair.gov.in/kalvakuntla-kavitha-launches-new-political-party-telangana-rashtra-sena/",
+  "title": "Kalvakuntla Kavitha launches new political party Telangana Rashtra Sena",
+  "publisher": "All India Radio (newsonair)",
+  "type": "official",
+  "domain": "newsonair.gov.in",
+  "trust_tier": "B",
+  "trust_reason": "Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing authority, so cite the ECI/PIB original for A-level backing.",
+  "trust_condition": "B when relaying official orders; corroboration only for non-official reporting.",
+  "facts": [
+   "WS6-055v"
+  ]
+ },
+ {
+  "sid": "S417c75",
+  "url": "https://theprint.in/india/adr-flags-gaps-in-rupp-financial-disclosures-jan-suraaj-among-top-recipients-of-donations/3085265/",
+  "title": "ADR flags gaps in RUPP financial disclosures",
+  "publisher": "ThePrint",
+  "type": "news",
+  "domain": "theprint.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it and it publishes an ethics policy; for ADR-based analysis, the original ADR report should be pulled.",
+  "trust_condition": "B for reports; C for opinion.",
+  "facts": [
+   "WS6-045"
+  ]
+ },
+ {
+  "sid": "S41aa0b",
+  "url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/Revised%20Proforma%20of%20application%20for%20allotment%20of%20common%20symbol%20under%20para%2010%20B%20of%20symbol%20order%201968.pdf",
+  "title": "ECI proforma for Para 10B application (CEO Telangana)",
+  "publisher": "CEO Telangana hosting ECI proforma",
+  "type": "official",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS1-052"
+  ]
+ },
+ {
+  "sid": "S42756c",
+  "url": "https://www.oneindia.com/2012/03/12/chiranjeevis-prp-formally-merges-with-congress.html",
+  "title": "Chiranjeevi's PRP formally merges with Congress",
+  "publisher": "OneIndia",
+  "type": "news",
+  "domain": "oneindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Aggregation-heavy SEO portal with thin verification; second source only.",
+  "trust_condition": "Second source for checkable claims.",
+  "facts": [
+   "WS6-007v"
+  ]
+ },
+ {
+  "sid": "S45af38",
+  "url": "https://www.ambitionbox.com/profile/chartered-accountant-salary",
+  "title": "Accountant / Chartered Accountant salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-041"
+  ]
+ },
+ {
+  "sid": "S47c845",
+  "url": "https://telanganatoday.com/election-commission-proposes-for-cap-on-cash-donations-to-political-parties",
+  "title": "Election Commission proposes cap on cash donations to political parties (19 Sep 2022)",
+  "publisher": "Telangana Today",
+  "type": "news",
+  "domain": "telanganatoday.com",
+  "trust_tier": "C",
+  "trust_reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+  "trust_condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+  "facts": [
+   "WS2-058"
+  ]
+ },
+ {
+  "sid": "S49460e",
+  "url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/8/",
+  "title": "RP Act 1951 s.8",
+  "publisher": "India Code mirror (ecourtsindia)",
+  "type": "legal",
+  "domain": "indiacode.ecourtsindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a third-party private mirror of India Code, so the commercial-mirror rule applies.",
+  "trust_condition": "Cite indiacode.nic.in for A-level statute text.",
+  "facts": [
+   "WS7-038"
+  ]
+ },
+ {
+  "sid": "S49cd6a",
+  "url": "https://www.eci.gov.in/telangana-legislative-election-2023-statistical-report",
+  "title": "Computed from ECI seat count",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS3-024"
+  ]
+ },
+ {
+  "sid": "S4b89ab",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/nda-seals-ysrcps-fate-in-rural-local-body-polls-by-winning-499-zptc-and-5861-mptc-seats/article71681314.ece",
+  "title": "NDA seals YSRCP's fate in rural local body polls (The Hindu)",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS3-052"
+  ]
+ },
+ {
+  "sid": "S4c16d6",
+  "url": "https://en.wikipedia.org/wiki/2024_Andhra_Pradesh_Legislative_Assembly_election",
+  "title": "2024 Andhra Pradesh Legislative Assembly election",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-021",
+   "WS6-024"
+  ]
+ },
+ {
+  "sid": "S4c217b",
+  "url": "https://www.idea.int/data-tools/question-view/549",
+  "title": "IDEA Political Finance Database: eligibility for public funding",
+  "publisher": "International IDEA",
+  "type": "official",
+  "domain": "idea.int",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is an intergovernmental research organisation whose Political Finance Database is a standard reference; the questionnaire data can be dated.",
+  "trust_condition": "Check database entry dates, and note that India has no direct public funding.",
+  "facts": [
+   "WS11-042"
+  ]
+ },
+ {
+  "sid": "S4d0ae6",
+  "url": "https://www.etvbharat.com/en/state/congress-sweeps-telangana-panchayat-polls-2025-wins-majority-of-sarpanch-seats-enn25121800850",
+  "title": "Congress Sweeps Telangana Panchayat Polls 2025 (ETV Bharat)",
+  "publisher": "ETV Bharat",
+  "type": "news",
+  "domain": "etvbharat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it C; its Ramoji/Eenadu ownership and perceived pro-TDP tilt mean AP political facts need ECI or SEC confirmation.",
+  "trust_condition": "",
+  "facts": [
+   "WS3-044"
+  ]
+ },
+ {
+  "sid": "S4d15b2",
+  "url": "https://telanganatoday.com/model-code-of-conduct-comes-into-effect",
+  "title": "Model Code of Conduct comes into effect (9 Oct 2023)",
+  "publisher": "Telangana Today",
+  "type": "news",
+  "domain": "telanganatoday.com",
+  "trust_tier": "C",
+  "trust_reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+  "trust_condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+  "facts": [
+   "WS2-060"
+  ]
+ },
+ {
+  "sid": "S4dce2a",
+  "url": "https://ceoassam.nic.in/handbook/the-conduct-of-elections-rules-1961.pdf",
+  "title": "Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act s.125A",
+  "publisher": "CEO Puducherry; CEO Assam; CEO Telangana",
+  "type": "official",
+  "domain": "ceoassam.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO government site hosting ECI rules; prefer eci.gov.in original.",
+  "trust_condition": "Check against current ECI version.",
+  "facts": [
+   "WS9-319",
+   "WS9-324"
+  ]
+ },
+ {
+  "sid": "S4dd2cd",
+  "url": "https://www.ambitionbox.com/profile/telecaller-salary",
+  "title": "Telecaller salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-038",
+   "WS4-048",
+   "WS4-049"
+  ]
+ },
+ {
+  "sid": "S4dffb3",
+  "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+  "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (WP140)",
+  "publisher": "ILO",
+  "type": "research",
+  "domain": "ilo.org",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: a UN standard-setting body with documented methodology, though GenAI exposure figures are modelled estimates.",
+  "trust_condition": "Cite the exact edition and label exposure figures as modelled estimates, not measurements.",
+  "facts": [
+   "WS10-001",
+   "WS10-002",
+   "WS10-003",
+   "WS10-004",
+   "WS10-018",
+   "WS10-029",
+   "WS10-030",
+   "WS10-037",
+   "WS10-039",
+   "WS10-049",
+   "WS10-057",
+   "WS10-058"
+  ]
+ },
+ {
+  "sid": "S4e3413",
+  "url": "https://www.newsgram.com/bihar/2025/11/04/eci-seizes-108-crore-before-bihar-polls",
+  "title": "Bihar polls and bypolls seizure reports (Nov 2025) via search; see notes",
+  "publisher": "Newsgram (ECI figure)",
+  "type": "news",
+  "domain": "newsgram.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a minor outlet whose ownership is not named on its About page and which relays an ECI figure secondhand, so the ECI press release should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS7-044"
+  ]
+ },
+ {
+  "sid": "S4e8d03",
+  "url": "https://www.youtube.com/watch?v=FASYUc0IFjk",
+  "title": "BC Rajyadhikaram Sadhyama? Reddy vs BC Politics",
+  "publisher": "Koluguri 24/7 News TV",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-013"
+  ]
+ },
+ {
+  "sid": "S4ebec1",
+  "url": "https://www.businesstoday.in/india/story/my-fee-starts-at-rs-100-crore-prashant-kishor-discloses-his-charge-for-advising-during-elections-452303-2024-11-02",
+  "title": "My fee starts at Rs 100 crore: Prashant Kishor",
+  "publisher": "Business Today",
+  "type": "news",
+  "domain": "businesstoday.in",
+  "trust_tier": "B",
+  "trust_reason": "Major India Today Group outlet with editorial standards; CMS-sourced figures are traceable.",
+  "trust_condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
+  "facts": [
+   "WS4-024"
+  ]
+ },
+ {
+  "sid": "S4ffc6f",
+  "url": "https://indianexpress.com/article/india/andhra-pradesh-cm-jagan-mohan-reddy-sister-y-s-sharmila-joins-congress-9094459/",
+  "title": "Andhra CM Jagan's sister Y S Sharmila joins Congress ahead of Lok Sabha polls",
+  "publisher": "The Indian Express",
+  "type": "news",
+  "domain": "indianexpress.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: a rubric-listed major national daily with a readers' editor and corrections policy.",
+  "trust_condition": "B for news; C for opinion; tallies are provisional, so verify ward counts and symbol rules against SEC/ECI.",
+  "facts": [
+   "WS6-033"
+  ]
+ },
+ {
+  "sid": "S50435c",
+  "url": "https://carnegieendowment.org/posts/2017/02/if-money-is-not-distributed-you-are-finished",
+  "title": "If money is not distributed, you are finished",
+  "publisher": "Carnegie Endowment",
+  "type": "news",
+  "domain": "carnegieendowment.org",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established think tank listed under B; its 'most expensive democracy' analysis rests on CMS estimates, so cite those underneath.",
+  "trust_condition": "",
+  "facts": [
+   "WS12-008",
+   "WS12-009"
+  ]
+ },
+ {
+  "sid": "S50c686",
+  "url": "https://ceodelhi.gov.in/PDFFolders/2026/Training_of_SDMs_EROs_AEROs_BLAs10June2026.pdf",
+  "title": "Training of SDMs, EROs, AEROs and BLAs, 10 June 2026 (CEO Delhi press note)",
+  "publisher": "CEO Delhi, ECI",
+  "type": "official",
+  "domain": "ceodelhi.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO (ECI arm) government site, so its orders are primary; the skeptic's point that training decks are derivative is handled by condition.",
+  "trust_condition": "A for CEO/ECI orders and notices; hosted training decks are B, so verify para 10B thresholds against the Symbols Order text.",
+  "facts": [
+   "WS4-006",
+   "WS4-007"
+  ]
+ },
+ {
+  "sid": "S50debc",
+  "url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tamil-nadu-assembly-election-results-2026-at-a-glance-infographics/article70934940.ece",
+  "title": "Tamil Nadu Assembly election results 2026 at a glance",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS6-048"
+  ]
+ },
+ {
+  "sid": "S51c9e2",
+  "url": "https://www.news9live.com/elections/telangana-assembly-election/telangana-polls-final-election-related-seizures-of-cash-liquor-and-freebies-valued-at-rs-737-crore-2363248",
+  "title": "Telangana polls: Final election-related seizures ... valued at Rs 737 crore",
+  "publisher": "News9live",
+  "type": "news",
+  "domain": "news9live.com",
+  "trust_tier": "C",
+  "trust_reason": "Click-oriented TV9 digital arm relaying CEO figures secondhand.",
+  "trust_condition": "Secondary for quotes; prefer CEO Telangana press notes.",
+  "facts": [
+   "WS7-020"
+  ]
+ },
+ {
+  "sid": "S525ee9",
+  "url": "https://www.ambitionbox.com/profile/research-analyst-salary",
+  "title": "Estimate using AmbitionBox research analyst / social media proxies",
+  "publisher": "AmbitionBox (proxy)",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-052"
+  ]
+ },
+ {
+  "sid": "S556aa6",
+  "url": "https://ceopuducherry.py.gov.in/admin/forms/form_26_english.pdf",
+  "title": "Form 26 (CEO Puducherry copy)",
+  "publisher": "CEO Puducherry",
+  "type": "official",
+  "domain": "ceopuducherry.py.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "It is an official CEO site on a .gov.in domain; the skeptic notes that ECI-wide rules such as Form 26 should still be cited to the ECI or rules source.",
+  "trust_condition": "For ECI-wide rules, cite eci.gov.in or the Conduct of Election Rules.",
+  "facts": [
+   "WS9-062",
+   "WS9-063",
+   "WS9-064",
+   "WS9-065"
+  ]
+ },
+ {
+  "sid": "S556e85",
+  "url": "https://en.wikipedia.org/wiki/Tamilaga_Vettri_Kazhagam",
+  "title": "Tamilaga Vettri Kazhagam",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-051",
+   "WS6-052",
+   "WS6-053"
+  ]
+ },
+ {
+  "sid": "S56069c",
+  "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59208122025CW185982025_210518.pdf",
+  "title": "Delhi HC, W.P.(C) 18598/2025, 8 Dec 2025",
+  "publisher": "Delhi High Court",
+  "type": "legal",
+  "domain": "delhihighcourt.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: an official court site publishing judgments, which are primary legal texts.",
+  "trust_condition": "Only the court's findings are A; pleadings and counsel submissions recorded in orders (e.g. 'ECI says') are party claims, and processing times are dated snapshots.",
+  "facts": [
+   "WS1-027"
+  ]
+ },
+ {
+  "sid": "S570212",
+  "url": "https://brsonline.in/about/timeline/",
+  "title": "Timeline - Bharat Rashtra Samithi",
+  "publisher": "BRS (party site)",
+  "type": "official",
+  "domain": "brsonline.in",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: party-owned and self-serving, so reliable only as the party's own record.",
+  "trust_condition": "C for what BRS says about itself; X for contested factual claims under the partisan-party-channel rule.",
+  "facts": [
+   "WS6-010",
+   "WS6-011"
+  ]
+ },
+ {
+  "sid": "S572437",
+  "url": "https://blogs.lse.ac.uk/southasia/2013/12/11/aam-aadmi",
+  "title": "The Aam Aadmi Party is doing everything it can to raise money (Quartz); LSE South Asia blog",
+  "publisher": "LSE South Asia blog",
+  "type": "news",
+  "domain": "blogs.lse.ac.uk",
+  "trust_tier": "C",
+  "trust_reason": "The rubric places blogs at C; the key fact (AAP's Rs 20 crore target) is party-reported, which supports the skeptic despite LSE's academic curation.",
+  "trust_condition": "Academic-authored analysis can be cited as attributed expert opinion; confirm figures via AAP disclosures, ECI contribution reports or news.",
+  "facts": [
+   "WS11-026"
+  ]
+ },
+ {
+  "sid": "S586124",
+  "url": "https://timesofindia.indiatimes.com/city/hyderabad/of-rs-130-crore-cash-seized-during-telangana-polls-30-unaccounted-i-t/articleshow/106345045.cms",
+  "title": "Of Rs 130 crore cash seized during Telangana polls, 30% unaccounted: I-T",
+  "publisher": "Times of India",
+  "type": "news",
+  "domain": "timesofindia.indiatimes.com",
+  "trust_tier": "B",
+  "trust_reason": "Rubric-named national daily with corrections practice; party-supplied membership numbers must be attributed.",
+  "trust_condition": "B for news reports, C for opinion, blogs and Brand Connect/advertorials.",
+  "facts": [
+   "WS7-022"
+  ]
+ },
+ {
+  "sid": "S58abda",
+  "url": "https://doi.org/10.1177/019251218500600408",
+  "title": "Formation and Success of New Parties (International Political Science Review 6(4))",
+  "publisher": "SAGE",
+  "type": "research",
+  "domain": "doi.org",
+  "trust_tier": "A",
+  "trust_reason": "Persistent-identifier resolver whose target is a peer-reviewed SAGE article; tier follows the resolved publisher.",
+  "trust_condition": "Tier follows resolved publisher; findings are correlational.",
+  "facts": [
+   "WS11-038"
+  ]
+ },
+ {
+  "sid": "S58b554",
+  "url": "https://old.eci.gov.in/files/file/15582-press-note-regarding-revised-proforma-of-application-for-common-symbol-allotment-under-the-provisions-of-para-10-b-submission-of-annual-audited-accounts-contribution-report-and-election-expenditure-statement/",
+  "title": "ECI Press Note ECI/PN/02/2024 (4 Jan 2024)",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "old.eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS9-315"
+  ]
+ },
+ {
+  "sid": "S596506",
+  "url": "https://tollbit.theregister.com/2025/01/10/ai_jobs_wef/",
+  "title": "WEF Future of Jobs 2025 (via The Register)",
+  "publisher": "The Register citing WEF",
+  "type": "news",
+  "domain": "tollbit.theregister.com",
+  "trust_tier": "C",
+  "trust_reason": "Not fabricated content (so not X), but a machine-licensing proxy of The Register relaying secondhand WEF data; cite the WEF report directly.",
+  "trust_condition": "Replace with WEF Future of Jobs 2025 or theregister.com URL.",
+  "facts": [
+   "WS10-010",
+   "WS10-059"
+  ]
+ },
+ {
+  "sid": "S59e062",
+  "url": "https://www.tribuneindia.com/news/haryana/all-parties-must-nominate-booth-level-agents-poll-officer",
+  "title": "All parties must nominate booth level agents: poll officer",
+  "publisher": "The Tribune",
+  "type": "news",
+  "domain": "tribuneindia.com",
+  "trust_tier": "B",
+  "trust_reason": "Established trust-owned newspaper with editorial standards; RUPP figures trace to ECI press notes.",
+  "trust_condition": "B for news, C for opinion; prefer ECI press note for exact counts.",
+  "facts": [
+   "WS4-008"
+  ]
+ },
+ {
+  "sid": "S5ab738",
+  "url": "https://timesofindia.indiatimes.com/city/vijayawada/tdp-national-president-and-andhra-pradesh-chief-minister-chandrababu-naidu-directs-state-body-to-complete-organisational-elections-by-may-15/articleshow/120438590.cms",
+  "title": "TDP chief directs state body to complete organisational elections by May 15",
+  "publisher": "The Times of India",
+  "type": "news",
+  "domain": "timesofindia.indiatimes.com",
+  "trust_tier": "B",
+  "trust_reason": "Rubric-named national daily with corrections practice; party-supplied membership numbers must be attributed.",
+  "trust_condition": "B for news reports, C for opinion, blogs and Brand Connect/advertorials.",
+  "facts": [
+   "WS4-010",
+   "WS4-011",
+   "WS4-019"
+  ]
+ },
+ {
+  "sid": "S5d4343",
+  "url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+  "title": "Representation of the People Act 1951 (Sec 29A)",
+  "publisher": "Election Commission / CEO Telangana copy",
+  "type": "legal",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS1-001",
+   "WS1-002",
+   "WS1-003",
+   "WS1-004",
+   "WS1-005",
+   "WS1-006",
+   "WS1-044",
+   "WS1-045",
+   "WS1-046",
+   "WS1-047",
+   "WS9-002",
+   "WS9-003",
+   "WS9-004",
+   "WS9-005",
+   "WS9-026",
+   "WS9-027",
+   "WS9-028",
+   "WS9-029",
+   "WS9-044",
+   "WS9-045",
+   "WS9-046",
+   "WS9-047",
+   "WS9-050",
+   "WS9-051",
+   "WS9-052",
+   "WS9-053",
+   "WS9-074",
+   "WS9-075",
+   "WS9-076",
+   "WS9-077",
+   "WS9-301",
+   "WS9-311",
+   "WS9-316",
+   "WS9-317",
+   "WS9-318",
+   "WS9-321"
+  ]
+ },
+ {
+  "sid": "S5ffcf2",
+  "url": "https://telanganatoday.com/vijayasai-reddy-launches-new-political-party-in-andhra-pradesh",
+  "title": "Vijayasai Reddy launches new political party in Andhra Pradesh",
+  "publisher": "Telangana Today",
+  "type": "news",
+  "domain": "telanganatoday.com",
+  "trust_tier": "C",
+  "trust_reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+  "trust_condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+  "facts": [
+   "WS7-046"
+  ]
+ },
+ {
+  "sid": "S60aca1",
+  "url": "https://newsmeter.in/data-stories/ap-polls-winning-parties-vote-share-up-from-2019-polls-tdp-4560-bjp-283-730478",
+  "title": "AP polls: winning parties' vote share up from 2019",
+  "publisher": "Newsmeter",
+  "type": "news",
+  "domain": "newsmeter.in",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a small regional outlet and a secondary source for vote shares and seizure figures, despite its IFCN fact-check work.",
+  "trust_condition": "",
+  "facts": [
+   "WS3-021"
+  ]
+ },
+ {
+  "sid": "S623d91",
+  "url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/125/",
+  "title": "RP Act 1951 s.125",
+  "publisher": "India Code mirror (ecourtsindia)",
+  "type": "legal",
+  "domain": "indiacode.ecourtsindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a third-party private mirror of India Code, so the commercial-mirror rule applies.",
+  "trust_condition": "Cite indiacode.nic.in for A-level statute text.",
+  "facts": [
+   "WS7-039"
+  ]
+ },
+ {
+  "sid": "S62ee74",
+  "url": "https://ceotelangana.nic.in/Reports%20and%20Accounts%20statements%20of%20State%20Level%20Political%20Parties/Notices%20&%20Referances/ECI's%20Order%20dated%2025.05.2022.pdf",
+  "title": "ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII",
+  "publisher": "Election Commission of India (via CEO Telangana)",
+  "type": "official",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS9-312",
+   "WS9-313"
+  ]
+ },
+ {
+  "sid": "S62fca6",
+  "url": "https://www.siasat.com/ec-asks-kavithas-trs-for-alternate-names-after-objections-3501096/",
+  "title": "EC asks Kavitha's TRS for alternate names after objections",
+  "publisher": "Siasat",
+  "type": "news",
+  "domain": "siasat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS6-056"
+  ]
+ },
+ {
+  "sid": "S633ff9",
+  "url": "https://www.deccanchronicle.com/southern-states/telangana/brs-to-reorganize-itself-after-local-body-polls-1920029",
+  "title": "BRS To Reorganize Itself After Local Body Polls",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS4-014"
+  ]
+ },
+ {
+  "sid": "S63a670",
+  "url": "https://arxiv.org/html/2507.07935v6",
+  "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+  "publisher": "Microsoft Research (arXiv)",
+  "type": "research",
+  "domain": "arxiv.org",
+  "trust_tier": "C",
+  "trust_reason": "The skeptic wins: preprints are not peer-reviewed, and corporate authorship from Microsoft Research does not substitute for review, especially where the lab has a commercial stake in the AI claims.",
+  "trust_condition": "Upgrade to A only when the peer-reviewed published version is cited.",
+  "facts": [
+   "WS10-006",
+   "WS10-007",
+   "WS10-016",
+   "WS10-017",
+   "WS10-019",
+   "WS10-020",
+   "WS10-021",
+   "WS10-022",
+   "WS10-023",
+   "WS10-024",
+   "WS10-025",
+   "WS10-026",
+   "WS10-027",
+   "WS10-028",
+   "WS10-031",
+   "WS10-032",
+   "WS10-033",
+   "WS10-034",
+   "WS10-035",
+   "WS10-036",
+   "WS10-040",
+   "WS10-041",
+   "WS10-042",
+   "WS10-045",
+   "WS10-046",
+   "WS10-047",
+   "WS10-048",
+   "WS10-050",
+   "WS10-051",
+   "WS10-052",
+   "WS10-055",
+   "WS10-060",
+   "WS10-061",
+   "WS10-062"
+  ]
+ },
+ {
+  "sid": "S63fec0",
+  "url": "https://www.thehindu.com/news/national/Praja-Rajyam-Party-merges-with-Congress/article15130731.ece",
+  "title": "Praja Rajyam Party merges with Congress",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS6-007"
+  ]
+ },
+ {
+  "sid": "S64b3ab",
+  "url": "https://newsmeter.in/top-stories/telangana-elections-rs-745-crores-worth-cash-valuables-liquor-drugs-freebies-seized-since-oct-9-721270",
+  "title": "Telangana Elections: Rs 745 crores worth cash, valuables, liquor/drugs, freebies seized since Oct 9",
+  "publisher": "NewsMeter",
+  "type": "news",
+  "domain": "newsmeter.in",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a small regional outlet and a secondary source for vote shares and seizure figures, despite its IFCN fact-check work.",
+  "trust_condition": "",
+  "facts": [
+   "WS7-019"
+  ]
+ },
+ {
+  "sid": "S64b691",
+  "url": "https://swarajyamag.com/amp/story/news-brief/election-commission-of-india-raises-poll-expenditure-cap-for-candidates-ahead-of-assembly-polls",
+  "title": "Election Commission raises poll expenditure cap for candidates (7 Jan 2022)",
+  "publisher": "Swarajya",
+  "type": "news",
+  "domain": "swarajyamag.com",
+  "trust_tier": "C",
+  "trust_reason": "Openly right-leaning opinion magazine; its factual items only restate ECI notifications, which should be cited instead.",
+  "trust_condition": "Restatements of official notifications only; not for contested claims.",
+  "facts": [
+   "WS2-002",
+   "WS2-003",
+   "WS2-004",
+   "WS2-007"
+  ]
+ },
+ {
+  "sid": "S65631a",
+  "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+  "title": "Income-tax Act 2025 (Gazette) s.262, s.467",
+  "publisher": "Gazette of India (egazette.gov.in)",
+  "type": "legal",
+  "domain": "egazette.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-305",
+   "WS9-307",
+   "WS9-308",
+   "WS9-309"
+  ]
+ },
+ {
+  "sid": "S6688c6",
+  "url": "https://www.eci.gov.in/political-party-registration",
+  "title": "ECI - Political Parties Registration page",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS1-007",
+   "WS1-037"
+  ]
+ },
+ {
+  "sid": "S66ac8a",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/full-statistical-reports/telangana/2023/Electors_Data_Summary.pdf",
+  "title": "ECI Statistical Report TG 2023 - Electors Data Summary",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS3-001",
+   "WS3-010",
+   "WS3-011",
+   "WS3-012",
+   "WS3-036"
+  ]
+ },
+ {
+  "sid": "S6755a6",
+  "url": "https://telanganatoday.com/opinion-rise-of-political-consultants",
+  "title": "Rise of political consultants (opinion)",
+  "publisher": "Telangana Today, 22 Aug 2023",
+  "type": "news",
+  "domain": "telanganatoday.com",
+  "trust_tier": "C",
+  "trust_reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+  "trust_condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+  "facts": [
+   "WS5-037"
+  ]
+ },
+ {
+  "sid": "S686151",
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/js-starts-exercise-for-building-stronger-grassroots-leadership-for-party-1968653",
+  "title": "Jana Sena Starts Exercise for Building Stronger Grassroots' Leadership for Party",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS4-017"
+  ]
+ },
+ {
+  "sid": "S688940",
+  "url": "https://www2.osce.org/files/f/documents/8/1/538473.pdf",
+  "title": "OSCE/ODIHR guidelines on political party regulation",
+  "publisher": "OSCE/ODIHR",
+  "type": "official",
+  "domain": "www2.osce.org",
+  "trust_tier": "A",
+  "trust_reason": "Intergovernmental election-observation body's official guidelines; normative benchmark, not Indian law.",
+  "trust_condition": "Benchmark only; not binding Indian legal source.",
+  "facts": [
+   "WS11-043"
+  ]
+ },
+ {
+  "sid": "S688f2c",
+  "url": "https://adrindia.org/sites/default/files/Eng_Report_Analysis_of_Income_and_Expenditure_Regional_Parties_FY_2024-25.pdf",
+  "title": "ADR: Analysis of Income & Expenditure of Regional Parties FY 2024-25 (27 May 2026)",
+  "publisher": "Association for Democratic Reforms",
+  "type": "research",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS2-043",
+   "WS2-044",
+   "WS2-045",
+   "WS2-046",
+   "WS2-047",
+   "WS5-031",
+   "WS5-032",
+   "WS5-033",
+   "WS5-034",
+   "WS5-042"
+  ]
+ },
+ {
+  "sid": "S689832",
+  "url": "https://en.wikipedia.org/wiki/2024_Indian_general_election_in_Andhra_Pradesh",
+  "title": "2024 Indian general election in Andhra Pradesh (Wikipedia)",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS3-005",
+   "WS3-023"
+  ]
+ },
+ {
+  "sid": "S68e08f",
+  "url": "https://www.siasat.com/supreme-court-reserves-order-in-revanths-2015-cash-for-vote-case-3597673/",
+  "title": "Supreme Court reserves order in Revanth's 2015 cash-for-vote case",
+  "publisher": "Siasat",
+  "type": "news",
+  "domain": "siasat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS7-032",
+   "WS7-033"
+  ]
+ },
+ {
+  "sid": "S6abdb6",
+  "url": "https://publications.ashoka.edu.in/publication/the-politics-of-vishwas-political-mobilization-in-the-2019",
+  "title": "The politics of vishwas: political mobilization in the 2019 national election (Contemporary South Asia 28(2))",
+  "publisher": "Ashoka University / Routledge",
+  "type": "research",
+  "domain": "publications.ashoka.edu.in",
+  "trust_tier": "A",
+  "trust_reason": "A university repository for Routledge peer-reviewed scholarship counts as university-press content; the 'single-author thesis' objection concerns interpretation, not reliability.",
+  "trust_condition": "A for the peer-reviewed published text; present 'vishwas over accountability' as the author's thesis.",
+  "facts": [
+   "WS11-018"
+  ]
+ },
+ {
+  "sid": "S6bbe6b",
+  "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Legislative_Council",
+  "title": "Andhra Pradesh Legislative Council (Wikipedia)",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS3-009"
+  ]
+ },
+ {
+  "sid": "S6d7c58",
+  "url": "https://old.eci.gov.in/files/file/12951-registration-of-political-parties-under-section-29a-of-the-representation-of-the-people-act-1951-public-notice-period-regarding/",
+  "title": "ECI press release 2021: Registration of political parties under s.29A - public notice period",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "old.eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS9-302"
+  ]
+ },
+ {
+  "sid": "S6d8d5b",
+  "url": "https://timesofindia.indiatimes.com/city/hyderabad/2023-assembly-polls-tall-leaders-but-poll-expenditure-still-humble/articleshow/108956115.cms",
+  "title": "2023 assembly polls: Tall leaders, but poll expenditure still humble",
+  "publisher": "Times of India, 2 Apr 2024",
+  "type": "news",
+  "domain": "timesofindia.indiatimes.com",
+  "trust_tier": "B",
+  "trust_reason": "Rubric-named national daily with corrections practice; party-supplied membership numbers must be attributed.",
+  "trust_condition": "B for news reports, C for opinion, blogs and Brand Connect/advertorials.",
+  "facts": [
+   "WS5-026"
+  ]
+ },
+ {
+  "sid": "S6de04e",
+  "url": "https://www.wikipedia.com/wiki/Jana_Sena",
+  "title": "Jana Sena Party",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "wikipedia.com",
+  "trust_tier": "C",
+  "trust_reason": "Wikipedia redirect with the same open-edit and BLP risks; cite the referenced news sources.",
+  "trust_condition": "Pointer only.",
+  "facts": [
+   "WS11-025"
+  ]
+ },
+ {
+  "sid": "S6de2be",
+  "url": "https://www.youtube.com/watch?v=tuhOFrlUXIc",
+  "title": "LIVE: Kalvakuntla Kavitha New Party Launch",
+  "publisher": "Kalvakuntla Kavitha",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-020"
+  ]
+ },
+ {
+  "sid": "S6f699d",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2021017&lang=2&reg=3",
+  "title": "PIB: Election-time seizures to cross Rs 9,000 crores soon (Annexure A, 18 May 2024)",
+  "publisher": "PIB / ECI",
+  "type": "official",
+  "domain": "pib.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official Government of India press agency; primary record of what ECI/ministries stated, though selective by nature.",
+  "trust_condition": "Authoritative for what government said, not for independent verification.",
+  "facts": [
+   "WS7-009",
+   "WS7-010",
+   "WS7-011"
+  ]
+ },
+ {
+  "sid": "S6faa13",
+  "url": "https://assets.publishing.service.gov.uk/media/57a08d3240f0b649740016e0/wp180web.pdf",
+  "title": "Democratic Process and Electoral Politics in Andhra Pradesh (Suri, ODI WP 180)",
+  "publisher": "ODI / UK gov research repository",
+  "type": "research",
+  "domain": "assets.publishing.service.gov.uk",
+  "trust_tier": "B",
+  "trust_reason": "Checked: the document is ODI Working Paper 180 by K.C. Suri (2002), a DFID-hosted think-tank working paper that is not peer-reviewed, so it sits at the rubric's established-think-tank level (B) rather than A, and its 'lessons' are the author's interpretation.",
+  "trust_condition": "B for factual description; C for interpretive 'lessons', which should be attributed to Suri/ODI.",
+  "facts": [
+   "WS11-019",
+   "WS11-020"
+  ]
+ },
+ {
+  "sid": "S702446",
+  "url": "https://adrindia.org/sites/default/files/English_Analysis_of_donations_declared_by_National_Parties_FY_2024-25.pdf",
+  "title": "ADR: Analysis of Donations Received by National Parties FY 2024-25 (26 Mar 2026)",
+  "publisher": "Association for Democratic Reforms",
+  "type": "research",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS2-055"
+  ]
+ },
+ {
+  "sid": "S7117dc",
+  "url": "https://ceoodisha.nic.in/docs/HandBooks/Handbook%20for%20Candidate-2023_Edition_2.pdf",
+  "title": "Handbook for Candidate 2023 (Edition 2), para 14.8.1",
+  "publisher": "Election Commission of India (hosted on CEO Odisha)",
+  "type": "official",
+  "domain": "ceoodisha.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "An official .nic.in CEO site reproducing ECI Handbook procedure is government primary text; the skeptic's staleness worry is a currency check, not a reliability flaw.",
+  "trust_condition": "Confirm against the current ECI Handbook for Candidates and the Conduct of Election Rules 1961.",
+  "facts": [
+   "WS4-004",
+   "WS4-005"
+  ]
+ },
+ {
+  "sid": "S7179f6",
+  "url": "https://thesouthfirst.com/andhrapradesh/vijaya-sai-reddy-launches-new-political-party-calls-for-end-to-family-dominance-in-state-politics/",
+  "title": "Vijaya Sai Reddy launches new political party",
+  "publisher": "The South First",
+  "type": "news",
+  "domain": "thesouthfirst.com",
+  "trust_tier": "C",
+  "trust_reason": "Small regional digital outlet not named in the rubric; data-led pieces are only as good as the ECI/SBI/CEO disclosures they cite.",
+  "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
+  "facts": [
+   "WS6-057"
+  ]
+ },
+ {
+  "sid": "S72360e",
+  "url": "https://thesouthfirst.com/news/ys-jagan-tells-mlas-and-in-charges-to-inform-people-about-welfare-schemes-form-booth-teams-with-volunteers",
+  "title": "If Jagan isn't voted back, welfare schemes will stop",
+  "publisher": "The South First",
+  "type": "news",
+  "domain": "thesouthfirst.com",
+  "trust_tier": "C",
+  "trust_reason": "Small regional digital outlet not named in the rubric; data-led pieces are only as good as the ECI/SBI/CEO disclosures they cite.",
+  "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
+  "facts": [
+   "WS4-015",
+   "WS4-021"
+  ]
+ },
+ {
+  "sid": "S72aba5",
+  "url": "https://www.uniindia.com/south-india/2026-assembly-pollls-tvk-reports-rs198-cr-expenditure-10-fold-lesser-than-dmks-spending/193503",
+  "title": "2026 Assembly polls: TVK reports Rs 19.8 cr expenditure, 10-fold lesser than DMK",
+  "publisher": "UNI, 26 Sep 2026",
+  "type": "news",
+  "domain": "uniindia.com",
+  "trust_tier": "B",
+  "trust_reason": "UNI is an established national wire service comparable to PTI (rubric B); the skeptic's unattributed-estimate concern applies to individual items, not the outlet.",
+  "trust_condition": "B for wire news; unattributed 'researcher estimates' and party self-declared spend inside items need their own provenance.",
+  "facts": [
+   "WS5-039",
+   "WS5-043"
+  ]
+ },
+ {
+  "sid": "S72b0fb",
+  "url": "https://www.thehindu.com/news/national/election-commission-of-india-de-lists-474-more-registered-unrecognised-parties-for-flouting-norms/article70069434.ece",
+  "title": "The Hindu / Siasat on ECI statement",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS1-034"
+  ]
+ },
+ {
+  "sid": "S7303d4",
+  "url": "https://www.youtube.com/watch?v=1BAgeFCwR3o",
+  "title": "Reporters Project: Andhra Pradesh's Politics Of Votes And Cash",
+  "publisher": "CNN-News18",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-002"
+  ]
+ },
+ {
+  "sid": "S741f6b",
+  "url": "https://www.incometaxindia.gov.in/w/section-13a",
+  "title": "Section 13A, Income-tax Act 1961 (incometaxindia.gov.in)",
+  "publisher": "Income Tax Department",
+  "type": "official",
+  "domain": "incometaxindia.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "It is the department's official portal for the statute, rules and circulars; the skeptic's caveat is that FAQ pages are not law and pages may lag amendments.",
+  "trust_condition": "Cross-check FAQ pages and amended sections against India Code or the Finance Act.",
+  "facts": [
+   "WS2-023",
+   "WS2-024",
+   "WS2-025"
+  ]
+ },
+ {
+  "sid": "S75cdc3",
+  "url": "https://ceodelhi.gov.in/PDFFolders/2026/Filing_of_Election_Expenditure_by_Political_Parties7Apr2026.pdf",
+  "title": "ECI letter 76/EE/2026-PPEMS dated 2 Apr 2026 (forwarded by CEO Delhi 6 Apr 2026)",
+  "publisher": "Election Commission of India via CEO Delhi",
+  "type": "official",
+  "domain": "ceodelhi.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO (ECI arm) government site, so its orders are primary; the skeptic's point that training decks are derivative is handled by condition.",
+  "trust_condition": "A for CEO/ECI orders and notices; hosted training decks are B, so verify para 10B thresholds against the Symbols Order text.",
+  "facts": [
+   "WS2-034",
+   "WS2-035"
+  ]
+ },
+ {
+  "sid": "S76790a",
+  "url": "https://www.youtube.com/watch?v=s_3vsfPnUOA",
+  "title": "Public Serious on Vijay Sai Reddy New Party",
+  "publisher": "Tupaki Political",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-018"
+  ]
+ },
+ {
+  "sid": "S77e33d",
+  "url": "https://www.youtube.com/watch?v=t5WvD5DAD8s",
+  "title": "Wealthy Voters Demanded Money From Politicians In Elections",
+  "publisher": "ABN Telugu",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-003"
+  ]
+ },
+ {
+  "sid": "S77ec0a",
+  "url": "https://PRSINDIA.org/files/legislature/legislature_state_vital_stats_/TS_MLA_Profile.pdf",
+  "title": "Profile of the 3rd Telangana Legislative Assembly",
+  "publisher": "PRS Legislative Research",
+  "type": "research",
+  "domain": "prsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+  "trust_condition": "Use India Code/ECI for binding text.",
+  "facts": [
+   "WS3-018"
+  ]
+ },
+ {
+  "sid": "S78a857",
+  "url": "https://openthemagazine.com/politics/tamil-nadu-assembly-election-2026-result-first-bout-first-blood",
+  "title": "Tamil Nadu Assembly Election 2026 Result: First Bout, First Blood",
+  "publisher": "Open Magazine",
+  "type": "news",
+  "domain": "openthemagazine.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established national weekly with named reporters; it has a perceived slant and a heavy opinion mix.",
+  "trust_condition": "B for reporting; C for opinion and cover essays; verify the TVK manifesto against the party document.",
+  "facts": [
+   "WS12-016"
+  ]
+ },
+ {
+  "sid": "S78f35f",
+  "url": "https://www.mmg.mpg.de/60549/wp-13-01",
+  "title": "'You can't buy a vote': cash and community in a Mumbai election (Bjorkman)",
+  "publisher": "Max Planck Institute MMG",
+  "type": "research",
+  "domain": "mmg.mpg.de",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is Max Planck Institute scholarly research; the finding is a single-city ethnography and should be treated as a hypothesis for Telangana and AP.",
+  "trust_condition": "Do not generalise the Mumbai findings without other evidence.",
+  "facts": [
+   "WS11-035"
+  ]
+ },
+ {
+  "sid": "S7a0824",
+  "url": "https://www.tribuneindia.com/news/india/election-commission-delists-334-registered-unrecognised-political-parties",
+  "title": "Tribune: Election Commission delists 334 registered unrecognised political parties",
+  "publisher": "The Tribune",
+  "type": "news",
+  "domain": "tribuneindia.com",
+  "trust_tier": "B",
+  "trust_reason": "Established trust-owned newspaper with editorial standards; RUPP figures trace to ECI press notes.",
+  "trust_condition": "B for news, C for opinion; prefer ECI press note for exact counts.",
+  "facts": [
+   "WS1-031"
+  ]
+ },
+ {
+  "sid": "S7c4d82",
+  "url": "https://PRSINDIA.org/files/bills_acts/acts_parliament/2010/the-foreign-contribution-(regulation)-act,-2010.pdf",
+  "title": "Foreign Contribution (Regulation) Act 2010 (PRS copy)",
+  "publisher": "PRS Legislative Research (Act text)",
+  "type": "legal",
+  "domain": "prsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+  "trust_condition": "Use India Code/ECI for binding text.",
+  "facts": [
+   "WS2-056"
+  ]
+ },
+ {
+  "sid": "S7e00a8",
+  "url": "https://www.nishithdesai.com/research-and-articles/hotline/technology-law-analysis/deepfakes-disclosure-and-due-diligence-unpacking-indias-sgi-amendments-15532",
+  "title": "Deepfakes, disclosure and due diligence: unpacking India's SGI amendments",
+  "publisher": "Nishith Desai Associates",
+  "type": "legal",
+  "domain": "nishithdesai.com",
+  "trust_tier": "B",
+  "trust_reason": "Both sides agree it is competent law-firm commentary that is not primary text; the MeitY gazette notification is the authority.",
+  "trust_condition": "",
+  "facts": [
+   "WS10-015"
+  ]
+ },
+ {
+  "sid": "S7e46b3",
+  "url": "https://www.thenewsminute.com/telangana/brs-losses-congress-gains-how-telangana-voted-in-2023",
+  "title": "BRS losses, Congress gains: How Telangana voted in 2023",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS3-019",
+   "WS6-015"
+  ]
+ },
+ {
+  "sid": "S7e9461",
+  "url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+  "title": "Election Symbols (Reservation & Allotment) Order 1968 - ECI 2011 compilation, Para 10B",
+  "publisher": "ECI compilation hosted by CEO Telangana",
+  "type": "legal",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS9-314",
+   "WS9-320"
+  ]
+ },
+ {
+  "sid": "S7fe994",
+  "url": "https://www.ptinews.com/story/business/2024-ls-polls-pegged-as-costliest-ever-expenditure-may-touch-rs-1-35-lakh-crore-expert/1454373",
+  "title": "2024 LS polls pegged as costliest ever, expenditure may touch Rs 1.35 lakh crore: Expert",
+  "publisher": "PTI (N Bhaskara Rao, CMS)",
+  "type": "news",
+  "domain": "ptinews.com",
+  "trust_tier": "B",
+  "trust_reason": "Rubric-named national wire agency; the item relays a CMS chair's non-audited estimate.",
+  "trust_condition": "Cite as CMS estimate; prefer CMS report.",
+  "facts": [
+   "WS5-008"
+  ]
+ },
+ {
+  "sid": "S7ffd56",
+  "url": "https://ceoassam.nic.in/handbook/the-registration-electors-rules-1960.pdf",
+  "title": "Registration of Electors Rules 1960, rule 11(c)",
+  "publisher": "Election Commission / CEO Assam copy",
+  "type": "legal",
+  "domain": "ceoassam.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO government site hosting ECI rules; prefer eci.gov.in original.",
+  "trust_condition": "Check against current ECI version.",
+  "facts": [
+   "WS1-043"
+  ]
+ },
+ {
+  "sid": "S802ae4",
+  "url": "https://www.theweek.in/magazine/theweek/current/2023/05/26/hyderabad-real-estate-market-influence-on-telangana-assembly-elections.html",
+  "title": "Hyderabad real estate market influence on Telangana assembly elections",
+  "publisher": "The Week, 28 May 2023",
+  "type": "news",
+  "domain": "theweek.in",
+  "trust_tier": "B",
+  "trust_reason": "Malayala Manorama magazine with editorial standards; researcher cost estimates are anecdotal and dated.",
+  "trust_condition": "B for reported news, C for 'researcher estimate' figures.",
+  "facts": [
+   "WS5-025",
+   "WS5-044"
+  ]
+ },
+ {
+  "sid": "S80fc7a",
+  "url": "https://sec.ap.gov.in/Uploads/Doc26/Election_Schedule_N_2026.pdf",
+  "title": "APSEC Election Schedule 2026",
+  "publisher": "AP State Election Commission",
+  "type": "official",
+  "domain": "sec.ap.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: a constitutional State Election Commission (Art. 243K) and the primary source for AP local-body notifications.",
+  "trust_condition": "Announced schedules are not outcomes; check for later amendments or court-ordered revisions.",
+  "facts": [
+   "WS3-048"
+  ]
+ },
+ {
+  "sid": "S81769e",
+  "url": "https://deccanchronicle.com/nation/assets-of-top-52-candidates-from-telangana-in-ls-fray-nearly-rs-4000-cr-892760",
+  "title": "Assets of top 52 candidates from Telangana in LS fray",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS2-003v"
+  ]
+ },
+ {
+  "sid": "S821267",
+  "url": "https://academic.oup.com/book/35360",
+  "title": "New Parties in Old Party Systems (OUP)",
+  "publisher": "Oxford University Press",
+  "type": "research",
+  "domain": "academic.oup.com",
+  "trust_tier": "A",
+  "trust_reason": "Peer-reviewed university press; findings may come from non-Indian case sets.",
+  "trust_condition": "Scholarly arguments for patterns, not specific Indian facts.",
+  "facts": [
+   "WS11-040",
+   "WS11-041"
+  ]
+ },
+ {
+  "sid": "S82f255",
+  "url": "https://prsindia.org/files/legislature/legislature_state_vital_stats_/Profile-16th_Andhra_Pradesh_Assembly.pdf",
+  "title": "Profile of the 16th Andhra Pradesh Legislative Assembly",
+  "publisher": "PRS Legislative Research",
+  "type": "research",
+  "domain": "prsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+  "trust_condition": "Use India Code/ECI for binding text.",
+  "facts": [
+   "WS3-020"
+  ]
+ },
+ {
+  "sid": "S8411e6",
+  "url": "https://delhihighcourt.nic.in/app/showFileJudgment/JIS30012025CW11472025_211548.pdf",
+  "title": "Delhi HC, W.P.(C) 1147/2025, 30 Jan 2025 (Bahujan Mukti Party v ECI)",
+  "publisher": "Delhi High Court",
+  "type": "legal",
+  "domain": "delhihighcourt.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: an official court site publishing judgments, which are primary legal texts.",
+  "trust_condition": "Only the court's findings are A; pleadings and counsel submissions recorded in orders (e.g. 'ECI says') are party claims, and processing times are dated snapshots.",
+  "facts": [
+   "WS1-029"
+  ]
+ },
+ {
+  "sid": "S848636",
+  "url": "https://www.influenceindustry.org/en/explorer/case-studies/india-sridharan-consulting/",
+  "title": "How an Indian political consulting firm works: I-PAC",
+  "publisher": "Tactical Tech",
+  "type": "news",
+  "domain": "influenceindustry.org",
+  "trust_tier": "B",
+  "trust_reason": "Tactical Tech research project with documented sourcing but a critical stance; I-PAC claims rest on interviews.",
+  "trust_condition": "Attribute and corroborate contested practice claims.",
+  "facts": [
+   "WS12-010"
+  ]
+ },
+ {
+  "sid": "S84be5a",
+  "url": "https://www.casemine.com/act/in/5f5f115b9fca195c05cce2c7",
+  "title": "Election Symbols (Reservation and Allotment) Order 1968 (casemine copy)",
+  "publisher": "Casemine (republished statute)",
+  "type": "legal",
+  "domain": "casemine.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a commercial law mirror with AI summaries and no editorial authority.",
+  "trust_condition": "Use only as a pointer; confirm text against India Code or the ECI Symbols Order.",
+  "facts": [
+   "WS3-028",
+   "WS3-029",
+   "WS3-030",
+   "WS3-031",
+   "WS3-032",
+   "WS3-033",
+   "WS3-034",
+   "WS3-035",
+   "WS3-038"
+  ]
+ },
+ {
+  "sid": "S85b3cc",
+  "url": "https://ceodelhi.gov.in/PDFFolders/Amendment_in_Election_Symbols1april2026.pdf",
+  "title": "ECI Notification O.N. 14(E), Gazette of India, 28 Mar 2026",
+  "publisher": "Gazette of India / ECI",
+  "type": "official",
+  "domain": "ceodelhi.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO (ECI arm) government site, so its orders are primary; the skeptic's point that training decks are derivative is handled by condition.",
+  "trust_condition": "A for CEO/ECI orders and notices; hosted training decks are B, so verify para 10B thresholds against the Symbols Order text.",
+  "facts": [
+   "WS1-053"
+  ]
+ },
+ {
+  "sid": "S85ffb8",
+  "url": "https://indianexpress.com/article/india/telangana-municipal-election-results-2026-live-updates-municipal-corporations-municipalities-election-result-counting-10528940/",
+  "title": "Telangana Municipal Election Results 2026 HIGHLIGHTS (Indian Express)",
+  "publisher": "The Indian Express",
+  "type": "news",
+  "domain": "indianexpress.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: a rubric-listed major national daily with a readers' editor and corrections policy.",
+  "trust_condition": "B for news; C for opinion; tallies are provisional, so verify ward counts and symbol rules against SEC/ECI.",
+  "facts": [
+   "WS3-043"
+  ]
+ },
+ {
+  "sid": "S86bfa1",
+  "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page117.html",
+  "title": "ECI Atlas 2024 p.117 Security deposits and forfeiture",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS2-014",
+   "WS2-015",
+   "WS2-016",
+   "WS2-019"
+  ]
+ },
+ {
+  "sid": "S872979",
+  "url": "https://www.youtube.com/watch?v=Qhu0VfTtdM4",
+  "title": "Public Reaction on Kavitha New Party",
+  "publisher": "News 80 Telugu",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-021"
+  ]
+ },
+ {
+  "sid": "S874c81",
+  "url": "https://www.ambitionbox.com/profile/data-scientist-salary",
+  "title": "Data Scientist salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-032"
+  ]
+ },
+ {
+  "sid": "S87c726",
+  "url": "https://conference.nber.org/conf_papers/f192587/f192587.pdf",
+  "title": "NBER conference paper (Chauchard, Garimella - authorship not verified)",
+  "publisher": "NBER",
+  "type": "research",
+  "domain": "conference.nber.org",
+  "trust_tier": "A",
+  "trust_reason": "Established non-partisan research org, but working papers are pre-peer-review; treat as preliminary.",
+  "trust_condition": "Prefer published journal version; label as working paper.",
+  "facts": [
+   "WS11-030"
+  ]
+ },
+ {
+  "sid": "S899506",
+  "url": "https://theprint.in/india/vijays-tvk-wins-an-impressive-108-seats-in-tn-polls/2922425/",
+  "title": "Vijay's TVK wins an impressive 108 seats in TN polls",
+  "publisher": "ThePrint (PTI)",
+  "type": "news",
+  "domain": "theprint.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it and it publishes an ethics policy; for ADR-based analysis, the original ADR report should be pulled.",
+  "trust_condition": "B for reports; C for opinion.",
+  "facts": [
+   "WS6-048v"
+  ]
+ },
+ {
+  "sid": "S8a6c38",
+  "url": "https://www.youtube.com/watch?v=CmiklJC3Dcc",
+  "title": "Will Voters Continue Supporting Kutami in 2029?",
+  "publisher": "Public Vox",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-006"
+  ]
+ },
+ {
+  "sid": "S8ab974",
+  "url": "https://www.deccanherald.com/india/andhra-pradesh/congress-hopes-of-revival-in-andhra-pradesh-falters-3065775",
+  "title": "Congress hopes of revival in Andhra Pradesh falter",
+  "publisher": "Deccan Herald",
+  "type": "news",
+  "domain": "deccanherald.com",
+  "trust_tier": "B",
+  "trust_reason": "Both sides agree it is an established daily with editorial standards, and that its analyst-view pieces are opinion.",
+  "trust_condition": "B for news and PTI reports; C for analyst-view and opinion pieces.",
+  "facts": [
+   "WS6-034"
+  ]
+ },
+ {
+  "sid": "S8b0c6d",
+  "url": "https://www.youtube.com/watch?v=0N6j46Up0XE",
+  "title": "Kavitha New Party Public Reaction",
+  "publisher": "R Telugu",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-019"
+  ]
+ },
+ {
+  "sid": "S8cb74d",
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/",
+  "title": "Andhra Pradesh voter rolls shrink by 38.27 lakh after SIR",
+  "publisher": "The South First",
+  "type": "news",
+  "domain": "thesouthfirst.com",
+  "trust_tier": "C",
+  "trust_reason": "Small regional digital outlet not named in the rubric; data-led pieces are only as good as the ECI/SBI/CEO disclosures they cite.",
+  "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
+  "facts": [
+   "WS3-017"
+  ]
+ },
+ {
+  "sid": "S8e4c8f",
+  "url": "https://www.ambitionbox.com/profile/legal-associate-salary",
+  "title": "Legal Associate salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-040",
+   "WS4-051"
+  ]
+ },
+ {
+  "sid": "S8eb106",
+  "url": "https://thewire.in/government/corporate-donations-via-trusts-triple-to-rs-3811-crore-bjp-receives-over-80-report",
+  "title": "Corporate donations via trusts triple to Rs 3,811 crore",
+  "publisher": "The Wire",
+  "type": "news",
+  "domain": "thewire.in",
+  "trust_tier": "B",
+  "trust_reason": "Non-profit investigative outlet with editorial standards, but known slant and the 2022 Meta retraction require corroboration on contested claims.",
+  "trust_condition": "B for reports, C for opinion; cross-check with ECI contribution reports.",
+  "facts": [
+   "WS2-052v"
+  ]
+ },
+ {
+  "sid": "S91e1da",
+  "url": "https://elections24.eci.gov.in/docs/tnBnRp3Pt7.pdf",
+  "title": "ECI Press Note 20 Mar 2024 (Public Notice Period)",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "elections24.eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: an official ECI microsite whose instructions come directly from ECI.",
+  "trust_condition": "Time-bound to 2024; the one-time 7-day relaxation must not be generalised, and later circulars may supersede it.",
+  "facts": [
+   "WS1-020",
+   "WS1-021"
+  ]
+ },
+ {
+  "sid": "S93529d",
+  "url": "",
+  "title": "Researcher estimate / general legal knowledge",
+  "publisher": "WS9",
+  "type": "research",
+  "domain": "(estimate, no URL)",
+  "trust_tier": "C",
+  "trust_reason": "researcher estimate with no URL",
+  "trust_condition": "",
+  "facts": [
+   "WS9-006",
+   "WS9-012",
+   "WS9-018",
+   "WS9-024",
+   "WS9-030",
+   "WS9-036",
+   "WS9-042",
+   "WS9-048",
+   "WS9-054",
+   "WS9-060",
+   "WS9-066",
+   "WS9-072",
+   "WS9-078",
+   "WS9-084",
+   "WS9-090",
+   "WS9-096",
+   "WS9-199",
+   "WS9-200",
+   "WS9-201"
+  ]
+ },
+ {
+  "sid": "S944a8c",
+  "url": "https://users.ics.aalto.fi/kiran/content/What-Circulates-on-Partisan-WhatsApp-in-India.pdf",
+  "title": "What circulates on partisan WhatsApp in India",
+  "publisher": "Aalto University (author page)",
+  "type": "research",
+  "domain": "users.ics.aalto.fi",
+  "trust_tier": "A",
+  "trust_reason": "It hosts peer-reviewed ICWSM research from a university, so the content is A-grade academic work; the host page itself is not the authority.",
+  "trust_condition": "Cite the published paper and venue, not the page; treat preprints as B; findings are small-sample and region-specific.",
+  "facts": [
+   "WS11-031"
+  ]
+ },
+ {
+  "sid": "S94d6a2",
+  "url": "https://casi.sas.upenn.edu/node/5868",
+  "title": "Election Conversations 2024: Neelanjan Sircar",
+  "publisher": "CASI, Univ. of Pennsylvania",
+  "type": "news",
+  "domain": "casi.sas.upenn.edu",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: a university research centre whose essays are interpretive scholarly commentary, not empirical data.",
+  "trust_condition": "Present 'vishwas politics' as attributed interpretation.",
+  "facts": [
+   "WS12-003",
+   "WS12-004"
+  ]
+ },
+ {
+  "sid": "S9575d3",
+  "url": "https://www.khaitanco.com/sites/default/files/2026-04/ERGO%20-%20Decoding%20PAN%20ammendments%20-%2013%20April%202026.pdf",
+  "title": "Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + Income Tax Dept forms FAQ",
+  "publisher": "Khaitan & Co (law firm); forms FAQ at incometax.gov.in",
+  "type": "research",
+  "domain": "khaitanco.com",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS9-304"
+  ]
+ },
+ {
+  "sid": "S95d05f",
+  "url": "https://indianexpress.com/article/cities/hyderabad/rs-5-lakh-insurance-and-voting-rights-for-party-workers-as-tdp-woos-new-members-9757196/",
+  "title": "Rs 5 lakh insurance and voting rights for party workers as TDP woos new members",
+  "publisher": "The Indian Express",
+  "type": "news",
+  "domain": "indianexpress.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: a rubric-listed major national daily with a readers' editor and corrections policy.",
+  "trust_condition": "B for news; C for opinion; tallies are provisional, so verify ward counts and symbol rules against SEC/ECI.",
+  "facts": [
+   "WS4-009",
+   "WS4-012"
+  ]
+ },
+ {
+  "sid": "S964379",
+  "url": "https://www.news18.com/news/politics/with-about-rs-100-cr-spent-in-each-ls-constituency-we-just-witnessed-the-most-expensive-election-ever-2171789.html",
+  "title": "With about Rs 100 cr spent in each LS constituency, we just witnessed the most expensive election ever",
+  "publisher": "News18 (citing CMS)",
+  "type": "news",
+  "domain": "news18.com",
+  "trust_tier": "B",
+  "trust_reason": "Network18 national outlet with editorial standards; ownership alignment means contested political claims need corroboration.",
+  "trust_condition": "B for straight news, C for opinion/debate; check poll counts with SEC.",
+  "facts": [
+   "WS5-002"
+  ]
+ },
+ {
+  "sid": "S977b72",
+  "url": "https://www.compliancecalendar.in/learn/political-party-registration-fees-eligibility-timeline",
+  "title": "Political Party Registration Fees, Eligibility and Timeline",
+  "publisher": "Compliance Calendar",
+  "type": "research",
+  "domain": "compliancecalendar.in",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a vendor marketing page with a sales incentive.",
+  "trust_condition": "Confirm the Rs 10,000 fee against ECI's registration guidelines.",
+  "facts": [
+   "WS1-010v"
+  ]
+ },
+ {
+  "sid": "S9818b0",
+  "url": "https://www.youtube.com/watch?v=XvNFV5IKH-I",
+  "title": "Vijay Saireddy reaction on Ka Paul comments trolls",
+  "publisher": "360 trolls",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-017"
+  ]
+ },
+ {
+  "sid": "S9a0b05",
+  "url": "https://www.outlookindia.com/elections/the-rise-of-ai-deception-in-elections-deepfakes-voice-cloning-and-robocalls-pose-new-challenges",
+  "title": "The rise of AI deception in elections",
+  "publisher": "Outlook India",
+  "type": "news",
+  "domain": "outlookindia.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established national magazine with a corrections practice; sponsored content and vendor quotes are not.",
+  "trust_condition": "B for bylined news; C for opinion and sponsored content; vendor-quoted AI-call prices flagged 'not verified' should not be used as facts.",
+  "facts": [
+   "WS10-011",
+   "WS10-013",
+   "WS10-038",
+   "WS10-053",
+   "WS10-054"
+  ]
+ },
+ {
+  "sid": "S9a4bbb",
+  "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+  "title": "Anthropic Economic Index report, January 2026",
+  "publisher": "Anthropic",
+  "type": "research",
+  "domain": "anthropic.com",
+  "trust_tier": "A",
+  "trust_reason": "Primary source for its own published Economic Index data and methodology; the skeptic's conflict-of-interest point limits scope but does not downgrade first-party data.",
+  "trust_condition": "A only for Anthropic's own usage data and methodology (covers Claude users only, classifier-dependent); B for claims about the wider labour market or AI market.",
+  "facts": [
+   "WS10-008",
+   "WS10-009",
+   "WS10-043",
+   "WS10-044"
+  ]
+ },
+ {
+  "sid": "S9e6f0c",
+  "url": "",
+  "title": "Synthesis (this workstream)",
+  "publisher": "",
+  "type": "research",
+  "domain": "(estimate, no URL)",
+  "trust_tier": "C",
+  "trust_reason": "researcher estimate with no URL",
+  "trust_condition": "",
+  "facts": [
+   "WS11-044",
+   "WS11-045",
+   "WS11-046",
+   "WS11-047",
+   "WS11-048"
+  ]
+ },
+ {
+  "sid": "S9e7351",
+  "url": "https://www.loksatta.org/node/5851",
+  "title": "Resource constraints stymied Lok Satta in elections: Dr. JP",
+  "publisher": "Lok Satta Party",
+  "type": "news",
+  "domain": "loksatta.org",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is the party's own site, valid only as an attributed first-party statement.",
+  "trust_condition": "Use only for what the party said, labelled as an interested party's view; X for general facts.",
+  "facts": [
+   "WS11-022"
+  ]
+ },
+ {
+  "sid": "Sa06c8f",
+  "url": "https://delhihighcourt.nic.in/app/showFileJudgment/74809012026CW21402019_165441.pdf",
+  "title": "Delhi HC, W.P.(C) 2140/2019, 9 Jan 2026 (Hind Samrajya Party v UoI)",
+  "publisher": "Delhi High Court",
+  "type": "legal",
+  "domain": "delhihighcourt.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: an official court site publishing judgments, which are primary legal texts.",
+  "trust_condition": "Only the court's findings are A; pleadings and counsel submissions recorded in orders (e.g. 'ECI says') are party claims, and processing times are dated snapshots.",
+  "facts": [
+   "WS1-057"
+  ]
+ },
+ {
+  "sid": "Sa1e793",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1978164&lang=2&reg=3",
+  "title": "PIB: Seizures over Rs 1760 Crores in five poll going states (20 Nov 2023)",
+  "publisher": "PIB / ECI",
+  "type": "official",
+  "domain": "pib.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official Government of India press agency; primary record of what ECI/ministries stated, though selective by nature.",
+  "trust_condition": "Authoritative for what government said, not for independent verification.",
+  "facts": [
+   "WS7-017",
+   "WS7-018"
+  ]
+ },
+ {
+  "sid": "Sa20cbc",
+  "url": "https://thesouthfirst.com/andhrapradesh/ap-sec-notifies-indirect-elections-to-leadership-posts-in-659-mandal-parishads-28-zilla-parishads/",
+  "title": "AP SEC notifies indirect elections to 659 mandal parishads, 28 zilla parishads",
+  "publisher": "The South First",
+  "type": "news",
+  "domain": "thesouthfirst.com",
+  "trust_tier": "C",
+  "trust_reason": "Small regional digital outlet not named in the rubric; data-led pieces are only as good as the ECI/SBI/CEO disclosures they cite.",
+  "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
+  "facts": [
+   "WS3-051"
+  ]
+ },
+ {
+  "sid": "Sa37690",
+  "url": "https://www.timesnownews.com/elections/article/telangana-rashtra-samithi-kcr-trs-andhra-pradesh-chandrababu-naidu-2019-lok-sabha-election-rythu-bandhu-congress-mamata-banerjee-telugu-desam-party/381057",
+  "title": "From leading Telangana movement to ruling the state: KCR journey",
+  "publisher": "Times Now",
+  "type": "news",
+  "domain": "timesnownews.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a TV-first, sensational brand; ECI statistical reports are stronger for the historical alliance facts.",
+  "trust_condition": "B for PTI wire copy.",
+  "facts": [
+   "WS6-012"
+  ]
+ },
+ {
+  "sid": "Sa4175d",
+  "url": "https://www.cambridge.org/core/books/why-ethnic-parties-succeed/5986492AB6E80E881BFABCC44252CD74",
+  "title": "Why Ethnic Parties Succeed (Chandra)",
+  "publisher": "Cambridge University Press",
+  "type": "research",
+  "domain": "cambridge.org",
+  "trust_tier": "A",
+  "trust_reason": "University press with peer-reviewed scholarship; cite as scholarly findings on patterns, not facts.",
+  "trust_condition": "Scholarly arguments; check case base and date.",
+  "facts": [
+   "WS11-004",
+   "WS11-005"
+  ]
+ },
+ {
+  "sid": "Sa55c5d",
+  "url": "https://www.newindianexpress.com/states/andhra-pradesh/2024/May/30/seizures-touch-all-time-high-of-rs-3427-cr-in-andhra-pradesh",
+  "title": "Seizures touch all-time high of Rs 342.7 cr in Andhra Pradesh",
+  "publisher": "New Indian Express",
+  "type": "news",
+  "domain": "newindianexpress.com",
+  "trust_tier": "B",
+  "trust_reason": "Both sides agree it is a major daily; the police figures it carries are attributed DGP claims and should be labelled as such.",
+  "trust_condition": "Attribute DGP and police figures as official claims, not audited data.",
+  "facts": [
+   "WS7-012",
+   "WS7-013",
+   "WS7-016"
+  ]
+ },
+ {
+  "sid": "Sa64350",
+  "url": "https://thewire.in/politics/why-andhras-jaya-prakash-narayana-failed-where-delhis-arvind-kejriwal-succeeded",
+  "title": "Why Andhra's JP failed where Kejriwal succeeded / Hans India",
+  "publisher": "The Wire",
+  "type": "news",
+  "domain": "thewire.in",
+  "trust_tier": "B",
+  "trust_reason": "Non-profit investigative outlet with editorial standards, but known slant and the 2022 Meta retraction require corroboration on contested claims.",
+  "trust_condition": "B for reports, C for opinion; cross-check with ECI contribution reports.",
+  "facts": [
+   "WS11-021"
+  ]
+ },
+ {
+  "sid": "Sa74619",
+  "url": "https://en.wikipedia.org/wiki/List_of_Rajya_Sabha_members_from_Telangana",
+  "title": "List of Rajya Sabha members from Telangana (Wikipedia)",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS3-006",
+   "WS3-007"
+  ]
+ },
+ {
+  "sid": "Sa7fa21",
+  "url": "https://www.thehindu.com/news/national/telangana/kavitha-launches-telangana-rashtra-sena-charges-brs-with-betraying-telangana/article70905664.ece",
+  "title": "Kavitha launches Telangana Rashtra Sena",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS6-055"
+  ]
+ },
+ {
+  "sid": "Sa8ac96",
+  "url": "https://www.youtube.com/watch?v=7PJoso4Ecqo",
+  "title": "Teenmaar Mallanna New Political Party | Telangana Rajyadhikara Party",
+  "publisher": "V6 News",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-022"
+  ]
+ },
+ {
+  "sid": "Sa94f69",
+  "url": "https://www.ndtvprofit.com/india/lok-sabha-elections-record-rs-10000-crore-seizures-made-says-poll-body-chief-10780079",
+  "title": "Record Rs 10,000 Crore Seizures Made, Says Poll Body Chief",
+  "publisher": "NDTV Profit",
+  "type": "news",
+  "domain": "ndtvprofit.com",
+  "trust_tier": "C",
+  "trust_reason": "The advocate's view wins: the outlet only relays a CEC quote that must be anchored to the ECI press note anyway, and a business outlet with ownership conflicts is not in the rubric's B list.",
+  "trust_condition": "Cite the ECI press note or PIB for seizure figures.",
+  "facts": [
+   "WS7-008"
+  ]
+ },
+ {
+  "sid": "Sa9bc63",
+  "url": "https://telanganatoday.com/election-commission-increases-upper-limit-of-poll-expenses",
+  "title": "Election Commission increases upper limit of poll expenses (22 Oct 2020)",
+  "publisher": "Telangana Today",
+  "type": "news",
+  "domain": "telanganatoday.com",
+  "trust_tier": "C",
+  "trust_reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+  "trust_condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+  "facts": [
+   "WS2-006"
+  ]
+ },
+ {
+  "sid": "Saf405f",
+  "url": "https://www.thehansindia.com/pdf_upload/gomsno292-zones-circles-ghmc-2220-1611869.pdf",
+  "title": "G.O.Ms.No.292 dt 24.12.2025 - GHMC into 12 Zones and 60 Circles",
+  "publisher": "Government of Telangana MA&UD via Hans India",
+  "type": "official",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS3-039"
+  ]
+ },
+ {
+  "sid": "Saf804a",
+  "url": "https://indiacode.ecourtsindia.com/rp-act-1951/section/77/",
+  "title": "RP Act 1951 s.77",
+  "publisher": "India Code mirror (ecourtsindia)",
+  "type": "legal",
+  "domain": "indiacode.ecourtsindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a third-party private mirror of India Code, so the commercial-mirror rule applies.",
+  "trust_condition": "Cite indiacode.nic.in for A-level statute text.",
+  "facts": [
+   "WS7-036"
+  ]
+ },
+ {
+  "sid": "Sb032db",
+  "url": "https://adrindia.org/sites/default/files/Legalities%20of%20donations.pdf",
+  "title": "ADR: Relevant provisions for political party donations (older note, cites 1976 FCRA)",
+  "publisher": "Association for Democratic Reforms",
+  "type": "research",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS2-057"
+  ]
+ },
+ {
+  "sid": "Sb18060",
+  "url": "https://www.youtube.com/watch?v=kuJcQ5lseBs",
+  "title": "Public EXPOSED: Chandrababu Ruling And YS Jagan Ruling | AP Public Talk",
+  "publisher": "Telugu Rajyam",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-008"
+  ]
+ },
+ {
+  "sid": "Sb31741",
+  "url": "https://ideas.repec.org/a/cup/bjposi/v38y2008i01p113-133_00.html",
+  "title": "Party systems in the making (Tavits, BJPS 38(1))",
+  "publisher": "British Journal of Political Science",
+  "type": "research",
+  "domain": "ideas.repec.org",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree A applies to the indexed peer-reviewed BJPS article and not to the index; the generalised lessons should be cited to the journal DOI.",
+  "trust_condition": "A only when the indexed item is the published BJPS article; C for working-paper versions; cite the journal DOI.",
+  "facts": [
+   "WS11-036",
+   "WS11-037"
+  ]
+ },
+ {
+  "sid": "Sb3b7e4",
+  "url": "https://www.cambridge.org/core/product/8E09F17622747B98FD39924ED3825ECE",
+  "title": "Why Regional Parties? Clientelism, Elites, and the Indian Party System",
+  "publisher": "Cambridge University Press",
+  "type": "research",
+  "domain": "cambridge.org",
+  "trust_tier": "A",
+  "trust_reason": "University press with peer-reviewed scholarship; cite as scholarly findings on patterns, not facts.",
+  "trust_condition": "Scholarly arguments; check case base and date.",
+  "facts": [
+   "WS11-001",
+   "WS11-002",
+   "WS11-003"
+  ]
+ },
+ {
+  "sid": "Sb4f834",
+  "url": "https://www.cmsindia.org/sites/default/files/2019-05/Poll-Expenditure-the-2019-elections-cms-report.pdf",
+  "title": "Poll Expenditure, The 2019 Elections (CMS report)",
+  "publisher": "Centre for Media Studies",
+  "type": "research",
+  "domain": "cmsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "CMS is explicitly a rubric-A research organisation; the skeptic accepts A with caveats on the estimates.",
+  "trust_condition": "Spending figures are survey-based estimates; quote them as CMS estimates or ranges, not audited fact.",
+  "facts": [
+   "WS5-005",
+   "WS5-006",
+   "WS5-007"
+  ]
+ },
+ {
+  "sid": "Sb72855",
+  "url": "https://www.youtube.com/watch?v=97_UqYm4-_o",
+  "title": "Day 21 of BC Rajyadhikara Yatra: Teenmar Mallanna raises BC representation",
+  "publisher": "Amjed Ullah Khan (MBT)",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-010"
+  ]
+ },
+ {
+  "sid": "Sb88769",
+  "url": "https://www.ambitionbox.com/profile/project-manager-salary",
+  "title": "Project Manager / Digital Marketing Manager / Research Analyst salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-042",
+   "WS4-043"
+  ]
+ },
+ {
+  "sid": "Sb9bf40",
+  "url": "https://www.ambitionbox.com/profile/public-relations-manager-salary",
+  "title": "Public Relations Manager salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-039",
+   "WS4-050"
+  ]
+ },
+ {
+  "sid": "Sb9c862",
+  "url": "https://www.youtube.com/watch?v=R97fZo8QUCs",
+  "title": "Public Talk on Sharmila New Party in Telangana",
+  "publisher": "YOYO TV Channel",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-024"
+  ]
+ },
+ {
+  "sid": "Sbb4b07",
+  "url": "https://en.wikipedia.org/wiki/Lok_Satta_Party",
+  "title": "Lok Satta Party",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-027",
+   "WS6-030"
+  ]
+ },
+ {
+  "sid": "Sbb7b49",
+  "url": "https://thefederal.com/elections-2026/tamil-nadu-elections-spending-cap-vs-real-cost-235361",
+  "title": "Campaign spending gap highlights money influence in Tamil Nadu elections",
+  "publisher": "The Federal, 21 Mar 2026",
+  "type": "news",
+  "domain": "thefederal.com",
+  "trust_tier": "C",
+  "trust_reason": "The advocate wins: it is a young digital outlet that is not in the rubric's B list, and the sample claims are a candidate anecdote and a partisan quote, which are C-grade evidence whatever the outlet.",
+  "trust_condition": "B possible for reports of verifiable documents; attribute politicians' quotes.",
+  "facts": [
+   "WS5-040"
+  ]
+ },
+ {
+  "sid": "Sbcd6cd",
+  "url": "https://www.businesstoday.in/elections/tamil-nadu/story/tamil-nadu-election-results-2026-how-vijay-broke-the-dravidian-binary-while-stalin-lost-the-plot-529653-2026-05-04",
+  "title": "How Vijay broke the Dravidian binary",
+  "publisher": "Business Today",
+  "type": "news",
+  "domain": "businesstoday.in",
+  "trust_tier": "B",
+  "trust_reason": "Major India Today Group outlet with editorial standards; CMS-sourced figures are traceable.",
+  "trust_condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
+  "facts": [
+   "WS12-015"
+  ]
+ },
+ {
+  "sid": "Sbd0c32",
+  "url": "https://www.youtube.com/watch?v=_QRkJu88vf0",
+  "title": "Pawan Kalyan Full Speech At Jana Sena Party Launch",
+  "publisher": "Mango News",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-014"
+  ]
+ },
+ {
+  "sid": "Sbdcb67",
+  "url": "https://www.onmanorama.com/news/india/2025/09/19/election-commission-delists-parties.html",
+  "title": "EC delists 474 more unrecognised parties for failing to meet norms",
+  "publisher": "Onmanorama",
+  "type": "news",
+  "domain": "onmanorama.com",
+  "trust_tier": "B",
+  "trust_reason": "A digital arm of a major established publisher with named reporters; its delisting counts are checkable against ECI press notes.",
+  "trust_condition": "Confirm counts (and the derived 808 total) against ECI press notes.",
+  "facts": [
+   "WS2-041"
+  ]
+ },
+ {
+  "sid": "Sc0de75",
+  "url": "https://www.hindustantimes.com/india-news/andhra-pradesh-local-body-polls-tdp-led-nda-wins-115-of-123-mayor-municipal-chairman-posts-101796303591031.html",
+  "title": "AP local body polls: TDP-led NDA wins 115 of 123 posts (HT)",
+  "publisher": "Hindustan Times",
+  "type": "news",
+  "domain": "hindustantimes.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the CM's figures are a reported claim and should be verified against SEC results.",
+  "trust_condition": "B for reporting what was said; check claimed figures against SEC data.",
+  "facts": [
+   "WS3-050"
+  ]
+ },
+ {
+  "sid": "Sc0de89",
+  "url": "https://www.eci.gov.in/eci-backend/public/all_files/AE-2024-statistical-report-AP/6-Electors-Data-Summary.pdf",
+  "title": "ECI Statistical Report AP 2024 - Electors Data Summary",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS3-002",
+   "WS3-013",
+   "WS3-014",
+   "WS3-015",
+   "WS3-025",
+   "WS3-037"
+  ]
+ },
+ {
+  "sid": "Sc1295a",
+  "url": "https://eztax.in/income-tax-act-2025/schedule-viii",
+  "title": "Income-tax Act 2025 Schedule VIII (eztax.in)",
+  "publisher": "eztax.in (commercial mirror of Act text)",
+  "type": "legal",
+  "domain": "eztax.in",
+  "trust_tier": "C",
+  "trust_reason": "Commercial tax vendor mirroring Act text with lag risk; confirm against incometaxindia.gov.in or India Code.",
+  "trust_condition": "Pointer only.",
+  "facts": [
+   "WS2-028"
+  ]
+ },
+ {
+  "sid": "Sc1abc8",
+  "url": "https://indianexpress.com/article/india/telangana-panchayat-elections-results-2025-live-updates-bjp-congress-brs-10425175/",
+  "title": "Telangana Panchayat Election Results 2025 Live (Indian Express)",
+  "publisher": "The Indian Express",
+  "type": "news",
+  "domain": "indianexpress.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: a rubric-listed major national daily with a readers' editor and corrections policy.",
+  "trust_condition": "B for news; C for opinion; tallies are provisional, so verify ward counts and symbol rules against SEC/ECI.",
+  "facts": [
+   "WS3-045"
+  ]
+ },
+ {
+  "sid": "Sc2694f",
+  "url": "https://thesouthfirst.com/telangana/ys-sharmila-led-ysrtp-opts-out-of-telangana-assembly-polls-extends-support-to-congress/",
+  "title": "YS Sharmila-led YSRTP opts out of Telangana Assembly polls, extends support to Congress",
+  "publisher": "The South First",
+  "type": "news",
+  "domain": "thesouthfirst.com",
+  "trust_tier": "C",
+  "trust_reason": "Small regional digital outlet not named in the rubric; data-led pieces are only as good as the ECI/SBI/CEO disclosures they cite.",
+  "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
+  "facts": [
+   "WS6-032"
+  ]
+ },
+ {
+  "sid": "Sc3c30b",
+  "url": "https://ceotelangana.nic.in/GE_2023/Pressnote_4004_1.pdf",
+  "title": "CEO Telangana ECI press note GE 2023 (image PDF) and media reports",
+  "publisher": "CEO Telangana / media",
+  "type": "official",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS4-020"
+  ]
+ },
+ {
+  "sid": "Sc3fee7",
+  "url": "https://www.oneindia.com/chennai/how-much-did-vijays-tvk-dmk-and-aiadmk-spend-in-2026-elections-8218223.html",
+  "title": "How much did Vijay's TVK, DMK and AIADMK spend in 2026 elections?",
+  "publisher": "OneIndia",
+  "type": "news",
+  "domain": "oneindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Aggregation-heavy SEO portal with thin verification; second source only.",
+  "trust_condition": "Second source for checkable claims.",
+  "facts": [
+   "WS6-050"
+  ]
+ },
+ {
+  "sid": "Sc4ad74",
+  "url": "https://www.youtube.com/watch?v=tB_lFtwRIis",
+  "title": "How Reddys and Velamas exploited land after the Nizam's rule",
+  "publisher": "Telangana Rajyadhikara Party",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-012"
+  ]
+ },
+ {
+  "sid": "Sc4d432",
+  "url": "https://www.indiavotes.com/vidhan-sabha/andhra-pradesh-27/2009/party/prap/",
+  "title": "Praja Rajyam Party in Andhra Pradesh 2009 - IndiaVotes",
+  "publisher": "IndiaVotes",
+  "type": "research",
+  "domain": "indiavotes.com",
+  "trust_tier": "C",
+  "trust_reason": "Skeptic wins: private derivative database whose About page names no data source or ABC-India provenance, so it is an aggregator.",
+  "trust_condition": "Pointer; verify against ECI statistical reports or TCPD LokDhaba.",
+  "facts": [
+   "WS6-005"
+  ]
+ },
+ {
+  "sid": "Sc627b3",
+  "url": "https://roharyana.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+  "title": "ESIC Standard Note on ESI Scheme as on 01.01.2026; ESIC contribution page; PIB explainer",
+  "publisher": "ESIC (Ministry of Labour)",
+  "type": "official",
+  "domain": "roharyana.esic.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-415"
+  ]
+ },
+ {
+  "sid": "Sc71890",
+  "url": "https://www.caclubindia.com/acts/33948-income-not-to-be-included-in-the-total-income-of-political-parties-and-electoral-trusts-income-tax-act-2025.asp",
+  "title": "Income-tax Act 2025 Schedule VIII (CAclubindia)",
+  "publisher": "CAclubindia",
+  "type": "legal",
+  "domain": "caclubindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a commercial and community mirror without editorial verification; the high-stakes Schedule VIII claim must be checked on India Code.",
+  "trust_condition": "",
+  "facts": [
+   "WS2-029"
+  ]
+ },
+ {
+  "sid": "Sc7bba1",
+  "url": "https://thehansindia.com/telangana/telangana-jana-samithi-stripped-of-matchbox-symbol-651542",
+  "title": "Telangana Jana Samithi stripped of matchbox symbol",
+  "publisher": "The Hans India",
+  "type": "news",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS3-047"
+  ]
+ },
+ {
+  "sid": "Sc7e32c",
+  "url": "https://carnegieendowment.org/research/2025/01/how-indian-voters-decide",
+  "title": "How Indian Voters Decide",
+  "publisher": "Carnegie Endowment",
+  "type": "research",
+  "domain": "carnegieendowment.org",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established think tank listed under B; its 'most expensive democracy' analysis rests on CMS estimates, so cite those underneath.",
+  "trust_condition": "",
+  "facts": [
+   "WS12-017"
+  ]
+ },
+ {
+  "sid": "Sc94bdc",
+  "url": "https://en.wikipedia.org/wiki/Model_Code_of_Conduct",
+  "title": "Model Code of Conduct (Wikipedia)",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS2-059"
+  ]
+ },
+ {
+  "sid": "Sca581f",
+  "url": "https://www.news18.com/elections/local-body/telangana/municipal-election-result/",
+  "title": "Telangana Municipal Election Results 2026 (News18 / India TV via search)",
+  "publisher": "News18",
+  "type": "news",
+  "domain": "news18.com",
+  "trust_tier": "B",
+  "trust_reason": "Network18 national outlet with editorial standards; ownership alignment means contested political claims need corroboration.",
+  "trust_condition": "B for straight news, C for opinion/debate; check poll counts with SEC.",
+  "facts": [
+   "WS3-042"
+  ]
+ },
+ {
+  "sid": "Scabd3d",
+  "url": "https://api.sci.gov.in/supremecourt/2020/24482/24482_2020_32_1502_29152_Judgement_10-Aug-2021.pdf",
+  "title": "Supreme Court, Brajesh Singh v Sunil Arora (10 Aug 2021) modifying Rambabu Singh Thakur order 13 Feb 2020",
+  "publisher": "Supreme Court of India",
+  "type": "legal",
+  "domain": "api.sci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-323"
+  ]
+ },
+ {
+  "sid": "Scb0787",
+  "url": "https://www.ilo.org/publications/generative-ai-and-jobs-global-analysis-potential-effects-job-quantity-and",
+  "title": "Generative AI and Jobs: global analysis (WP96)",
+  "publisher": "ILO",
+  "type": "research",
+  "domain": "ilo.org",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: a UN standard-setting body with documented methodology, though GenAI exposure figures are modelled estimates.",
+  "trust_condition": "Cite the exact edition and label exposure figures as modelled estimates, not measurements.",
+  "facts": [
+   "WS10-005"
+  ]
+ },
+ {
+  "sid": "Scb2b37",
+  "url": "https://www.legislative.gov.in/static/uploads/2025/07/bc1af8cb87510787b60a5801af2c36a8.pdf",
+  "title": "The Representation of the People Act, 1951 (consolidated PDF; s.10A, s.123)",
+  "publisher": "Legislative Department, MoLJ",
+  "type": "legal",
+  "domain": "legislative.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: the official Legislative Department publishing enacted Acts.",
+  "trust_condition": "Check the consolidated text against India Code for later amendments.",
+  "facts": [
+   "WS7-037"
+  ]
+ },
+ {
+  "sid": "Scc0d40",
+  "url": "https://www.thehindu.com/news/national/telangana/costly-contest-major-parties-spent-lavishly-for-telangana-assembly-elections-reveals-report/article68403224.ece",
+  "title": "Costly contest: Major parties spent lavishly for Telangana Assembly elections, reveals report",
+  "publisher": "The Hindu, 15 Jul 2024",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS5-019",
+   "WS5-020"
+  ]
+ },
+ {
+  "sid": "Scccdaf",
+  "url": "https://www.ambitionbox.com/profile/content-writer-salary",
+  "title": "Content Writer salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-035"
+  ]
+ },
+ {
+  "sid": "Scdfcb7",
+  "url": "https://en.wikipedia.org/wiki/YSR_Telangana_Party",
+  "title": "YSR Telangana Party",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-031"
+  ]
+ },
+ {
+  "sid": "Sce4080",
+  "url": "https://www.siasat.com/72-pc-of-parties-in-telangana-ap-unregistered-report-3566889/",
+  "title": "72 pc of parties in Telangana, AP unregistered: Report (ADR study)",
+  "publisher": "Siasat Daily",
+  "type": "news",
+  "domain": "siasat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS2-039",
+   "WS2-040"
+  ]
+ },
+ {
+  "sid": "Sce7d0f",
+  "url": "https://www.scconline.com/blog/post/2020/01/02/registration-of-political-parties-under-s-29a-of-representation-of-the-people-act-1951-political-parties-registration-tracking-management-system",
+  "title": "SCC Online: Registration of political parties under S.29A ... PPRTMS",
+  "publisher": "SCC Online",
+  "type": "news",
+  "domain": "scconline.com",
+  "trust_tier": "B",
+  "trust_reason": "Established legal publisher (EBC) with editorial legal reporting; secondary to ECI for guideline text.",
+  "trust_condition": "B for editorial legal reporting; C when merely mirroring statute or ECI text.",
+  "facts": [
+   "WS1-008",
+   "WS1-009"
+  ]
+ },
+ {
+  "sid": "Sce8fd8",
+  "url": "https://www.eci.gov.in/EBooks/atlas-2024/files/basic-html/page129.html",
+  "title": "ECI Atlas 2024 p.129 Avg expenditure declared + legal provisions",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS2-010",
+   "WS2-011",
+   "WS2-026",
+   "WS5-021",
+   "WS5-022",
+   "WS5-023",
+   "WS5-041"
+  ]
+ },
+ {
+  "sid": "Sceae1a",
+  "url": "https://www.thenewsminute.com/andhra-pradesh/rs-85-crore-spent-campaign-jagans-ysrcp-paid-rs-37-cr-i-pac-consultancy-112433",
+  "title": "Of Rs 85 crore spent on campaign, Jagan's YSRCP paid Rs 37 cr to I-PAC for consultancy",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS4-022",
+   "WS4-023"
+  ]
+ },
+ {
+  "sid": "Scf9a9c",
+  "url": "https://carnegieendowment.org/posts/2017/01/why-money-and-muscle-still-rule-in-indian-politics",
+  "title": "Why money and muscle still rule in Indian politics (Vaishnav)",
+  "publisher": "Carnegie Endowment",
+  "type": "research",
+  "domain": "carnegieendowment.org",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: an established think tank listed under B; its 'most expensive democracy' analysis rests on CMS estimates, so cite those underneath.",
+  "trust_condition": "",
+  "facts": [
+   "WS11-015",
+   "WS11-016",
+   "WS11-017"
+  ]
+ },
+ {
+  "sid": "Sd07d3f",
+  "url": "https://en.wikipedia.org/wiki/Praja_Rajyam_Party",
+  "title": "Praja Rajyam Party",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-001",
+   "WS6-006",
+   "WS6-008"
+  ]
+ },
+ {
+  "sid": "Sd0cda6",
+  "url": "https://www.adrindia.org/content/jagan-led-ysrcp-spent-rs-8949-cr-elections-2019-20-audit-report",
+  "title": "Jagan-led YSRCP spent Rs 89.49 cr on elections 2019-20: audit report",
+  "publisher": "ADR",
+  "type": "research",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS4-022v"
+  ]
+ },
+ {
+  "sid": "Sd12f41",
+  "url": "https://ceotelangana.nic.in/Reports and Accounts statements of State Level Political Parties/Notices & Referances/2014-Guidelines on transparency and accountability in party funds and election expenditure.pdf",
+  "title": "ECI letter 14 Oct 2014 on transparency guidelines for unrecognised parties (copy on CEO Telangana site)",
+  "publisher": "Election Commission of India via CEO Telangana",
+  "type": "official",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS2-032",
+   "WS2-033",
+   "WS2-036"
+  ]
+ },
+ {
+  "sid": "Sd3dc6a",
+  "url": "https://www.thenewsminute.com/andhra-pradesh/ap-politician-so-tired-bribing-voters-he-wants-put-end-cash-votes-100510",
+  "title": "AP politician is so tired of bribing voters he wants to put an end to cash for votes",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS7-026"
+  ]
+ },
+ {
+  "sid": "Sd3f11a",
+  "url": "https://www.youtube.com/watch?v=ts3Eh1eRCc4",
+  "title": "Vijayasai Reddy New Political Party Launch Event",
+  "publisher": "NTV Telugu",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-015"
+  ]
+ },
+ {
+  "sid": "Sd51d2c",
+  "url": "https://labour.telangana.gov.in/content/ActsRules/TELANGANASHOPSANDESTABLISHMENTSACT1988.htm",
+  "title": "Telangana Shops and Establishments Act 1988 (Labour Dept portal text)",
+  "publisher": "Labour Dept, Government of Telangana",
+  "type": "legal",
+  "domain": "labour.telangana.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-408",
+   "WS9-410"
+  ]
+ },
+ {
+  "sid": "Sd582e9",
+  "url": "https://ceotelangana.nic.in/GE_2018/MCC/2306_4A_27.09.2018.pdf",
+  "title": "ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana copy)",
+  "publisher": "Election Commission of India (hosted by CEO Telangana)",
+  "type": "official",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS9-404",
+   "WS9-405"
+  ]
+ },
+ {
+  "sid": "Sd61ec8",
+  "url": "",
+  "title": "Derived from WS6 founding and power-date facts",
+  "publisher": "Derived",
+  "type": "research",
+  "domain": "(estimate, no URL)",
+  "trust_tier": "C",
+  "trust_reason": "researcher estimate with no URL",
+  "trust_condition": "",
+  "facts": [
+   "WS6-059"
+  ]
+ },
+ {
+  "sid": "Sd74a1a",
+  "url": "https://www.thehansindia.com/hans/opinion/news-analysis/uphill-task-for-political-startups-despite-joseph-vijays-win-in-tn-1083960",
+  "title": "Uphill task for political startups despite Joseph Vijay's win in TN",
+  "publisher": "The Hans India (opinion)",
+  "type": "news",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS7-048"
+  ]
+ },
+ {
+  "sid": "Sd84e49",
+  "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNS2023.pdf",
+  "title": "Bharatiya Nyaya Sanhita 2023 with corresponding section table (Ch. IX)",
+  "publisher": "NCRB Sankalan portal",
+  "type": "legal",
+  "domain": "ncrb.mha.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "It is an MHA government body, and the Sankalan portal hosts statute text, but the skeptic is right that India Code or the Gazette is the authoritative source for BNS section mapping.",
+  "trust_condition": "A for crime statistics; for BNS/IPC section text, verify against indiacode.nic.in.",
+  "facts": [
+   "WS7-040",
+   "WS7-042"
+  ]
+ },
+ {
+  "sid": "Sd8c9ac",
+  "url": "https://telanganatoday.com/property-seizures-up-by-454-per-cent-in-telangana-polls-2023",
+  "title": "Property seizures up by 454 per cent during Telangana polls 2023",
+  "publisher": "Telangana Today",
+  "type": "news",
+  "domain": "telanganatoday.com",
+  "trust_tier": "C",
+  "trust_reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+  "trust_condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+  "facts": [
+   "WS7-021"
+  ]
+ },
+ {
+  "sid": "Sd988ec",
+  "url": "https://delhihighcourt.nic.in/app/showFileJudgment/ABL02022026CW13612026_172831.pdf",
+  "title": "Delhi HC, W.P.(C) 1361/2026, 2 Feb 2026",
+  "publisher": "Delhi High Court",
+  "type": "legal",
+  "domain": "delhihighcourt.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: an official court site publishing judgments, which are primary legal texts.",
+  "trust_condition": "Only the court's findings are A; pleadings and counsel submissions recorded in orders (e.g. 'ECI says') are party claims, and processing times are dated snapshots.",
+  "facts": [
+   "WS1-024",
+   "WS1-025",
+   "WS1-026"
+  ]
+ },
+ {
+  "sid": "Sd9ad4d",
+  "url": "https://techpolicy.press/the-era-of-aigenerated-election-campaigning-is-underway-in-india",
+  "title": "The era of AI-generated election campaigning is underway in India",
+  "publisher": "Tech Policy Press",
+  "type": "news",
+  "domain": "techpolicy.press",
+  "trust_tier": "B",
+  "trust_reason": "A non-profit outlet with editorial review and named sources meets the B bar for reported pieces; the skeptic's advocacy/opinion point applies to its essays.",
+  "trust_condition": "B for reported pieces; C for guest essays and opinion; AI-spend figures are second-hand estimates, so label them as such.",
+  "facts": [
+   "WS10-012",
+   "WS10-056"
+  ]
+ },
+ {
+  "sid": "Sda24b6",
+  "url": "https://www.ambitionbox.com/profile/video-editor-salary",
+  "title": "Video Editor salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-033",
+   "WS4-046"
+  ]
+ },
+ {
+  "sid": "Sdbbff5",
+  "url": "https://www.youtube.com/watch?v=PUeWTOW_mBc",
+  "title": "Huzurabad Voters Shocking Comments On By-Election",
+  "publisher": "Mango News",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-004"
+  ]
+ },
+ {
+  "sid": "Sdc2af2",
+  "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzGjJMI0%2FjETs7fjrM8lYn4q0vCivj94MhpU3oJn7R5vrT16TiGkIgrvGfcMND0TasK6qlsuh5iZIkAbkwBAifqg%3D%3D",
+  "title": "Electoral Statistics Pocket Book 2023 (Table 2.6)",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS3-003"
+  ]
+ },
+ {
+  "sid": "Sdcea3e",
+  "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/rs-85-crore-spent-campaign-jagans-ysrcp-paid-rs-37-cr-i-pac-consultancy-112433",
+  "title": "Of Rs 85 crore spent on campaign, Jagan's YSRCP paid Rs 37 cr to I-PAC for consultancy",
+  "publisher": "The News Minute, 16 Nov 2019",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS5-017",
+   "WS5-018",
+   "WS5-036"
+  ]
+ },
+ {
+  "sid": "Sddb3c2",
+  "url": "https://en.wikipedia.org/wiki/2019_Andhra_Pradesh_Legislative_Assembly_election",
+  "title": "2019 Andhra Pradesh Legislative Assembly election",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-020",
+   "WS6-023"
+  ]
+ },
+ {
+  "sid": "Sde2175",
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/nda-sweeps-andhra-urban-local-body-polls-wins-16-of-17-corporations-and-99-of-106-municipalities/article71763733.ece",
+  "title": "NDA sweeps Andhra urban local body polls (The Hindu)",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS3-049"
+  ]
+ },
+ {
+  "sid": "Sde94d5",
+  "url": "https://adrindia.org/sites/default/files/English_Analysis_of_Funds_Collected_and_Expenditure_Incurred_by_Political_Parties.pdf",
+  "title": "Analysis of Funds Collected and Expenditure Incurred by Political Parties, LS and Assemblies of AP, Arunachal, Odisha, Sikkim 2024",
+  "publisher": "ADR (report dated 20 Jun 2025)",
+  "type": "research",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS5-009",
+   "WS5-010",
+   "WS5-011",
+   "WS5-012",
+   "WS5-013",
+   "WS5-014",
+   "WS5-016",
+   "WS5-045",
+   "WS5-013v"
+  ]
+ },
+ {
+  "sid": "Sded3b0",
+  "url": "https://ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees",
+  "title": "Trade Marks - Forms and Official Fees (IP India)",
+  "publisher": "Office of the Controller General of Patents, Designs and Trade Marks",
+  "type": "official",
+  "domain": "ipindia.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-418"
+  ]
+ },
+ {
+  "sid": "Se3366d",
+  "url": "https://www.newslaundry.com/2017/03/17/how-bjps-it-cell-waged-war-and-won-in-up",
+  "title": "How BJP's IT Cell waged war and won in UP",
+  "publisher": "Newslaundry",
+  "type": "news",
+  "domain": "newslaundry.com",
+  "trust_tier": "C",
+  "trust_reason": "The skeptic wins on the claim at hand: 'reportedly 9 lakh members' is an unverified secondhand figure, and Newslaundry is not in the rubric's B list.",
+  "trust_condition": "B for its own documented investigative reports; C for relayed figures and opinion shows.",
+  "facts": [
+   "WS11-029"
+  ]
+ },
+ {
+  "sid": "Se68b8e",
+  "url": "https://www.thenewsminute.com/video/yen-endra-kelvi/the-big-fat-telangana-election-kcr-revanth-reddy-bjp-congress-rahul-modi",
+  "title": "The big fat Telangana election (Yen Endra Kelvi)",
+  "publisher": "The News Minute, 2 Dec 2023",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS5-024"
+  ]
+ },
+ {
+  "sid": "Se7d882",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
+  "title": "Code on Social Security 2020 explainer (PIB, 22 Nov 2025) and S.O. 3582(E) (Gazette, 1 Jul 2026)",
+  "publisher": "PIB Ministry of Labour and Employment; e-Gazette",
+  "type": "official",
+  "domain": "static.pib.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official government file host for published PDFs; verify gazetted text on egazette when only a summary is hosted.",
+  "trust_condition": "A for hosted official documents; confirm against e-Gazette for binding text.",
+  "facts": [
+   "WS9-414"
+  ]
+ },
+ {
+  "sid": "Se8853a",
+  "url": "https://www.businesstoday.in/personal-finance/tax/story/income-tax-act-2025-comes-into-force-from-april-1-marks-major-tax-reform-cbdt-523616-2026-04-01",
+  "title": "Income Tax Act 2025 comes into force from April 1 (1 Apr 2026)",
+  "publisher": "Business Today",
+  "type": "news",
+  "domain": "businesstoday.in",
+  "trust_tier": "B",
+  "trust_reason": "Major India Today Group outlet with editorial standards; CMS-sourced figures are traceable.",
+  "trust_condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
+  "facts": [
+   "WS2-027"
+  ]
+ },
+ {
+  "sid": "Se974ab",
+  "url": "http://www.adrindia.org/sites/default/files/ECI_compendium_2014_on_election_expenditure.pdf",
+  "title": "ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR copy",
+  "publisher": "Election Commission of India (hosted by ADR)",
+  "type": "official",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS9-403",
+   "WS9-406",
+   "WS9-407"
+  ]
+ },
+ {
+  "sid": "Seaef99",
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/jagan-calls-upon-party-leaders-to-strengthen-party-organisational-framework-1830883",
+  "title": "Jagan calls upon party leaders to strengthen party organisational framework",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS4-016"
+  ]
+ },
+ {
+  "sid": "Seb384b",
+  "url": "https://www.youtube.com/watch?v=t3BZwYU7-_c",
+  "title": "Public Reaction on AP Next CM 2029",
+  "publisher": "Think Andhra",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-007"
+  ]
+ },
+ {
+  "sid": "Seb6916",
+  "url": "https://www.ambitionbox.com/profile/graphic-designer-salary",
+  "title": "Graphic Designer salaries in India (Updated 2026)",
+  "publisher": "AmbitionBox",
+  "type": "research",
+  "domain": "ambitionbox.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric names it explicitly for salary bands, and both sides agree it is valid only for indicative ranges because the data is self-reported.",
+  "trust_condition": "Salary bands only; not precise per-employer figures.",
+  "facts": [
+   "WS4-034"
+  ]
+ },
+ {
+  "sid": "Seb8e84",
+  "url": "https://www.thehansindia.com/live-updates/ghmc-election-results-2020-live-updates-counting-of-votes-for-the-greater-hyderabad-polls-result-today-660014",
+  "title": "GHMC Election Results 2020 (Hans India live) via search",
+  "publisher": "The Hans India",
+  "type": "news",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS3-041"
+  ]
+ },
+ {
+  "sid": "Sebcd66",
+  "url": "https://www.deccanherald.com/elections/india/elections-ap-poll-violations-3050145",
+  "title": "More than 11,000 poll-related seizure FIRs registered in Andhra Pradesh",
+  "publisher": "Deccan Herald (PTI)",
+  "type": "news",
+  "domain": "deccanherald.com",
+  "trust_tier": "B",
+  "trust_reason": "Both sides agree it is an established daily with editorial standards, and that its analyst-view pieces are opinion.",
+  "trust_condition": "B for news and PTI reports; C for analyst-view and opinion pieces.",
+  "facts": [
+   "WS7-015"
+  ]
+ },
+ {
+  "sid": "Seca333",
+  "url": "https://www.aljazeera.com/features/2024/4/19/can-sunil-kanugolu-bring-indias-modi-down-10-years-after-helping-him-win",
+  "title": "Can Sunil Kanugolu bring India's Modi down?",
+  "publisher": "Al Jazeera",
+  "type": "news",
+  "domain": "aljazeera.com",
+  "trust_tier": "B",
+  "trust_reason": "Rubric-equivalent major international outlet with editorial standards, but market-size claims are interviewee estimates.",
+  "trust_condition": "B for news, C for Indian consultancy market-size/headcount estimates.",
+  "facts": [
+   "WS4-029"
+  ]
+ },
+ {
+  "sid": "Sed4b1e",
+  "url": "https://telanganatoday.com/bjp-spent-whopping-rs-1737-68-cr-for-lok-sabha-elections-reveals-report",
+  "title": "BJP spent whopping Rs 1,737.68 cr for Lok Sabha elections, reveals report",
+  "publisher": "Telangana Today (PTI), 31 Jan 2025",
+  "type": "news",
+  "domain": "telanganatoday.com",
+  "trust_tier": "C",
+  "trust_reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+  "trust_condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+  "facts": [
+   "WS5-015"
+  ]
+ },
+ {
+  "sid": "Sedfe33",
+  "url": "https://rgupta.substack.com/p/how-to-remake-a-political-party",
+  "title": "How to Remake a Political Party",
+  "publisher": "Substack (Ruchi Gupta)",
+  "type": "news",
+  "domain": "rgupta.substack.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a single-author Substack, so attributed opinion only.",
+  "trust_condition": "Signal only; never evidence for factual claims.",
+  "facts": [
+   "WS12-001"
+  ]
+ },
+ {
+  "sid": "See0853",
+  "url": "https://www.freepressjournal.in/analysis/prashant-kishors-bihar-debut-falls-flat-but-its-too-early-to-write-his-political-obituary",
+  "title": "Prashant Kishor's Bihar debut falls flat",
+  "publisher": "Free Press Journal",
+  "type": "news",
+  "domain": "freepressjournal.in",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional, wire-heavy outlet; Jan Suraaj figures should come from ECI results.",
+  "trust_condition": "",
+  "facts": [
+   "WS12-013",
+   "WS12-014"
+  ]
+ },
+ {
+  "sid": "See0f0c",
+  "url": "https://www.businesstoday.in/amp/personal-finance/tax/story/itr-5-itr-7-forms-available-for-online-filing-check-eligibility-deadlines-and-key-details-495146-2025-09-22",
+  "title": "ITR-5, ITR-7 forms available for online filing (22 Sep 2025)",
+  "publisher": "Business Today",
+  "type": "news",
+  "domain": "businesstoday.in",
+  "trust_tier": "B",
+  "trust_reason": "Major India Today Group outlet with editorial standards; CMS-sourced figures are traceable.",
+  "trust_condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
+  "facts": [
+   "WS2-031"
+  ]
+ },
+ {
+  "sid": "Sef68a6",
+  "url": "https://adrindia.org/sites/default/files/Amended_Guidelines_for_Party_registration.pdf",
+  "title": "ECI Guidelines and Application Format for registration under Sec 29A (amended Dec 2019; copy hosted by ADR)",
+  "publisher": "ECI (hosted by ADR)",
+  "type": "official",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS1-010",
+   "WS1-011",
+   "WS1-012",
+   "WS1-013",
+   "WS1-014",
+   "WS1-015",
+   "WS1-016",
+   "WS1-017",
+   "WS1-018",
+   "WS1-019"
+  ]
+ },
+ {
+  "sid": "Sefac1c",
+  "url": "https://thefederal.com/states/south/telangana/andhra-parties-spent-rs-10000-crore-to-bribe-voters-admits-tdp-mp",
+  "title": "Andhra parties spent Rs 10,000 crore to bribe voters, admits TDP MP",
+  "publisher": "The Federal",
+  "type": "news",
+  "domain": "thefederal.com",
+  "trust_tier": "C",
+  "trust_reason": "The advocate wins: it is a young digital outlet that is not in the rubric's B list, and the sample claims are a candidate anecdote and a partisan quote, which are C-grade evidence whatever the outlet.",
+  "trust_condition": "B possible for reports of verifiable documents; attribute politicians' quotes.",
+  "facts": [
+   "WS7-025"
+  ]
+ },
+ {
+  "sid": "Sefd038",
+  "url": "https://www.aljazeera.com/economy/2024/4/27/jobless-tech-savvy-engineers-mbas-are-problem-solvers-of-indian-elections",
+  "title": "Jobless engineers, MBAs: the hidden army of Indian election consultants",
+  "publisher": "Al Jazeera",
+  "type": "news",
+  "domain": "aljazeera.com",
+  "trust_tier": "B",
+  "trust_reason": "Rubric-equivalent major international outlet with editorial standards, but market-size claims are interviewee estimates.",
+  "trust_condition": "B for news, C for Indian consultancy market-size/headcount estimates.",
+  "facts": [
+   "WS4-027",
+   "WS4-028"
+  ]
+ },
+ {
+  "sid": "Sf003c4",
+  "url": "https://scroll.in/latest/1014488/ahead-of-assembly-polls-ec-raises-expenditure-limit-of-candidates",
+  "title": "Ahead of Assembly polls, EC raises expenditure limit of candidates",
+  "publisher": "Scroll.in",
+  "type": "news",
+  "domain": "scroll.in",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it; its CMS citations are secondhand, so CMS should be cited directly for figures.",
+  "trust_condition": "B for news; C for opinion and explainers.",
+  "facts": [
+   "WS5-021v"
+  ]
+ },
+ {
+  "sid": "Sf012ef",
+  "url": "https://etvbharat.com/en/!bharat/eci-recognises-jana-sena-party-reserves-symbol-enn25012202000",
+  "title": "ETV Bharat: ECI recognises Jana Sena Party, reserves symbol",
+  "publisher": "ETV Bharat",
+  "type": "news",
+  "domain": "etvbharat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it C; its Ramoji/Eenadu ownership and perceived pro-TDP tilt mean AP political facts need ECI or SEC confirmation.",
+  "trust_condition": "",
+  "facts": [
+   "WS1-056"
+  ]
+ },
+ {
+  "sid": "Sf0653b",
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/chittoor-losing-candidate-asks-voters-to-return-money-2001627",
+  "title": "Chittoor: Losing candidate asks voters to return money",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS7-045"
+  ]
+ },
+ {
+  "sid": "Sf0b014",
+  "url": "https://www.newsdrum.in/analysis/will-manugode-by-poll-be-the-costliest-election-in-indias-electoral-history",
+  "title": "Will Munugode by-poll be the costliest election in India's electoral history?",
+  "publisher": "NewsDrum",
+  "type": "news",
+  "domain": "newsdrum.in",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a small, ad-funded digital outlet; spending figures it carries are partisan allegations.",
+  "trust_condition": "Use only for 'X alleged Y'.",
+  "facts": [
+   "WS7-029",
+   "WS7-030"
+  ]
+ },
+ {
+  "sid": "Sf16e69",
+  "url": "https://www.thehansindia.com/news/cities/chennai/eci-recognises-tvk-as-state-party-reserves-whistle-symbol-1120535",
+  "title": "The Hans India: ECI recognises TVK as State party",
+  "publisher": "The Hans India",
+  "type": "news",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS1-055"
+  ]
+ },
+ {
+  "sid": "Sf184af",
+  "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59218092025CW145122025_190118.pdf",
+  "title": "Delhi HC, W.P.(C) 14512/2025, 18 Sep 2025 (Indian Inclusive Party v ECI)",
+  "publisher": "Delhi High Court",
+  "type": "legal",
+  "domain": "delhihighcourt.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: an official court site publishing judgments, which are primary legal texts.",
+  "trust_condition": "Only the court's findings are A; pleadings and counsel submissions recorded in orders (e.g. 'ECI says') are party claims, and processing times are dated snapshots.",
+  "facts": [
+   "WS1-022",
+   "WS1-028"
+  ]
+ },
+ {
+  "sid": "Sf19440",
+  "url": "https://telugurise.com/en/telangana-local-body-polls",
+  "title": "Telangana Rural Polls: 5,773 MPTC, 566 ZPTC Seats Await SEC Schedule",
+  "publisher": "Telugurise",
+  "type": "news",
+  "domain": "telugurise.com",
+  "trust_tier": "C",
+  "trust_reason": "Both agree: a small regional site with opaque editorial standards.",
+  "trust_condition": "Pointer only; take MPTC/ZPTC counts from the Telangana SEC.",
+  "facts": [
+   "WS3-046"
+  ]
+ },
+ {
+  "sid": "Sf31b81",
+  "url": "https://www.siasat.com/ts-politicians-spend-%e2%82%b925cr-on-ads-50-of-2018-19-election-2920820/",
+  "title": "Telangana polls: Parties splurge Rs 25 crore on Google, Meta ads",
+  "publisher": "Siasat.com, 27 Nov 2023",
+  "type": "news",
+  "domain": "siasat.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a regional outlet relaying ADR and ECI data, so the underlying ADR or ECI document should be cited instead.",
+  "trust_condition": "",
+  "facts": [
+   "WS5-028"
+  ]
+ },
+ {
+  "sid": "Sf3f45c",
+  "url": "https://deccanherald.com/elections/bihar/bankipur-bypoll-results-prashant-kishor-ends-bjps-31-year-reign-with-stunning-victory-4097549",
+  "title": "Bankipur bypoll: Prashant Kishor ends BJP's 31-year reign",
+  "publisher": "Deccan Herald",
+  "type": "news",
+  "domain": "deccanherald.com",
+  "trust_tier": "B",
+  "trust_reason": "Both sides agree it is an established daily with editorial standards, and that its analyst-view pieces are opinion.",
+  "trust_condition": "B for news and PTI reports; C for analyst-view and opinion pieces.",
+  "facts": [
+   "WS6-043"
+  ]
+ },
+ {
+  "sid": "Sf3fb98",
+  "url": "https://cprindia.org/books/ideology-and-identity-the-changing-party-systems-of-india/",
+  "title": "Ideology and Identity: The Changing Party Systems of India (Chhibber and Verma)",
+  "publisher": "Centre for Policy Research / OUP",
+  "type": "research",
+  "domain": "cprindia.org",
+  "trust_tier": "B",
+  "trust_reason": "Rubric explicitly places established think tanks like CPR at B; cite the underlying OUP scholarship for A-level backing.",
+  "trust_condition": "Cite specific papers; interpretive claims are contested.",
+  "facts": [
+   "WS11-006"
+  ]
+ },
+ {
+  "sid": "Sf41981",
+  "url": "https://thehansindia.com/andhra-pradesh/parties-candidate-in-audit-mode-over-money-spent-for-votes-880670",
+  "title": "Parties, candidate in audit mode over money spent for votes",
+  "publisher": "The Hans India, 25 May 2024",
+  "type": "news",
+  "domain": "thehansindia.com",
+  "trust_tier": "C",
+  "trust_reason": "Both sides rate it a regional daily; reprinted government notices should be cited from the primary APSEC or MA&UD notice, not upgraded through the newspaper.",
+  "trust_condition": "Use as a pointer to official notices.",
+  "facts": [
+   "WS5-027",
+   "WS7-027",
+   "WS7-028"
+  ]
+ },
+ {
+  "sid": "Sf46a45",
+  "url": "https://www.thenewsminute.com/tamil-nadu/vijays-tvk-party-gets-whistle-as-its-symbol-ahead-of-2026-assembly-elections",
+  "title": "The News Minute: Vijay's TVK gets whistle symbol",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS1-054"
+  ]
+ },
+ {
+  "sid": "Sf4c80d",
+  "url": "https://adrindia.org/node/51821",
+  "title": "ADR analysis of AAP donations",
+  "publisher": "Association for Democratic Reforms",
+  "type": "research",
+  "domain": "adrindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+  "trust_condition": "",
+  "facts": [
+   "WS11-028"
+  ]
+ },
+ {
+  "sid": "Sf50f44",
+  "url": "https://labour.telangana.gov.in/ProcedureChecklist.do",
+  "title": "Telangana Labour Dept - Shops and Establishments procedure and fee checklist",
+  "publisher": "Labour Dept, Government of Telangana",
+  "type": "official",
+  "domain": "labour.telangana.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS9-409"
+  ]
+ },
+ {
+  "sid": "Sf53ca0",
+  "url": "https://en.wikipedia.org/wiki/Aam_Aadmi_Party",
+  "title": "Aam Aadmi Party",
+  "publisher": "Wikipedia",
+  "type": "news",
+  "domain": "en.wikipedia.org",
+  "trust_tier": "C",
+  "trust_reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+  "trust_condition": "Pointer only; cite underlying primary source.",
+  "facts": [
+   "WS6-035",
+   "WS6-037",
+   "WS6-038",
+   "WS6-039"
+  ]
+ },
+ {
+  "sid": "Sf5742b",
+  "url": "https://www.eci.gov.in/eci/public/api/document?id=17554",
+  "title": "ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026",
+  "publisher": "Election Commission of India",
+  "type": "official",
+  "domain": "eci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree: ECI is the constitutional regulator and its orders, circulars and the Symbols Order are primary legal text.",
+  "trust_condition": "Only ECI's own orders/notices are A; 'Derived' summaries or interpretations are C and must be cited as interpretation.",
+  "facts": [
+   "WS9-424"
+  ]
+ },
+ {
+  "sid": "Sf793ae",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253528&reg=3&lang=1",
+  "title": "ECI action on unlawful social media content (PIB, 19 Apr 2026)",
+  "publisher": "PIB / Election Commission of India",
+  "type": "official",
+  "domain": "pib.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official Government of India press agency; primary record of what ECI/ministries stated, though selective by nature.",
+  "trust_condition": "Authoritative for what government said, not for independent verification.",
+  "facts": [
+   "WS9-401",
+   "WS9-419"
+  ]
+ },
+ {
+  "sid": "Sfa278c",
+  "url": "https://www.newsonair.gov.in/ec-issues-order-to-regulate-political-advertisements-across-electronic-digital-media",
+  "title": "All India Radio: EC issues order to regulate political advertisements (20 Mar 2026) and print-media pre-certification (6 Apr 2026)",
+  "publisher": "All India Radio / Prasar Bharati (govt broadcaster; second source to ECI order)",
+  "type": "news",
+  "domain": "newsonair.gov.in",
+  "trust_tier": "B",
+  "trust_reason": "Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing authority, so cite the ECI/PIB original for A-level backing.",
+  "trust_condition": "B when relaying official orders; corroboration only for non-official reporting.",
+  "facts": [
+   "WS9-325"
+  ]
+ },
+ {
+  "sid": "Sfacf41",
+  "url": "https://sec.ap.gov.in/LatestUpdates",
+  "title": "AP SEC Latest Updates (symbol notification 12 Nov 2026)",
+  "publisher": "AP State Election Commission",
+  "type": "official",
+  "domain": "sec.ap.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Both agree: a constitutional State Election Commission (Art. 243K) and the primary source for AP local-body notifications.",
+  "trust_condition": "Announced schedules are not outcomes; check for later amendments or court-ordered revisions.",
+  "facts": [
+   "WS3-053",
+   "WS3-054"
+  ]
+ },
+ {
+  "sid": "Sfc3873",
+  "url": "https://electionsofindia.org/party/lsp/vidhan-sabha/andhra-pradesh/2009/",
+  "title": "LSP in Andhra Pradesh 2009 - electionsofindia.org",
+  "publisher": "electionsofindia.org",
+  "type": "research",
+  "domain": "electionsofindia.org",
+  "trust_tier": "C",
+  "trust_reason": "Both sides agree it is a private aggregator of unclear ownership that may contain transcription errors, so ECI statistical reports or TCPD should be used.",
+  "trust_condition": "",
+  "facts": [
+   "WS6-028"
+  ]
+ },
+ {
+  "sid": "Sfc49f2",
+  "url": "https://www.youtube.com/watch?v=bZ8tXn0-6h4",
+  "title": "YCP Leaders First Reaction on Vijay Sai Reddy New Party",
+  "publisher": "Yuva Galam",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-016"
+  ]
+ },
+ {
+  "sid": "Sfd0ecb",
+  "url": "https://www.youtube.com/watch?v=tF49BLSf-lQ",
+  "title": "Will a Third Party Get a Chance in AP Apart From YSRCP and TDP?",
+  "publisher": "Greatandhra Politics",
+  "type": "social",
+  "domain": "youtube.com",
+  "trust_tier": "C",
+  "trust_reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+  "trust_condition": "Signal only; corroborate with text sources.",
+  "facts": [
+   "WS8-005"
+  ]
+ },
+ {
+  "sid": "Sfd2462",
+  "url": "https://www.thehindu.com/news/national/telangana/mlc-teenmar-mallanna-launches-new-political-party/article70062298.ece",
+  "title": "MLC Teenmar Mallanna launches new political party",
+  "publisher": "The Hindu",
+  "type": "news",
+  "domain": "thehindu.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it, and it has a readers' editor and a corrections policy; both sides demote opinion to C.",
+  "trust_condition": "B for news; C for opinion and editorials.",
+  "facts": [
+   "WS6-054"
+  ]
+ },
+ {
+  "sid": "Sfefb2e",
+  "url": "https://ceotelangana.nic.in/Reports and Accounts statements of State Level Political Parties/Reorts and Accounts of political parties.html",
+  "title": "CEO Telangana - Reports and Accounts of unrecognised political parties",
+  "publisher": "Chief Electoral Officer, Telangana",
+  "type": "official",
+  "domain": "ceotelangana.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
+  "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
+  "facts": [
+   "WS2-042"
+  ]
+ }
+]

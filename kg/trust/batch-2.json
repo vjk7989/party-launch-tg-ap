@@ -1,0 +1,305 @@
+[
+  {
+    "domain": "adrindia.org",
+    "tier": "A",
+    "reason": "Non-partisan research org compiling ECI-filed affidavits and party filings with transparent sourcing; both debaters agree.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "en.wikipedia.org",
+    "tier": "C",
+    "reason": "Open-edit tertiary encyclopedia; both agree it is orientation only and the cited ECI/Delimitation sources must be used.",
+    "condition": "Pointer only; cite underlying primary source.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "youtube.com",
+    "tier": "C",
+    "reason": "Platform not publisher; uploader-dependent and often party-aligned, so signal for sentiment only, never numbers.",
+    "condition": "Signal only; corroborate with text sources.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "pib.gov.in",
+    "tier": "A",
+    "reason": "Official Government of India press agency; primary record of what ECI/ministries stated, though selective by nature.",
+    "condition": "Authoritative for what government said, not for independent verification.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "newsonair.gov.in",
+    "tier": "B",
+    "reason": "Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing authority, so cite the ECI/PIB original for A-level backing.",
+    "condition": "B when relaying official orders; corroboration only for non-official reporting.",
+    "advocate_tier": "A",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "businesstoday.in",
+    "tier": "B",
+    "reason": "Major India Today Group outlet with editorial standards; CMS-sourced figures are traceable.",
+    "condition": "B for news reports, C for interpretive analysis/opinion on party-building.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "telanganatoday.com",
+    "tier": "C",
+    "reason": "Regional daily with perceived BRS-aligned ownership; own political reporting needs corroboration.",
+    "condition": "B for PTI-credited wire copy; avoid for BRS-sensitive claims.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "thesouthfirst.com",
+    "tier": "C",
+    "reason": "Small regional digital outlet not named in the rubric; data-led pieces are only as good as the ECI/SBI/CEO disclosures they cite.",
+    "condition": "Usable when it cites official data; verify against CEO/SEC documents.",
+    "advocate_tier": "C",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "timesofindia.indiatimes.com",
+    "tier": "B",
+    "reason": "Rubric-named national daily with corrections practice; party-supplied membership numbers must be attributed.",
+    "condition": "B for news reports, C for opinion, blogs and Brand Connect/advertorials.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "cambridge.org",
+    "tier": "A",
+    "reason": "University press with peer-reviewed scholarship; cite as scholarly findings on patterns, not facts.",
+    "condition": "Scholarly arguments; check case base and date.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "keka.com",
+    "tier": "C",
+    "reason": "HR software vendor marketing explainer; verify against Telangana labour department or Act text.",
+    "condition": "Pointer only.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "static.pib.gov.in",
+    "tier": "A",
+    "reason": "Official government file host for published PDFs; verify gazetted text on egazette when only a summary is hosted.",
+    "condition": "A for hosted official documents; confirm against e-Gazette for binding text.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "swarajyamag.com",
+    "tier": "C",
+    "reason": "Openly right-leaning opinion magazine; its factual items only restate ECI notifications, which should be cited instead.",
+    "condition": "Restatements of official notifications only; not for contested claims.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "tribuneindia.com",
+    "tier": "B",
+    "reason": "Established trust-owned newspaper with editorial standards; RUPP figures trace to ECI press notes.",
+    "condition": "B for news, C for opinion; prefer ECI press note for exact counts.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "prsindia.org",
+    "tier": "A",
+    "reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+    "condition": "Use India Code/ECI for binding text.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "aljazeera.com",
+    "tier": "B",
+    "reason": "Rubric-equivalent major international outlet with editorial standards, but market-size claims are interviewee estimates.",
+    "condition": "B for news, C for Indian consultancy market-size/headcount estimates.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "scconline.com",
+    "tier": "B",
+    "reason": "Established legal publisher (EBC) with editorial legal reporting; secondary to ECI for guideline text.",
+    "condition": "B for editorial legal reporting; C when merely mirroring statute or ECI text.",
+    "advocate_tier": "B",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "tollbit.theregister.com",
+    "tier": "C",
+    "reason": "Not fabricated content (so not X), but a machine-licensing proxy of The Register relaying secondhand WEF data; cite the WEF report directly.",
+    "condition": "Replace with WEF Future of Jobs 2025 or theregister.com URL.",
+    "advocate_tier": "C",
+    "skeptic_tier": "X"
+  },
+  {
+    "domain": "thewire.in",
+    "tier": "B",
+    "reason": "Non-profit investigative outlet with editorial standards, but known slant and the 2022 Meta retraction require corroboration on contested claims.",
+    "condition": "B for reports, C for opinion; cross-check with ECI contribution reports.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "academic.oup.com",
+    "tier": "A",
+    "reason": "Peer-reviewed university press; findings may come from non-Indian case sets.",
+    "condition": "Scholarly arguments for patterns, not specific Indian facts.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "eztax.in",
+    "tier": "C",
+    "reason": "Commercial tax vendor mirroring Act text with lag risk; confirm against incometaxindia.gov.in or India Code.",
+    "condition": "Pointer only.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "news18.com",
+    "tier": "B",
+    "reason": "Network18 national outlet with editorial standards; ownership alignment means contested political claims need corroboration.",
+    "condition": "B for straight news, C for opinion/debate; check poll counts with SEC.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "theweek.in",
+    "tier": "B",
+    "reason": "Malayala Manorama magazine with editorial standards; researcher cost estimates are anecdotal and dated.",
+    "condition": "B for reported news, C for 'researcher estimate' figures.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "indiavotes.com",
+    "tier": "C",
+    "reason": "Skeptic wins: private derivative database whose About page names no data source or ABC-India provenance, so it is an aggregator.",
+    "condition": "Pointer; verify against ECI statistical reports or TCPD LokDhaba.",
+    "advocate_tier": "B",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "oneindia.com",
+    "tier": "C",
+    "reason": "Aggregation-heavy SEO portal with thin verification; second source only.",
+    "condition": "Second source for checkable claims.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "ceoassam.nic.in",
+    "tier": "A",
+    "reason": "Official state CEO government site hosting ECI rules; prefer eci.gov.in original.",
+    "condition": "Check against current ECI version.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "cprindia.org",
+    "tier": "B",
+    "reason": "Rubric explicitly places established think tanks like CPR at B; cite the underlying OUP scholarship for A-level backing.",
+    "condition": "Cite specific papers; interpretive claims are contested.",
+    "advocate_tier": "B",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "wikipedia.com",
+    "tier": "C",
+    "reason": "Wikipedia redirect with the same open-edit and BLP risks; cite the referenced news sources.",
+    "condition": "Pointer only.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "conference.nber.org",
+    "tier": "A",
+    "reason": "Established non-partisan research org, but working papers are pre-peer-review; treat as preliminary.",
+    "condition": "Prefer published journal version; label as working paper.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "doi.org",
+    "tier": "A",
+    "reason": "Persistent-identifier resolver whose target is a peer-reviewed SAGE article; tier follows the resolved publisher.",
+    "condition": "Tier follows resolved publisher; findings are correlational.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "www2.osce.org",
+    "tier": "A",
+    "reason": "Intergovernmental election-observation body's official guidelines; normative benchmark, not Indian law.",
+    "condition": "Benchmark only; not binding Indian legal source.",
+    "advocate_tier": "A",
+    "skeptic_tier": "A"
+  },
+  {
+    "domain": "influenceindustry.org",
+    "tier": "B",
+    "reason": "Tactical Tech research project with documented sourcing but a critical stance; I-PAC claims rest on interviews.",
+    "condition": "Attribute and corroborate contested practice claims.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "scobserver.in",
+    "tier": "B",
+    "reason": "High-quality non-profit legal journalism but a secondary summary; cite the SC judgment for operative text.",
+    "condition": "Cite sci.gov.in judgment as A for operative holdings.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "hyderabadmail.com",
+    "tier": "C",
+    "reason": "Small local outlet with little ownership/editorial transparency; confirm GHMC split via government order.",
+    "condition": "Pointer only.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "ptinews.com",
+    "tier": "B",
+    "reason": "Rubric-named national wire agency; the item relays a CMS chair's non-audited estimate.",
+    "condition": "Cite as CMS estimate; prefer CMS report.",
+    "advocate_tier": "B",
+    "skeptic_tier": "B"
+  },
+  {
+    "domain": "elections.in",
+    "tier": "C",
+    "reason": "Opaque private ad-driven aggregator mirroring ECI results.",
+    "condition": "Pointer; verify with ECI Form 20/TCPD.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "news9live.com",
+    "tier": "C",
+    "reason": "Click-oriented TV9 digital arm relaying CEO figures secondhand.",
+    "condition": "Secondary for quotes; prefer CEO Telangana press notes.",
+    "advocate_tier": "C",
+    "skeptic_tier": "C"
+  },
+  {
+    "domain": "greatandhra.com",
+    "tier": "C",
+    "reason": "Skeptic wins narrowly: a long-running, self-labelled opinion portal with partisan lean fits C 'attributed opinion' rather than X content-farm/fabrication.",
+    "condition": "Attributed opinion only; never for factual claims.",
+    "advocate_tier": "X",
+    "skeptic_tier": "C"
+  }
+]

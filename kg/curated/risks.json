@@ -1,0 +1,15 @@
+{
+ "laws": [
+  {"id":"law:rp-act-123","act":"Representation of the People Act 1951","section":"s.123","summary":"Corrupt practices: bribery (1), hiring vehicles for electors (5), expenditure in breach of s.77 (6), booth capturing (8)","in_force_from":"1951","fact_ids":["WS7-034","WS7-035"]},
+  {"id":"law:rp-act-10a","act":"Representation of the People Act 1951","section":"s.10A","summary":"ECI may disqualify for 3 years a person who failed to lodge the election expense account","in_force_from":"","fact_ids":["WS7-037"]},
+  {"id":"law:rp-act-8","act":"Representation of the People Act 1951","section":"s.8(1)","summary":"Conviction for election offences disqualifies; 6 years from conviction, or until 6 years after release from jail","in_force_from":"","fact_ids":["WS7-038"]},
+  {"id":"law:bns-170","act":"Bharatiya Nyaya Sanhita 2023","section":"s.170(1)","summary":"Bribery covers giving and accepting gratification for exercising an electoral right","in_force_from":"2024","fact_ids":["WS7-040","WS7-042"]},
+  {"id":"law:bns-173","act":"Bharatiya Nyaya Sanhita 2023","section":"s.173","summary":"Bribery (ex-IPC 171E): up to 1 year imprisonment, or fine, or both; treating: fine only","in_force_from":"2024","fact_ids":["WS7-040","WS7-041"]}
+ ],
+ "risks": [
+  {"id":"risk:corrupt-practice","label":"Corrupt practice (bribery, vehicles for electors, over-cap spending)","description":"Cash or gifts for votes, hiring vehicles to carry electors, or spending beyond the s.77 account are corrupt practices under s.123","law_ids":["law:rp-act-123"],"penalty":{"text":"Election can be set aside and the candidate disqualified","severity":"disqualification"},"fact_ids":["WS7-034","WS7-035"]},
+  {"id":"risk:expense-account","label":"Failure to lodge the election expense account","description":"A candidate who does not file the account in time without good reason can be disqualified","law_ids":["law:rp-act-10a"],"penalty":{"text":"3-year disqualification under s.10A","severity":"disqualification"},"fact_ids":["WS7-037"]},
+  {"id":"risk:conviction","label":"Conviction for election offences","description":"Bribery and undue influence convictions carry disqualification even for fine-only sentences","law_ids":["law:rp-act-8"],"penalty":{"text":"6 years from conviction, or until 6 years after release","severity":"disqualification"},"fact_ids":["WS7-038"]},
+  {"id":"risk:bribery-bns","label":"Bribery of voters (BNS ss.170, 173)","description":"Giving and accepting gratification for an electoral right is an offence; BNS Chapter IX replaced IPC 171A-171I","law_ids":["law:bns-170","law:bns-173"],"penalty":{"text":"Up to 1 year imprisonment, or fine, or both","severity":"criminal"},"fact_ids":["WS7-040","WS7-041","WS7-042"]}
+ ]
+}

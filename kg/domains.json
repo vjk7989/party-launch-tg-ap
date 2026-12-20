@@ -1,0 +1,1600 @@
+[
+ {
+  "domain": "ceotelangana.nic.in",
+  "facts": 44,
+  "types": [
+   "legal",
+   "official"
+  ],
+  "publishers": [
+   "CEO Telangana",
+   "CEO Telangana / media",
+   "CEO Telangana hosting ECI proforma"
+  ],
+  "sample_claims": [
+   "Sec 29A(1): any association of citizens calling itself a political party and wan",
+   "Time limit to apply for a newly formed party under Sec 29A(2)(b)"
+  ]
+ },
+ {
+  "domain": "adrindia.org",
+  "facts": 42,
+  "types": [
+   "official",
+   "research"
+  ],
+  "publishers": [
+   "ADR",
+   "ADR (27 May 2026)",
+   "ADR (report dated 20 Jun 2025)"
+  ],
+  "sample_claims": [
+   "Application fee: non-refundable processing fee by demand draft",
+   "Minimum members for whom electoral-roll extracts or EPIC copies must be filed, w"
+  ]
+ },
+ {
+  "domain": "eci.gov.in",
+  "facts": 34,
+  "types": [
+   "official",
+   "research"
+  ],
+  "publishers": [
+   "Derived",
+   "Derived (ECI)",
+   "Election Commission of India"
+  ],
+  "sample_claims": [
+   "Latest ECI registration guideline/application format listed on ECI site: 'Amende",
+   "ECI cannot deregister a party under RP Act (no express power); can derecognise u"
+  ]
+ },
+ {
+  "domain": "arxiv.org",
+  "facts": 34,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Microsoft Research (arXiv)"
+  ],
+  "sample_claims": [
+   "Microsoft Research AI applicability: top SOC minor groups",
+   "Microsoft Research AI applicability: lowest groups"
+  ]
+ },
+ {
+  "domain": "en.wikipedia.org",
+  "facts": 34,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Wikipedia"
+  ],
+  "sample_claims": [
+   "MCC takes effect on announcement of election schedule and stays until process en",
+   "Telangana Lok Sabha reserved seats (3 SC, 2 ST)"
+  ]
+ },
+ {
+  "domain": "ceodelhi.gov.in",
+  "facts": 24,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "CEO Delhi",
+   "CEO Delhi / ECI",
+   "CEO Delhi hosting ECI training deck"
+  ],
+  "sample_claims": [
+   "Para 10B common symbol: RUPP must contest at least 5% of Assembly seats (min 3 w",
+   "Para 10B: Telangana (119 ACs) threshold for common symbol"
+  ]
+ },
+ {
+  "domain": "ambitionbox.com",
+  "facts": 24,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "AmbitionBox",
+   "AmbitionBox (proxy)"
+  ],
+  "sample_claims": [
+   "Social Media Manager salary, India (AmbitionBox)",
+   "Data Analyst salary, India (AmbitionBox)"
+  ]
+ },
+ {
+  "domain": "youtube.com",
+  "facts": 24,
+  "types": [
+   "social"
+  ],
+  "publishers": [
+   "360 trolls",
+   "ABN Telugu",
+   "Achala Digital"
+  ],
+  "sample_claims": [
+   "[cash-for-vote cynicism] Cash-for-vote cynicism: TV report on reported Rs 60,000",
+   "[cash-for-vote cynicism] Cash-for-vote cynicism: CNN-News18 Reporters Project on"
+  ]
+ },
+ {
+  "domain": "carnegieendowment.org",
+  "facts": 19,
+  "types": [
+   "news",
+   "research"
+  ],
+  "publishers": [
+   "Carnegie Endowment"
+  ],
+  "sample_claims": [
+   "LESSON: Election costs rank India among the most expensive democracies",
+   "LESSON: Illicit gifts are not the main driver of campaign cost; worker and crowd"
+  ]
+ },
+ {
+  "domain": "deccanherald.com",
+  "facts": 19,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Deccan Herald",
+   "Deccan Herald (PTI)"
+  ],
+  "sample_claims": [
+   "Why PRP underperformed (analyst view)",
+   "Sharmila as AP Congress chief: Kadapa LS 2024"
+  ]
+ },
+ {
+  "domain": "pib.gov.in",
+  "facts": 15,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "PIB / ECI",
+   "PIB Ministry of Labour"
+  ],
+  "sample_claims": [
+   "Andhra Pradesh seizures 1 Mar-18 May 2024 (ESMS): cash 85.32, liquor 43.17, drug",
+   "Telangana seizures 1 Mar-18 May 2024 (ESMS): cash 114.41, liquor 76.26, drugs 29"
+  ]
+ },
+ {
+  "domain": "ilo.org",
+  "facts": 13,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "ILO"
+  ],
+  "sample_claims": [
+   "Share of global workers in an occupation with some GenAI exposure (ILO 2025)",
+   "Share of global employment in highest GenAI exposure category (Gradient 4), ILO "
+  ]
+ },
+ {
+  "domain": "thehansindia.com",
+  "facts": 12,
+  "types": [
+   "news",
+   "official"
+  ],
+  "publishers": [
+   "Government of Telangana MA&UD via Hans I",
+   "The Hans India",
+   "The Hans India (opinion)"
+  ],
+  "sample_claims": [
+   "Precedent: TVK recognised as State party after first election: 108 seats, 34.92%",
+   "AP local body spending caps 2026 (APSEC notifications 566/567/SEC-B1/2026): ward"
+  ]
+ },
+ {
+  "domain": "newsonair.gov.in",
+  "facts": 12,
+  "types": [
+   "news",
+   "official"
+  ],
+  "publishers": [
+   "All India Radio",
+   "All India Radio (newsonair)",
+   "All India Radio / PIB report of ECI orde"
+  ],
+  "sample_claims": [
+   "ECI advisory on AI/synthetic campaign content (Bihar polls)",
+   "Kavitha party launch (second source, official broadcaster)"
+  ]
+ },
+ {
+  "domain": "thenewsminute.com",
+  "facts": 11,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Derived from The News Minute",
+   "The News Minute",
+   "The News Minute, 16 Nov 2019"
+  ],
+  "sample_claims": [
+   "Common-symbol application window example: ECI circular for Assam allowed 10B app",
+   "LESSON: Jana Sena's fan base did not translate into an organisation across 175 c"
+  ]
+ },
+ {
+  "domain": "siasat.com",
+  "facts": 10,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Siasat",
+   "Siasat Daily",
+   "Siasat.com, 27 Nov 2023"
+  ],
+  "sample_claims": [
+   "AP and Telangana share of the 474 delisted: 17 AP + 9 TG = 26 (Lok Satta Party a",
+   "ADR (Oct 2026): 123 of 169 unrecognised parties in TG+AP (72%) had neither audit"
+  ]
+ },
+ {
+  "domain": "businesstoday.in",
+  "facts": 10,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Business Today",
+   "Business Today (citing CMS)",
+   "Business Today, 30 Sep 2025"
+  ],
+  "sample_claims": [
+   "Jan Suraaj drew a blank in Bihar 2025: heavy messaging, little ground organisati",
+   "TVK reportedly built booth-level structures via fan clubs and welfare networks f"
+  ]
+ },
+ {
+  "domain": "delhihighcourt.nic.in",
+  "facts": 9,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "Delhi High Court"
+  ],
+  "sample_claims": [
+   "ECI says 30-day public-notice period is relaxed to 7 days only if elections have",
+   "Observed processing time: party applied 29 Apr 2025; by 17 Oct 2025 ECI was stil"
+  ]
+ },
+ {
+  "domain": "thehindu.com",
+  "facts": 9,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "The Hindu",
+   "The Hindu, 15 Jul 2024"
+  ],
+  "sample_claims": [
+   "Remaining after phase 2: 6 national, 67 state, 2,046 registered unrecognised par",
+   "AP urban local bodies in 2026: 17 municipal corporations + 106 municipalities/na"
+  ]
+ },
+ {
+  "domain": "telanganatoday.com",
+  "facts": 9,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Telangana Today",
+   "Telangana Today (PTI), 31 Jan 2025",
+   "Telangana Today, 22 Aug 2023"
+  ],
+  "sample_claims": [
+   "Earlier (Oct 2020) limits for Telangana: Lok Sabha Rs 77 lakh, Assembly Rs 30.8 ",
+   "ECI proposal (Sept 2022): cut disclosure threshold to Rs 2,000, cap cash donatio"
+  ]
+ },
+ {
+  "domain": "casemine.com",
+  "facts": 9,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "Casemine",
+   "Casemine (republished statute)",
+   "Derived"
+  ],
+  "sample_claims": [
+   "Para 6A(i): State party if >=6% of valid votes in last Assembly election AND >=2",
+   "Para 6A(ii): >=6% of valid votes in last LS election from the State AND >=1 LS m"
+  ]
+ },
+ {
+  "domain": "incometaxindia.gov.in",
+  "facts": 8,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "Income Tax Department",
+   "Income Tax Dept"
+  ],
+  "sample_claims": [
+   "Tax exemption for party income (house property, other sources, capital gains, vo",
+   "Cash donation limit to a party: no donation above Rs 2,000 except by account-pay"
+  ]
+ },
+ {
+  "domain": "thesouthfirst.com",
+  "facts": 7,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "South First, 15 Mar 2024 (SBI data via E",
+   "The South First"
+  ],
+  "sample_claims": [
+   "Andhra Pradesh final electoral roll after SIR",
+   "AP: 659 mandal praja parishads and 28 zilla praja parishads (indirect elections "
+  ]
+ },
+ {
+  "domain": "outlookindia.com",
+  "facts": 6,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Outlook India"
+  ],
+  "sample_claims": [
+   "India 2024 elections: AI voice-call price quoted by a vendor",
+   "Reported AI voice-clone calls before 2024 polls (not verified on opened page)"
+  ]
+ },
+ {
+  "domain": "deccanchronicle.com",
+  "facts": 6,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Deccan Chronicle"
+  ],
+  "sample_claims": [
+   "Telangana local body spending caps (TSEC, Oct 2025): ZPTC Rs 4 lakh; MPTC Rs 1.5",
+   "Telangana Lok Sabha candidate expenditure ceiling Rs 95 lakh (second source)"
+  ]
+ },
+ {
+  "domain": "timesofindia.indiatimes.com",
+  "facts": 6,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "The Times of India",
+   "The Times of India (plus two others)",
+   "Times of India"
+  ],
+  "sample_claims": [
+   "TDP membership enrolled in 2024-25 drive",
+   "TDP household-level unit: Kutumba Sadhikara Saradhi"
+  ]
+ },
+ {
+  "domain": "indiacode.ecourtsindia.com",
+  "facts": 6,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "India Code mirror (ecourtsindia)"
+  ],
+  "sample_claims": [
+   "RP Act s.123(1) defines bribery as corrupt practice; \"gratification\" not restric",
+   "RP Act s.123(6): incurring or authorising expenditure in breach of s.77 is a cor"
+  ]
+ },
+ {
+  "domain": "indiankanoon.org",
+  "facts": 5,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "Indian Kanoon (unofficial copy of ECI or"
+  ],
+  "sample_claims": [
+   "Para 6A: State party recognition conditions (any one): (i) 6% valid votes in Ass",
+   "Para 6B: National party: 6% in 4+ States and 4 LS MPs; or 2% of LS seats from 3+"
+  ]
+ },
+ {
+  "domain": "cambridge.org",
+  "facts": 5,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Cambridge University Press"
+  ],
+  "sample_claims": [
+   "LESSON: Clientelism makes national party-building costly, so state-rooted partie",
+   "LESSON: National coalition government helps regional parties persist"
+  ]
+ },
+ {
+  "domain": "indianexpress.com",
+  "facts": 5,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "The Indian Express"
+  ],
+  "sample_claims": [
+   "Telangana municipal 2026 results: INC 1,537 wards, BRS 781, BJP 335",
+   "Telangana gram panchayat polls are NOT held on party symbols (parties back candi"
+  ]
+ },
+ {
+  "domain": "ceopuducherry.py.gov.in",
+  "facts": 5,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "CEO Puducherry"
+  ],
+  "sample_claims": [
+   "ITEM: Form 26 affidavit (assets, cases, education, social media accounts)",
+   "Legal basis: Form 26 affidavit (assets, cases, education, social media accounts)"
+  ]
+ },
+ {
+  "domain": "keka.com",
+  "facts": 5,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Keka (HR software vendor)"
+  ],
+  "sample_claims": [
+   "ITEM: Shops and Establishments registration - Telangana (party office)",
+   "Legal basis: Shops and Establishments registration - Telangana (party office)"
+  ]
+ },
+ {
+  "domain": "calcguru.in",
+  "facts": 5,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "CalcGuru"
+  ],
+  "sample_claims": [
+   "ITEM: Shops and Establishments registration - Andhra Pradesh (party office)",
+   "Legal basis: Shops and Establishments registration - Andhra Pradesh (party offic"
+  ]
+ },
+ {
+  "domain": "zoho.com",
+  "facts": 5,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Zoho"
+  ],
+  "sample_claims": [
+   "ITEM: Professional tax registration and deduction (TG/AP)",
+   "Legal basis: Professional tax registration and deduction (TG/AP)"
+  ]
+ },
+ {
+  "domain": "static.pib.gov.in",
+  "facts": 5,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "PIB"
+  ],
+  "sample_claims": [
+   "ITEM: DPDP Act 2023 + Rules 2025 for member/voter data",
+   "Legal basis: DPDP Act 2023 + Rules 2025 for member/voter data"
+  ]
+ },
+ {
+  "domain": "anthropic.com",
+  "facts": 4,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Anthropic"
+  ],
+  "sample_claims": [
+   "Anthropic Economic Index: augmentation vs automation share on Claude.ai (Nov 202",
+   "Anthropic Economic Index: automation share on 1P API"
+  ]
+ },
+ {
+  "domain": "theprint.in",
+  "facts": 4,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "ThePrint",
+   "ThePrint (PTI)"
+  ],
+  "sample_claims": [
+   "LESSON: AAP crowdfunding fell sharply later",
+   "Jan Suraaj declared income 2024-25 (ADR analysis)"
+  ]
+ },
+ {
+  "domain": "swarajyamag.com",
+  "facts": 4,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Swarajya"
+  ],
+  "sample_claims": [
+   "Max election expenditure per candidate, Assembly constituency, Andhra Pradesh",
+   "Max election expenditure per candidate, Lok Sabha constituency, Telangana"
+  ]
+ },
+ {
+  "domain": "lokniti.org",
+  "facts": 4,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Lokniti-CSDS"
+  ],
+  "sample_claims": [
+   "PRP seats contested in 2009 AP Assembly election (united AP, 294 seats)",
+   "PRP seats won in 2009 (united AP)"
+  ]
+ },
+ {
+  "domain": "electionsofindia.org",
+  "facts": 4,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "electionsofindia.org"
+  ],
+  "sample_claims": [
+   "TRS 2014 result in Telangana (first election in new state)",
+   "YSRCP 2014 result"
+  ]
+ },
+ {
+  "domain": "tribuneindia.com",
+  "facts": 3,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "The Tribune"
+  ],
+  "sample_claims": [
+   "ECI delisting phase 1: 334 RUPPs delisted on 9 Aug 2025 from 2,854, leaving 2,52",
+   "ECI phase 3: proceedings against 359 more RUPPs for not filing audited accounts "
+  ]
+ },
+ {
+  "domain": "election.rajasthan.gov.in",
+  "facts": 3,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "Election Commission of India"
+  ],
+  "sample_claims": [
+   "ECI delisting phase 2: 474 RUPPs delisted on 18-19 Sep 2025 for not contesting a",
+   "Consequence of delisting: no benefit under Sec 29B, 29C, Income Tax Act or Symbo"
+  ]
+ },
+ {
+  "domain": "drishtiias.com",
+  "facts": 3,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Drishti IAS"
+  ],
+  "sample_claims": [
+   "Online filing of contribution reports through ECI IEMS portal required from FY 2",
+   "No successor scheme to electoral bonds found as of Dec 2026; electoral trusts ar"
+  ]
+ },
+ {
+  "domain": "prsindia.org",
+  "facts": 3,
+  "types": [
+   "legal",
+   "research"
+  ],
+  "publishers": [
+   "PRS Legislative Research",
+   "PRS Legislative Research (Act text)"
+  ],
+  "sample_claims": [
+   "FCRA 2010 s.3(1): no foreign contribution may be accepted by a candidate, legisl",
+   "Telangana 2023 assembly seats by party"
+  ]
+ },
+ {
+  "domain": "sec.ap.gov.in",
+  "facts": 3,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "AP State Election Commission"
+  ],
+  "sample_claims": [
+   "Andhra Pradesh 2nd ordinary local body elections 2026: ULBs 28 Oct/1 Nov & 26 No",
+   "AP symbol use: SEC issued symbol notifications for municipal corporations and mu"
+  ]
+ },
+ {
+  "domain": "m9.news",
+  "facts": 3,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "M9 News"
+  ],
+  "sample_claims": [
+   "Jana Sena village committee size",
+   "Press estimate of I-PAC fee from TRS/BRS (unconfirmed)"
+  ]
+ },
+ {
+  "domain": "aljazeera.com",
+  "facts": 3,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Al Jazeera"
+  ],
+  "sample_claims": [
+   "Political consultancy market size and typical contract decision levels",
+   "Inclusive Minds (works for Congress; Telangana-linked) data team size"
+  ]
+ },
+ {
+  "domain": "cmsindia.org",
+  "facts": 3,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Centre for Media Studies"
+  ],
+  "sample_claims": [
+   "CMS 2019 estimate of money distributed in Andhra Pradesh polls (Assembly + Lok S",
+   "CMS 2019 per-vote cash payments in AP districts (range of district estimates)"
+  ]
+ },
+ {
+  "domain": "newindianexpress.com",
+  "facts": 3,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "New Indian Express"
+  ],
+  "sample_claims": [
+   "AP all-time high seizure in 2024 general elections per DGP (police figures): cas",
+   "AP 2019 election seizure (police, as quoted by DGP in 2024)"
+  ]
+ },
+ {
+  "domain": "scconline.com",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "SCC Online"
+  ],
+  "sample_claims": [
+   "Guidelines/format apply from 1 Jan 2020; PPRTMS launched with them",
+   "Online tracking portal for registration applications (PPRTMS)"
+  ]
+ },
+ {
+  "domain": "elections24.eci.gov.in",
+  "facts": 2,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "Election Commission of India"
+  ],
+  "sample_claims": [
+   "Public notice step: applicant publishes proposed name in 2 national + 2 local da",
+   "One-time relaxation 2024: objection period cut from 30 to 7 days for notices pub"
+  ]
+ },
+ {
+  "domain": "etvbharat.com",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "ETV Bharat"
+  ],
+  "sample_claims": [
+   "AP precedent: Jana Sena recognised as AP State party with glass tumbler reserved",
+   "Telangana gram panchayat elections Dec 2025 in 3 phases for 12,733 sarpanch post"
+  ]
+ },
+ {
+  "domain": "tollbit.theregister.com",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "The Register citing WEF"
+  ],
+  "sample_claims": [
+   "WEF Future of Jobs 2025: employers expecting to reduce workforce where AI automa",
+   "ROLE: Accountant"
+  ]
+ },
+ {
+  "domain": "techpolicy.press",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Tech Policy Press"
+  ],
+  "sample_claims": [
+   "India 2024 elections: estimated party spend on AI-generated campaign material",
+   "ROLE: Speechwriter"
+  ]
+ },
+ {
+  "domain": "assets.publishing.service.gov.uk",
+  "facts": 2,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "ODI",
+   "ODI / UK gov research repository"
+  ],
+  "sample_claims": [
+   "LESSON: TDP rose in 9 months without a long social movement",
+   "LESSON: TDP's breakthrough used populism and confrontation with the Congress cen"
+  ]
+ },
+ {
+  "domain": "thewire.in",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "The Wire"
+  ],
+  "sample_claims": [
+   "LESSON: Lok Satta won 1 seat and about 2% vote in AP 2009, then quit electoral p",
+   "BJP share of electoral-trust funds FY 2024-25 reported differently by Indian Exp"
+  ]
+ },
+ {
+  "domain": "users.ics.aalto.fi",
+  "facts": 2,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Aalto / ICWSM",
+   "Aalto University (author page)"
+  ],
+  "sample_claims": [
+   "LESSON: Partisan WhatsApp groups carry misinformation and hateful content",
+   "LESSON: Village WhatsApp groups are organised along caste lines"
+  ]
+ },
+ {
+  "domain": "ideas.repec.org",
+  "facts": 2,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "BJPS",
+   "British Journal of Political Science"
+  ],
+  "sample_claims": [
+   "LESSON: New parties form where entry is cheap, office is attractive and success ",
+   "LESSON: Voter dissatisfaction with established parties increases support for new"
+  ]
+ },
+ {
+  "domain": "academic.oup.com",
+  "facts": 2,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "OUP",
+   "Oxford University Press"
+  ],
+  "sample_claims": [
+   "LESSON: Surviving new parties face a leadership-structure dilemma",
+   "LESSON: Party families that fully institutionalise endure; partially institution"
+  ]
+ },
+ {
+  "domain": "casi.sas.upenn.edu",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "CASI, Univ. of Pennsylvania"
+  ],
+  "sample_claims": [
+   "Leader-centred 'vishwas' (trust) politics grew from regional parties; centralisa",
+   "Direct benefit transfers let leaders claim credit personally, weakening local pa"
+  ]
+ },
+ {
+  "domain": "freepressjournal.in",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Free Press Journal"
+  ],
+  "sample_claims": [
+   "Jan Suraaj contested 238 of 243 seats, won none, 2-3% vote; crowds did not conve",
+   "AAP rose where voters were disillusioned with incumbents; Jan Suraaj faced a str"
+  ]
+ },
+ {
+  "domain": "eztax.in",
+  "facts": 2,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "eztax.in (commercial mirror of Act text)"
+  ],
+  "sample_claims": [
+   "Under Income-tax Act 2025 the party exemption moved to Section 12 read with Sche",
+   "Donor deduction for contributions to registered parties/electoral trusts (old 80"
+  ]
+ },
+ {
+  "domain": "onmanorama.com",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Onmanorama"
+  ],
+  "sample_claims": [
+   "ECI delisted 334 RUPPs (9 Aug 2025) then 474 (19 Sep 2025): total 808; RUPPs fel",
+   "Vellore (Tamil Nadu) LS poll cancelled 16 Apr 2019 after I-T found Rs 11.53 cr a"
+  ]
+ },
+ {
+  "domain": "newsmeter.in",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "NewsMeter",
+   "Newsmeter"
+  ],
+  "sample_claims": [
+   "Andhra Pradesh 2024 assembly vote share",
+   "Telangana progressive seizure 9 Oct-29 Nov 2023: cash 305.72, precious metals 18"
+  ]
+ },
+ {
+  "domain": "news18.com",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "News18",
+   "News18 (citing CMS)"
+  ],
+  "sample_claims": [
+   "Telangana municipal elections 11 Feb 2026: 116 municipalities (2,582 wards) and ",
+   "CMS 2019: average spend per Lok Sabha constituency and per vote"
+  ]
+ },
+ {
+  "domain": "ceoodisha.nic.in",
+  "facts": 2,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "Election Commission of India (hosted on "
+  ],
+  "sample_claims": [
+   "Counting agents a candidate may appoint",
+   "Election agent role and appointment"
+  ]
+ },
+ {
+  "domain": "scroll.in",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Scroll.in",
+   "Scroll.in (citing CMS)"
+  ],
+  "sample_claims": [
+   "CMS: BJP share of 2019 total spend",
+   "Second source: 2022 hike of candidate expenditure limits to Rs 95 lakh (LS) and "
+  ]
+ },
+ {
+  "domain": "theweek.in",
+  "facts": 2,
+  "types": [
+   "news",
+   "research"
+  ],
+  "publishers": [
+   "Researcher estimate",
+   "The Week, 28 May 2023"
+  ],
+  "sample_claims": [
+   "Reported Assembly campaign cost per candidate, Telangana (second independent sou",
+   "COST TABLE phase 4 - Win power: reported all-in candidate spend to contest enoug"
+  ]
+ },
+ {
+  "domain": "uniindia.com",
+  "facts": 2,
+  "types": [
+   "news",
+   "research"
+  ],
+  "publishers": [
+   "Researcher estimate",
+   "UNI, 26 Sep 2026"
+  ],
+  "sample_claims": [
+   "TVK (new party, Vijay) declared expenditure in Tamil Nadu 2026 Assembly polls ve",
+   "COST TABLE phase 3 - First election: party-level (central) declared spend plus l"
+  ]
+ },
+ {
+  "domain": "thefederal.com",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "The Federal",
+   "The Federal, 21 Mar 2026"
+  ],
+  "sample_claims": [
+   "Reported real cost of a competitive candidate campaign (Tamil Nadu 2026) versus ",
+   "TDP MP J C Diwakar Reddy (1 May 2019) claimed all parties together spent Rs 10,0"
+  ]
+ },
+ {
+  "domain": "indiavotes.com",
+  "facts": 2,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "IndiaVotes"
+  ],
+  "sample_claims": [
+   "PRP deposits lost in 2009",
+   "Jan Suraaj Bihar 2025 Assembly result"
+  ]
+ },
+ {
+  "domain": "brsonline.in",
+  "facts": 2,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "BRS (party site)"
+  ],
+  "sample_claims": [
+   "TRS founded; KCR resigned as Deputy Speaker, MLA and TDP membership",
+   "TRS first test: local body polls within 3 months of founding"
+  ]
+ },
+ {
+  "domain": "tnexplorer.com",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "TN Explorer"
+  ],
+  "sample_claims": [
+   "TVK founded",
+   "TVK into government"
+  ]
+ },
+ {
+  "domain": "oneindia.com",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "OneIndia"
+  ],
+  "sample_claims": [
+   "TVK declared election expenditure vs rivals (Assembly 2026)",
+   "PRP merger formally accepted by Assembly Speaker (second source on merger timing"
+  ]
+ },
+ {
+  "domain": "newsdrum.in",
+  "facts": 2,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "NewsDrum"
+  ],
+  "sample_claims": [
+   "Munugode bypoll Nov 2022: TRS alleged BJP candidate would spend >Rs 500 cr; Reva",
+   "Huzurabad bypoll 2021: BJP winner Eatala Rajender claimed rival TRS spent ~Rs 60"
+  ]
+ },
+ {
+  "domain": "ncrb.mha.gov.in",
+  "facts": 2,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "NCRB Sankalan portal"
+  ],
+  "sample_claims": [
+   "BNS 2023 Chapter IX (ss.169-177) replaces IPC Chapter IXA (171A-171I) for electi",
+   "BNS s.170(1) bribery covers both giving and accepting gratification for exercisi"
+  ]
+ },
+ {
+  "domain": "ceoassam.nic.in",
+  "facts": 1,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "Election Commission / CEO Assam copy"
+  ],
+  "sample_claims": [
+   "Benefit of recognition per ECI: reserved symbol; free two copies of electoral ro"
+  ]
+ },
+ {
+  "domain": "compliancecalendar.in",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Compliance Calendar"
+  ],
+  "sample_claims": [
+   "Application fee for party registration is Rs 10,000 by demand draft, non-refunda"
+  ]
+ },
+ {
+  "domain": "nishithdesai.com",
+  "facts": 1,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "Nishith Desai Associates"
+  ],
+  "sample_claims": [
+   "IT Rules amendment on synthetically generated information (SGI)"
+  ]
+ },
+ {
+  "domain": "cprindia.org",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Centre for Policy Research / OUP"
+  ],
+  "sample_claims": [
+   "LESSON: Indian party competition has an ideological dimension, not just patronag"
+  ]
+ },
+ {
+  "domain": "publications.ashoka.edu.in",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Ashoka University / Routledge"
+  ],
+  "sample_claims": [
+   "LESSON: Voters weigh personal trust in leader (vishwas) over economic accountabi"
+  ]
+ },
+ {
+  "domain": "loksatta.org",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Lok Satta Party"
+  ],
+  "sample_claims": [
+   "LESSON: Lok Satta's own leader blamed vote-buying, liquor, caste polarisation an"
+  ]
+ },
+ {
+  "domain": "wikipedia.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Wikipedia"
+  ],
+  "sample_claims": [
+   "LESSON: Pawan Kalyan left Praja Rajyam after its 2011 merger with Congress and f"
+  ]
+ },
+ {
+  "domain": "blogs.lse.ac.uk",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "LSE South Asia blog"
+  ],
+  "sample_claims": [
+   "LESSON: AAP crowdfunding raised Rs 20 crore target before the 2013 Delhi poll"
+  ]
+ },
+ {
+  "domain": "newslaundry.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Newslaundry"
+  ],
+  "sample_claims": [
+   "LESSON: BJP IT cell reportedly reached 9 lakh members in UP 2017, run through th"
+  ]
+ },
+ {
+  "domain": "conference.nber.org",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "NBER"
+  ],
+  "sample_claims": [
+   "LESSON: WhatsApp political groups can raise political knowledge, field experimen"
+  ]
+ },
+ {
+  "domain": "cesifo.org",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "CESifo"
+  ],
+  "sample_claims": [
+   "LESSON: Vote-buying effectiveness is contested; mixed evidence"
+  ]
+ },
+ {
+  "domain": "mmg.mpg.de",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Max Planck Institute MMG"
+  ],
+  "sample_claims": [
+   "LESSON: Ethnography of Mumbai finds cash did not buy votes but mobilised local n"
+  ]
+ },
+ {
+  "domain": "doi.org",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "SAGE"
+  ],
+  "sample_claims": [
+   "LESSON: New-party success relates to electoral system; formation is not explaine"
+  ]
+ },
+ {
+  "domain": "press.umich.edu",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "University of Michigan Press"
+  ],
+  "sample_claims": [
+   "LESSON: Established parties' strategic response and institutional access rules s"
+  ]
+ },
+ {
+  "domain": "idea.int",
+  "facts": 1,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "International IDEA"
+  ],
+  "sample_claims": [
+   "LESSON: Public-funding access differs by country; thresholds based on registrati"
+  ]
+ },
+ {
+  "domain": "www2.osce.org",
+  "facts": 1,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "OSCE/ODIHR"
+  ],
+  "sample_claims": [
+   "LESSON: OSCE/ODIHR guidelines treat minimum-support and fee rules as potential b"
+  ]
+ },
+ {
+  "domain": "rgupta.substack.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Substack (Ruchi Gupta)"
+  ],
+  "sample_claims": [
+   "Parties decline from disconnect with voters, not history; remaking one needs pow"
+  ]
+ },
+ {
+  "domain": "theindiaforum.in",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "The India Forum"
+  ],
+  "sample_claims": [
+   "Indian parties are now dominated by their public-office wing; centralised, elect"
+  ]
+ },
+ {
+  "domain": "influenceindustry.org",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Tactical Tech"
+  ],
+  "sample_claims": [
+   "I-PAC runs on young contract field staff, owns the voter data it collects, and p"
+  ]
+ },
+ {
+  "domain": "openthemagazine.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Open Magazine"
+  ],
+  "sample_claims": [
+   "TVK contested all 234 seats alone with a targeted jobs-and-women-transfer manife"
+  ]
+ },
+ {
+  "domain": "caclubindia.com",
+  "facts": 1,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "CAclubindia"
+  ],
+  "sample_claims": [
+   "Schedule VIII (2025 Act): electoral trusts must distribute 95% of donations to r"
+  ]
+ },
+ {
+  "domain": "scobserver.in",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "Supreme Court Observer"
+  ],
+  "sample_claims": [
+   "Supreme Court (15 Feb 2024, ADR v Union of India) struck down Electoral Bond Sch"
+  ]
+ },
+ {
+  "domain": "barandbench.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Bar & Bench"
+  ],
+  "sample_claims": [
+   "Effect on company donation cap (Companies Act s.182): sources conflict on whethe"
+  ]
+ },
+ {
+  "domain": "indiacode.nic.in",
+  "facts": 1,
+  "types": [
+   "official"
+  ],
+  "publishers": [
+   "India Code (Legislative Dept)"
+  ],
+  "sample_claims": [
+   "Delimitation Act, 2026 appears in India Code 'recent updated Acts' dated 12 Dec "
+  ]
+ },
+ {
+  "domain": "hyderabadmail.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Hyderabad Mail"
+  ],
+  "sample_claims": [
+   "GHMC council term ended 10 Feb 2026; on 11 Feb 2026 split into 3 corporations (G"
+  ]
+ },
+ {
+  "domain": "telugurise.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Telugurise"
+  ],
+  "sample_claims": [
+   "Telangana MPTC/ZPTC: 5,773 MPTCs and 566 ZPTCs; last held May 2019, terms ended "
+  ]
+ },
+ {
+  "domain": "hindustantimes.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Hindustan Times"
+  ],
+  "sample_claims": [
+   "AP 2026 local body outcomes per CM: NDA won 575 of 659 ZPTC, 7,800 of 9,818 MPTC"
+  ]
+ },
+ {
+  "domain": "ptinews.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "PTI (N Bhaskara Rao, CMS)"
+  ],
+  "sample_claims": [
+   "CMS estimate of total 2024 Lok Sabha election spending (all actors); CMS chair s"
+  ]
+ },
+ {
+  "domain": "gulte.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Gulte, 10 May 2024"
+  ],
+  "sample_claims": [
+   "Google ad spend by AP parties, 1 Mar to about 10 May 2024"
+  ]
+ },
+ {
+  "domain": "timesnownews.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Times Now"
+  ],
+  "sample_claims": [
+   "TRS 2004 first general election: alliance with Congress; Assembly seats won (uni"
+  ]
+ },
+ {
+  "domain": "elections.in",
+  "facts": 1,
+  "types": [
+   "research"
+  ],
+  "publishers": [
+   "elections.in"
+  ],
+  "sample_claims": [
+   "Lok Satta 2014 Lok Sabha: JP in Malkajgiri"
+  ]
+ },
+ {
+  "domain": "business-standard.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Business Standard (PTI)"
+  ],
+  "sample_claims": [
+   "Jana Sena 2019 seats contested per PTI/Business Standard"
+  ]
+ },
+ {
+  "domain": "ndtvprofit.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "NDTV Profit"
+  ],
+  "sample_claims": [
+   "CEC Rajiv Kumar on 3 Jun 2024: seizures ~Rs 10,000 cr vs ~Rs 3,500 cr in 2019"
+  ]
+ },
+ {
+  "domain": "news9live.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "News9live"
+  ],
+  "sample_claims": [
+   "Telangana 2023 final pre-poll seizure per CEO Vikas Raj; 2018 cumulative was Rs "
+  ]
+ },
+ {
+  "domain": "legislative.gov.in",
+  "facts": 1,
+  "types": [
+   "legal"
+  ],
+  "publishers": [
+   "Legislative Department, MoLJ"
+  ],
+  "sample_claims": [
+   "RP Act s.10A: ECI may disqualify for 3 years a person who failed to lodge electi"
+  ]
+ },
+ {
+  "domain": "newsgram.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Newsgram (ECI figure)"
+  ],
+  "sample_claims": [
+   "2025-26 check: Bihar 2025 polls+8 bypolls (incl. one Telangana seat) seizures Rs"
+  ]
+ },
+ {
+  "domain": "greatandhra.com",
+  "facts": 1,
+  "types": [
+   "news"
+  ],
+  "publishers": [
+   "Great Andhra (opinion)"
+  ],
+  "sample_claims": [
+   "Opinion (12 Nov 2026): running a party costs crores; new party does not automati"
+  ]
+ }
+]

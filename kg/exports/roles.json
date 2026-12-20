@@ -1,0 +1,2677 @@
+[
+ {
+  "id": "role:ac-incharge",
+  "label": "Assembly constituency in-charge",
+  "fact_ids": [
+   "WS4-006",
+   "WS4-019",
+   "WS10-032"
+  ],
+  "name": "Assembly constituency in-charge",
+  "group": "grp:field",
+  "reports_to": "role:pc-incharge",
+  "responsibilities": [
+   "Builds mandal and booth committees in one Assembly seat",
+   "Nominates BLA-1 for the constituency once recognised",
+   "Likely candidate or candidate manager at election time"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "reports",
+    "voter-list queries",
+    "WhatsApp broadcasts"
+   ],
+   "augment": [
+    "micro-targeting suggestions",
+    "issue briefs"
+   ],
+   "human": [
+    "door-to-door",
+    "local power brokers",
+    "grievances"
+   ],
+   "tools": [
+    "CRM",
+    "WhatsApp bots"
+   ],
+   "basis": "Field/relationship (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-032"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Field organisation",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:accountant",
+  "label": "Accountant",
+  "fact_ids": [
+   "WS4-041",
+   "WS2-012",
+   "WS10-059"
+  ],
+  "name": "Accountant",
+  "group": "grp:backend",
+  "reports_to": "role:compliance-ca",
+  "responsibilities": [
+   "Day-to-day books, receipts and payments",
+   "Candidate expenditure registers"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 55.0,
+   "share_max": 75.0,
+   "automate": [
+    "bookkeeping",
+    "categorisation",
+    "reconciliation",
+    "invoicing"
+   ],
+   "augment": [
+    "reviews"
+   ],
+   "human": [
+    "audit queries",
+    "cash handling"
+   ],
+   "tools": [
+    "Tally",
+    "Zoho Books AI"
+   ],
+   "basis": "Information & record clerks 0.33; WEF: clerical fastest declining (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-059"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:bla2",
+  "label": "Booth-level agent (BLA-2)",
+  "fact_ids": [
+   "WS4-006",
+   "WS4-007",
+   "WS4-008",
+   "WS10-037"
+  ],
+  "name": "Booth-level agent (BLA-2)",
+  "group": "grp:field",
+  "reports_to": "role:booth-president",
+  "responsibilities": [
+   "Works with the BLO on electoral-roll revision (recognised parties only)",
+   "Files claims and objections, up to 50 forms a day before draft roll publication"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "voter-roll comparison",
+    "form-6/7 anomaly detection",
+    "list diffs"
+   ],
+   "augment": [
+    "SIR objection drafting"
+   ],
+   "human": [
+    "physical verification",
+    "filing at ERO",
+    "ID checks"
+   ],
+   "tools": [
+    "OCR",
+    "list-diff scripts"
+   ],
+   "basis": "Document checking partly automatable but verification physical (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-037"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Field organisation",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:booth-president",
+  "label": "Booth committee president",
+  "fact_ids": [
+   "WS4-015",
+   "WS4-021",
+   "WS10-036"
+  ],
+  "name": "Booth committee president",
+  "group": "grp:field",
+  "reports_to": "role:cluster-incharge",
+  "responsibilities": [
+   "Leads a 15-18 member booth team",
+   "Maps every household in the booth",
+   "Polling-day turnout"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 2.0,
+   "share_max": 6.0,
+   "automate": [
+    "voter-slip generation",
+    "call reminders"
+   ],
+   "augment": [
+    "turnout tracking"
+   ],
+   "human": [
+    "polling-day management",
+    "trust"
+   ],
+   "tools": [
+    "Field-app",
+    "IVR"
+   ],
+   "basis": "Polling-day human presence (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-036"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Field organisation",
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "role:call-centre",
+  "label": "Call-centre agent",
+  "fact_ids": [
+   "WS4-038",
+   "WS4-049",
+   "WS1-025",
+   "WS10-054"
+  ],
+  "name": "Call-centre agent",
+  "group": "grp:backend",
+  "reports_to": "role:volunteer-coordinator",
+  "responsibilities": [
+   "Verifies member affidavits before filing (ECI samples members)",
+   "Volunteer mobilisation and grievance line"
+  ],
+  "headcount": {
+   "lean": "0",
+   "launch": "10-20",
+   "election": "100-300"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 0.0,
+    "max": 0.0,
+    "note": "Rs 0 "
+   },
+   "launch": {
+    "min": 200000.0,
+    "max": 500000.0,
+    "note": "Rs 2-5 lakh"
+   },
+   "election": {
+    "min": 2000000.0,
+    "max": 7000000.0,
+    "note": "Rs 20-70 lakh"
+   }
+  },
+  "salary_band": "Rs 0 / 2-5 lakh / 20-70 lakh",
+  "ai": {
+   "share_min": 65.0,
+   "share_max": 85.0,
+   "automate": [
+    "outbound reminders",
+    "scripted calls",
+    "FAQs",
+    "call logging",
+    "survey calls"
+   ],
+   "augment": [
+    "complex voter issues"
+   ],
+   "human": [
+    "grievances",
+    "emotionally sensitive talks"
+   ],
+   "tools": [
+    "AI voice agents",
+    "IVR",
+    "Bhashini"
+   ],
+   "basis": "Customer service top applicability (MSR); 2024 AI calls ~INR 2 each; ECI rules on disclosure (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-054"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:campaign-manager",
+  "label": "Campaign manager",
+  "fact_ids": [
+   "WS4-043",
+   "WS10-042"
+  ],
+  "name": "Campaign manager",
+  "group": "grp:backend",
+  "reports_to": "role:president",
+  "responsibilities": [
+   "Overall campaign plan, seat prioritisation and daily war-room cadence",
+   "Owns the campaign budget with the treasurer",
+   "Coordinates consultants, media and field"
+  ],
+  "headcount": {
+   "lean": "1",
+   "launch": "2-3",
+   "election": "5-8"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 140000.0,
+    "max": 160000.0,
+    "note": "Rs 1.4-1.6 lakh "
+   },
+   "launch": {
+    "min": 300000.0,
+    "max": 500000.0,
+    "note": "Rs 3-5 lakh"
+   },
+   "election": {
+    "min": 800000.0,
+    "max": 1200000.0,
+    "note": "Rs 8-12 lakh"
+   }
+  },
+  "salary_band": "Rs 1.4-1.6 lakh / 3-5 lakh / 8-12 lakh",
+  "ai": {
+   "share_min": 10.0,
+   "share_max": 20.0,
+   "automate": [
+    "schedules",
+    "reports",
+    "vendor comms"
+   ],
+   "augment": [
+    "budget tracking",
+    "plan drafts"
+   ],
+   "human": [
+    "leadership",
+    "vendor and candidate management"
+   ],
+   "tools": [
+    "Project tools + LLM"
+   ],
+   "basis": "Managerial 0.18 (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-042"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:cluster-incharge",
+  "label": "Cluster in-charge",
+  "fact_ids": [
+   "WS4-009",
+   "WS10-035"
+  ],
+  "name": "Cluster in-charge",
+  "group": "grp:field",
+  "reports_to": "role:village-president",
+  "responsibilities": [
+   "Supervises a cluster of 4-8 booths",
+   "Checks booth committee formation and turnout plans"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 2.0,
+   "share_max": 6.0,
+   "automate": [
+    "route/schedule planning",
+    "attendance tracking"
+   ],
+   "augment": [
+    "list cleaning"
+   ],
+   "human": [
+    "door-to-door supervision"
+   ],
+   "tools": [
+    "Field-app",
+    "maps"
+   ],
+   "basis": "Supervisory field (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-035"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Field organisation",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:compliance-ca",
+  "label": "Compliance officer / CA",
+  "fact_ids": [
+   "WS2-031",
+   "WS2-033",
+   "WS2-039",
+   "WS4-041",
+   "WS4-051",
+   "WS10-058"
+  ],
+  "name": "Compliance officer / CA",
+  "group": "grp:backend",
+  "reports_to": "role:treasurer",
+  "responsibilities": [
+   "Audit by 31 October and ITR-7",
+   "Form 24A, expenditure statements and candidate account checks",
+   "Keeps the party off ECI's delisting and show-cause lists"
+  ],
+  "headcount": {
+   "raw": "Legal headcount 1 / 3 / 10+; Rs 0.5-1 lakh / 2-3 lakh / 6-12 lakh. Accounts/CA headcount 1 + outsourced CA / 3 / 6-8; Rs 0.3-0.5 lakh / 1.5-2.5 lakh / 4-7 lakh"
+  },
+  "monthly_cost_inr": {
+   "raw": "Legal headcount 1 / 3 / 10+; Rs 0.5-1 lakh / 2-3 lakh / 6-12 lakh. Accounts/CA headcount 1 + outsourced CA / 3 / 6-8; Rs 0.3-0.5 lakh / 1.5-2.5 lakh / 4-7 lakh"
+  },
+  "salary_band": "Legal headcount 1 / 3 / 10+; Rs 0.5-1 lakh / 2-3 lakh / 6-12 lakh. Accounts/CA headcount 1 + outsourced CA / 3 / 6-8; Rs 0.3-0.5 lakh / 1.5-2.5 lakh / 4-7 lakh",
+  "ai": {
+   "share_min": 30.0,
+   "share_max": 45.0,
+   "automate": [
+    "form population",
+    "reconciliations",
+    "reminders",
+    "calendars"
+   ],
+   "augment": [
+    "audit prep"
+   ],
+   "human": [
+    "certification",
+    "ECI/IT filings signature",
+    "professional liability"
+   ],
+   "tools": [
+    "Tally",
+    "GST/ITR software + AI"
+   ],
+   "basis": "Clerical/record work high; signatures human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-058"
+   ]
+  },
+  "requirement_ids": [
+   "req:audited-annual-accounts-and-auditor-s-report",
+   "req:form-24a-contribution-report-donations-rs-20-000",
+   "req:gst-registration-if-applicable",
+   "req:itr-7-political-party-return",
+   "req:party-election-expenditure-statement",
+   "req:tan-only-if-deducting-tds-on-salaries-rent-fees"
+  ],
+  "group_label": "Backend and war room",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:content-writer",
+  "label": "Content writer (Telugu/English)",
+  "fact_ids": [
+   "WS4-035",
+   "WS4-046",
+   "WS10-048"
+  ],
+  "name": "Content writer (Telugu/English)",
+  "group": "grp:backend",
+  "reports_to": "role:social-media-manager",
+  "responsibilities": [
+   "Posts, press notes, scripts and manifesto copy in Telugu and English"
+  ],
+  "headcount": {
+   "lean": "2",
+   "launch": "6",
+   "election": "15-25"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 70000.0,
+    "max": 80000.0,
+    "note": "Rs 0.7-0.8 lakh "
+   },
+   "launch": {
+    "min": 220000.00000000003,
+    "max": 300000.0,
+    "note": "Rs 2.2-3 lakh"
+   },
+   "election": {
+    "min": 600000.0,
+    "max": 1000000.0,
+    "note": "Rs 6-10 lakh"
+   }
+  },
+  "salary_band": "Rs 0.7-0.8 lakh / 2.2-3 lakh / 6-10 lakh",
+  "ai": {
+   "share_min": 60.0,
+   "share_max": 80.0,
+   "automate": [
+    "first drafts",
+    "translation",
+    "SEO copy",
+    "scripts"
+   ],
+   "augment": [
+    "fact-checking",
+    "tone polishing"
+   ],
+   "human": [
+    "local idioms check",
+    "accountability",
+    "legal review"
+   ],
+   "tools": [
+    "Claude",
+    "Gemini",
+    "Bhashini"
+   ],
+   "basis": "Writers/editors and translators among top applicability (MSR); Telugu quality needs human review (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-048"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:core-member",
+  "label": "Core/politburo member",
+  "fact_ids": [
+   "WS2-038",
+   "WS10-021"
+  ],
+  "name": "Core/politburo member",
+  "group": "grp:leadership",
+  "reports_to": "role:president",
+  "responsibilities": [
+   "Decides strategy, seat selection and alliances with the president",
+   "Screens candidates including criminal-antecedent checks",
+   "Approves budgets"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 3.0,
+   "share_max": 8.0,
+   "automate": [
+    "briefing packs",
+    "minutes"
+   ],
+   "augment": [
+    "scenario summaries"
+   ],
+   "human": [
+    "policy deliberation",
+    "alliances",
+    "deciding tickets"
+   ],
+   "tools": [
+    "LLM assistants"
+   ],
+   "basis": "Deliberative leadership role; low exposure (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-021"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Leadership",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:counting-agent",
+  "label": "Counting agent",
+  "fact_ids": [
+   "WS4-004",
+   "WS10-041"
+  ],
+  "name": "Counting agent",
+  "group": "grp:field",
+  "reports_to": "role:election-agent",
+  "responsibilities": [
+   "One per counting table, appointed on Form 18",
+   "Checks EVM seals and tallies on counting day"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 0.0,
+   "share_max": 3.0,
+   "automate": [
+    "none"
+   ],
+   "augment": [
+    "tabulation sheets"
+   ],
+   "human": [
+    "presence at counting",
+    "objections"
+   ],
+   "tools": [
+    "Tally sheets"
+   ],
+   "basis": "Physically present by law (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-041"
+   ]
+  },
+  "requirement_ids": [
+   "req:election-agent-form-8-polling-agent-form-10-counti"
+  ],
+  "group_label": "Field organisation",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:data-analyst",
+  "label": "Data analyst",
+  "fact_ids": [
+   "WS4-031",
+   "WS4-047",
+   "WS10-051"
+  ],
+  "name": "Data analyst",
+  "group": "grp:backend",
+  "reports_to": "role:war-room-lead",
+  "responsibilities": [
+   "Booth-level vote history and turnout analysis",
+   "Dashboards for constituency in-charges"
+  ],
+  "headcount": {
+   "lean": "1-2",
+   "launch": "5-8",
+   "election": "25-60"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 60000.0,
+    "max": 120000.0,
+    "note": "Rs 0.6-1.2 lakh "
+   },
+   "launch": {
+    "min": 300000.0,
+    "max": 500000.0,
+    "note": "Rs 3-5 lakh"
+   },
+   "election": {
+    "min": 1500000.0,
+    "max": 3500000.0,
+    "note": "Rs 15-35 lakh"
+   }
+  },
+  "salary_band": "Rs 0.6-1.2 lakh / 3-5 lakh / 15-35 lakh",
+  "ai": {
+   "share_min": 55.0,
+   "share_max": 75.0,
+   "automate": [
+    "cleaning",
+    "dashboards",
+    "SQL",
+    "charts",
+    "reports"
+   ],
+   "augment": [
+    "insight interpretation"
+   ],
+   "human": [
+    "data-protection judgment",
+    "ground-truth checks"
+   ],
+   "tools": [
+    "Python + LLM",
+    "Power BI Copilot"
+   ],
+   "basis": "Math/data occupations high (MSR 0.32) (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-051"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:district-handler",
+  "label": "District social media handler",
+  "fact_ids": [
+   "WS4-045",
+   "WS10-047"
+  ],
+  "name": "District social media handler",
+  "group": "grp:backend",
+  "reports_to": "role:social-media-manager",
+  "responsibilities": [
+   "Local content and WhatsApp groups for one district",
+   "Amplifies state content"
+  ],
+  "headcount": {
+   "lean": "2",
+   "launch": "6-10",
+   "election": "30-60"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 80000.0,
+    "max": 100000.0,
+    "note": "Rs 0.8-1 lakh "
+   },
+   "launch": {
+    "min": 300000.0,
+    "max": 500000.0,
+    "note": "Rs 3-5 lakh"
+   },
+   "election": {
+    "min": 1500000.0,
+    "max": 2500000.0,
+    "note": "Rs 15-25 lakh"
+   }
+  },
+  "salary_band": "Rs 0.8-1 lakh / 3-5 lakh / 15-25 lakh",
+  "ai": {
+   "share_min": 50.0,
+   "share_max": 70.0,
+   "automate": [
+    "translation",
+    "posts",
+    "forwards",
+    "meme templates"
+   ],
+   "augment": [
+    "local insight"
+   ],
+   "human": [
+    "local context",
+    "verifying rumours"
+   ],
+   "tools": [
+    "WhatsApp",
+    "LLM"
+   ],
+   "basis": "Same as social media manager; local context human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-047"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:election-agent",
+  "label": "Election agent",
+  "fact_ids": [
+   "WS4-005",
+   "WS2-010",
+   "WS2-001",
+   "WS10-039"
+  ],
+  "name": "Election agent",
+  "group": "grp:field",
+  "reports_to": "role:ac-incharge",
+  "responsibilities": [
+   "Appointed by the candidate on Form 8",
+   "Keeps the candidate's expenditure account within the Rs 40 lakh / Rs 95 lakh cap",
+   "Lodges the account with the DEO within 30 days of the result"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "expense-ledger drafts",
+    "notice templates"
+   ],
+   "augment": [
+    "compliance checklists"
+   ],
+   "human": [
+    "legal responsibility",
+    "signing Form 26/accounts",
+    "ECI interface"
+   ],
+   "tools": [
+    "Accounting AI"
+   ],
+   "basis": "Legal accountability human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-039"
+   ]
+  },
+  "requirement_ids": [
+   "req:candidate-bank-account-expenditure-register-accoun",
+   "req:election-agent-form-8-polling-agent-form-10-counti",
+   "req:form-26-affidavit-assets-cases-education-social-me"
+  ],
+  "group_label": "Field organisation",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:event-manager",
+  "label": "Event & rally manager",
+  "fact_ids": [
+   "WS6-053",
+   "WS10-061"
+  ],
+  "name": "Event & rally manager",
+  "group": "grp:backend",
+  "reports_to": "role:campaign-manager",
+  "responsibilities": [
+   "Rallies, meetings and padyatras",
+   "Police, loudspeaker and venue permissions",
+   "Crowd safety"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 15.0,
+   "share_max": 30.0,
+   "automate": [
+    "logistics plans",
+    "permissions drafts",
+    "vendor quotes",
+    "scheduling"
+   ],
+   "augment": [
+    "crowd planning",
+    "budget"
+   ],
+   "human": [
+    "on-ground execution",
+    "police/permit liaison",
+    "safety"
+   ],
+   "tools": [
+    "Maps",
+    "LLM",
+    "vendors"
+   ],
+   "basis": "Mostly physical coordination (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-061"
+   ]
+  },
+  "requirement_ids": [
+   "req:loudspeaker-permission",
+   "req:police-permission-for-public-meetings-rallies",
+   "req:suvidha-portal-permissions-rallies-loudspeaker-veh",
+   "req:vehicle-permits-for-campaign"
+  ],
+  "group_label": "Backend and war room",
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "role:fundraising",
+  "label": "Fundraising & donor relations lead",
+  "fact_ids": [
+   "WS2-051",
+   "WS2-056",
+   "WS2-057",
+   "WS6-038",
+   "WS10-062"
+  ],
+  "name": "Fundraising & donor relations lead",
+  "group": "grp:backend",
+  "reports_to": "role:treasurer",
+  "responsibilities": [
+   "Small-donor and corporate fundraising through legal channels",
+   "Electoral-trust relationships",
+   "Donor KYC: no foreign or government-company money"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 25.0,
+   "share_max": 40.0,
+   "automate": [
+    "donor mailing",
+    "receipts",
+    "CRM updates",
+    "thank-you notes"
+   ],
+   "augment": [
+    "prospect research"
+   ],
+   "human": [
+    "asks",
+    "relationships",
+    "80GGC/cheque compliance"
+   ],
+   "tools": [
+    "CRM + LLM"
+   ],
+   "basis": "Sales (services) 0.35 for drafting; relationship human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-062"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:general-secretary",
+  "label": "General secretary",
+  "fact_ids": [
+   "WS1-003",
+   "WS1-012",
+   "WS1-017",
+   "WS10-018"
+  ],
+  "name": "General secretary",
+  "group": "grp:leadership",
+  "reports_to": "role:president",
+  "responsibilities": [
+   "Signs and submits the Sec 29A registration application as chief executive of the party",
+   "Affidavit that no member belongs to another registered party",
+   "Runs internal elections at least every 4 years per the constitution",
+   "Correspondence with ECI and the state CEO"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 10.0,
+   "share_max": 20.0,
+   "automate": [
+    "circulars",
+    "minutes",
+    "correspondence drafts",
+    "records"
+   ],
+   "augment": [
+    "member-database queries",
+    "notice drafting"
+   ],
+   "human": [
+    "statutory filings signed in person",
+    "organisational politics"
+   ],
+   "tools": [
+    "Office copilots",
+    "WhatsApp bots"
+   ],
+   "basis": "Clerical-style admin tasks highly exposed (ILO clerical highest) but role is part admin part political (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-018"
+   ]
+  },
+  "requirement_ids": [
+   "req:para-10b-common-symbol-application-registered-unre",
+   "req:party-pan-entity-pan-form-49a-is-for-individuals-e",
+   "req:sec-29a-registration-application-annexures-public-",
+   "req:trademark-copyright-for-party-name-logo-song-optio"
+  ],
+  "group_label": "Leadership",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:graphic-designer",
+  "label": "Graphic designer",
+  "fact_ids": [
+   "WS4-034",
+   "WS4-046",
+   "WS10-050"
+  ],
+  "name": "Graphic designer",
+  "group": "grp:backend",
+  "reports_to": "role:social-media-manager",
+  "responsibilities": [
+   "Posters, banners, social creatives; printer/publisher details on printed material"
+  ],
+  "headcount": {
+   "lean": "2",
+   "launch": "6",
+   "election": "15-25"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 70000.0,
+    "max": 80000.0,
+    "note": "Rs 0.7-0.8 lakh "
+   },
+   "launch": {
+    "min": 220000.00000000003,
+    "max": 300000.0,
+    "note": "Rs 2.2-3 lakh"
+   },
+   "election": {
+    "min": 600000.0,
+    "max": 1000000.0,
+    "note": "Rs 6-10 lakh"
+   }
+  },
+  "salary_band": "Rs 0.7-0.8 lakh / 2.2-3 lakh / 6-10 lakh",
+  "ai": {
+   "share_min": 55.0,
+   "share_max": 75.0,
+   "automate": [
+    "posters",
+    "banners",
+    "variants",
+    "resizing"
+   ],
+   "augment": [
+    "brand consistency"
+   ],
+   "human": [
+    "brand direction",
+    "symbol rules"
+   ],
+   "tools": [
+    "Canva",
+    "Midjourney",
+    "Firefly"
+   ],
+   "basis": "Design generation mature (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-050"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:household-leader",
+  "label": "Household leader (1 per ~30 families)",
+  "fact_ids": [
+   "WS4-011",
+   "WS10-038"
+  ],
+  "name": "Household leader (1 per ~30 families)",
+  "group": "grp:field",
+  "reports_to": "role:booth-president",
+  "responsibilities": [
+   "Stays in regular contact with about 30 families",
+   "Relays grievances and party messages"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 1.0,
+   "share_max": 4.0,
+   "automate": [
+    "outreach messages",
+    "reminder calls"
+   ],
+   "augment": [
+    "none significant"
+   ],
+   "human": [
+    "personal visits",
+    "persuasion",
+    "trust"
+   ],
+   "tools": [
+    "WhatsApp",
+    "AI voice calls (INR ~2/call quoted)"
+   ],
+   "basis": "Persuasion is human; AI voice calls substitute only reminders (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-038"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Field organisation",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:it-cell",
+  "label": "IT & social media cell head",
+  "fact_ids": [
+   "WS4-045",
+   "WS10-030"
+  ],
+  "name": "IT & social media cell head",
+  "group": "grp:state",
+  "reports_to": "role:campaign-manager",
+  "responsibilities": [
+   "Runs official handles and WhatsApp networks",
+   "Coordinates district social media handlers",
+   "Ensures political ads are pre-certified and AI content is labelled"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 45.0,
+   "share_max": 65.0,
+   "automate": [
+    "post scheduling",
+    "caption/graphic/video generation",
+    "translation",
+    "report dashboards"
+   ],
+   "augment": [
+    "strategy",
+    "trend analysis"
+   ],
+   "human": [
+    "takedown decisions",
+    "ECI AI-label compliance",
+    "crisis management"
+   ],
+   "tools": [
+    "Canva",
+    "Runway",
+    "Buffer",
+    "Claude"
+   ],
+   "basis": "Media/web occupations raised by ILO 2025; ECI 3-hour takedown needs human owner (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-030"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:kisan-cell",
+  "label": "Kisan cell head",
+  "fact_ids": [
+   "WS4-019",
+   "WS10-027"
+  ],
+  "name": "Kisan cell head",
+  "group": "grp:state",
+  "reports_to": "role:working-president",
+  "responsibilities": [
+   "Farmer outreach and agrarian issue campaigns",
+   "Mandal-level farmer committees"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 10.0,
+   "automate": [
+    "weather/mandi price alerts",
+    "scheme-info bots in Telugu"
+   ],
+   "augment": [
+    "crop-issue briefing notes"
+   ],
+   "human": [
+    "farm-gate meetings",
+    "farmer trust",
+    "agitations"
+   ],
+   "tools": [
+    "Kisan call-centre bots",
+    "Bhashini voice"
+   ],
+   "basis": "Field heavy; physical contact (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-027"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:legal-cell",
+  "label": "Legal cell head",
+  "fact_ids": [
+   "WS1-006",
+   "WS1-020",
+   "WS7-034",
+   "WS10-029"
+  ],
+  "name": "Legal cell head",
+  "group": "grp:state",
+  "reports_to": "role:general-secretary",
+  "responsibilities": [
+   "Handles registration objections and ECI hearings",
+   "Responds to MCC notices and files election petitions",
+   "Supports candidates' nomination scrutiny"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 20.0,
+   "share_max": 35.0,
+   "automate": [
+    "case-law search",
+    "drafting notices and replies",
+    "document summarisation"
+   ],
+   "augment": [
+    "petition drafting review",
+    "election-petition research"
+   ],
+   "human": [
+    "court appearances",
+    "privilege",
+    "advice",
+    "signing"
+   ],
+   "tools": [
+    "Legal LLM assistants",
+    "SCC Online AI"
+   ],
+   "basis": "Professional occupations rising exposure in ILO 2025 but legal sign-off human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-029"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:legal-counsel",
+  "label": "Legal counsel",
+  "fact_ids": [
+   "WS1-005",
+   "WS1-017",
+   "WS4-040",
+   "WS4-051",
+   "WS10-057"
+  ],
+  "name": "Legal counsel",
+  "group": "grp:backend",
+  "reports_to": "role:legal-cell",
+  "responsibilities": [
+   "Drafts the party constitution with mandatory clauses",
+   "Reviews affidavits, nominations and MCC compliance"
+  ],
+  "headcount": {
+   "raw": "Legal headcount 1 / 3 / 10+; Rs 0.5-1 lakh / 2-3 lakh / 6-12 lakh. Accounts/CA headcount 1 + outsourced CA / 3 / 6-8; Rs 0.3-0.5 lakh / 1.5-2.5 lakh / 4-7 lakh"
+  },
+  "monthly_cost_inr": {
+   "raw": "Legal headcount 1 / 3 / 10+; Rs 0.5-1 lakh / 2-3 lakh / 6-12 lakh. Accounts/CA headcount 1 + outsourced CA / 3 / 6-8; Rs 0.3-0.5 lakh / 1.5-2.5 lakh / 4-7 lakh"
+  },
+  "salary_band": "Legal headcount 1 / 3 / 10+; Rs 0.5-1 lakh / 2-3 lakh / 6-12 lakh. Accounts/CA headcount 1 + outsourced CA / 3 / 6-8; Rs 0.3-0.5 lakh / 1.5-2.5 lakh / 4-7 lakh",
+  "ai": {
+   "share_min": 20.0,
+   "share_max": 35.0,
+   "automate": [
+    "drafting",
+    "research",
+    "compliance checklists"
+   ],
+   "augment": [
+    "petition review",
+    "contracts"
+   ],
+   "human": [
+    "advice",
+    "court appearances",
+    "privilege",
+    "sign-off"
+   ],
+   "tools": [
+    "Legal AI"
+   ],
+   "basis": "Professional exposure rising (ILO 2025); human accountability (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-057"
+   ]
+  },
+  "requirement_ids": [
+   "req:para-10b-common-symbol-application-registered-unre",
+   "req:party-pan-entity-pan-form-49a-is-for-individuals-e",
+   "req:sec-29a-registration-application-annexures-public-",
+   "req:trademark-copyright-for-party-name-logo-song-optio"
+  ],
+  "group_label": "Backend and war room",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:mandal-president",
+  "label": "Mandal president",
+  "fact_ids": [
+   "WS4-009",
+   "WS3-046",
+   "WS10-033"
+  ],
+  "name": "Mandal president",
+  "group": "grp:field",
+  "reports_to": "role:ac-incharge",
+  "responsibilities": [
+   "Runs the mandal or municipal division committee",
+   "Contests or manages MPTC/ZPTC and ward polls"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 3.0,
+   "share_max": 8.0,
+   "automate": [
+    "notice drafting",
+    "WhatsApp updates"
+   ],
+   "augment": [
+    "meeting prep"
+   ],
+   "human": [
+    "local mobilisation",
+    "face-to-face trust"
+   ],
+   "tools": [
+    "WhatsApp"
+   ],
+   "basis": "Physical presence essential (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-033"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Field organisation",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:nri-cell",
+  "label": "NRI cell coordinator",
+  "fact_ids": [
+   "WS2-056",
+   "WS10-028"
+  ],
+  "name": "NRI cell coordinator",
+  "group": "grp:state",
+  "reports_to": "role:working-president",
+  "responsibilities": [
+   "Engages the diaspora for volunteering and advocacy",
+   "Ensures no foreign contributions are accepted (FCRA bar)"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 20.0,
+   "share_max": 35.0,
+   "automate": [
+    "emails",
+    "newsletters",
+    "donor reminders",
+    "Zoom scheduling",
+    "translation"
+   ],
+   "augment": [
+    "fundraising campaigns",
+    "event invites"
+   ],
+   "human": [
+    "diaspora relationships",
+    "FEMA/FCRA judgment"
+   ],
+   "tools": [
+    "Mailchimp AI",
+    "CRM",
+    "LLM"
+   ],
+   "basis": "Sales/communication tasks high exposure (MSR sales 0.31-0.35) (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-028"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:pc-incharge",
+  "label": "Parliamentary constituency in-charge",
+  "fact_ids": [
+   "WS4-019",
+   "WS10-031"
+  ],
+  "name": "Parliamentary constituency in-charge",
+  "group": "grp:field",
+  "reports_to": "role:state-exec",
+  "responsibilities": [
+   "Coordinates the Assembly segments within one Lok Sabha seat",
+   "Candidate scouting for the Lok Sabha seat"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "dashboards",
+    "reports",
+    "scheduling"
+   ],
+   "augment": [
+    "voter-data insights",
+    "issue briefs"
+   ],
+   "human": [
+    "coordinating assembly in-charges",
+    "local alliances"
+   ],
+   "tools": [
+    "CRM",
+    "LLM"
+   ],
+   "basis": "Coordination and relationships (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-031"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Field organisation",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:polling-agent",
+  "label": "Polling agent",
+  "fact_ids": [
+   "WS4-001",
+   "WS4-002",
+   "WS4-003",
+   "WS10-040"
+  ],
+  "name": "Polling agent",
+  "group": "grp:field",
+  "reports_to": "role:election-agent",
+  "responsibilities": [
+   "One per polling station plus 2 relievers, appointed on Form 10",
+   "Watches for impersonation and irregularities on polling day"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 0.0,
+   "share_max": 2.0,
+   "automate": [
+    "none (physical presence required)"
+   ],
+   "augment": [
+    "reading material",
+    "checklists"
+   ],
+   "human": [
+    "sitting in booth",
+    "objections",
+    "signing Forms"
+   ],
+   "tools": [
+    "none"
+   ],
+   "basis": "Legally must be present (Form 10 appointment) (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-040"
+   ]
+  },
+  "requirement_ids": [
+   "req:bla-appointment-booth-level-agents",
+   "req:election-agent-form-8-polling-agent-form-10-counti"
+  ],
+  "group_label": "Field organisation",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:pr-manager",
+  "label": "PR & media manager",
+  "fact_ids": [
+   "WS4-039",
+   "WS4-050",
+   "WS10-055"
+  ],
+  "name": "PR & media manager",
+  "group": "grp:backend",
+  "reports_to": "role:campaign-manager",
+  "responsibilities": [
+   "Press relations and media bookings",
+   "Spokesperson briefing"
+  ],
+  "headcount": {
+   "lean": "1",
+   "launch": "3",
+   "election": "8-12"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 60000.0,
+    "max": 70000.0,
+    "note": "Rs 0.6-0.7 lakh "
+   },
+   "launch": {
+    "min": 200000.0,
+    "max": 300000.0,
+    "note": "Rs 2-3 lakh"
+   },
+   "election": {
+    "min": 600000.0,
+    "max": 1000000.0,
+    "note": "Rs 6-10 lakh"
+   }
+  },
+  "salary_band": "Rs 0.6-0.7 lakh / 2-3 lakh / 6-10 lakh",
+  "ai": {
+   "share_min": 35.0,
+   "share_max": 55.0,
+   "automate": [
+    "press releases",
+    "clippings",
+    "monitoring",
+    "pitches"
+   ],
+   "augment": [
+    "media strategy"
+   ],
+   "human": [
+    "journalist relationships",
+    "crisis handling"
+   ],
+   "tools": [
+    "LLM",
+    "Meltwater"
+   ],
+   "basis": "Media/PR drafting highly applicable (MSR) (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-055"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:president",
+  "label": "Party president/founder",
+  "fact_ids": [
+   "WS1-014",
+   "WS2-009",
+   "WS1-017",
+   "WS10-016"
+  ],
+  "name": "Party president/founder",
+  "group": "grp:leadership",
+  "reports_to": null,
+  "responsibilities": [
+   "Public face and final decision-maker on candidates, alliances and manifesto",
+   "Signs party authorisation of candidates (Form A/B) as the authorised office-bearer",
+   "Files office-bearer affidavits (assets, ITRs, PAN, criminal antecedents) with the registration",
+   "Leads star-campaigner list and major rallies"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 3.0,
+   "share_max": 8.0,
+   "automate": [
+    "diary/schedule",
+    "briefing notes",
+    "speech drafts for review"
+   ],
+   "augment": [
+    "opinion-poll summaries",
+    "press-statement drafts",
+    "translation of speeches"
+   ],
+   "human": [
+    "vision",
+    "alliances",
+    "ticket decisions",
+    "public trust",
+    "legal signatures"
+   ],
+   "tools": [
+    "Claude/ChatGPT",
+    "Bhashini",
+    "calendar agents"
+   ],
+   "basis": "Managerial groups score low (MSR Ad/Mkt/PR managers 0.18); relationship and decision work stays human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-016"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Leadership",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:sc-st-bc-cell",
+  "label": "SC/ST/BC cell head",
+  "fact_ids": [
+   "WS3-001",
+   "WS3-002",
+   "WS10-025"
+  ],
+  "name": "SC/ST/BC cell head",
+  "group": "grp:state",
+  "reports_to": "role:working-president",
+  "responsibilities": [
+   "Community outreach and representation in candidate lists",
+   "Policy input on reservation and welfare issues"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "caste/community data dossiers",
+    "welfare-scheme FAQs"
+   ],
+   "augment": [
+    "scheme eligibility lookups"
+   ],
+   "human": [
+    "community trust",
+    "sensitive negotiation"
+   ],
+   "tools": [
+    "LLM",
+    "government-data tools"
+   ],
+   "basis": "Relationship-heavy (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-025"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:social-media-manager",
+  "label": "Social media manager",
+  "fact_ids": [
+   "WS4-030",
+   "WS4-045",
+   "WS10-046"
+  ],
+  "name": "Social media manager",
+  "group": "grp:backend",
+  "reports_to": "role:it-cell",
+  "responsibilities": [
+   "Content calendar across X, Instagram, YouTube, Facebook and WhatsApp",
+   "Rapid response and trend monitoring",
+   "Ad pre-certification paperwork with MCMC"
+  ],
+  "headcount": {
+   "lean": "2",
+   "launch": "6-10",
+   "election": "30-60"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 80000.0,
+    "max": 100000.0,
+    "note": "Rs 0.8-1 lakh "
+   },
+   "launch": {
+    "min": 300000.0,
+    "max": 500000.0,
+    "note": "Rs 3-5 lakh"
+   },
+   "election": {
+    "min": 1500000.0,
+    "max": 2500000.0,
+    "note": "Rs 15-25 lakh"
+   }
+  },
+  "salary_band": "Rs 0.8-1 lakh / 3-5 lakh / 15-25 lakh",
+  "ai": {
+   "share_min": 50.0,
+   "share_max": 70.0,
+   "automate": [
+    "post drafting",
+    "scheduling",
+    "replies",
+    "reporting"
+   ],
+   "augment": [
+    "community strategy"
+   ],
+   "human": [
+    "crisis calls",
+    "tone judgment",
+    "ECI label compliance"
+   ],
+   "tools": [
+    "Buffer",
+    "LLM",
+    "Canva"
+   ],
+   "basis": "Media & Communication 0.38 top group (MSR) (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-046"
+   ]
+  },
+  "requirement_ids": [
+   "req:ai-synthetic-content-labelling-and-3-hour-takedown",
+   "req:mcmc-pre-certification-of-political-ads-tv-radio-e"
+  ],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:speechwriter",
+  "label": "Speechwriter",
+  "fact_ids": [
+   "WS4-035",
+   "WS10-056"
+  ],
+  "name": "Speechwriter",
+  "group": "grp:backend",
+  "reports_to": "role:campaign-manager",
+  "responsibilities": [
+   "Speeches for the president and star campaigners",
+   "Manifesto drafting support"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 50.0,
+   "share_max": 70.0,
+   "automate": [
+    "drafts",
+    "translation to Telugu/other languages",
+    "localisation"
+   ],
+   "augment": [
+    "tone sharpening"
+   ],
+   "human": [
+    "leader voice",
+    "risk judgment",
+    "rhetoric"
+   ],
+   "tools": [
+    "Claude",
+    "Bhashini"
+   ],
+   "basis": "Writers high (MSR); Bhashini used for Modi speeches (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-056"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:spokesperson",
+  "label": "Official spokesperson",
+  "fact_ids": [
+   "WS2-060",
+   "WS10-020"
+  ],
+  "name": "Official spokesperson",
+  "group": "grp:leadership",
+  "reports_to": "role:president",
+  "responsibilities": [
+   "Represents the party on TV debates and press meets",
+   "Issues official responses and rebuttals",
+   "Stays within the Model Code of Conduct during elections"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 10.0,
+   "share_max": 20.0,
+   "automate": [
+    "fact-sheet compilation",
+    "monitoring news",
+    "rebuttal drafts",
+    "translation"
+   ],
+   "augment": [
+    "Q&A prep",
+    "talking points"
+   ],
+   "human": [
+    "live TV/press",
+    "credibility",
+    "crisis judgment"
+   ],
+   "tools": [
+    "Claude",
+    "news monitoring tools",
+    "Bhashini"
+   ],
+   "basis": "Media/communication workers score high on drafting (MSR 0.38) but the on-camera role is human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-020"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Leadership",
+  "trust_floor": "C",
+  "badge": "reported"
+ },
+ {
+  "id": "role:state-exec",
+  "label": "State executive member",
+  "fact_ids": [
+   "WS4-019",
+   "WS10-022"
+  ],
+  "name": "State executive member",
+  "group": "grp:state",
+  "reports_to": "role:working-president",
+  "responsibilities": [
+   "Owns one portfolio or region of the state organisation",
+   "Supervises district and constituency in-charges",
+   "Reports organisational health and membership"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "meeting notices",
+    "minutes",
+    "report templates"
+   ],
+   "augment": [
+    "issue-brief drafting",
+    "translation"
+   ],
+   "human": [
+    "local mobilisation",
+    "committee politics"
+   ],
+   "tools": [
+    "WhatsApp Business",
+    "LLM"
+   ],
+   "basis": "Mostly relationship work (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-022"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:strategist",
+  "label": "Political strategist/consultant",
+  "fact_ids": [
+   "WS4-022",
+   "WS4-024",
+   "WS4-029",
+   "WS10-043"
+  ],
+  "name": "Political strategist/consultant",
+  "group": "grp:backend",
+  "reports_to": "role:campaign-manager",
+  "responsibilities": [
+   "Surveys, candidate selection data and message testing",
+   "Reported fees range from Rs 37.57 crore declared (I-PAC, 2019) to Rs 100 crore+ claims"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 15.0,
+   "share_max": 30.0,
+   "automate": [
+    "research digests",
+    "poll crunching",
+    "benchmarking"
+   ],
+   "augment": [
+    "scenario modelling",
+    "message testing"
+   ],
+   "human": [
+    "judgment",
+    "access to leaders",
+    "trust"
+   ],
+   "tools": [
+    "LLM",
+    "Python"
+   ],
+   "basis": "Knowledge-work augmentation (Anthropic: 52% augmentation) (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-043"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:students-wing",
+  "label": "Students wing head",
+  "fact_ids": [
+   "WS4-016",
+   "WS10-026"
+  ],
+  "name": "Students wing head",
+  "group": "grp:state",
+  "reports_to": "role:working-president",
+  "responsibilities": [
+   "Campus units and student campaigns",
+   "Recruits first-time voters as volunteers"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "posters",
+    "sign-up forms",
+    "exam-grievance info bots"
+   ],
+   "augment": [
+    "campus campaign content"
+   ],
+   "human": [
+    "campus organising",
+    "protests"
+   ],
+   "tools": [
+    "Canva",
+    "Instagram AI tools"
+   ],
+   "basis": "Mobilisation human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-026"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:surveyor",
+  "label": "Survey & field researcher",
+  "fact_ids": [
+   "WS4-048",
+   "WS10-053"
+  ],
+  "name": "Survey & field researcher",
+  "group": "grp:backend",
+  "reports_to": "role:war-room-lead",
+  "responsibilities": [
+   "Opinion and candidate surveys",
+   "Ground reports from constituencies"
+  ],
+  "headcount": {
+   "lean": "0",
+   "launch": "20-60",
+   "election": "300-1000 (part-time, ~1-3 per assembly seat plus supervisors)"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 0.0,
+    "max": 0.0,
+    "note": "Rs 0 "
+   },
+   "launch": {
+    "min": 400000.0,
+    "max": 1200000.0,
+    "note": "Rs 4-12 lakh"
+   },
+   "election": {
+    "min": 6000000.0,
+    "max": 20000000.0,
+    "note": "Rs 60 lakh-2 crore"
+   }
+  },
+  "salary_band": "Rs 0 / 4-12 lakh / 60 lakh-2 crore",
+  "ai": {
+   "share_min": 15.0,
+   "share_max": 30.0,
+   "automate": [
+    "questionnaire design",
+    "transcription",
+    "coding",
+    "analysis"
+   ],
+   "augment": [
+    "sampling design"
+   ],
+   "human": [
+    "in-person interviews",
+    "trust",
+    "enumerator oversight"
+   ],
+   "tools": [
+    "Whisper transcription",
+    "CATI voice bots"
+   ],
+   "basis": "Interviewing partly via AI calls; field part human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-053"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:treasurer",
+  "label": "Treasurer",
+  "fact_ids": [
+   "WS2-024",
+   "WS2-025",
+   "WS2-032",
+   "WS2-033",
+   "WS2-034",
+   "WS10-019"
+  ],
+  "name": "Treasurer",
+  "group": "grp:leadership",
+  "reports_to": "role:president",
+  "responsibilities": [
+   "Keeps books and donor records for every contribution above Rs 20,000",
+   "Refuses cash donations above Rs 2,000",
+   "Files Form 24A by 30 September and audited accounts by 31 October",
+   "Files party election expenditure statements (75 days Assembly / 90 days Lok Sabha)"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 20.0,
+   "share_max": 35.0,
+   "automate": [
+    "ledger entry",
+    "bank reconciliation",
+    "receipt generation",
+    "report formatting"
+   ],
+   "augment": [
+    "contribution-report review",
+    "anomaly flags"
+   ],
+   "human": [
+    "signing Form 24A / audit sign-off",
+    "cash decisions",
+    "donor trust",
+    "legal liability"
+   ],
+   "tools": [
+    "Tally",
+    "Zoho Books",
+    "AI reconciliation"
+   ],
+   "basis": "Information/record clerks 0.33 (MSR); WEF clerical decline; but legal accountability stays human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-019"
+   ]
+  },
+  "requirement_ids": [
+   "req:audited-annual-accounts-and-auditor-s-report",
+   "req:form-24a-contribution-report-donations-rs-20-000",
+   "req:gst-registration-if-applicable",
+   "req:itr-7-political-party-return",
+   "req:party-election-expenditure-statement",
+   "req:tan-only-if-deducting-tds-on-salaries-rent-fees"
+  ],
+  "group_label": "Leadership",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:ux-designer",
+  "label": "UI/UX designer",
+  "fact_ids": [
+   "WS4-034",
+   "WS4-044",
+   "WS10-045"
+  ],
+  "name": "UI/UX designer",
+  "group": "grp:backend",
+  "reports_to": "role:web-dev",
+  "responsibilities": [
+   "Designs the website, app and dashboards",
+   "Telugu-first accessible interfaces"
+  ],
+  "headcount": {
+   "lean": "1",
+   "launch": "3",
+   "election": "6"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 40000.0,
+    "max": 40000.0,
+    "note": "Rs 0.4 lakh "
+   },
+   "launch": {
+    "min": 150000.0,
+    "max": 200000.0,
+    "note": "Rs 1.5-2 lakh"
+   },
+   "election": {
+    "min": 300000.0,
+    "max": 400000.0,
+    "note": "Rs 3-4 lakh"
+   }
+  },
+  "salary_band": "Rs 0.4 lakh / 1.5-2 lakh / 3-4 lakh",
+  "ai": {
+   "share_min": 35.0,
+   "share_max": 55.0,
+   "automate": [
+    "layouts",
+    "variants",
+    "asset generation"
+   ],
+   "augment": [
+    "research synthesis",
+    "prototypes"
+   ],
+   "human": [
+    "taste",
+    "user research with real voters"
+   ],
+   "tools": [
+    "Figma AI",
+    "v0"
+   ],
+   "basis": "Arts/design tasks high in MSR (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-045"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:video-editor",
+  "label": "Video editor",
+  "fact_ids": [
+   "WS4-033",
+   "WS4-046",
+   "WS10-049"
+  ],
+  "name": "Video editor",
+  "group": "grp:backend",
+  "reports_to": "role:social-media-manager",
+  "responsibilities": [
+   "Reels, rally cut-downs, songs and ads"
+  ],
+  "headcount": {
+   "lean": "2",
+   "launch": "6",
+   "election": "15-25"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 70000.0,
+    "max": 80000.0,
+    "note": "Rs 0.7-0.8 lakh "
+   },
+   "launch": {
+    "min": 220000.00000000003,
+    "max": 300000.0,
+    "note": "Rs 2.2-3 lakh"
+   },
+   "election": {
+    "min": 600000.0,
+    "max": 1000000.0,
+    "note": "Rs 6-10 lakh"
+   }
+  },
+  "salary_band": "Rs 0.7-0.8 lakh / 2.2-3 lakh / 6-10 lakh",
+  "ai": {
+   "share_min": 50.0,
+   "share_max": 70.0,
+   "automate": [
+    "auto-cut",
+    "subtitles",
+    "dubbing",
+    "b-roll",
+    "voice cloning"
+   ],
+   "augment": [
+    "storytelling edits"
+   ],
+   "human": [
+    "creative direction",
+    "deepfake guardrails and labelling"
+   ],
+   "tools": [
+    "CapCut AI",
+    "Runway",
+    "ElevenLabs"
+   ],
+   "basis": "ILO 2025: voice/image/video gains raised media exposure (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-049"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:village-president",
+  "label": "Village/ward president",
+  "fact_ids": [
+   "WS4-009",
+   "WS10-034"
+  ],
+  "name": "Village/ward president",
+  "group": "grp:field",
+  "reports_to": "role:mandal-president",
+  "responsibilities": [
+   "Runs the village or ward committee",
+   "Local issue campaigns and membership enrolment"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 2.0,
+   "share_max": 6.0,
+   "automate": [
+    "message broadcasts"
+   ],
+   "augment": [
+    "scheme-info lookup"
+   ],
+   "human": [
+    "grievance handling",
+    "presence",
+    "local dispute handling"
+   ],
+   "tools": [
+    "WhatsApp",
+    "IVR"
+   ],
+   "basis": "Lowest-exposure physical roles (MSR lowest groups 0.03-0.05) (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-034"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Field organisation",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:volunteer-coordinator",
+  "label": "Volunteer coordinator",
+  "fact_ids": [
+   "WS4-052",
+   "WS10-060"
+  ],
+  "name": "Volunteer coordinator",
+  "group": "grp:backend",
+  "reports_to": "role:campaign-manager",
+  "responsibilities": [
+   "District volunteer leads and membership drives",
+   "Booth committee formation tracking"
+  ],
+  "headcount": {
+   "lean": "1",
+   "launch": "4-6",
+   "election": "30-60"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 30000.0,
+    "max": 45000.0,
+    "note": "Rs 0.3-0.45 lakh "
+   },
+   "launch": {
+    "min": 150000.0,
+    "max": 250000.0,
+    "note": "Rs 1.5-2.5 lakh"
+   },
+   "election": {
+    "min": 1200000.0,
+    "max": 2500000.0,
+    "note": "Rs 12-25 lakh"
+   }
+  },
+  "salary_band": "Rs 0.3-0.45 lakh / 1.5-2.5 lakh / 12-25 lakh",
+  "ai": {
+   "share_min": 25.0,
+   "share_max": 40.0,
+   "automate": [
+    "scheduling",
+    "reminders",
+    "onboarding messages",
+    "rosters"
+   ],
+   "augment": [
+    "matching/volunteer insights"
+   ],
+   "human": [
+    "motivation",
+    "conflict",
+    "in-person events"
+   ],
+   "tools": [
+    "WhatsApp bots",
+    "CRM"
+   ],
+   "basis": "Admin part high; motivation human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-060"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:war-room-lead",
+  "label": "War-room / data-science lead",
+  "fact_ids": [
+   "WS4-032",
+   "WS4-047",
+   "WS10-052"
+  ],
+  "name": "War-room / data-science lead",
+  "group": "grp:backend",
+  "reports_to": "role:campaign-manager",
+  "responsibilities": [
+   "Voter segmentation and seat-winnability models",
+   "Runs the election war room",
+   "Owns voter/member data protection"
+  ],
+  "headcount": {
+   "lean": "1-2",
+   "launch": "5-8",
+   "election": "25-60"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 60000.0,
+    "max": 120000.0,
+    "note": "Rs 0.6-1.2 lakh "
+   },
+   "launch": {
+    "min": 300000.0,
+    "max": 500000.0,
+    "note": "Rs 3-5 lakh"
+   },
+   "election": {
+    "min": 1500000.0,
+    "max": 3500000.0,
+    "note": "Rs 15-35 lakh"
+   }
+  },
+  "salary_band": "Rs 0.6-1.2 lakh / 3-5 lakh / 15-35 lakh",
+  "ai": {
+   "share_min": 30.0,
+   "share_max": 50.0,
+   "automate": [
+    "pipelines",
+    "reports",
+    "alerts"
+   ],
+   "augment": [
+    "modelling",
+    "sentiment"
+   ],
+   "human": [
+    "decision-making under pressure",
+    "ethics"
+   ],
+   "tools": [
+    "LLM",
+    "BI"
+   ],
+   "basis": "Managerial wrapper over high-exposure work (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-052"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Backend and war room",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:web-dev",
+  "label": "Web & app developer",
+  "fact_ids": [
+   "WS4-036",
+   "WS4-044",
+   "WS2-025",
+   "WS10-044"
+  ],
+  "name": "Web & app developer",
+  "group": "grp:backend",
+  "reports_to": "role:campaign-manager",
+  "responsibilities": [
+   "Party website, membership and donation portal",
+   "Donor records that satisfy the Rs 20,000 disclosure rule",
+   "Volunteer app and booth dashboards"
+  ],
+  "headcount": {
+   "lean": "1",
+   "launch": "3",
+   "election": "6"
+  },
+  "monthly_cost_inr": {
+   "lean": {
+    "min": 40000.0,
+    "max": 40000.0,
+    "note": "Rs 0.4 lakh "
+   },
+   "launch": {
+    "min": 150000.0,
+    "max": 200000.0,
+    "note": "Rs 1.5-2 lakh"
+   },
+   "election": {
+    "min": 300000.0,
+    "max": 400000.0,
+    "note": "Rs 3-4 lakh"
+   }
+  },
+  "salary_band": "Rs 0.4 lakh / 1.5-2 lakh / 3-4 lakh",
+  "ai": {
+   "share_min": 50.0,
+   "share_max": 70.0,
+   "automate": [
+    "boilerplate code",
+    "bug fixes",
+    "tests",
+    "simple pages"
+   ],
+   "augment": [
+    "architecture",
+    "security"
+   ],
+   "human": [
+    "requirements",
+    "security review",
+    "deployment ownership"
+   ],
+   "tools": [
+    "Claude Code",
+    "Cursor",
+    "Copilot"
+   ],
+   "basis": "Anthropic: computer/maths top use (34% of Claude.ai); debugging most common task (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-044"
+   ]
+  },
+  "requirement_ids": [
+   "req:dpdp-act-2023-rules-2025-for-member-voter-data"
+  ],
+  "group_label": "Backend and war room",
+  "trust_floor": "A",
+  "badge": null
+ },
+ {
+  "id": "role:women-wing",
+  "label": "Women wing president",
+  "fact_ids": [
+   "WS4-016",
+   "WS4-017",
+   "WS10-024"
+  ],
+  "name": "Women wing president",
+  "group": "grp:state",
+  "reports_to": "role:working-president",
+  "responsibilities": [
+   "Builds women's committees down to village level",
+   "Leads outreach to self-help groups"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "posters",
+    "outreach messages",
+    "scheme-info bots"
+   ],
+   "augment": [
+    "scheme-awareness scripts in Telugu"
+   ],
+   "human": [
+    "trust-building with women's groups",
+    "grievance handling",
+    "safety"
+   ],
+   "tools": [
+    "IVR/WhatsApp bots",
+    "Bhashini"
+   ],
+   "basis": "Field and trust work human (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-024"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:working-president",
+  "label": "Working president",
+  "fact_ids": [
+   "WS4-019",
+   "WS10-017"
+  ],
+  "name": "Working president",
+  "group": "grp:leadership",
+  "reports_to": "role:president",
+  "responsibilities": [
+   "Runs day-to-day organisation when the president campaigns",
+   "Chairs state executive meetings",
+   "Oversees district in-charges and membership drives"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 10.0,
+   "automate": [
+    "meeting minutes",
+    "reports digest",
+    "scheduling"
+   ],
+   "augment": [
+    "dashboard summaries",
+    "draft circulars",
+    "translation"
+   ],
+   "human": [
+    "internal discipline",
+    "state-wide travel",
+    "negotiations"
+   ],
+   "tools": [
+    "Copilot/Gemini",
+    "Notion AI"
+   ],
+   "basis": "Managerial exposure low-moderate; coordination heavy (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-017"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "Leadership",
+  "trust_floor": "B",
+  "badge": null
+ },
+ {
+  "id": "role:youth-wing",
+  "label": "Youth wing president",
+  "fact_ids": [
+   "WS4-016",
+   "WS4-017",
+   "WS10-023"
+  ],
+  "name": "Youth wing president",
+  "group": "grp:state",
+  "reports_to": "role:working-president",
+  "responsibilities": [
+   "Builds youth units in villages and colleges",
+   "Runs volunteer drives and campus outreach"
+  ],
+  "headcount": null,
+  "monthly_cost_inr": null,
+  "salary_band": null,
+  "ai": {
+   "share_min": 5.0,
+   "share_max": 12.0,
+   "automate": [
+    "event posters",
+    "announcements",
+    "member sign-up bots"
+   ],
+   "augment": [
+    "campaign content ideas",
+    "event planning"
+   ],
+   "human": [
+    "street mobilisation",
+    "recruiting youth",
+    "protest leadership"
+   ],
+   "tools": [
+    "Canva AI",
+    "WhatsApp bots"
+   ],
+   "basis": "Mobilisation human; content partly AI (illustrative expert judgement; not measured per role)",
+   "is_estimate": true,
+   "fact_ids": [
+    "WS10-023"
+   ]
+  },
+  "requirement_ids": [],
+  "group_label": "State organisation and wings",
+  "trust_floor": "B",
+  "badge": null
+ }
+]

@@ -6,28 +6,28 @@ Generated 2026-12-20 from `kg/graph.json`. Single source of truth for the dossie
 
 #### Formation (`phase:c-formation`)
 compliance phase 1. Register the party and open the legal and tax identity
-Facts: WS9-301, WS9-302, WS9-002, WS9-003, WS9-004, WS9-005, WS9-006, WS1-001, WS1-002, WS1-003, WS1-004, WS1-005, WS1-006, WS1-007, WS1-008, WS1-009, WS1-010, WS1-011, WS1-012, WS1-013, WS1-014, WS1-015, WS1-016, WS1-017, WS1-018, WS1-019, WS1-020, WS1-021, WS1-022, WS1-023, WS1-024, WS1-025, WS1-026, WS1-027, WS1-028, WS9-418, WS9-304, WS9-305, WS9-008, WS9-009, WS9-010, WS9-011, WS9-012, WS9-314, WS9-315, WS9-044, WS9-045, WS9-046, WS9-047, WS9-048, WS9-423, WS9-199
-Sources: Representation of the People Act 1951 (Sec 29A) [A]; ECI press release 2021: Registration of political parties under s.29A  [A]; Researcher estimate / general legal knowledge [C]; ECI - Political Parties Registration page [A]; SCC Online: Registration of political parties under S.29A ... PPRTMS [B]; ECI Guidelines and Application Format for registration under Sec 29A ( [A] (+12 more)
+Facts: WS9-314, WS9-315, WS9-044, WS9-045, WS9-046, WS9-047, WS9-048, WS9-423, WS9-304, WS9-305, WS9-008, WS9-009, WS9-010, WS9-011, WS9-012, WS9-418, WS9-301, WS9-302, WS9-002, WS9-003, WS9-004, WS9-005, WS9-006, WS1-001, WS1-002, WS1-003, WS1-004, WS1-005, WS1-006, WS1-007, WS1-008, WS1-009, WS1-010, WS1-011, WS1-012, WS1-013, WS1-014, WS1-015, WS1-016, WS1-017, WS1-018, WS1-019, WS1-020, WS1-021, WS1-022, WS1-023, WS1-024, WS1-025, WS1-026, WS1-027, WS1-028, WS9-199
+Sources: Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]; ECI Press Note ECI/PN/02/2024 (4 Jan 2024) [A]; Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]; APSEC Order No.800/SEC-L/2026 dt 16.10.2026 - Allotment of common symb [A]; Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + Income Tax  [A] (+12 more)
 
 #### Every year (`phase:c-annual`)
 compliance phase 2. Annual returns, accounts, contribution reports, office and staff registrations
-Facts: WS9-309, WS9-312, WS9-036, WS9-421, WS9-311, WS9-026, WS9-027, WS9-028, WS9-029, WS9-030, WS9-408, WS9-409, WS9-410, WS9-415, WS9-414, WS9-412, WS9-419, WS9-308, WS9-024, WS2-032, WS2-033, WS2-034, WS2-035, WS2-036, WS2-037, WS2-038, WS9-416, WS9-307, WS9-018, WS9-200
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]; DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025) [A]; Representation of the People Act 1951 (Sec 29A) [A]; Telangana Shops and Establishments Act 1988 (Labour Dept portal text) [A] (+10 more)
+Facts: WS9-415, WS9-307, WS9-018, WS9-311, WS9-026, WS9-027, WS9-028, WS9-029, WS9-030, WS9-309, WS9-312, WS9-036, WS9-414, WS9-412, WS9-421, WS9-308, WS9-024, WS2-032, WS2-033, WS2-034, WS2-035, WS2-036, WS2-037, WS2-038, WS9-419, WS9-416, WS9-408, WS9-409, WS9-410, WS9-200
+Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026 [A]; Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]; Researcher estimate / general legal knowledge [C]; Representation of the People Act 1951 (Sec 29A) [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Code on Social Security, 2020: Towards Universal and Inclusive Social  [A] (+10 more)
 
 #### Election time (`phase:c-election`)
 compliance phase 3. Campaign approvals, candidate filings and expenditure accounts
-Facts: WS9-325, WS9-092, WS9-093, WS9-094, WS9-095, WS9-096, WS9-319, WS9-062, WS9-063, WS9-064, WS9-065, WS9-066, WS9-407, WS9-405, WS9-326, WS9-401, WS9-402, WS9-320, WS9-072, WS9-403, WS9-316, WS9-050, WS9-051, WS9-052, WS9-053, WS9-054, WS9-321, WS9-074, WS9-075, WS9-076, WS9-077, WS9-078, WS9-313, WS9-042, WS9-406, WS9-317, WS9-318, WS9-056, WS9-057, WS9-058, WS9-059, WS9-060, WS9-404, WS9-201
-Sources: All India Radio: EC issues order to regulate political advertisements  [B]; ECI mandates pre-certification of political ads (AIR News, 21 Mar 2026 [B]; Researcher estimate / general legal knowledge [C]; Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]; Form 26 (CEO Puducherry copy) [A]; ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A] (+7 more)
+Facts: WS9-325, WS9-092, WS9-093, WS9-094, WS9-095, WS9-096, WS9-326, WS9-401, WS9-402, WS9-319, WS9-062, WS9-063, WS9-064, WS9-065, WS9-066, WS9-317, WS9-318, WS9-056, WS9-057, WS9-058, WS9-059, WS9-060, WS9-404, WS9-405, WS9-406, WS9-316, WS9-050, WS9-051, WS9-052, WS9-053, WS9-054, WS9-407, WS9-320, WS9-072, WS9-321, WS9-074, WS9-075, WS9-076, WS9-077, WS9-078, WS9-313, WS9-042, WS9-403, WS9-201
+Sources: All India Radio: EC issues order to regulate political advertisements  [B]; ECI mandates pre-certification of political ads (AIR News, 21 Mar 2026 [B]; Researcher estimate / general legal knowledge [C]; EC issues fresh guidelines on AI and synthetic content in Bihar poll c [B]; ECI action on unlawful social media content (PIB, 19 Apr 2026) [A]; Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A] (+7 more)
 
 #### Polling and counting day (`phase:c-polling`)
 compliance phase 4. Agents, forms and disclosures on polling and counting day
 Facts: WS9-323, WS9-080, WS9-081, WS9-082, WS9-083, WS9-084, WS9-424, WS9-324, WS9-090
-Sources: Supreme Court, Brajesh Singh v Sunil Arora (10 Aug 2021) modifying Ram [A]; Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]; Researcher estimate / general legal knowledge [C]; ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]; Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]
+Sources: Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 2020, judgme [A]; Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]; Researcher estimate / general legal knowledge [C]; ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]; Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]
 
 #### Local bodies (`phase:c-local`)
 compliance phase 5. State Election Commission registration and symbols for local polls
 Facts: WS9-422
-Sources: TSEC Annexure I/II - Application for registration as political party ( [A]
+Sources: TSEC application form and checklist for registration of political part [A]
 
 #### Register (ECI, Sec 29A) (`phase:register`)
 growth phase 1. 100 member affidavits, constitution, office, Rs 10,000 DD, newspaper notice Seats needed {"TG": 0, "AP": 0}; money Rs 1-5 lakh (estimate); time 6-12 months.
@@ -56,10 +56,10 @@ Sources: Computed from ECI seat count [A]; ECI Statistical Report AP 2024 - Elec
 
 ## Thresholds
 
-#### Leader of Opposition by convention: 10% of the House (`thr:lop`) _(reported)_
+#### Leader of Opposition by convention: 10% of the House (`thr:lop`)
 Mavalankar direction (convention): {"TG": 12, "AP": 18} MLAs
-Facts: WS3-026, WS3-027
-Sources: LoP status can't be granted to Jagan: Speaker Ayyannapatrudu [C]
+Facts: WS3-026, WS3-027, WS13-219
+Sources: LoP status can't be granted to Jagan: Speaker Ayyannapatrudu [C]; Andhra Assembly Speaker rejects Jagan's demand for LoP status [B]
 
 #### Majority of the Assembly (`thr:majority`)
 Simple majority: {"TG": 60, "AP": 88} MLAs
@@ -68,8 +68,8 @@ Sources: Computed from ECI seat count [A]; ECI Statistical Report AP 2024 - Elec
 
 #### Common symbol: contest 5% of Assembly seats (or 2 LS seats) (`thr:para10b-contest`)
 Para 10B: {"TG": 6, "AP": 9} Assembly seats to contest
-Facts: WS1-049, WS1-050, WS1-051
-Sources: ECI/NLMT training slides on Allotment of Symbols (as on 31 Aug 2024) [A]
+Facts: WS1-049, WS1-050, WS1-051, WS9-314, WS9-315, WS13-123, WS13-124
+Sources: ECI/NLMT training slides on Allotment of Symbols (as on 31 Aug 2024) [A]; Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]; ECI Press Note ECI/PN/02/2024 (4 Jan 2024) [A]; ECI Press Note No. ECI/PN/02/2024 dated 4 Jan 2024 (revised proforma f [A]
 
 #### Common-symbol concession limited to two general elections (`thr:para10b-limit`)
 Para 10B: {"TG": 2, "AP": 2} elections
@@ -81,25 +81,25 @@ Para 6A(i): {"TG": "2 MLAs + 13.96 lakh votes", "AP": "2 MLAs + 20.02 lakh votes
 Facts: WS3-028, WS3-036, WS3-037, WS3-038
 Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; ECI Statistical Report TG 2023 - Electors Data Summary [A]; ECI Statistical Report AP 2024 - Electors Data Summary [A]
 
-#### State party: 1 Lok Sabha member and 6% of valid LS votes in the State (`thr:para6a-ii`) _(reported)_
+#### State party: 1 Lok Sabha member and 6% of valid LS votes in the State (`thr:para6a-ii`)
 Para 6A(ii): {"TG": "1 MP + 6% votes", "AP": "1 MP + 6% votes"} seats plus votes
-Facts: WS3-029, WS3-038
-Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]
+Facts: WS3-029, WS3-038, WS13-303, WS13-503
+Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]
 
-#### State party: 3% of Assembly seats or 3 seats, whichever is more (`thr:para6a-iii`) _(reported)_
+#### State party: 3% of Assembly seats or 3 seats, whichever is more (`thr:para6a-iii`)
 Para 6A(iii): {"TG": 4, "AP": 5} MLAs
-Facts: WS3-030, WS3-034, WS3-035, WS1-041, WS1-042
-Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; Election Symbols (Reservation and Allotment) Order 1968, paras 6A-6C ( [C]
+Facts: WS3-030, WS3-034, WS3-035, WS1-041, WS1-042, WS13-501
+Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; Election Symbols (Reservation and Allotment) Order 1968, paras 6A-6C ( [C]; Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]
 
-#### State party: 1 Lok Sabha member per 25 LS seats of the State (`thr:para6a-iv`) _(reported)_
+#### State party: 1 Lok Sabha member per 25 LS seats of the State (`thr:para6a-iv`)
 Para 6A(iv): {"TG": 1, "AP": 1} MPs
-Facts: WS3-031, WS3-038
-Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]
+Facts: WS3-031, WS3-038, WS13-304, WS13-115
+Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]
 
 #### State party: 8% of valid votes in the last LS or Assembly election (`thr:para6a-v`)
 Para 6A(v): {"TG": "18.61 lakh votes", "AP": "26.70 lakh votes"} votes
-Facts: WS3-032, WS3-036, WS3-037, WS3-038
-Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; ECI Statistical Report TG 2023 - Electors Data Summary [A]; ECI Statistical Report AP 2024 - Electors Data Summary [A]
+Facts: WS3-032, WS3-036, WS3-037, WS3-038, WS13-502
+Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; ECI Statistical Report TG 2023 - Electors Data Summary [A]; ECI Statistical Report AP 2024 - Electors Data Summary [A]; Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]
 
 ## Bodies
 
@@ -108,15 +108,15 @@ Seats {"TG": 119, "AP": 175}; majority {"TG": 60, "AP": 88}; party symbol True. 
 Facts: WS3-001, WS3-002, WS3-024, WS3-025
 Sources: ECI Statistical Report TG 2023 - Electors Data Summary [A]; ECI Statistical Report AP 2024 - Electors Data Summary [A]; Computed from ECI seat count [A]
 
-#### Legislative Council (`body:council`) _(reported)_
+#### Legislative Council (`body:council`)
 Seats {"TG": 40, "AP": 58}; majority null; party symbol True. TG 34 elected + 6 nominated; AP 50 elected + 8 nominated
-Facts: WS3-008, WS3-009
-Sources: Telangana Legislative Council (Wikipedia) [C]; Andhra Pradesh Legislative Council (Wikipedia) [C]
+Facts: WS3-008, WS3-009, WS13-101, WS13-102
+Sources: Telangana Legislative Council (Wikipedia) [C]; Andhra Pradesh Legislative Council (Wikipedia) [C]; The Andhra Pradesh Reorganisation Act, 2014, s.23(1) and s.23(2)(i)(b) [A]; The Andhra Pradesh Reorganisation (Amendment) Act, 2015 (No. 12 of 201 [A]
 
-#### GHMC (Hyderabad) (`body:ghmc`) _(reported)_
+#### GHMC (Hyderabad) (`body:ghmc`)
 Seats {"TG": 300, "AP": null}; majority null; party symbol True. 300 wards after Dec 2025 merger; council term ended 10 Feb 2026, polls pending
-Facts: WS3-039, WS3-041
-Sources: G.O.Ms.No.292 dt 24.12.2025 - GHMC into 12 Zones and 60 Circles [C]; GHMC Election Results 2020 (Hans India live) via search [C]
+Facts: WS3-039, WS3-041, WS13-217, WS13-218
+Sources: G.O.Ms.No.292 dt 24.12.2025 - GHMC into 12 Zones and 60 Circles [C]; GHMC Election Results 2020 (Hans India live) via search [C]; It's official: GHMC is now India's biggest civic body [B]; Lack of transparency, arbitrary divisions: Why RWAs, activists oppose  [B]
 
 #### Gram panchayats (sarpanch) (`body:gram-panchayat`)
 Seats {"TG": 12733, "AP": 13143}; majority null; party symbol False. Not held on party symbols; run by State Election Commissions
@@ -133,10 +133,10 @@ Seats {"TG": 2994, "AP": null}; majority null; party symbol True. TG 2,994 wards
 Facts: WS3-042, WS3-049
 Sources: Telangana Municipal Election Results 2026 (News18 / India TV via searc [B]; NDA sweeps Andhra urban local body polls (The Hindu) [B]
 
-#### Rajya Sabha (`body:rajya-sabha`) _(reported)_
+#### Rajya Sabha (`body:rajya-sabha`)
 Seats {"TG": 7, "AP": 11}; majority null; party symbol True. Indirectly elected by MLAs
-Facts: WS3-006, WS3-007
-Sources: List of Rajya Sabha members from Telangana (Wikipedia) [C]
+Facts: WS3-006, WS3-007, WS13-301, WS13-302
+Sources: List of Rajya Sabha members from Telangana (Wikipedia) [C]; Andhra Pradesh Reorganisation Act, 2014 (Act 6 of 2014), Gazette of In [A]
 
 #### ZPTC / MPTC (rural councils) (`body:zptc-mptc`)
 Seats {"TG": "566 ZPTC / 5,773 MPTC", "AP": "659 ZPTC / 9,818 MPTC"}; majority null; party symbol True. TG polls pending since 2024; AP polled Nov 2026
@@ -145,20 +145,10 @@ Sources: Telangana Rural Polls: 5,773 MPTC, 566 ZPTC Seats Await SEC Schedule [C
 
 ## Legal provisions
 
-#### 2016 ECI view that omission not a ground to reject (snippet) - check current (`law:2016-eci-view-that-omission-not-a-ground-to-reject-snippet-c`)
-2016 ECI view that omission not a ground to reject (snippet) - check current . 
-Facts: WS9-062
-Sources: Form 26 (CEO Puducherry copy) [A]
-
 #### AP Panchayat Raj Act 1994 (`law:ap-panchayat-raj-act-1994`)
 AP Panchayat Raj Act 1994 . 
-Facts: WS9-422
-Sources: TSEC Annexure I/II - Application for registration as political party ( [A]
-
-#### Applicability to a party office not confirmed (non-commercial) (`law:applicability-to-a-party-office-not-confirmed-non-commercial`)
-Applicability to a party office not confirmed (non-commercial) . 
-Facts: WS9-408
-Sources: Telangana Shops and Establishments Act 1988 (Labour Dept portal text) [A]
+Facts: WS9-422, WS13-103
+Sources: TSEC application form and checklist for registration of political part [A]; The Andhra Pradesh Panchayat Raj Act, 1994 (as amended up to Act 22 of [A]
 
 #### Bharatiya Nyaya Sanhita 2023 s.170(1) (`law:bns-170`)
 Bharatiya Nyaya Sanhita 2023 s.170(1). Bribery covers giving and accepting gratification for exercising an electoral right
@@ -172,8 +162,8 @@ Sources: Bharatiya Nyaya Sanhita 2023 with corresponding section table (Ch. IX) 
 
 #### BNSS (`law:bnss`)
 BNSS . 
-Facts: WS9-404
-Sources: ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
+Facts: WS9-404, WS13-209, WS13-211
+Sources: Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]; Bharatiya Nagarik Suraksha Sanhita 2023 (PRS copy, clause text), s.163 [A]; HC tells cops to permit Dharma Raksha Sabha at Balapur on Jan 24 with  [B]
 
 #### Cable TV Rules (`law:cable-tv-rules`)
 Cable TV Rules . 
@@ -182,38 +172,48 @@ Sources: ECI mandates pre-certification of political ads (AIR News, 21 Mar 2026 
 
 #### CE Rules 1961 Rule 4A (`law:ce-rules-1961-rule-4a`)
 CE Rules 1961 Rule 4A . 
-Facts: WS9-062
-Sources: Form 26 (CEO Puducherry copy) [A]
+Facts: WS9-062, WS13-306, WS13-307
+Sources: Form 26 affidavit (English), CEO Puducherry [A]; Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]
 
 #### CE Rules 1961 Rules 12, 13, 51 (`law:ce-rules-1961-rules-12-13-51`)
 CE Rules 1961 Rules 12, 13, 51 . 
 Facts: WS9-324
-Sources: Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]
+Sources: Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]
 
-#### CGST Act s.22, s.23(1)(a) 'any person engaged exclusively in ... supplies that are not liable to tax or wholly exempt', s.2(17)(e) business includes 'provision by a club, association, society, or any such body (for a subscription or any other consideration) of the facilities or benefits to its members'. ANALYSIS (not a quoted rule): donations/voluntary contributions are not consideration for a supply, so a party with only donations has no taxable supply (`law:cgst-act-s-22-s-23-1-a-any-person-engaged-exclusively-in-sup`)
-CGST Act s.22, s.23(1)(a) 'any person engaged exclusively in ... supplies that are not liable to tax or wholly exempt', s.2(17)(e) business includes 'provision by a club, association, society, or any such body (for a subscription or any other consideration) of the facilities or benefits to its members'. ANALYSIS (not a quoted rule): donations/voluntary contributions are not consideration for a supply, so a party with only donations has no taxable supply . 
-Facts: WS9-416
-Sources: CGST Act 2017 (as on 30.09.2020) s.22, s.23(1)(a), s.2(17) [A]
+#### CGST Act s.2(17)(e) (`law:cgst-act-s-2-17-e`)
+CGST Act s.2(17)(e) . 
+Facts: WS9-416, WS13-402, WS13-212, WS13-213
+Sources: CGST Act 2017 (as on 30.09.2020), s.2(17) [A]
+
+#### CGST Act s.22 (`law:cgst-act-s-22`)
+CGST Act s.22 . 
+Facts: WS9-416, WS13-402, WS13-212, WS13-213
+Sources: CGST Act 2017 (as on 30.09.2020), s.2(17) [A]
+
+#### CGST Act s.23 (`law:cgst-act-s-23`)
+CGST Act s.23 . 
+Facts: WS9-416, WS13-402, WS13-212, WS13-213
+Sources: CGST Act 2017 (as on 30.09.2020), s.2(17) [A]
+
+#### CGST Act s.24 (`law:cgst-act-s-24`)
+CGST Act s.24 . 
+Facts: WS9-416, WS13-402, WS13-212, WS13-213
+Sources: CGST Act 2017 (as on 30.09.2020), s.2(17) [A]
 
 #### Copyright Act 1957 (`law:copyright-act-1957`)
 Copyright Act 1957 . 
-Facts: WS9-418
-Sources: Trade Marks - Forms and Official Fees (IP India) [A]
-
-#### Deposit amounts search snippet (`law:deposit-amounts-search-snippet`)
-Deposit amounts search snippet . 
-Facts: WS9-056
-Sources: Nomination Process (CEO Delhi training material, 31 Aug 2024) [A]
+Facts: WS9-418, WS13-105, WS13-106
+Sources: IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, [A]; Copyright Act, 1957, Chapter IV (s.17) and Chapter X (ss.44-45), Copyr [A]; IP India: Basics of Copyright; Forms & Official Fees [A]
 
 #### DPDP Act 2023 (`law:dpdp-act-2023`)
 DPDP Act 2023 . 
-Facts: WS9-421
-Sources: DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025) [A]
+Facts: WS9-421, WS13-323, WS13-324
+Sources: DPDP Rules 2025 Notified (PIB explainer) [A]; Digital Personal Data Protection Act, 2023 (Act 22 of 2023), Gazette o [A]
 
 #### DPDP Rules 2025 (`law:dpdp-rules-2025`)
 DPDP Rules 2025 . 
-Facts: WS9-421
-Sources: DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025) [A]
+Facts: WS9-421, WS13-403
+Sources: DPDP Rules 2025 Notified (PIB explainer) [A]
 
 #### ECI directions Mar 2026 under Art.324 (`law:eci-directions-mar-2026-under-art-324`)
 ECI directions Mar 2026 under Art.324 . 
@@ -228,7 +228,7 @@ Sources: EC issues fresh guidelines on AI and synthetic content in Bihar poll c 
 #### ECI guideline 2014 on accounts (`law:eci-guideline-2014-on-accounts`)
 ECI guideline 2014 on accounts . 
 Facts: WS9-309
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]
 
 #### ECI Guidelines 2 Dec 2019 (`law:eci-guidelines-2-dec-2019`)
 ECI Guidelines 2 Dec 2019 . 
@@ -252,78 +252,33 @@ Sources: ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]
 
 #### EPF Act 1952 / Code on Social Security 2020 (in force 21 Nov 2025) (`law:epf-act-1952-code-on-social-security-2020-in-force-21-nov-20`)
 EPF Act 1952 / Code on Social Security 2020 (in force 21 Nov 2025) . 
-Facts: WS9-414
-Sources: Code on Social Security 2020 explainer (PIB, 22 Nov 2025) and S.O. 358 [A]
+Facts: WS9-414, WS13-109, WS13-110
+Sources: Code on Social Security, 2020: Towards Universal and Inclusive Social  [A]; Government implements four new Labour Codes (Prasar Bharati / AIR News [B]
 
 #### ESI Act 1948 / Code on Social Security 2020 (`law:esi-act-1948-code-on-social-security-2020`)
 ESI Act 1948 / Code on Social Security 2020 . 
-Facts: WS9-415
-Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026; ESIC contribution p [A]
-
-#### Exemption for electoral rolls not assumed (`law:exemption-for-electoral-rolls-not-assumed`)
-Exemption for electoral rolls not assumed . 
-Facts: WS9-421
-Sources: DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025) [A]
-
-#### Form numbers per task list (`law:form-numbers-per-task-list`)
-Form numbers per task list . 
-Facts: WS9-324
-Sources: Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]
-
-#### GAP (`law:gap`)
-GAP . 
-Facts: WS9-422
-Sources: TSEC Annexure I/II - Application for registration as political party ( [A]
-
-#### General knowledge (`law:general-knowledge`)
-General knowledge . 
-Facts: WS9-320, WS9-405
-Sources: Election Symbols (Reservation & Allotment) Order 1968 - ECI 2011 compi [A]; ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
-
-#### helicopter permission is the category (`law:helicopter-permission-is-the-category`)
-helicopter permission is the category . 
-Facts: WS9-403
-Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
-
-#### Helipad not named (`law:helipad-not-named`)
-Helipad not named . 
-Facts: WS9-403
-Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
+Facts: WS9-415, WS13-215
+Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026 [A]; ESIC - Coverage [A]
 
 #### Income-tax Act 2025 (PAN provisions) (`law:income-tax-act-2025-pan-provisions`)
 Income-tax Act 2025 (PAN provisions) . 
-Facts: WS9-008
-Sources: Income Tax Dept PAN page [A]
+Facts: WS9-008, WS13-214
+Sources: Income Tax Dept PAN page [A]; Income-tax Act 2025 (Gazette of India Extraordinary, 21 Aug 2025), s.2 [A]
 
 #### Income-tax Act 2025 Sec 12/Sch VIII (formerly 139(4B)/13A) (`law:income-tax-act-2025-sec-12-sch-viii-formerly-139-4b-13a`)
 Income-tax Act 2025 Sec 12/Sch VIII (formerly 139(4B)/13A) . 
-Facts: WS9-308
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]
+Facts: WS9-308, WS13-310, WS13-311
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]
 
 #### Income-tax Act 2025 TDS chapter (`law:income-tax-act-2025-tds-chapter`)
 Income-tax Act 2025 TDS chapter . 
 Facts: WS9-307
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]
-
-#### Income-tax exemption conditions (`law:income-tax-exemption-conditions`)
-Income-tax exemption conditions . 
-Facts: WS9-026
-Sources: Representation of the People Act 1951 (Sec 29A) [A]
-
-#### indiacode.gov.in redirect (`law:indiacode-gov-in-redirect`)
-indiacode.gov.in redirect . 
-Facts: WS9-407
-Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]
 
 #### IT Act (`law:it-act`)
 IT Act . 
 Facts: WS9-309
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]
-
-#### later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement) (`law:later-amendments-not-checked-penalty-for-unregistered-taxabl`)
-later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement) . 
-Facts: WS9-416
-Sources: CGST Act 2017 (as on 30.09.2020) s.22, s.23(1)(a), s.2(17) [A]
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]
 
 #### Loudspeaker rules (`law:loudspeaker-rules`)
 Loudspeaker rules . 
@@ -335,11 +290,6 @@ MCC .
 Facts: WS9-406
 Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
 
-#### membership subscriptions for member benefits could be argued 'business' under s.2(17)(e) but are likely below Rs 20 lakh and no CBIC circular specific to political parties was found. Opened statute is the 2020 consolidation (`law:membership-subscriptions-for-member-benefits-could-be-argued`)
-membership subscriptions for member benefits could be argued 'business' under s.2(17)(e) but are likely below Rs 20 lakh and no CBIC circular specific to political parties was found. Opened statute is the 2020 consolidation . 
-Facts: WS9-416
-Sources: CGST Act 2017 (as on 30.09.2020) s.22, s.23(1)(a), s.2(17) [A]
-
 #### Motor Vehicles Act (`law:motor-vehicles-act`)
 Motor Vehicles Act . 
 Facts: WS9-406
@@ -347,33 +297,8 @@ Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop 
 
 #### Noise Pollution Rules 2000 (`law:noise-pollution-rules-2000`)
 Noise Pollution Rules 2000 . 
-Facts: WS9-405
-Sources: ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
-
-#### not confirmed (`law:not-confirmed`)
-not confirmed . 
-Facts: WS9-424
-Sources: ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]
-
-#### not opened (`law:not-opened`)
-not opened . 
-Facts: WS9-324
-Sources: Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]
-
-#### Not re-opened (`law:not-re-opened`)
-Not re-opened . 
-Facts: WS9-407
-Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
-
-#### Optional (`law:optional`)
-Optional . 
-Facts: WS9-418
-Sources: Trade Marks - Forms and Official Fees (IP India) [A]
-
-#### Outside election period apply at local police (`law:outside-election-period-apply-at-local-police`)
-Outside election period apply at local police . 
-Facts: WS9-404
-Sources: ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
+Facts: WS9-405, WS13-312
+Sources: Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]; In Re: Noise Pollution (Implementation of laws for restricting use of  [A]
 
 #### PIF 2018 (`law:pif-2018`)
 PIF 2018 . 
@@ -385,16 +310,6 @@ Police Acts .
 Facts: WS9-403
 Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
 
-#### Print ads covered by separate Apr 2026 directive (snippet) (`law:print-ads-covered-by-separate-apr-2026-directive-snippet`)
-Print ads covered by separate Apr 2026 directive (snippet) . 
-Facts: WS9-092
-Sources: ECI mandates pre-certification of political ads (AIR News, 21 Mar 2026 [B]
-
-#### RBI KYC (`law:rbi-kyc`)
-RBI KYC . 
-Facts: WS9-008
-Sources: Income Tax Dept PAN page [A]
-
 #### RK 2020 order (`law:rk-2020-order`)
 RK 2020 order . 
 Facts: WS9-080
@@ -403,22 +318,22 @@ Sources: Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M 
 #### Representation of the People Act 1951 s.10A (`law:rp-act-10a`)
 Representation of the People Act 1951 s.10A. ECI may disqualify for 3 years a person who failed to lodge the election expense account
 Facts: WS7-037
-Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s [A]
+Sources: The Representation of the People Act, 1951, s.8(1)-(3) (consolidated P [A]
 
-#### Representation of the People Act 1951 s.123 (`law:rp-act-123`) _(reported)_
+#### Representation of the People Act 1951 s.123 (`law:rp-act-123`)
 Representation of the People Act 1951 s.123. Corrupt practices: bribery (1), hiring vehicles for electors (5), expenditure in breach of s.77 (6), booth capturing (8)
-Facts: WS7-034, WS7-035
-Sources: RP Act 1951 s.123 Corrupt practices [C]
+Facts: WS7-034, WS7-035, WS13-404, WS13-405
+Sources: RP Act 1951 s.123 Corrupt practices [C]; Representation of the People Act 1951 (Sec 29A) [A]
 
-#### Representation of the People Act 1951 s.8(1) (`law:rp-act-8`) _(reported)_
+#### Representation of the People Act 1951 s.8(1) (`law:rp-act-8`)
 Representation of the People Act 1951 s.8(1). Conviction for election offences disqualifies; 6 years from conviction, or until 6 years after release from jail
-Facts: WS7-038
-Sources: RP Act 1951 s.8 [C]
+Facts: WS7-038, WS13-111
+Sources: RP Act 1951 s.8 [C]; The Representation of the People Act, 1951, s.8(1)-(3) (consolidated P [A]
 
 #### RP Act s.127A (`law:rp-act-s-127a`)
 RP Act s.127A . 
-Facts: WS9-407
-Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
+Facts: WS9-407, WS13-203, WS13-204
+Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]; Representation of the People Act 1951 (Sec 29A) [A]
 
 #### RP Act s.29A (`law:rp-act-s-29a`)
 RP Act s.29A . 
@@ -432,18 +347,18 @@ Sources: Representation of the People Act 1951 (Sec 29A) [A]
 
 #### RP Act s.33, s.34, s.158(4) (`law:rp-act-s-33-s-34-s-158-4`)
 RP Act s.33, s.34, s.158(4) . 
-Facts: WS9-056
-Sources: Nomination Process (CEO Delhi training material, 31 Aug 2024) [A]
+Facts: WS9-056, WS13-308, WS13-309
+Sources: Nomination Process (CEO Delhi training material, 31 Aug 2024) [A]; Representation of the People Act 1951 (Sec 29A) [A]
 
 #### RP Act s.33A/125A (`law:rp-act-s-33a-125a`)
 RP Act s.33A/125A . 
-Facts: WS9-062
-Sources: Form 26 (CEO Puducherry copy) [A]
+Facts: WS9-062, WS13-406
+Sources: Form 26 affidavit (English), CEO Puducherry [A]; Representation of the People Act 1951 (Sec 29A) [A]
 
 #### RP Act s.40/46 (`law:rp-act-s-40-46`)
 RP Act s.40/46 . 
 Facts: WS9-324
-Sources: Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]
+Sources: Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]
 
 #### RP Act s.77(1) Explanation 1 (`law:rp-act-s-77-1-explanation-1`)
 RP Act s.77(1) Explanation 1 . 
@@ -467,28 +382,13 @@ Sources: Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M 
 
 #### SC PUCL/PIF (`law:sc-pucl-pif`)
 SC PUCL/PIF . 
-Facts: WS9-062
-Sources: Form 26 (CEO Puducherry copy) [A]
-
-#### SEC orders not opened (`law:sec-orders-not-opened`)
-SEC orders not opened . 
-Facts: WS9-422
-Sources: TSEC Annexure I/II - Application for registration as political party ( [A]
-
-#### Social media field is in Form 26 (`law:social-media-field-is-in-form-26`)
-Social media field is in Form 26 . 
-Facts: WS9-062
-Sources: Form 26 (CEO Puducherry copy) [A]
-
-#### sources word it slightly differently (`law:sources-word-it-slightly-differently`)
-sources word it slightly differently . 
-Facts: WS9-080
-Sources: Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]
+Facts: WS9-062, WS13-112, WS13-113
+Sources: Form 26 affidavit (English), CEO Puducherry [A]; Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 2020, judgme [A]; Public Interest Foundation & Ors v Union of India, WP (C) 536 of 2011, [A]
 
 #### State Police Acts (`law:state-police-acts`)
 State Police Acts . 
 Facts: WS9-404
-Sources: ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
+Sources: Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]
 
 #### Symbols Order 1968 Para 10B (`law:symbols-order-1968-para-10b`)
 Symbols Order 1968 Para 10B . 
@@ -497,23 +397,23 @@ Sources: Representation of the People Act 1951 (Sec 29A) [A]
 
 #### Symbols Order 1968 Para 13 (`law:symbols-order-1968-para-13`)
 Symbols Order 1968 Para 13 . 
-Facts: WS9-320
-Sources: Election Symbols (Reservation & Allotment) Order 1968 - ECI 2011 compi [A]
+Facts: WS9-320, WS13-114
+Sources: Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]
 
 #### Election Symbols (Reservation and Allotment) Order 1968 Para 10B (`law:symbols-order-para-10b`)
 Election Symbols (Reservation and Allotment) Order 1968 Para 10B. Common symbol for a registered unrecognised party contesting 5% of Assembly seats; concession limited to two elections
 Facts: WS1-049, WS1-052, WS1-053
 Sources: ECI/NLMT training slides on Allotment of Symbols (as on 31 Aug 2024) [A]; ECI proforma for Para 10B application (CEO Telangana) [A]; ECI Notification O.N. 14(E), Gazette of India, 28 Mar 2026 [A]
 
-#### Election Symbols (Reservation and Allotment) Order 1968 Para 6A (`law:symbols-order-para-6a`) _(reported)_
+#### Election Symbols (Reservation and Allotment) Order 1968 Para 6A (`law:symbols-order-para-6a`)
 Election Symbols (Reservation and Allotment) Order 1968 Para 6A. Conditions for recognition as a State party
-Facts: WS3-028, WS3-029, WS3-030, WS3-031, WS3-032
-Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]
+Facts: WS3-028, WS3-029, WS3-030, WS3-031, WS3-032, WS13-205
+Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]
 
-#### Election Symbols (Reservation and Allotment) Order 1968 Para 6C (`law:symbols-order-para-6c`) _(reported)_
+#### Election Symbols (Reservation and Allotment) Order 1968 Para 6C (`law:symbols-order-para-6c`)
 Election Symbols (Reservation and Allotment) Order 1968 Para 6C. Newly recognised party failing the test at the next general election keeps recognition for one cycle
-Facts: WS3-033
-Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]
+Facts: WS3-033, WS13-305
+Sources: Election Symbols (Reservation and Allotment) Order 1968 (casemine copy [C]; ECI Notification No.56/Symbol/2016/PPS-II dated 22 Aug 2016, as publis [A]
 
 #### Telangana Shops and Establishments Act 1988 (`law:telangana-shops-and-establishments-act-1988`)
 Telangana Shops and Establishments Act 1988 . 
@@ -522,38 +422,23 @@ Sources: Telangana Shops and Establishments Act 1988 (Labour Dept portal text) [
 
 #### Telangana Tax on Professions, Trades, Callings and Employments Act 1987 (`law:telangana-tax-on-professions-trades-callings-and-employments`)
 Telangana Tax on Professions, Trades, Callings and Employments Act 1987 . 
-Facts: WS9-412
-Sources: Telangana Commercial Taxes Dept FAQ - Profession Tax [A]
+Facts: WS9-412, WS13-407
+Sources: FAQs on Profession Tax, Commercial Taxes Department Telangana [A]
 
 #### TG Municipalities Act 2019 (`law:tg-municipalities-act-2019`)
 TG Municipalities Act 2019 . 
-Facts: WS9-422
-Sources: TSEC Annexure I/II - Application for registration as political party ( [A]
+Facts: WS9-422, WS13-104
+Sources: TSEC application form and checklist for registration of political part [A]; The Telangana Municipalities Act, 2019 (Act 11 of 2019), ss.194-197 [A]
 
 #### TG Panchayat Raj Act 2018 (`law:tg-panchayat-raj-act-2018`)
 TG Panchayat Raj Act 2018 . 
-Facts: WS9-422
-Sources: TSEC Annexure I/II - Application for registration as political party ( [A]
-
-#### Threshold not confirmed from page (`law:threshold-not-confirmed-from-page`)
-Threshold not confirmed from page . 
-Facts: WS9-414
-Sources: Code on Social Security 2020 explainer (PIB, 22 Nov 2025) and S.O. 358 [A]
-
-#### Threshold unconfirmed (`law:threshold-unconfirmed`)
-Threshold unconfirmed . 
-Facts: WS9-415
-Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026; ESIC contribution p [A]
+Facts: WS9-422, WS13-207, WS13-208
+Sources: TSEC application form and checklist for registration of political part [A]; Telangana Panchayat Raj Act 2018 (Act No.5 of 2018), s.200 (Telangana  [A]
 
 #### Trade Marks Act 1999 (`law:trade-marks-act-1999`)
 Trade Marks Act 1999 . 
-Facts: WS9-418
-Sources: Trade Marks - Forms and Official Fees (IP India) [A]
-
-#### Unrecognised parties may still observe rolls (`law:unrecognised-parties-may-still-observe-rolls`)
-Unrecognised parties may still observe rolls . 
-Facts: WS9-424
-Sources: ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]
+Facts: WS9-418, WS13-107, WS13-108
+Sources: IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, [A]; Manual of Trade Marks Practice and Procedure (Trade Marks Registry), s [A]
 
 ## Compliance requirements
 
@@ -563,12 +448,12 @@ Facts: WS9-326, WS9-401, WS9-402
 Sources: EC issues fresh guidelines on AI and synthetic content in Bihar poll c [B]; ECI action on unlawful social media content (PIB, 19 Apr 2026) [A]
 
 #### Audited annual accounts and auditor's report (`req:audited-annual-accounts-and-auditor-s-report`)
-Party finance | phase phase:c-annual | authority CEO/ECI + IT Dept | due: 31 October each year | fee: none | professional cost: Rs 40,000-3,00,000 CA audit by turnover (estimate) | penalty (loss-of-benefit): Show-cause, delisting risk, loss of exemption | how: Appoint a practising CA; file with ECI/CEO | basis: ECI guideline 2014 on accounts; IT Act | filed by: role:compliance-ca, role:treasurer | verified: True
+Party finance | phase phase:c-annual | authority CEO/ECI + IT Dept | due: 31 October each year | fee: none | professional cost: Rs 40,000-3,00,000 CA audit by turnover (estimate) | penalty (loss-of-benefit): Show-cause, delisting risk, loss of exemption | how: Appoint a practising CA; file with ECI/CEO | basis: IT Act; ECI guideline 2014 on accounts | filed by: role:compliance-ca, role:treasurer | verified: True
 Facts: WS9-309, WS9-312, WS9-036
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]
 
 #### BLA appointment (booth level agents) (`req:bla-appointment-booth-level-agents`)
-Polling & counting | phase phase:c-polling | authority CEO/DEO/ERO | due: Anytime; recognised parties only per ECI scheme | fee: none | professional cost: nil | penalty (delay): Unrecognised party cannot appoint | how: Recognised parties nominate BLA-2 in Form; ECI instruction | basis: ECI SIR/roll revision instructions; Unrecognised parties may still observe rolls; not confirmed | filed by: role:polling-agent | verified: True
+Polling & counting | phase phase:c-polling | authority CEO/DEO/ERO | due: Anytime; recognised parties only per ECI scheme | fee: none | professional cost: nil | penalty (delay): Unrecognised party cannot appoint | how: Recognised parties nominate BLA-2 in Form; ECI instruction | basis: ECI SIR/roll revision instructions | filed by: role:polling-agent | verified: True
 Facts: WS9-424
 Sources: ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]
 
@@ -578,107 +463,107 @@ Facts: WS9-321, WS9-074, WS9-075, WS9-076, WS9-077, WS9-078
 Sources: Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]
 
 #### Candidate nomination (Form 2B Assembly / 2A LS) + security deposit (`req:candidate-nomination-form-2b-assembly-2a-ls-securi`)
-Candidate | phase phase:c-election | authority Returning Officer | due: Within nomination window of notification (about 7 days) | fee: Deposit Rs 10,000 Assembly / Rs 25,000 LS; half for SC/ST | professional cost: Rs 5,000-25,000 agent/lawyer per candidate (estimate) | penalty (delay): Rejection of nomination; deposit forfeited if under 1/6 votes | how: Paper in person to RO with proposers; Suvidha pre-filing of forms; deposit by cash/challan | basis: RP Act s.33, s.34, s.158(4); Deposit amounts search snippet | filed by: - | verified: True
-Facts: WS9-317, WS9-318, WS9-056, WS9-057, WS9-058, WS9-059, WS9-060
+Candidate | phase phase:c-election | authority Returning Officer | due: Within nomination window of notification (about 7 days) | fee: Deposit Rs 10,000 Assembly / Rs 25,000 LS; half for SC/ST | professional cost: Rs 5,000-25,000 agent/lawyer per candidate (estimate) | penalty (delay): Rejection of nomination; deposit forfeited if under 1/6 votes | how: Paper in person to RO with proposers; Suvidha pre-filing of forms; deposit by cash/challan | basis: RP Act s.33, s.34, s.158(4) | filed by: - | verified: True
+Facts: WS9-317, WS9-318, WS9-056, WS9-057, WS9-058, WS9-059, WS9-060, WS13-201, WS13-202
 Sources: Representation of the People Act 1951 (Sec 29A) [A]; Nomination Process (CEO Delhi training material, 31 Aug 2024) [A]; Researcher estimate / general legal knowledge [C]
 
 #### Criminal antecedents publication (C1/C2 candidate; C7/C8 party) (`req:criminal-antecedents-publication-c1-c2-candidate-c`)
-Polling & counting | phase phase:c-polling | authority ECI/CEO | due: Publish within 48 h of selection or at least 2 weeks before nomination, whichever earlier; compliance report within 72 h (snippet) | fee: none (newspaper ad cost Rs 20,000-2 lakh per candidate, estimate) | professional cost: Rs 5,000-20,000 per candidate for ad layout (estimate) | penalty (delay): Contempt of SC order; ECI can report to SC | how: Publish in local+national paper, social media and party site; submit C8 to ECI | basis: RK 2020 order; sources word it slightly differently; SC Lok Prahari 2018; PIF 2018 | filed by: - | verified: True
+Polling & counting | phase phase:c-polling | authority ECI/CEO | due: Publish within 48 h of selection or at least 2 weeks before nomination, whichever earlier; compliance report within 72 h (snippet) | fee: none (newspaper ad cost Rs 20,000-2 lakh per candidate, estimate) | professional cost: Rs 5,000-20,000 per candidate for ad layout (estimate) | penalty (delay): Contempt of SC order; ECI can report to SC | how: Publish in local+national paper, social media and party site; submit C8 to ECI | basis: PIF 2018; RK 2020 order; SC Lok Prahari 2018 | filed by: - | verified: True
 Facts: WS9-323, WS9-080, WS9-081, WS9-082, WS9-083, WS9-084
-Sources: Supreme Court, Brajesh Singh v Sunil Arora (10 Aug 2021) modifying Ram [A]; Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]; Researcher estimate / general legal knowledge [C]
+Sources: Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 2020, judgme [A]; Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]; Researcher estimate / general legal knowledge [C]
 
 #### DPDP Act 2023 + Rules 2025 for member/voter data (`req:dpdp-act-2023-rules-2025-for-member-voter-data`)
-Office & staff | phase phase:c-annual | authority Data Protection Board of India | due: Core duties phased; Board complaint mechanism about 18 months after Nov 2025 (to about May 2027) | fee: none | professional cost: Rs 1-5 lakh policy, consent tools (estimate) | penalty (delay): Up to Rs 250 crore (statute; not opened) | how: Notice, consent, security safeguards, breach reporting | basis: DPDP Rules 2025; DPDP Act 2023; Exemption for electoral rolls not assumed | filed by: role:web-dev | verified: True
-Facts: WS9-421
-Sources: DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025) [A]
+Office & staff | phase phase:c-annual | authority Data Protection Board of India | due: Core duties phased; Board complaint mechanism about 18 months after Nov 2025 (to about May 2027) | fee: none | professional cost: Rs 1-5 lakh policy, consent tools (estimate) | penalty (delay): Up to Rs 250 crore (statute; not opened) | how: Notice, consent, security safeguards, breach reporting | basis: DPDP Rules 2025; DPDP Act 2023 | filed by: role:web-dev | verified: True
+Facts: WS9-421, WS13-216, WS13-323, WS13-324
+Sources: DPDP Rules 2025 Notified (PIB explainer) [A]; Digital Personal Data Protection Act 2023 (Gazette of India Extraordin [A]; Digital Personal Data Protection Act, 2023 (Act 22 of 2023), Gazette o [A]
 
 #### Election agent (Form 8), polling agent (Form 10), counting agent (Form 18) (`req:election-agent-form-8-polling-agent-form-10-counti`)
-Polling & counting | phase phase:c-polling | authority Returning Officer / Presiding Officer | due: Election agent at nomination; polling agent 3 days before poll; counting agent 3 days before counting | fee: none | professional cost: nil | penalty (delay): Agent not admitted | how: Forms filled by candidate; photos required for polling agents | basis: RP Act s.40/46; CE Rules 1961 Rules 12, 13, 51; not opened; Form numbers per task list | filed by: role:counting-agent, role:election-agent, role:polling-agent | verified: True
+Polling & counting | phase phase:c-polling | authority Returning Officer / Presiding Officer | due: Election agent at nomination; polling agent 3 days before poll; counting agent 3 days before counting | fee: none | professional cost: nil | penalty (delay): Agent not admitted | how: Forms filled by candidate; photos required for polling agents | basis: RP Act s.40/46; CE Rules 1961 Rules 12, 13, 51 | filed by: role:counting-agent, role:election-agent, role:polling-agent | verified: True
 Facts: WS9-324, WS9-090
-Sources: Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]; Researcher estimate / general legal knowledge [C]
+Sources: Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]; Researcher estimate / general legal knowledge [C]
 
 #### EPF registration (20+ employees) (`req:epf-registration-20-employees`)
-Office & staff | phase phase:c-annual | authority EPFO | due: on reaching 20 employees | fee: 12 percent contribution each (S.O. 3582(E) dated 1 Jul 2026 under s.16(1)(a) first proviso, deemed in force from 21 Nov 2025, 'Employees Provident Funds Scheme, 2026') | professional cost: Rs 10,000-30,000 per year (estimate) | penalty (delay): Damages up to 100 percent of arrears | how: unified.epfindia.gov.in | basis: Threshold not confirmed from page; EPF Act 1952 / Code on Social Security 2020 (in force 21 Nov 2025) | filed by: - | verified: True
-Facts: WS9-414
-Sources: Code on Social Security 2020 explainer (PIB, 22 Nov 2025) and S.O. 358 [A]
+Office & staff | phase phase:c-annual | authority EPFO | due: on reaching 20 employees | fee: 12 percent contribution each (S.O. 3582(E) dated 1 Jul 2026 under s.16(1)(a) first proviso, deemed in force from 21 Nov 2025, 'Employees Provident Funds Scheme, 2026') | professional cost: Rs 10,000-30,000 per year (estimate) | penalty (delay): Damages up to 100 percent of arrears | how: unified.epfindia.gov.in | basis: EPF Act 1952 / Code on Social Security 2020 (in force 21 Nov 2025) | filed by: - | verified: True
+Facts: WS9-414, WS13-314, WS13-315, WS13-316
+Sources: Code on Social Security, 2020: Towards Universal and Inclusive Social  [A]; Code on Social Security, 2020 (Act 36 of 2020), Gazette of India Extra [A]
 
 #### ESI registration (10+ employees, wages up to Rs 21,000) (`req:esi-registration-10-employees-wages-up-to-rs-21-00`)
-Office & staff | phase phase:c-annual | authority ESIC | due: on reaching 10 employees | fee: 3.25 percent employer contribution | professional cost: Rs 10,000-25,000 per year (estimate) | penalty (delay): Prosecution/damages | how: esic.gov.in | basis: ESI Act 1948 / Code on Social Security 2020; Threshold unconfirmed | filed by: - | verified: True
-Facts: WS9-415
-Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026; ESIC contribution p [A]
+Office & staff | phase phase:c-annual | authority ESIC | due: on reaching 10 employees | fee: 3.25 percent employer contribution | professional cost: Rs 10,000-25,000 per year (estimate) | penalty (delay): Prosecution/damages | how: esic.gov.in | basis: ESI Act 1948 / Code on Social Security 2020 | filed by: - | verified: True
+Facts: WS9-415, WS13-408
+Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026 [A]
 
 #### Form 24A contribution report (donations > Rs 20,000) (`req:form-24a-contribution-report-donations-rs-20-000`)
-Party finance | phase phase:c-annual | authority CEO of HQ state / ECI | due: 31 October each year (corrected from 30 Sep, see WS9-027) | fee: none | professional cost: Rs 10,000-30,000 CA (estimate) | penalty (loss-of-benefit): Loss of tax exemption; ECI show-cause; ADR found 72% TG/AP unrecognised parties defaulted (dossier WS2-039) | how: Submit hard copy + soft copy to ECI/CEO; list donor name, PAN, address | basis: Income-tax exemption conditions; RP Act s.29C | filed by: role:compliance-ca, role:treasurer | verified: True
+Party finance | phase phase:c-annual | authority CEO of HQ state / ECI | due: 31 October each year (corrected from 30 Sep, see WS9-027) | fee: none | professional cost: Rs 10,000-30,000 CA (estimate) | penalty (loss-of-benefit): Loss of tax exemption; ECI show-cause; ADR found 72% TG/AP unrecognised parties defaulted (dossier WS2-039) | how: Submit hard copy + soft copy to ECI/CEO; list donor name, PAN, address | basis: RP Act s.29C | filed by: role:compliance-ca, role:treasurer | verified: True
 Facts: WS9-311, WS9-026, WS9-027, WS9-028, WS9-029, WS9-030
 Sources: Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]
 
 #### Form 26 affidavit (assets, cases, education, social media accounts) (`req:form-26-affidavit-assets-cases-education-social-me`)
-Candidate | phase phase:c-election | authority Returning Officer | due: With nomination | fee: Notary/stamp Rs 100-500 | professional cost: Rs 5,000-30,000 lawyer (estimate) | penalty (criminal): Incomplete affidavit can lead to rejection; false info: up to 6 months jail, RP Act s.125A | how: Sworn before oath commissioner/magistrate; all columns filled; list social media accounts | basis: RP Act s.33A/125A; SC PUCL/PIF; CE Rules 1961 Rule 4A; Social media field is in Form 26; 2016 ECI view that omission not a ground to reject (snippet) - check current | filed by: role:election-agent | verified: True
-Facts: WS9-319, WS9-062, WS9-063, WS9-064, WS9-065, WS9-066
-Sources: Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]; Form 26 (CEO Puducherry copy) [A]; Researcher estimate / general legal knowledge [C]
+Candidate | phase phase:c-election | authority Returning Officer | due: With nomination | fee: Notary/stamp Rs 100-500 | professional cost: Rs 5,000-30,000 lawyer (estimate) | penalty (criminal): Incomplete affidavit can lead to rejection; false info: up to 6 months jail, RP Act s.125A | how: Sworn before oath commissioner/magistrate; all columns filled; list social media accounts | basis: SC PUCL/PIF; RP Act s.33A/125A; CE Rules 1961 Rule 4A | filed by: role:election-agent | verified: True
+Facts: WS9-319, WS9-062, WS9-063, WS9-064, WS9-065, WS9-066, WS13-401, WS13-113, WS13-116, WS13-117, WS13-307
+Sources: Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]; Form 26 affidavit (English), CEO Puducherry [A]; Researcher estimate / general legal knowledge [C]; Scrutiny of Nominations (ECI training material, as on 31/08/2024), CEO [A]; Public Interest Foundation & Ors v Union of India, WP (C) 536 of 2011, [A]; The Representation of the People Act, 1951, s.8(1)-(3) (consolidated P [A]
 
 #### Form A/B party authorisation of candidate to RO (`req:form-a-b-party-authorisation-of-candidate-to-ro`)
-Candidate | phase phase:c-election | authority Returning Officer | due: By 3 pm on last date for withdrawal | fee: none | professional cost: nil | penalty (delay): Candidate treated as independent, symbol not allotted | how: Signed by authorised party office-bearer; specimen signatures given to ECI/CEO beforehand | basis: Symbols Order 1968 Para 13; General knowledge | filed by: - | verified: True
-Facts: WS9-320, WS9-072
-Sources: Election Symbols (Reservation & Allotment) Order 1968 - ECI 2011 compi [A]; Researcher estimate / general legal knowledge [C]
+Candidate | phase phase:c-election | authority Returning Officer | due: By 3 pm on the last date for making nominations (Symbols Order Para 13) | fee: none | professional cost: nil | penalty (delay): Candidate treated as independent, symbol not allotted | how: Signed by authorised party office-bearer; specimen signatures given to ECI/CEO beforehand | basis: Symbols Order 1968 Para 13 | filed by: - | verified: True
+Facts: WS9-320, WS9-072, WS13-206
+Sources: Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]; Researcher estimate / general legal knowledge [C]
 
 #### GST registration (if applicable) (`req:gst-registration-if-applicable`)
-Party finance | phase phase:c-annual | authority GST Council/State GST | due: within 30 days of liability (s.25, not opened) | fee: nil | professional cost: Rs 10,000-30,000 CA opinion (estimate) | penalty (delay): Penalty for unregistered taxable supply | how: gst.gov.in | basis: later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement); CGST Act s.22, s.23(1)(a) 'any person engaged exclusively in ... supplies that are not liable to tax or wholly exempt', s.2(17)(e) business includes 'provision by a club, association, society, or any such body (for a subscription or any other consideration) of the facilities or benefits to its members'. ANALYSIS (not a quoted rule): donations/voluntary contributions are not consideration for a supply, so a party with only donations has no taxable supply; membership subscriptions for member benefits could be argued 'business' under s.2(17)(e) but are likely below Rs 20 lakh and no CBIC circular specific to political parties was found. Opened statute is the 2020 consolidation | filed by: role:compliance-ca, role:treasurer | verified: False
-Facts: WS9-416
-Sources: CGST Act 2017 (as on 30.09.2020) s.22, s.23(1)(a), s.2(17) [A]
+Party finance | phase phase:c-annual | authority GST Council/State GST | due: within 30 days of liability (s.25, not opened) | fee: nil | professional cost: Rs 10,000-30,000 CA opinion (estimate) | penalty (delay): Penalty for unregistered taxable supply | how: gst.gov.in | basis: CGST Act s.22; CGST Act s.24; CGST Act s.23; CGST Act s.2(17)(e) | filed by: role:compliance-ca, role:treasurer | verified: False
+Facts: WS9-416, WS13-402, WS13-212, WS13-213, WS13-317, WS13-318, WS13-319
+Sources: CGST Act 2017 (as on 30.09.2020), s.2(17) [A]
 
 #### ITR-7 (political party return) (`req:itr-7-political-party-return`)
 Party finance | phase phase:c-annual | authority Income Tax Dept | due: 31 Oct (audited) each year, per dossier WS2 | fee: none | professional cost: Rs 15,000-50,000 CA (estimate) | penalty (loss-of-benefit): Loss of exemption; late fee and prosecution | how: e-filing portal, DSC of party treasurer | basis: Income-tax Act 2025 Sec 12/Sch VIII (formerly 139(4B)/13A) | filed by: role:compliance-ca, role:treasurer | verified: False
 Facts: WS9-308, WS9-309, WS9-024, WS2-032, WS2-033, WS2-034, WS2-035, WS2-036, WS2-037, WS2-038
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]; Researcher estimate / general legal knowledge [C]; ECI letter 14 Oct 2014 on transparency guidelines for unrecognised par [A]; ECI letter 76/EE/2026-PPEMS dated 2 Apr 2026 (forwarded by CEO Delhi 6 [A]; Political Funding Reforms (4 Apr 2026) [C]; ECI Election Expenditure Monitoring training deck (as on 31/08/2024) [A]
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]; Researcher estimate / general legal knowledge [C]; ECI letter 14 Oct 2014 on transparency guidelines for unrecognised par [A]; ECI letter 76/EE/2026-PPEMS dated 2 Apr 2026 (forwarded by CEO Delhi 6 [A]; Political Funding Reforms (4 Apr 2026) [C]; ECI Election Expenditure Monitoring training deck (as on 31/08/2024) [A]
 
 #### Loudspeaker permission (`req:loudspeaker-permission`)
-Election campaign | phase phase:c-election | authority police / authority concerned under local law | due: before the meeting | fee: nominal | professional cost: nil | penalty (delay): not opened | how: Suvidha or police station | basis: Noise Pollution Rules 2000; General knowledge | filed by: role:event-manager | verified: True
-Facts: WS9-405
-Sources: ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
+Election campaign | phase phase:c-election | authority police / authority concerned under local law | due: before the meeting | fee: nominal | professional cost: nil | penalty (delay): not opened | how: Suvidha or police station | basis: Noise Pollution Rules 2000 | filed by: role:event-manager | verified: True
+Facts: WS9-405, WS13-409
+Sources: Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]
 
 #### MCMC pre-certification of political ads (TV, radio, e-paper, SMS, social media) (`req:mcmc-pre-certification-of-political-ads-tv-radio-e`)
-Election campaign | phase phase:c-election | authority State-level MCMC | due: Per 2026 order: apply within specified timelines (ECI manual says 2 days before; not confirmed from opened page) | fee: none | professional cost: Rs 10,000-50,000 per campaign for scripts/transcripts (estimate) | penalty (delay): Strict action as per ECI; spend counted in candidate account | how: Application with script/transcript to MCMC; certified ad carries certificate number | basis: ECI directions Mar 2026 under Art.324; Print ads covered by separate Apr 2026 directive (snippet); Cable TV Rules | filed by: role:social-media-manager | verified: True
+Election campaign | phase phase:c-election | authority State-level MCMC | due: Per 2026 order: apply within specified timelines (ECI manual says 2 days before; not confirmed from opened page) | fee: none | professional cost: Rs 10,000-50,000 per campaign for scripts/transcripts (estimate) | penalty (delay): Strict action as per ECI; spend counted in candidate account | how: Application with script/transcript to MCMC; certified ad carries certificate number | basis: Cable TV Rules; ECI directions Mar 2026 under Art.324 | filed by: role:social-media-manager | verified: True
 Facts: WS9-325, WS9-092, WS9-093, WS9-094, WS9-095, WS9-096
 Sources: All India Radio: EC issues order to regulate political advertisements  [B]; ECI mandates pre-certification of political ads (AIR News, 21 Mar 2026 [B]; Researcher estimate / general legal knowledge [C]
 
 #### Para 10B common-symbol application (registered unrecognised party) (`req:para-10b-common-symbol-application-registered-unre`)
 Formation | phase phase:c-formation | authority ECI | due: Before notification of election; ECI guideline gives window (check) | fee: none | professional cost: Rs 20,000-1,00,000 lawyer (estimate) | penalty (delay): No common symbol: candidates get free symbols, no party identity | how: Letter to ECI with seats to contest; dossier ch3 | basis: Symbols Order 1968 Para 10B | filed by: role:general-secretary, role:legal-counsel | verified: True
 Facts: WS9-314, WS9-315, WS9-044, WS9-045, WS9-046, WS9-047, WS9-048, WS9-423
-Sources: Election Symbols (Reservation & Allotment) Order 1968 - ECI 2011 compi [A]; ECI Press Note ECI/PN/02/2024 (4 Jan 2024) [A]; Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]; APSEC Order No.800/SEC-L/2026 dt 16.10.2026 - Allotment of common symb [A]
+Sources: Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]; ECI Press Note ECI/PN/02/2024 (4 Jan 2024) [A]; Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]; APSEC Order No.800/SEC-L/2026 dt 16.10.2026 - Allotment of common symb [A]
 
 #### Party election expenditure statement (`req:party-election-expenditure-statement`)
-Election campaign | phase phase:c-election | authority ECI/CEO | due: 75 days after Assembly poll; 90 days after LS poll | fee: none | professional cost: Rs 50,000-3,00,000 CA (estimate) | penalty (delay): ECI action; adverse notice | how: Format per ECI; separate heads for lumpsum paid to candidates | basis: RP Act s.77(1) proviso/Explanation; ECI order | filed by: role:compliance-ca, role:treasurer | verified: True
+Election campaign | phase phase:c-election | authority ECI/CEO | due: 75 days after Assembly poll; 90 days after LS poll | fee: none | professional cost: Rs 50,000-3,00,000 CA (estimate) | penalty (delay): ECI action; adverse notice | how: Format per ECI; separate heads for lumpsum paid to candidates | basis: ECI order; RP Act s.77(1) proviso/Explanation | filed by: role:compliance-ca, role:treasurer | verified: True
 Facts: WS9-313, WS9-042
 Sources: ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]
 
-#### Party PAN (entity PAN; Form 49A is for individuals, entities use Form 93/94 per IT dept snippet) and party bank account (`req:party-pan-entity-pan-form-49a-is-for-individuals-e`)
-Formation | phase phase:c-formation | authority Income Tax Dept via Protean/UTIITSL | due: At formation, before first donation | fee: about Rs 91-110 plus GST (vendor-reported, conflicting) | professional cost: Rs 2,000-10,000 agent/CA (estimate) | penalty (loss-of-benefit): No PAN: no tax exemption, no TDS credits, bank KYC fails | how: Apply online via Protean or UTIITSL; resolution of office-bearers, constitution, registration proof; open current account with PAN | basis: RBI KYC; Income-tax Act 2025 (PAN provisions) | filed by: role:general-secretary, role:legal-counsel | verified: False
-Facts: WS9-304, WS9-305, WS9-008, WS9-009, WS9-010, WS9-011, WS9-012
-Sources: Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + Income Tax  [A]; Income-tax Act 2025 (Gazette) s.262, s.467 [A]; Income Tax Dept PAN page [A]; Researcher estimate / general legal knowledge [C]
+#### Party PAN (Form 94 from 1 Apr 2026) and party bank account (`req:party-pan-entity-pan-form-49a-is-for-individuals-e`)
+Formation | phase phase:c-formation | authority Income Tax Dept via Protean/UTIITSL | due: At formation, before first donation | fee: about Rs 91-110 plus GST (vendor-reported, conflicting) | professional cost: Rs 2,000-10,000 agent/CA (estimate) | penalty (loss-of-benefit): No PAN: no tax exemption, no TDS credits, bank KYC fails | how: Apply online via Protean or UTIITSL; resolution of office-bearers, constitution, registration proof; open current account with PAN | basis: Income-tax Act 2025 (PAN provisions) | filed by: role:general-secretary, role:legal-counsel | verified: False
+Facts: WS9-304, WS9-305, WS9-008, WS9-009, WS9-010, WS9-011, WS9-012, WS13-313
+Sources: Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + Income Tax  [A]; Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]; Income Tax Dept PAN page [A]; Researcher estimate / general legal knowledge [C]; RBI Master Direction - Know Your Customer (KYC) Direction, 2016 (updat [A]
 
 #### Police permission for public meetings/rallies (`req:police-permission-for-public-meetings-rallies`)
-Election campaign | phase phase:c-election | authority local police / district authority | due: well before event | fee: nil in MCC text | professional cost: nil | penalty (criminal): MCC action; unlawful-assembly/prohibitory-order provisions (BNSS) not opened | how: Via Suvidha during elections; local police station otherwise | basis: Outside election period apply at local police; State Police Acts; BNSS | filed by: role:event-manager | verified: True
-Facts: WS9-404
-Sources: ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
+Election campaign | phase phase:c-election | authority local police / district authority | due: well before event | fee: nil in MCC text | professional cost: nil | penalty (criminal): MCC action; unlawful-assembly/prohibitory-order provisions (BNSS) not opened | how: Via Suvidha during elections; local police station otherwise | basis: State Police Acts; BNSS | filed by: role:event-manager | verified: True
+Facts: WS9-404, WS13-118, WS13-119, WS13-210, WS13-211
+Sources: Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]; Bharatiya Nagarik Suraksha Sanhita, 2023, s.163 (NCRB Sankalan Portal, [A]; Telangana HC nod to BRS Rythu Maha Dharna in Nalgonda [B]; HC tells cops to permit Dharma Raksha Sabha at Balapur on Jan 24 with  [B]
 
 #### Printer/publisher details on pamphlets (Sec 127A) (`req:printer-publisher-details-on-pamphlets-sec-127a`)
-Election campaign | phase phase:c-election | authority Printer, publisher | due: declaration before printing; copies within 3 days of printing | fee: nil | professional cost: nil | penalty (criminal): imprisonment up to six months or fine up to Rs 2,000 (stated in compendium; statute text on indiacode not openable - indiacode.nic.in redirects/blocks) | how: Print name and address of printer/publisher; publisher declaration; send copies | basis: RP Act s.127A; Not re-opened; indiacode.gov.in redirect | filed by: - | verified: True
-Facts: WS9-407
-Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
+Election campaign | phase phase:c-election | authority Printer, publisher | due: copies to the district magistrate / CEO within a reasonable time after printing (s.127A(2)(b)) | fee: nil | professional cost: nil | penalty (criminal): imprisonment up to six months or fine up to Rs 2,000 (stated in compendium; statute text on indiacode not openable - indiacode.nic.in redirects/blocks) | how: Print name and address of printer/publisher; publisher declaration; send copies | basis: RP Act s.127A | filed by: - | verified: True
+Facts: WS9-407, WS13-203, WS13-204
+Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]; Representation of the People Act 1951 (Sec 29A) [A]
 
 #### Professional tax registration and deduction (TG/AP) (`req:professional-tax-registration-and-deduction-tg-ap`)
 Office & staff | phase phase:c-annual | authority Commercial Taxes Dept Telangana | due: enrolled assessees pay before 30 June (or within 1 month of enrolment if enrolled after 31 May); employer as collecting agent credits tax to treasury by 10th of next month | fee: Slab: nil to Rs 15,000; Rs 150 for 15,001-20,000; Rs 200/month above (vendor) | professional cost: Rs 5,000-15,000 CA per year (estimate) | penalty (delay): interest and penalty on late payment under assessing authority (rate not extracted) | how: State CTD portals | basis: Telangana Tax on Professions, Trades, Callings and Employments Act 1987 | filed by: - | verified: False
-Facts: WS9-412
-Sources: Telangana Commercial Taxes Dept FAQ - Profession Tax [A]
+Facts: WS9-412, WS13-320, WS13-321, WS13-322
+Sources: FAQs on Profession Tax, Commercial Taxes Department Telangana [A]; Andhra Pradesh Tax on Professions, Trades, Callings and Employments Ac [A]
 
 #### Sec 29A registration application + annexures + public notice (`req:sec-29a-registration-application-annexures-public-`)
-Formation | phase phase:c-formation | authority ECI | due: Within 30 days of party formation; notice objections 30 days | fee: Rs 10,000 DD (non-refundable) | professional cost: Rs 50,000-2,00,000 lawyer + Rs 1-3 lakh for 2 national+2 local daily notices (estimate) | penalty (loss-of-benefit): Application time-barred if late; no registration = no Sec 29B donations, tax exemption or common symbol | how: Hand/registered post to ECI per 2019 guidelines; track on pprtms.eci.gov.in; see dossier ch.2 WS1-003..028 | basis: RP Act s.29A; ECI Guidelines 2 Dec 2019 | filed by: role:general-secretary, role:legal-counsel | verified: False
+Formation | phase phase:c-formation | authority ECI | due: Within 30 days of party formation; notice objections 30 days | fee: Rs 10,000 DD (non-refundable) | professional cost: Rs 50,000-2,00,000 lawyer + Rs 1-3 lakh for 2 national+2 local daily notices (estimate) | penalty (loss-of-benefit): Application time-barred if late; no registration = no Sec 29B donations, tax exemption or common symbol | how: Hand/registered post to ECI per 2019 guidelines; track on pprtms.eci.gov.in; see dossier ch.2 WS1-003..028 | basis: ECI Guidelines 2 Dec 2019; RP Act s.29A | filed by: role:general-secretary, role:legal-counsel | verified: False
 Facts: WS9-301, WS9-302, WS9-002, WS9-003, WS9-004, WS9-005, WS9-006, WS1-001, WS1-002, WS1-003, WS1-004, WS1-005, WS1-006, WS1-007, WS1-008, WS1-009, WS1-010, WS1-011, WS1-012, WS1-013, WS1-014, WS1-015, WS1-016, WS1-017, WS1-018, WS1-019, WS1-020, WS1-021, WS1-022, WS1-023, WS1-024, WS1-025, WS1-026, WS1-027, WS1-028
 Sources: Representation of the People Act 1951 (Sec 29A) [A]; ECI press release 2021: Registration of political parties under s.29A  [A]; Researcher estimate / general legal knowledge [C]; ECI - Political Parties Registration page [A]; SCC Online: Registration of political parties under S.29A ... PPRTMS [B]; ECI Guidelines and Application Format for registration under Sec 29A ( [A] (+5 more)
 
 #### Shops and Establishments registration - Telangana (party office) (`req:shops-and-establishments-registration-telangana-pa`)
-Office & staff | phase phase:c-annual | authority Telangana Labour Dept | due: s.3: within 30 days of the establishment commencing work; certificate valid to 31 Dec, annual fee to keep valid | fee: Rs 100 (0 staff) to Rs 10,000+ by slab | professional cost: Rs 2,000-5,000 CA (estimate) | penalty (delay): Rs 1,000 per day without certificate (vendor); surcharge 25-50 percent late renewal | how: labour.telangana.gov.in / TS-iPASS Form I | basis: Applicability to a party office not confirmed (non-commercial); Telangana Shops and Establishments Act 1988 | filed by: - | verified: True
+Office & staff | phase phase:c-annual | authority Telangana Labour Dept | due: s.3: within 30 days of the establishment commencing work; certificate valid to 31 Dec, annual fee to keep valid | fee: Rs 100 (0 staff) to Rs 10,000+ by slab | professional cost: Rs 2,000-5,000 CA (estimate) | penalty (delay): Rs 1,000 per day without certificate (vendor); surcharge 25-50 percent late renewal | how: labour.telangana.gov.in / TS-iPASS Form I | basis: Telangana Shops and Establishments Act 1988 | filed by: - | verified: True
 Facts: WS9-408, WS9-409, WS9-410
 Sources: Telangana Shops and Establishments Act 1988 (Labour Dept portal text) [A]; Telangana Labour Dept - Shops and Establishments procedure and fee che [A]
 
@@ -693,24 +578,24 @@ Facts: WS9-316, WS9-050, WS9-051, WS9-052, WS9-053, WS9-054
 Sources: Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimate / general legal knowledge [C]
 
 #### State Election Commission registration/symbol for local body polls (TG SEC / AP SEC) (`req:state-election-commission-registration-symbol-for-`)
-Local body | phase phase:c-local | authority Telangana SEC | due: before local-body election notification (symbol notification per election) | fee: Rs 10,000 demand draft processing fee in favour of Secretary, SEC Telangana (checklist para 3(4)(a)(i)) | professional cost: Rs 10,000-50,000 lawyer (estimate) | penalty (delay): No party symbol; contest as independent | how: Letter to SEC; ECI-registered party can request symbol per SEC order | basis: SEC orders not opened; TG Municipalities Act 2019; TG Panchayat Raj Act 2018; AP Panchayat Raj Act 1994; GAP | filed by: - | verified: True
-Facts: WS9-422
-Sources: TSEC Annexure I/II - Application for registration as political party ( [A]
+Local body | phase phase:c-local | authority Telangana SEC | due: before local-body election notification (symbol notification per election) | fee: Rs 10,000 demand draft processing fee in favour of Secretary, SEC Telangana (checklist para 3(4)(a)(i)) | professional cost: Rs 10,000-50,000 lawyer (estimate) | penalty (delay): No party symbol; contest as independent | how: Letter to SEC; ECI-registered party can request symbol per SEC order | basis: TG Municipalities Act 2019; TG Panchayat Raj Act 2018; AP Panchayat Raj Act 1994 | filed by: - | verified: True
+Facts: WS9-422, WS13-207, WS13-208, WS13-410
+Sources: TSEC application form and checklist for registration of political part [A]; Telangana Panchayat Raj Act 2018 (Act No.5 of 2018), s.200 (Telangana  [A]
 
 #### Suvidha portal permissions (rallies, loudspeaker, vehicles, helicopter, temporary offices, pamphlets) (`req:suvidha-portal-permissions-rallies-loudspeaker-veh`)
-Election campaign | phase phase:c-election | authority DEO/RO | due: before the event/campaign, after poll announcement | fee: nil; small local body fees may apply | professional cost: nil to Rs 5,000 per permit (estimate) | penalty (delay): permission refused / action under MCC | how: Online at suvidha.eci.gov.in or Suvidha 2.0 app; first come first served | basis: Helipad not named; Loudspeaker rules; ECI instructions; helicopter permission is the category; Police Acts | filed by: role:event-manager | verified: True
+Election campaign | phase phase:c-election | authority DEO/RO | due: before the event/campaign, after poll announcement | fee: nil; small local body fees may apply | professional cost: nil to Rs 5,000 per permit (estimate) | penalty (delay): permission refused / action under MCC | how: Online at suvidha.eci.gov.in or Suvidha 2.0 app; first come first served | basis: ECI instructions; Loudspeaker rules; Police Acts | filed by: role:event-manager | verified: True
 Facts: WS9-403
 Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop [A]
 
 #### TAN (only if deducting TDS on salaries/rent/fees) (`req:tan-only-if-deducting-tds-on-salaries-rent-fees`)
 Party finance | phase phase:c-annual | authority Income Tax Dept | due: Before first TDS deduction | fee: about Rs 65-75 (vendor, unverified) | professional cost: Rs 1,000-3,000 (estimate) | penalty (fine): Penalty Rs 10,000 for not having TAN where required (old Sec 272BB; check Act 2025 equivalent) | how: Form 49B online | basis: Income-tax Act 2025 TDS chapter | filed by: role:compliance-ca, role:treasurer | verified: True
 Facts: WS9-307, WS9-018
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]; Researcher estimate / general legal knowledge [C]
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]; Researcher estimate / general legal knowledge [C]
 
 #### Trademark/copyright for party name, logo, song (optional) (`req:trademark-copyright-for-party-name-logo-song-optio`)
-Formation | phase phase:c-formation | authority Trade Marks Registry | due: any time | fee: Rs 4,500-9,000 per class (general knowledge, unverified) | professional cost: Rs 10,000-30,000 attorney per mark (estimate) | penalty (delay): Infringement exposure only | how: ipindiaonline.gov.in | basis: Trade Marks Act 1999; Copyright Act 1957; Optional | filed by: role:general-secretary, role:legal-counsel | verified: True
-Facts: WS9-418
-Sources: Trade Marks - Forms and Official Fees (IP India) [A]
+Formation | phase phase:c-formation | authority Trade Marks Registry | due: any time | fee: Rs 9,000 per class e-filing for a party (Rs 4,500 only for individuals, startups and small enterprises); Rs 10,000 on paper | professional cost: Rs 10,000-30,000 attorney per mark (estimate) | penalty (delay): Infringement exposure only | how: ipindiaonline.gov.in | basis: Copyright Act 1957; Trade Marks Act 1999 | filed by: role:general-secretary, role:legal-counsel | verified: True
+Facts: WS9-418, WS13-106, WS13-107
+Sources: IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, [A]; IP India: Basics of Copyright; Forms & Official Fees [A]
 
 #### Vehicle permits for campaign (`req:vehicle-permits-for-campaign`)
 Election campaign | phase phase:c-election | authority RO/DEO | due: before campaign use | fee: nominal | professional cost: nil | penalty (delay): seizure/MCC action (not stated in opened text) | how: Suvidha; copies on windscreen | basis: MCC; Motor Vehicles Act | filed by: role:event-manager | verified: True
@@ -727,7 +612,7 @@ Sources: ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 [A]
 #### CEO/ECI + IT Dept (`auth:ceo-eci-it-dept`)
 Level state
 Facts: WS9-309, WS9-312, WS9-036
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]; ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]
 
 #### CEO of HQ state / ECI (`auth:ceo-of-hq-state-eci`)
 Level state
@@ -737,12 +622,12 @@ Sources: Representation of the People Act 1951 (Sec 29A) [A]; Researcher estimat
 #### Commercial Taxes Dept Telangana (`auth:commercial-taxes-dept-telangana`)
 Level state
 Facts: WS9-412
-Sources: Telangana Commercial Taxes Dept FAQ - Profession Tax [A]
+Sources: FAQs on Profession Tax, Commercial Taxes Department Telangana [A]
 
 #### Data Protection Board of India (`auth:data-protection-board-of-india`)
 Level national
 Facts: WS9-421
-Sources: DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025) [A]
+Sources: DPDP Rules 2025 Notified (PIB explainer) [A]
 
 #### DEO (`auth:deo`)
 Level district
@@ -762,42 +647,42 @@ Sources: Representation of the People Act 1951 (Sec 29A) [A]; ECI press release 
 #### ECI/CEO (`auth:eci-ceo`)
 Level state
 Facts: WS9-313, WS9-042, WS9-316, WS9-050, WS9-051, WS9-052, WS9-053, WS9-054, WS9-323, WS9-080, WS9-081, WS9-082, WS9-083, WS9-084
-Sources: ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]; Representation of the People Act 1951 (Sec 29A) [A]; Supreme Court, Brajesh Singh v Sunil Arora (10 Aug 2021) modifying Ram [A]; Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]
+Sources: ECI Order dated 25 May 2022 on RUPPs; Income-tax Act 2025 Sch VIII [A]; Researcher estimate / general legal knowledge [C]; Representation of the People Act 1951 (Sec 29A) [A]; Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 2020, judgme [A]; Criminal antecedents instructions (CEO Telangana / ADR copy of ECI 6 M [A]
 
 #### EPFO (`auth:epfo`)
 Level national
 Facts: WS9-414
-Sources: Code on Social Security 2020 explainer (PIB, 22 Nov 2025) and S.O. 358 [A]
+Sources: Code on Social Security, 2020: Towards Universal and Inclusive Social  [A]
 
 #### ESIC (`auth:esic`)
 Level national
 Facts: WS9-415
-Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026; ESIC contribution p [A]
+Sources: ESIC Standard Note on ESI Scheme as on 01.01.2026 [A]
 
 #### GST Council/State GST (`auth:gst-council-state-gst`)
 Level state
 Facts: WS9-416
-Sources: CGST Act 2017 (as on 30.09.2020) s.22, s.23(1)(a), s.2(17) [A]
+Sources: CGST Act 2017 (as on 30.09.2020), s.2(17) [A]
 
 #### Income Tax Dept (`auth:income-tax-dept`)
 Level national
 Facts: WS9-307, WS9-018, WS9-308, WS9-309, WS9-024, WS2-032, WS2-033, WS2-034, WS2-035, WS2-036, WS2-037, WS2-038
-Sources: Income-tax Act 2025 (Gazette) s.262, s.467 [A]; Researcher estimate / general legal knowledge [C]; ECI letter 14 Oct 2014 on transparency guidelines for unrecognised par [A]; ECI letter 76/EE/2026-PPEMS dated 2 Apr 2026 (forwarded by CEO Delhi 6 [A]; Political Funding Reforms (4 Apr 2026) [C]; ECI Election Expenditure Monitoring training deck (as on 31/08/2024) [A]
+Sources: Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]; Researcher estimate / general legal knowledge [C]; ECI letter 14 Oct 2014 on transparency guidelines for unrecognised par [A]; ECI letter 76/EE/2026-PPEMS dated 2 Apr 2026 (forwarded by CEO Delhi 6 [A]; Political Funding Reforms (4 Apr 2026) [C]; ECI Election Expenditure Monitoring training deck (as on 31/08/2024) [A]
 
 #### Income Tax Dept via Protean/UTIITSL (`auth:income-tax-dept-via-protean-utiitsl`)
 Level national
 Facts: WS9-304, WS9-305, WS9-008, WS9-009, WS9-010, WS9-011, WS9-012
-Sources: Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + Income Tax  [A]; Income-tax Act 2025 (Gazette) s.262, s.467 [A]; Income Tax Dept PAN page [A]; Researcher estimate / general legal knowledge [C]
+Sources: Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + Income Tax  [A]; Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary  [A]; Income Tax Dept PAN page [A]; Researcher estimate / general legal knowledge [C]
 
 #### local police / district authority (`auth:local-police-district-authority`)
 Level district
 Facts: WS9-404
-Sources: ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
+Sources: Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]
 
 #### police / authority concerned under local law (`auth:police-authority-concerned-under-local-law`)
 Level district
 Facts: WS9-405
-Sources: ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana  [A]
+Sources: Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Pa [A]
 
 #### Printer, publisher (`auth:printer-publisher`)
 Level national
@@ -807,12 +692,12 @@ Sources: ECI Compendium on Election Expenditure Monitoring (Jan 2014) - ADR cop 
 #### Returning Officer (`auth:returning-officer`)
 Level national
 Facts: WS9-317, WS9-318, WS9-056, WS9-057, WS9-058, WS9-059, WS9-060, WS9-319, WS9-062, WS9-063, WS9-064, WS9-065, WS9-066, WS9-320, WS9-072
-Sources: Representation of the People Act 1951 (Sec 29A) [A]; Nomination Process (CEO Delhi training material, 31 Aug 2024) [A]; Researcher estimate / general legal knowledge [C]; Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]; Form 26 (CEO Puducherry copy) [A]; Election Symbols (Reservation & Allotment) Order 1968 - ECI 2011 compi [A]
+Sources: Representation of the People Act 1951 (Sec 29A) [A]; Nomination Process (CEO Delhi training material, 31 Aug 2024) [A]; Researcher estimate / general legal knowledge [C]; Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]; Form 26 affidavit (English), CEO Puducherry [A]; Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI [A]
 
 #### Returning Officer / Presiding Officer (`auth:returning-officer-presiding-officer`)
 Level national
 Facts: WS9-324, WS9-090
-Sources: Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act [A]; Researcher estimate / general legal knowledge [C]
+Sources: Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) [A]; Researcher estimate / general legal knowledge [C]
 
 #### RO/DEO (`auth:ro-deo`)
 Level district
@@ -832,12 +717,12 @@ Sources: Telangana Shops and Establishments Act 1988 (Labour Dept portal text) [
 #### Telangana SEC (`auth:telangana-sec`)
 Level state
 Facts: WS9-422
-Sources: TSEC Annexure I/II - Application for registration as political party ( [A]
+Sources: TSEC application form and checklist for registration of political part [A]
 
 #### Trade Marks Registry (`auth:trade-marks-registry`)
 Level national
 Facts: WS9-418
-Sources: Trade Marks - Forms and Official Fees (IP India) [A]
+Sources: IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, [A]
 
 #### Unspecified (`auth:unspecified`)
 Level national
@@ -1184,9 +1069,9 @@ Facts: WS6-010, WS6-011, WS6-012, WS6-014, WS6-016
 Sources: Timeline - Bharat Rashtra Samithi [C]; From leading Telangana movement to ruling the state: KCR journey [C]; TRS in Telangana 2014 - electionsofindia.org [C]; 2024 Indian general election in Telangana (Wikipedia) [C]
 
 #### TVK (Tamil Nadu) (`party:tvk`)
-Tamil Nadu; founded 2024-02-02; first election Apr 2026; results 108 of 234, 34.92%; outcome power (Recognised Sep 2026; reported to lead government (verify)); months to power 27
-Facts: WS6-048, WS6-051
-Sources: Tamil Nadu Assembly election results 2026 at a glance [B]; Tamilaga Vettri Kazhagam [C]
+Tamil Nadu; founded 2024-02-02; first election Apr 2026; results 108 of 234 seats, 34.92% of votes (April-May 2026); outcome power (Vijay sworn in as Chief Minister on 10 May 2026; TVK won 108 seats (majority 118) with Congress and Left/VCK support); months to power 27
+Facts: WS6-048, WS6-051, WS13-120, WS13-121, WS13-122
+Sources: Tamil Nadu Assembly election results 2026 at a glance [B]; Tamilaga Vettri Kazhagam [C]; Actor Vijay launches political party named Tamilaga Vetri Kazhagam [B]; Joseph Vijay takes oath as Tamil Nadu CM, shattering decades of Dravid [B]; TVK founder C Joseph Vijay to take oath as Tamil Nadu Chief Minister t [B]
 
 #### YSRCP (`party:ysrcp`) _(reported)_
 AP; founded 2011-03-12; first election Bypolls 2011-12: 15 of 18; results 2014: 67/175; 2019: 151/175, 49.95%; 2024: 11 seats on 39.4%; outcome power (Ruled AP 2019-24; 11 seats in 2024); months to power 96
@@ -1545,7 +1430,7 @@ Sources: RP Act 1951 s.123 Corrupt practices [C]
 #### Failure to lodge the election expense account (`risk:expense-account`)
 A candidate who does not file the account in time without good reason can be disqualified. Penalty (disqualification): 3-year disqualification under s.10A
 Facts: WS7-037
-Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s [A]
+Sources: The Representation of the People Act, 1951, s.8(1)-(3) (consolidated P [A]
 
 ## Source registry
 
@@ -1561,16 +1446,19 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S068590 | B | theprint.in | Donations of Rs 100 each will help Jan Suraaj raise Rs 200 c | The rubric lists it and it publishes an ethics policy; for ADR-based analysis, t |
 | S068919 | A | ceodelhi.gov.in | ECI/NLMT training slides on Allotment of Symbols (as on 31 A | Official state CEO (ECI arm) government site, so its orders are primary; the ske |
 | S06e7e0 | A | sec.ap.gov.in | APSEC Order No.800/SEC-L/2026 dt 16.10.2026 - Allotment of c | Both agree: a constitutional State Election Commission (Art. 243K) and the prima |
-| S07ac8c | A | static.pib.gov.in | DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025) | Official government file host for published PDFs; verify gazetted text on egazet |
+| S07ac8c | A | static.pib.gov.in | DPDP Rules 2025 Notified (PIB explainer) | Official government file host for published PDFs; verify gazetted text on egazet |
 | S07adc7 | C | youtube.com | AP Panchayat Elections / Rs 60,000 For a Single Vote | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
 | S08240a | B | carnegieendowment.org | Elections without money impractical | Both agree: an established think tank listed under B; its 'most expensive democr |
 | S083a22 | C | electionsofindia.org | AAAP in Delhi 2013 - electionsofindia.org | Both sides agree it is a private aggregator of unclear ownership that may contai |
 | S0aab8f | C | en.wikipedia.org | Telangana Legislative Council (Wikipedia) | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
 | S0b30fc | B | carnegieendowment.org | Costs of Democracy: Political Finance in India (Kapur and Va | Both agree: an established think tank listed under B; its 'most expensive democr |
 | S0b508d | A | ceodelhi.gov.in | Nomination Process (CEO Delhi training material, 31 Aug 2024 | Official state CEO (ECI arm) government site, so its orders are primary; the ske |
+| S0c03e9 | A | ncrb.mha.gov.in | Bharatiya Nagarik Suraksha Sanhita, 2023, s.163 (NCRB Sankal | It is an MHA government body, and the Sankalan portal hosts statute text, but th |
 | S0cfd30 | C | siasat.com | Telangana SIR: final voter list may have 68 lakh fewer names | Both sides agree it is a regional outlet relaying ADR and ECI data, so the under |
 | S0d40c9 | C | gulte.com | YSRCP spent a bomb on Google ads campaigning | Both agree: a gossip-leaning, partisan-tinged portal whose ad-spend numbers deri |
 | S0e3e28 | A | ceotelangana.nic.in | Handbook for Polling Agent, Edition-2 (13.07.2023) | Both sides agree it is the official CEO Telangana site and primary for procedura |
+| S0e6aae | A | ipindia.gov.in | Manual of Trade Marks Practice and Procedure (Trade Marks Re | official government domain (rule-based; not debated) |
+| S107ef6 | B | thenewsminute.com | Lack of transparency, arbitrary divisions: Why RWAs, activis | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
 | S10c4b6 | A | eci.gov.in | ECI Atlas (2019) p.101 declared candidate expenditure | Both sides agree: ECI is the constitutional regulator and its orders, circulars  |
 | S10d12a | A | incometaxindia.gov.in | Income Tax Dept PAN page | It is the department's official portal for the statute, rules and circulars; the |
 | S10daa7 | C | drishtiias.com | Political Funding Reforms (4 Apr 2026) | Both sides agree it is a secondary exam-prep digest; the skeptic's warning that  |
@@ -1584,17 +1472,21 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S16396c | B | businesstoday.in | From master strategist to failed debutant | Major India Today Group outlet with editorial standards; CMS-sourced figures are |
 | S16861b | A | adrindia.org | Criminal antecedents instructions (CEO Telangana / ADR copy  | Non-partisan research org compiling ECI-filed affidavits and party filings with  |
 | S18194a | C | eztax.in | Section 137 Income-tax Act 2025 (eztax.in) | Commercial tax vendor mirroring Act text with lag risk; confirm against incometa |
+| S1838eb | A | egazette.gov.in (gazette extra. part ii sec 1 no.35, 21 aug 2025; pdf saved locally as _pdf | Income-tax Act 2025 (Gazette of India Extraordinary, 21 Aug  | default by source type - pending debate |
 | S1851fe | A | users.ics.aalto.fi | WhatsApp groups misinfo hate Jharkhand (ICWSM 2023) | It hosts peer-reviewed ICWSM research from a university, so the content is A-gra |
-| S185477 | A | tsec.gov.in | TSEC Annexure I/II - Application for registration as politic | official government domain (rule-based; not debated) |
+| S185477 | A | tsec.gov.in | TSEC application form and checklist for registration of poli | official government domain (rule-based; not debated) |
 | S18c4a8 | A | eci.gov.in | ECI Atlas 2024 p.135: Analysis on seizure made in GE to Lok  | Both sides agree: ECI is the constitutional regulator and its orders, circulars  |
 | S195111 | B | carnegieendowment.org | A New Era of Electioneering in India | Both agree: an established think tank listed under B; its 'most expensive democr |
-| S198c4d | A | tgct.gov.in | Telangana Commercial Taxes Dept FAQ - Profession Tax | official government domain (rule-based; not debated) |
+| S198c4d | A | tgct.gov.in | FAQs on Profession Tax, Commercial Taxes Department Telangan | official government domain (rule-based; not debated) |
 | S1c4bb9 | C | elections.in | Malkajgiri General (Lok Sabha) Election Results | Opaque private ad-driven aggregator mirroring ECI results. |
 | S1cc55f | B | scobserver.in | Electoral Bonds Constitution Bench - Judgement Summary | High-quality non-profit legal journalism but a secondary summary; cite the SC ju |
+| S1d3b5e | A | zpananthapuramu.ap.gov.in | The Andhra Pradesh Panchayat Raj Act, 1994 (as amended up to | official government domain (rule-based; not debated) |
 | S1db948 | C | en.wikipedia.org | YSR Congress Party | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
+| S1db972 | A | trai.gov.in | Digital Personal Data Protection Act, 2023 (Act 22 of 2023), | official government domain (rule-based; not debated) |
 | S1df8c6 | C | siasat.com | Ex-IPS officer Lakshmi Narayana floats new party in Andhra P | Both sides agree it is a regional outlet relaying ADR and ECI data, so the under |
 | S210eb6 | B | ambitionbox.com | Data Analyst salaries in India (Updated 2026) | The rubric names it explicitly for salary bands, and both sides agree it is vali |
 | S241ac5 | C | siasat.com | Siasat: EC derecognises 474 parties, 26 from Telangana, Andh | Both sides agree it is a regional outlet relaying ADR and ECI data, so the under |
+| S24392e | A | esic.gov.in | ESIC - Coverage | official government domain (rule-based; not debated) |
 | S24d245 | C | theindiaforum.in | Triumph of the Political Party in Public Office | The claim in use is an interpretive argument and not measured data, so C as attr |
 | S261530 | C | youtube.com | Teenmaar Mallanna Padyatra Row: Caste Remarks & Threat Claim | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
 | S26b4e3 | C | hyderabadmail.com | GHMC Elections Date: Why Hyderabad Polls Are Delayed | Small local outlet with little ownership/editorial transparency; confirm GHMC sp |
@@ -1602,6 +1494,7 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S285208 | B | theprint.in | AAP's crowdfunding effort a flop (ThePrint) | The rubric lists it and it publishes an ethics policy; for ADR-based analysis, t |
 | S29078f | B | deccanchronicle.com | EC announces poll expenditure limits for local body candidat | The rubric lists it at B; the skeptic's ownership-tilt concern supports C for po |
 | S2a9447 | C | indiacode.ecourtsindia.com | BNS s.173 Punishment for bribery | Both agree: a third-party private mirror of India Code, so the commercial-mirror |
+| S2ace06 | B | thenewsminute.com | Joseph Vijay takes oath as Tamil Nadu CM, shattering decades | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
 | S2c2783 | B | carnegieendowment.org | How technology is and isn't transforming election campaigns  | Both agree: an established think tank listed under B; its 'most expensive democr |
 | S2d5d24 | C | indiavotes.com | Jan Suraaj Party in Bihar 2025 - IndiaVotes | Skeptic wins: private derivative database whose About page names no data source  |
 | S2e2792 | B | deccanherald.com | Chiru charisma failed to strike chord | Both sides agree it is an established daily with editorial standards, and that i |
@@ -1616,7 +1509,10 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S33f8c8 | B | thenewsminute.com | Jana Sena commentary (Outlook, Hans India, The News Minute) | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
 | S345ec1 | B | cesifo.org | Cash for votes: evidence from India (CESifo WP 10504) | The skeptic is right that CESifo working papers are not peer-reviewed, so they s |
 | S34b8ca | A | delhihighcourt.nic.in | Delhi HC, W.P.(C) 16121/2025, 17 Oct 2025 | Both agree: an official court site publishing judgments, which are primary legal |
+| S367e0d | B | deccanchronicle.com | It's official: GHMC is now India's biggest civic body | The rubric lists it at B; the skeptic's ownership-tilt concern supports C for po |
 | S3833b5 | A | ceodelhi.gov.in | ECI Election Expenditure Monitoring training deck (as on 31/ | Official state CEO (ECI arm) government site, so its orders are primary; the ske |
+| S389157 | A | prsindia.org | The Andhra Pradesh Reorganisation Act, 2014, s.23(1) and s.2 | Rubric-named non-partisan legislative research org with strong primary-source fi |
+| S38ffca | A | thc.nic.in | Telangana Panchayat Raj Act 2018 (Act No.5 of 2018), s.200 ( | official government domain (rule-based; not debated) |
 | S39dcc7 | B | tribuneindia.com | Tribune: EC delists 474 political parties | Established trust-owned newspaper with editorial standards; RUPP figures trace t |
 | S39fe71 | B | ambitionbox.com | Android Developer salaries in India (Updated 2026) | The rubric names it explicitly for salary bands, and both sides agree it is vali |
 | S3a09ff | B | timesofindia.indiatimes.com | BRS to begin membership drive from Feb ahead of party plenar | Rubric-named national daily with corrections practice; party-supplied membership |
@@ -1625,7 +1521,7 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S3c1dde | C | thehansindia.com | Note for vote: Rs 1000-2000 per vote was the norm | Both sides rate it a regional daily; reprinted government notices should be cite |
 | S3c9663 | B | newsonair.gov.in | ECI mandates pre-certification of political ads (AIR News, 2 | Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing author |
 | S3cb280 | C | en.wikipedia.org | Jan Suraaj Party | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
-| S3e4de4 | A | cbic-gst.gov.in | CGST Act 2017 (as on 30.09.2020) s.22, s.23(1)(a), s.2(17) | official government domain (rule-based; not debated) |
+| S3e4de4 | A | cbic-gst.gov.in | CGST Act 2017 (as on 30.09.2020), s.2(17) | official government domain (rule-based; not debated) |
 | S3ecf8f | C | en.wikipedia.org | Jana Sena Party | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
 | S3f7fc6 | B | barandbench.com | Unveiling the Veil: Apex Court, Electoral Bonds, Companies A | Both agree: a leading specialist legal news outlet that is secondary to statute  |
 | S402e2b | C | indiankanoon.org | Election Symbols (Reservation and Allotment) Order 1968, par | Both sides agree it is an unofficial mirror that disclaims accuracy, so gazetted |
@@ -1644,7 +1540,7 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S4c217b | A | idea.int | IDEA Political Finance Database: eligibility for public fund | Both sides agree it is an intergovernmental research organisation whose Politica |
 | S4d0ae6 | C | etvbharat.com | Congress Sweeps Telangana Panchayat Polls 2025 (ETV Bharat) | Both sides rate it C; its Ramoji/Eenadu ownership and perceived pro-TDP tilt mea |
 | S4d15b2 | C | telanganatoday.com | Model Code of Conduct comes into effect (9 Oct 2023) | Regional daily with perceived BRS-aligned ownership; own political reporting nee |
-| S4dce2a | A | ceoassam.nic.in | Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r. | Official state CEO government site hosting ECI rules; prefer eci.gov.in original |
+| S4dce2a | A | ceoassam.nic.in | Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy) | Official state CEO government site hosting ECI rules; prefer eci.gov.in original |
 | S4dd2cd | B | ambitionbox.com | Telecaller salaries in India (Updated 2026) | The rubric names it explicitly for salary bands, and both sides agree it is vali |
 | S4dffb3 | A | ilo.org | Generative AI and Jobs: A Refined Global Index of Occupation | Both agree: a UN standard-setting body with documented methodology, though GenAI |
 | S4e3413 | C | newsgram.com | Bihar polls and bypolls seizure reports (Nov 2025) via searc | Both sides agree it is a minor outlet whose ownership is not named on its About  |
@@ -1656,7 +1552,8 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S50debc | B | thehindu.com | Tamil Nadu Assembly election results 2026 at a glance | The rubric lists it, and it has a readers' editor and a corrections policy; both |
 | S51c9e2 | C | news9live.com | Telangana polls: Final election-related seizures ... valued  | Click-oriented TV9 digital arm relaying CEO figures secondhand. |
 | S525ee9 | B | ambitionbox.com | Estimate using AmbitionBox research analyst / social media p | The rubric names it explicitly for salary bands, and both sides agree it is vali |
-| S556aa6 | A | ceopuducherry.py.gov.in | Form 26 (CEO Puducherry copy) | It is an official CEO site on a .gov.in domain; the skeptic notes that ECI-wide  |
+| S5440a9 | B | deccanchronicle.com | Telangana HC nod to BRS Rythu Maha Dharna in Nalgonda | The rubric lists it at B; the skeptic's ownership-tilt concern supports C for po |
+| S556aa6 | A | ceopuducherry.py.gov.in | Form 26 affidavit (English), CEO Puducherry | It is an official CEO site on a .gov.in domain; the skeptic notes that ECI-wide  |
 | S556e85 | C | en.wikipedia.org | Tamilaga Vettri Kazhagam | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
 | S56069c | A | delhihighcourt.nic.in | Delhi HC, W.P.(C) 18598/2025, 8 Dec 2025 | Both agree: an official court site publishing judgments, which are primary legal |
 | S570212 | C | brsonline.in | Timeline - Bharat Rashtra Samithi | Both agree: party-owned and self-serving, so reliable only as the party's own re |
@@ -1667,6 +1564,7 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S596506 | C | tollbit.theregister.com | WEF Future of Jobs 2025 (via The Register) | Not fabricated content (so not X), but a machine-licensing proxy of The Register |
 | S59e062 | B | tribuneindia.com | All parties must nominate booth level agents: poll officer | Established trust-owned newspaper with editorial standards; RUPP figures trace t |
 | S5ab738 | B | timesofindia.indiatimes.com | TDP chief directs state body to complete organisational elec | Rubric-named national daily with corrections practice; party-supplied membership |
+| S5b3416 | A | api.sci.gov.in | Public Interest Foundation & Ors v Union of India, WP (C) 53 | official government domain (rule-based; not debated) |
 | S5d4343 | A | ceotelangana.nic.in | Representation of the People Act 1951 (Sec 29A) | Both sides agree it is the official CEO Telangana site and primary for procedura |
 | S5ffcf2 | C | telanganatoday.com | Vijayasai Reddy launches new political party in Andhra Prade | Regional daily with perceived BRS-aligned ownership; own political reporting nee |
 | S60aca1 | C | newsmeter.in | AP polls: winning parties' vote share up from 2019 | Both sides agree it is a small regional outlet and a secondary source for vote s |
@@ -1676,11 +1574,13 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S633ff9 | B | deccanchronicle.com | BRS To Reorganize Itself After Local Body Polls | The rubric lists it at B; the skeptic's ownership-tilt concern supports C for po |
 | S63a670 | C | arxiv.org | Working with AI: Measuring the Applicability of Generative A | The skeptic wins: preprints are not peer-reviewed, and corporate authorship from |
 | S63fec0 | B | thehindu.com | Praja Rajyam Party merges with Congress | The rubric lists it, and it has a readers' editor and a corrections policy; both |
+| S64684b | A | copyright.gov.in | Copyright Act, 1957, Chapter IV (s.17) and Chapter X (ss.44- | official government domain (rule-based; not debated) |
 | S64b3ab | C | newsmeter.in | Telangana Elections: Rs 745 crores worth cash, valuables, li | Both sides agree it is a small regional outlet and a secondary source for vote s |
 | S64b691 | C | swarajyamag.com | Election Commission raises poll expenditure cap for candidat | Openly right-leaning opinion magazine; its factual items only restate ECI notifi |
-| S65631a | A | egazette.gov.in | Income-tax Act 2025 (Gazette) s.262, s.467 | official government domain (rule-based; not debated) |
+| S65631a | A | egazette.gov.in | Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extr | official government domain (rule-based; not debated) |
 | S6688c6 | A | eci.gov.in | ECI - Political Parties Registration page | Both sides agree: ECI is the constitutional regulator and its orders, circulars  |
 | S66ac8a | A | eci.gov.in | ECI Statistical Report TG 2023 - Electors Data Summary | Both sides agree: ECI is the constitutional regulator and its orders, circulars  |
+| S67141a | A | ipindia.gov.in | IP India: Basics of Copyright; Forms & Official Fees | official government domain (rule-based; not debated) |
 | S6755a6 | C | telanganatoday.com | Rise of political consultants (opinion) | Regional daily with perceived BRS-aligned ownership; own political reporting nee |
 | S686151 | B | deccanchronicle.com | Jana Sena Starts Exercise for Building Stronger Grassroots'  | The rubric lists it at B; the skeptic's ownership-tilt concern supports C for po |
 | S688940 | A | www2.osce.org | OSCE/ODIHR guidelines on political party regulation | Intergovernmental election-observation body's official guidelines; normative ben |
@@ -1696,6 +1596,7 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S6f699d | A | pib.gov.in | PIB: Election-time seizures to cross Rs 9,000 crores soon (A | Official Government of India press agency; primary record of what ECI/ministries |
 | S6faa13 | B | assets.publishing.service.gov.uk | Democratic Process and Electoral Politics in Andhra Pradesh  | Checked: the document is ODI Working Paper 180 by K.C. Suri (2002), a DFID-hoste |
 | S702446 | A | adrindia.org | ADR: Analysis of Donations Received by National Parties FY 2 | Non-partisan research org compiling ECI-filed affidavits and party filings with  |
+| S70b7e8 | A | prsindia.org | The Andhra Pradesh Reorganisation (Amendment) Act, 2015 (No. | Rubric-named non-partisan legislative research org with strong primary-source fi |
 | S7117dc | A | ceoodisha.nic.in | Handbook for Candidate 2023 (Edition 2), para 14.8.1 | An official .nic.in CEO site reproducing ECI Handbook procedure is government pr |
 | S7179f6 | C | thesouthfirst.com | Vijaya Sai Reddy launches new political party | Small regional digital outlet not named in the rubric; data-led pieces are only  |
 | S72360e | C | thesouthfirst.com | If Jagan isn't voted back, welfare schemes will stop | Small regional digital outlet not named in the rubric; data-led pieces are only  |
@@ -1710,10 +1611,12 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S78a857 | B | openthemagazine.com | Tamil Nadu Assembly Election 2026 Result: First Bout, First  | Both agree: an established national weekly with named reporters; it has a percei |
 | S78f35f | A | mmg.mpg.de | 'You can't buy a vote': cash and community in a Mumbai elect | Both sides agree it is Max Planck Institute scholarly research; the finding is a |
 | S7a0824 | B | tribuneindia.com | Tribune: Election Commission delists 334 registered unrecogn | Established trust-owned newspaper with editorial standards; RUPP figures trace t |
+| S7b4391 | A | prsindia.org | Bharatiya Nagarik Suraksha Sanhita 2023 (PRS copy, clause te | Rubric-named non-partisan legislative research org with strong primary-source fi |
+| S7c25f7 | A | election.rajasthan.gov.in | ECI Press Note No. ECI/PN/02/2024 dated 4 Jan 2024 (revised  | An official government CEO site republishing ECI orders is primary government te |
 | S7c4d82 | A | prsindia.org | Foreign Contribution (Regulation) Act 2010 (PRS copy) | Rubric-named non-partisan legislative research org with strong primary-source fi |
 | S7e00a8 | B | nishithdesai.com | Deepfakes, disclosure and due diligence: unpacking India's S | Both sides agree it is competent law-firm commentary that is not primary text; t |
 | S7e46b3 | B | thenewsminute.com | BRS losses, Congress gains: How Telangana voted in 2023 | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
-| S7e9461 | A | ceotelangana.nic.in | Election Symbols (Reservation & Allotment) Order 1968 - ECI  | Both sides agree it is the official CEO Telangana site and primary for procedura |
+| S7e9461 | A | ceotelangana.nic.in | Election Symbols (Reservation and Allotment) Order, 1968, Pa | Both sides agree it is the official CEO Telangana site and primary for procedura |
 | S7fe994 | B | ptinews.com | 2024 LS polls pegged as costliest ever, expenditure may touc | Rubric-named national wire agency; the item relays a CMS chair's non-audited est |
 | S7ffd56 | A | ceoassam.nic.in | Registration of Electors Rules 1960, rule 11(c) | Official state CEO government site hosting ECI rules; prefer eci.gov.in original |
 | S802ae4 | B | theweek.in | Hyderabad real estate market influence on Telangana assembly | Malayala Manorama magazine with editorial standards; researcher cost estimates a |
@@ -1734,9 +1637,12 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S8a6c38 | C | youtube.com | Will Voters Continue Supporting Kutami in 2029? | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
 | S8ab974 | B | deccanherald.com | Congress hopes of revival in Andhra Pradesh falter | Both sides agree it is an established daily with editorial standards, and that i |
 | S8b0c6d | C | youtube.com | Kavitha New Party Public Reaction | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
+| S8c07b2 | B | thenewsminute.com | Actor Vijay launches political party named Tamilaga Vetri Ka | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
 | S8cb74d | C | thesouthfirst.com | Andhra Pradesh voter rolls shrink by 38.27 lakh after SIR | Small regional digital outlet not named in the rubric; data-led pieces are only  |
+| S8dba4c | A | thc.nic.in | Andhra Pradesh Reorganisation Act, 2014 (Act 6 of 2014), Gaz | official government domain (rule-based; not debated) |
 | S8e4c8f | B | ambitionbox.com | Legal Associate salaries in India (Updated 2026) | The rubric names it explicitly for salary bands, and both sides agree it is vali |
 | S8eb106 | B | thewire.in | Corporate donations via trusts triple to Rs 3,811 crore | Non-profit investigative outlet with editorial standards, but known slant and th |
+| S8ebc16 | B | newsonair.gov.in | Government implements four new Labour Codes (Prasar Bharati  | Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing author |
 | S91e1da | A | elections24.eci.gov.in | ECI Press Note 20 Mar 2024 (Public Notice Period) | Both agree: an official ECI microsite whose instructions come directly from ECI. |
 | S93529d | C | (estimate, no URL) | Researcher estimate / general legal knowledge | researcher estimate with no URL |
 | S944a8c | A | users.ics.aalto.fi | What circulates on partisan WhatsApp in India | It hosts peer-reviewed ICWSM research from a university, so the content is A-gra |
@@ -1744,15 +1650,19 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | S9575d3 | A | khaitanco.com | Khaitan & Co ERGO: Decoding PAN amendments (13 Apr 2026) + I | default by source type - pending debate |
 | S95d05f | B | indianexpress.com | Rs 5 lakh insurance and voting rights for party workers as T | Both agree: a rubric-listed major national daily with a readers' editor and corr |
 | S964379 | B | news18.com | With about Rs 100 cr spent in each LS constituency, we just  | Network18 national outlet with editorial standards; ownership alignment means co |
+| S964462 | A | meity.gov.in | Digital Personal Data Protection Act 2023 (Gazette of India  | official government domain (rule-based; not debated) |
 | S977b72 | C | compliancecalendar.in | Political Party Registration Fees, Eligibility and Timeline | Both agree: a vendor marketing page with a sales incentive. |
 | S9818b0 | C | youtube.com | Vijay Saireddy reaction on Ka Paul comments trolls | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
 | S9a0b05 | B | outlookindia.com | The rise of AI deception in elections | Both agree: an established national magazine with a corrections practice; sponso |
 | S9a4bbb | A | anthropic.com | Anthropic Economic Index report, January 2026 | Primary source for its own published Economic Index data and methodology; the sk |
+| S9a7b9c | A | prsindia.org | Andhra Pradesh Tax on Professions, Trades, Callings and Empl | Rubric-named non-partisan legislative research org with strong primary-source fi |
 | S9e6f0c | C | (estimate, no URL) | Synthesis (this workstream) | researcher estimate with no URL |
 | S9e7351 | C | loksatta.org | Resource constraints stymied Lok Satta in elections: Dr. JP | Both sides agree it is the party's own site, valid only as an attributed first-p |
+| S9faa41 | A | rbi.org.in | RBI Master Direction - Know Your Customer (KYC) Direction, 2 | default by source type - pending debate |
 | Sa06c8f | A | delhihighcourt.nic.in | Delhi HC, W.P.(C) 2140/2019, 9 Jan 2026 (Hind Samrajya Party | Both agree: an official court site publishing judgments, which are primary legal |
 | Sa1e793 | A | pib.gov.in | PIB: Seizures over Rs 1760 Crores in five poll going states  | Official Government of India press agency; primary record of what ECI/ministries |
 | Sa20cbc | C | thesouthfirst.com | AP SEC notifies indirect elections to 659 mandal parishads,  | Small regional digital outlet not named in the rubric; data-led pieces are only  |
+| Sa3411d | A | megpns.gov.in | ECI Notification No.56/Symbol/2016/PPS-II dated 22 Aug 2016, | official government domain (rule-based; not debated) |
 | Sa37690 | C | timesnownews.com | From leading Telangana movement to ruling the state: KCR jou | Both sides agree it is a TV-first, sensational brand; ECI statistical reports ar |
 | Sa4175d | A | cambridge.org | Why Ethnic Parties Succeed (Chandra) | University press with peer-reviewed scholarship; cite as scholarly findings on p |
 | Sa55c5d | B | newindianexpress.com | Seizures touch all-time high of Rs 342.7 cr in Andhra Prades | Both sides agree it is a major daily; the police figures it carries are attribut |
@@ -1760,6 +1670,7 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | Sa74619 | C | en.wikipedia.org | List of Rajya Sabha members from Telangana (Wikipedia) | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
 | Sa7fa21 | B | thehindu.com | Kavitha launches Telangana Rashtra Sena | The rubric lists it, and it has a readers' editor and a corrections policy; both |
 | Sa8ac96 | C | youtube.com | Teenmaar Mallanna New Political Party / Telangana Rajyadhika | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
+| Sa91261 | A | ceodelhi.gov.in | Scrutiny of Nominations (ECI training material, as on 31/08/ | Official state CEO (ECI arm) government site, so its orders are primary; the ske |
 | Sa94f69 | C | ndtvprofit.com | Record Rs 10,000 Crore Seizures Made, Says Poll Body Chief | The advocate's view wins: the outlet only relays a CEC quote that must be anchor |
 | Sa9bc63 | C | telanganatoday.com | Election Commission increases upper limit of poll expenses ( | Regional daily with perceived BRS-aligned ownership; own political reporting nee |
 | Saf405f | C | thehansindia.com | G.O.Ms.No.292 dt 24.12.2025 - GHMC into 12 Zones and 60 Circ | Both sides rate it a regional daily; reprinted government notices should be cite |
@@ -1787,15 +1698,15 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | Sc3fee7 | C | oneindia.com | How much did Vijay's TVK, DMK and AIADMK spend in 2026 elect | Aggregation-heavy SEO portal with thin verification; second source only. |
 | Sc4ad74 | C | youtube.com | How Reddys and Velamas exploited land after the Nizam's rule | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
 | Sc4d432 | C | indiavotes.com | Praja Rajyam Party in Andhra Pradesh 2009 - IndiaVotes | Skeptic wins: private derivative database whose About page names no data source  |
-| Sc627b3 | A | roharyana.esic.gov.in | ESIC Standard Note on ESI Scheme as on 01.01.2026; ESIC cont | official government domain (rule-based; not debated) |
+| Sc627b3 | A | roharyana.esic.gov.in | ESIC Standard Note on ESI Scheme as on 01.01.2026 | official government domain (rule-based; not debated) |
 | Sc71890 | C | caclubindia.com | Income-tax Act 2025 Schedule VIII (CAclubindia) | Both sides agree it is a commercial and community mirror without editorial verif |
 | Sc7bba1 | C | thehansindia.com | Telangana Jana Samithi stripped of matchbox symbol | Both sides rate it a regional daily; reprinted government notices should be cite |
 | Sc7e32c | B | carnegieendowment.org | How Indian Voters Decide | Both agree: an established think tank listed under B; its 'most expensive democr |
 | Sc94bdc | C | en.wikipedia.org | Model Code of Conduct (Wikipedia) | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
 | Sca581f | B | news18.com | Telangana Municipal Election Results 2026 (News18 / India TV | Network18 national outlet with editorial standards; ownership alignment means co |
-| Scabd3d | A | api.sci.gov.in | Supreme Court, Brajesh Singh v Sunil Arora (10 Aug 2021) mod | official government domain (rule-based; not debated) |
+| Scabd3d | A | api.sci.gov.in | Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 20 | official government domain (rule-based; not debated) |
 | Scb0787 | A | ilo.org | Generative AI and Jobs: global analysis (WP96) | Both agree: a UN standard-setting body with documented methodology, though GenAI |
-| Scb2b37 | A | legislative.gov.in | The Representation of the People Act, 1951 (consolidated PDF | Both agree: the official Legislative Department publishing enacted Acts. |
+| Scb2b37 | A | legislative.gov.in | The Representation of the People Act, 1951, s.8(1)-(3) (cons | Both agree: the official Legislative Department publishing enacted Acts. |
 | Scc0d40 | B | thehindu.com | Costly contest: Major parties spent lavishly for Telangana A | The rubric lists it, and it has a readers' editor and a corrections policy; both |
 | Scccdaf | B | ambitionbox.com | Content Writer salaries in India (Updated 2026) | The rubric names it explicitly for salary bands, and both sides agree it is vali |
 | Scdfcb7 | C | en.wikipedia.org | YSR Telangana Party | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
@@ -1803,6 +1714,7 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | Sce7d0f | B | scconline.com | SCC Online: Registration of political parties under S.29A .. | Established legal publisher (EBC) with editorial legal reporting; secondary to E |
 | Sce8fd8 | A | eci.gov.in | ECI Atlas 2024 p.129 Avg expenditure declared + legal provis | Both sides agree: ECI is the constitutional regulator and its orders, circulars  |
 | Sceae1a | B | thenewsminute.com | Of Rs 85 crore spent on campaign, Jagan's YSRCP paid Rs 37 c | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
+| Scf809d | A | dpcc.delhi.gov.in | In Re: Noise Pollution (Implementation of laws for restricti | official government domain (rule-based; not debated) |
 | Scf9a9c | B | carnegieendowment.org | Why money and muscle still rule in Indian politics (Vaishnav | Both agree: an established think tank listed under B; its 'most expensive democr |
 | Sd07d3f | C | en.wikipedia.org | Praja Rajyam Party | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
 | Sd0cda6 | A | adrindia.org | Jagan-led YSRCP spent Rs 89.49 cr on elections 2019-20: audi | Non-partisan research org compiling ECI-filed affidavits and party filings with  |
@@ -1810,31 +1722,35 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | Sd3dc6a | B | thenewsminute.com | AP politician is so tired of bribing voters he wants to put  | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
 | Sd3f11a | C | youtube.com | Vijayasai Reddy New Political Party Launch Event | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
 | Sd51d2c | A | labour.telangana.gov.in | Telangana Shops and Establishments Act 1988 (Labour Dept por | official government domain (rule-based; not debated) |
-| Sd582e9 | A | ceotelangana.nic.in | ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO  | Both sides agree it is the official CEO Telangana site and primary for procedura |
+| Sd582e9 | A | ceotelangana.nic.in | Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana | Both sides agree it is the official CEO Telangana site and primary for procedura |
 | Sd61ec8 | C | (estimate, no URL) | Derived from WS6 founding and power-date facts | researcher estimate with no URL |
 | Sd74a1a | C | thehansindia.com | Uphill task for political startups despite Joseph Vijay's wi | Both sides rate it a regional daily; reprinted government notices should be cite |
+| Sd77a3d | A | prsindia.org | The Telangana Municipalities Act, 2019 (Act 11 of 2019), ss. | Rubric-named non-partisan legislative research org with strong primary-source fi |
 | Sd84e49 | A | ncrb.mha.gov.in | Bharatiya Nyaya Sanhita 2023 with corresponding section tabl | It is an MHA government body, and the Sankalan portal hosts statute text, but th |
 | Sd8c9ac | C | telanganatoday.com | Property seizures up by 454 per cent during Telangana polls  | Regional daily with perceived BRS-aligned ownership; own political reporting nee |
 | Sd988ec | A | delhihighcourt.nic.in | Delhi HC, W.P.(C) 1361/2026, 2 Feb 2026 | Both agree: an official court site publishing judgments, which are primary legal |
 | Sd9ad4d | B | techpolicy.press | The era of AI-generated election campaigning is underway in  | A non-profit outlet with editorial review and named sources meets the B bar for  |
 | Sda24b6 | B | ambitionbox.com | Video Editor salaries in India (Updated 2026) | The rubric names it explicitly for salary bands, and both sides agree it is vali |
+| Sdadc27 | B | deccanchronicle.com | HC tells cops to permit Dharma Raksha Sabha at Balapur on Ja | The rubric lists it at B; the skeptic's ownership-tilt concern supports C for po |
 | Sdbbff5 | C | youtube.com | Huzurabad Voters Shocking Comments On By-Election | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
 | Sdc2af2 | A | eci.gov.in | Electoral Statistics Pocket Book 2023 (Table 2.6) | Both sides agree: ECI is the constitutional regulator and its orders, circulars  |
 | Sdcea3e | B | thenewsminute.com | Of Rs 85 crore spent on campaign, Jagan's YSRCP paid Rs 37 c | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
 | Sddb3c2 | C | en.wikipedia.org | 2019 Andhra Pradesh Legislative Assembly election | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
 | Sde2175 | B | thehindu.com | NDA sweeps Andhra urban local body polls (The Hindu) | The rubric lists it, and it has a readers' editor and a corrections policy; both |
 | Sde94d5 | A | adrindia.org | Analysis of Funds Collected and Expenditure Incurred by Poli | Non-partisan research org compiling ECI-filed affidavits and party filings with  |
-| Sded3b0 | A | ipindia.gov.in | Trade Marks - Forms and Official Fees (IP India) | official government domain (rule-based; not debated) |
+| Sded3b0 | A | ipindia.gov.in | IP India: Trade Marks Forms and Official Fees (Trade Marks R | official government domain (rule-based; not debated) |
 | Se3366d | C | newslaundry.com | How BJP's IT Cell waged war and won in UP | The skeptic wins on the claim at hand: 'reportedly 9 lakh members' is an unverif |
 | Se68b8e | B | thenewsminute.com | The big fat Telangana election (Yen Endra Kelvi) | Both agree: it is a rubric-listed B outlet with a corrections policy; opinion an |
-| Se7d882 | A | static.pib.gov.in | Code on Social Security 2020 explainer (PIB, 22 Nov 2025) an | Official government file host for published PDFs; verify gazetted text on egazet |
+| Se7d882 | A | static.pib.gov.in | Code on Social Security, 2020: Towards Universal and Inclusi | Official government file host for published PDFs; verify gazetted text on egazet |
 | Se8853a | B | businesstoday.in | Income Tax Act 2025 comes into force from April 1 (1 Apr 202 | Major India Today Group outlet with editorial standards; CMS-sourced figures are |
 | Se974ab | A | adrindia.org | ECI Compendium on Election Expenditure Monitoring (Jan 2014) | Non-partisan research org compiling ECI-filed affidavits and party filings with  |
 | Seaef99 | B | deccanchronicle.com | Jagan calls upon party leaders to strengthen party organisat | The rubric lists it at B; the skeptic's ownership-tilt concern supports C for po |
+| Seaff38 | B | deccanchronicle.com | Andhra Assembly Speaker rejects Jagan's demand for LoP statu | The rubric lists it at B; the skeptic's ownership-tilt concern supports C for po |
 | Seb384b | C | youtube.com | Public Reaction on AP Next CM 2029 | Platform not publisher; uploader-dependent and often party-aligned, so signal fo |
 | Seb6916 | B | ambitionbox.com | Graphic Designer salaries in India (Updated 2026) | The rubric names it explicitly for salary bands, and both sides agree it is vali |
 | Seb8e84 | C | thehansindia.com | GHMC Election Results 2020 (Hans India live) via search | Both sides rate it a regional daily; reprinted government notices should be cite |
 | Sebcd66 | B | deccanherald.com | More than 11,000 poll-related seizure FIRs registered in And | Both sides agree it is an established daily with editorial standards, and that i |
+| Sebf70d | B | newsonair.gov.in | TVK founder C Joseph Vijay to take oath as Tamil Nadu Chief  | Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing author |
 | Seca333 | B | aljazeera.com | Can Sunil Kanugolu bring India's Modi down? | Rubric-equivalent major international outlet with editorial standards, but marke |
 | Sed4b1e | C | telanganatoday.com | BJP spent whopping Rs 1,737.68 cr for Lok Sabha elections, r | Regional daily with perceived BRS-aligned ownership; own political reporting nee |
 | Sedfe33 | C | rgupta.substack.com | How to Remake a Political Party | Both agree: a single-author Substack, so attributed opinion only. |
@@ -1860,6 +1776,7 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 | Sf53ca0 | C | en.wikipedia.org | Aam Aadmi Party | Open-edit tertiary encyclopedia; both agree it is orientation only and the cited |
 | Sf5742b | A | eci.gov.in | ECI SSR instruction No.23/2026-ERS dated 4 Nov 2026 | Both sides agree: ECI is the constitutional regulator and its orders, circulars  |
 | Sf793ae | A | pib.gov.in | ECI action on unlawful social media content (PIB, 19 Apr 202 | Official Government of India press agency; primary record of what ECI/ministries |
+| Sf9fd3d | A | egazette.gov.in | Code on Social Security, 2020 (Act 36 of 2020), Gazette of I | official government domain (rule-based; not debated) |
 | Sfa278c | B | newsonair.gov.in | All India Radio: EC issues order to regulate political adver | Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing author |
 | Sfacf41 | A | sec.ap.gov.in | AP SEC Latest Updates (symbol notification 12 Nov 2026) | Both agree: a constitutional State Election Commission (Art. 243K) and the prima |
 | Sfc3873 | C | electionsofindia.org | LSP in Andhra Pradesh 2009 - electionsofindia.org | Both sides agree it is a private aggregator of unclear ownership that may contai |
@@ -2055,6 +1972,86 @@ Sources: The Representation of the People Act, 1951 (consolidated PDF; s.10A, s 
 - **WS12-015** [B] TVK reportedly built booth-level structures via fan clubs and welfare networks for years before contesting = Business Today Desk text (IN, 2026; Sbcd6cd)
 - **WS12-016** [B] TVK contested all 234 seats alone with a targeted jobs-and-women-transfer manifesto; analyst says a new entrant may get only one cycle of disruption = V Shoba / Open Magazine text (IN, 2026; S78a857)
 - **WS12-017** [B] Voter research finds party attachment is stable, welfare is increasingly rule-based, incumbents often lose; identity voting persists = Milan Vaishnav (ed.), Carnegie series text (IN, 2025; Sc7e32c)
+- **WS13-101** [A, unopened] Telangana Legislative Council strength fixed by statute = 40 seats (14 MLA quota + 14 local authorities + 3 graduates + 3 teachers + 6 nominated) seats (TG, 2014; S389157)
+- **WS13-102** [A] Andhra Pradesh Legislative Council strength raised from 50 to 58 in 2015 = 58 seats (20 MLA quota + 20 local authorities + 5 graduates + 5 teachers + 8 nominated) seats (AP, 2015; S70b7e8)
+- **WS13-103** [A] AP Panchayat Raj Act 1994: local-body elections run by the AP Election Commission for Local Bodies; Gram Panchayat polls cannot use recognised-party symbols, Ma = s.200 (Election Commission for Local Bodies); s.202 proviso: no recognised-party symbol at Gram Panc text (AP, 2002; S1d3b5e)
+- **WS13-104** [A] Telangana Municipalities Act 2019: municipal elections under State Election Commission; party candidates get party symbols = s.194 (SEC superintends electoral rolls and elections to all municipalities); s.197 (SEC notifies sy text (TG, 2019; Sd77a3d)
+- **WS13-105** [A] Copyright Act 1957 s.45: author/owner may apply to Registrar of Copyrights, with prescribed fee, to enter a work in the Register of Copyrights; s.17 author is f = s.44 Register; s.45(1) application with prescribed fee; s.17 first owner text (IN, 2026; S64684b)
+- **WS13-106** [A] Copyright registration is optional; official fee Rs 500 per work (Rs 2,000 for work used in relation to goods or services) = 500 / 2000 INR per work (IN, 2026; S67141a)
+- **WS13-107** [A] Trade mark application TM-A official fee per class = e-filing: Rs 4,500 (individual/startup/small enterprise) or Rs 9,000 (all others); physical filing:  INR per class per mark (IN, 2026; Sded3b0)
+- **WS13-108** [A, unopened] Trade Marks Act 1999 s.18: any person claiming to be proprietor of a mark used or proposed to be used may apply to the Registrar; s.9 absolute grounds examined = s.18(1) application; s.9 absolute grounds for refusal text (IN, 2026; S0e6aae)
+- **WS13-109** [B] Four Labour Codes, including the Code on Social Security 2020, took effect on 21 November 2025 = 21 November 2025 date (IN, 2025; S8ebc16)
+- **WS13-110** [A] Code on Social Security 2020 extends EPF coverage to all establishments with 20 or more employees, regardless of industry = 20 or more employees employees (IN, 2025; Se7d882)
+- **WS13-111** [A] RP Act s.8(1) disqualification period: fine only = 6 years from conviction; imprisonment = from conviction plus 6 years after release = 6 years (IN, 2025; Scb2b37)
+- **WS13-112** [A, unopened] Supreme Court in PUCL v Union of India struck down s.33B RP Act (voter's right to know candidate information), as recorded in Brajesh Singh v Sunil Arora (2021) = PUCL (three-judge bench) struck down s.33B text (IN, 2021; Scabd3d)
+- **WS13-113** [A] Public Interest Foundation v Union of India (Constitution Bench, 25 Sep 2018): candidates must disclose pending criminal cases in bold; party must publish them  = parties and candidates must publish criminal antecedents (website, newspapers, electronic media) text (IN, 2018; S5b3416)
+- **WS13-114** [A] Symbols Order Para 13: candidate is 'set up' by a party only if Form B reaches the RO by 3 pm on the last date for nominations, signed by an authorised office-b = 3 pm, last date for making nominations deadline (IN, 2011; S7e9461)
+- **WS13-115** [A] Para 6A(iv): state party recognition needs 1 Lok Sabha member for every 25 LS seats allotted to the State or any fraction thereof = 1 member per 25 seats or fraction (TG 17 seats -> 1; AP 25 seats -> 1) condition (TG+AP, 2011; S7e9461)
+- **WS13-116** [A] Conduct of Elections Rules 1961, Rule 4A: candidate delivers with nomination an affidavit in Form 26 sworn before a first-class Magistrate or Notary = Form 26 affidavit with nomination paper text (IN, 2026; S4dce2a)
+- **WS13-117** [A] RP Act s.125A: false or concealed information in nomination paper/affidavit punishable with up to 6 months imprisonment, or fine, or both = up to 6 months, or fine, or both penalty (IN, 2025; Scb2b37)
+- **WS13-118** [A] MCC Part on Meetings: party/candidate must inform local police of venue and time well in time, check for prohibitory orders, and obtain loudspeaker permission = inform police well in advance; follow prohibitory orders; apply for loudspeaker licence text (TG+AP, 2018; Sd582e9)
+- **WS13-119** [A, unopened] BNSS 2023 s.163 lets a District/Sub-divisional/Executive Magistrate issue written (even ex parte) orders to prevent danger or disturbance of public tranquillity = s.163 (replaces CrPC s.144, no change per BPR&D table) text (IN, 2023; S0c03e9)
+- **WS13-120** [B] TVK (Tamilaga Vettri Kazhagam) announced by actor C. Joseph Vijay on 2 February 2024; ECI registration was still being initiated = 2 February 2024 date (IN, 2024; S8c07b2)
+- **WS13-121** [B] TVK won 108 of 234 seats (34.92% votes) in April-May 2026 Tamil Nadu election; Vijay sworn in Chief Minister 10 May 2026, backed by Congress and Left/VCK = Vijay sworn in 10 May 2026; TVK 108 seats, short of majority (118) date (IN, 2026; S2ace06)
+- **WS13-122** [B] Governor appointed Vijay after he secured the support of 120 MLAs-elect in the 234-member House; oath on 10 May 2026 = 120 MLAs-elect support; oath 10 May 2026 text (IN, 2026; Sebf70d)
+- **WS13-123** [A] ECI Press Note ECI/PN/02/2024 (4 Jan 2024): common-symbol concession under Para 10B given only to RUPPs that have furnished Contribution Reports and Audited Ann = last 3 financial years: contribution reports + audited annual accounts text (IN, 2024; S7c25f7)
+- **WS13-124** [A] Same ECI Press Note: RUPP must also have submitted Election Expenditure Statement(s) for the last two elections it contested, if any, and file declaration (Anne = election expenditure statements for last 2 elections contested (if any); declaration notarised; from text (IN, 2024; S7c25f7)
+- **WS13-201** [A] RP Act 1951 s.34(1): security deposit for nomination - Parliamentary constituency = Rs 25,000 (Rs 12,500 for SC/ST) INR (IN, 2010; S5d4343)
+- **WS13-202** [A] RP Act 1951 s.34(1): security deposit for nomination - Assembly/Council constituency = Rs 10,000 (Rs 5,000 for SC/ST) INR (IN, 2010; S5d4343)
+- **WS13-203** [A] RP Act 1951 s.127A(1)-(2): election pamphlet/poster must bear printer and publisher names and addresses; publisher declaration attested by two persons delivered = name+address of printer and publisher on face; declaration signed by publisher, attested by two know text (IN, 1961; S5d4343)
+- **WS13-204** [A] RP Act 1951 s.127A(2)(b),(4): printer sends declaration copy plus document copy 'within a reasonable time' to CEO (if printed in State capital) or district magi = within a reasonable time after printing (statute sets no '3 days'); to CEO if printed in capital els text (IN, 1961; S5d4343)
+- **WS13-205** [A] Symbols Order 1968 Para 6A: five alternative conditions for State party recognition = (i) 6% valid votes + 2 MLAs; (ii) 6% LS votes + 1 LS MP; (iii) 3% of Assembly seats (or 3 seats, whi condition (IN, 2011; S7e9461)
+- **WS13-206** [A] Symbols Order 1968 Para 13: candidate deemed set up by a party only if Form B notice reaches RO by 3 pm on last date for making nominations; signed by authorise = 3 pm on last date for MAKING NOMINATIONS time (IN, 2011; S7e9461)
+- **WS13-207** [A] Telangana Panchayat Raj Act 2018 s.200: State Election Commission notifies symbols for local body candidates; no party-reserved symbols for Gram Panchayat candi = party symbols only for Mandal/Zilla Praja Parishad elections; not for Gram Panchayats text (TG, 2018; S38ffca)
+- **WS13-208** [A] Telangana Panchayat Raj Act 2018 s.196: constitution of a State Election Commission for superintendence, direction and control of panchayat electoral rolls and  = SEC constituted under Act (Part-heading s.196) text (TG, 2018; S38ffca)
+- **WS13-209** [A] BNSS 2023 s.163 (successor of CrPC s.144): District/Sub-divisional/specially empowered Executive Magistrate may issue written, even ex parte, order to abstain f = order valid max 2 months; State may extend up to further 6 months text (IN, 2023; S7b4391)
+- **WS13-210** [B, unopened] Political party sought police permission for dharna; Telangana High Court directed Nalgonda police to grant it (BRS Rythu Maha Dharna, Jan 2025) - organisers ap = police permission applied for and then directed by HC text (TG, 2025; S5440a9)
+- **WS13-211** [B] Organisers apply to Hyderabad police for permission for public meeting (Dharma Raksha Sabha, Balapur); HC directed Police Commissioner to grant it with conditio = application to police; HC conditions: no hate speech, no arms, no political leaders addressing text (TG, 2026; Sdadc27)
+- **WS13-212** [A] CGST Act 2017 s.2(17)(e): 'business' includes provision by a club, association, society or similar body, for a subscription or other consideration, of facilitie = clause (e) as quoted text (IN, 2020; S3e4de4)
+- **WS13-213** [A] CGST Act s.22(1) and s.23(1)(a): registration only if aggregate turnover exceeds Rs 20 lakh (Rs 10 lakh special category; State may raise to Rs 40 lakh for good = Rs 20 lakh general; exclusively exempt/non-taxable suppliers not liable INR (IN, 2020; S3e4de4)
+- **WS13-214** [A, unopened] Income-tax Act 2025 s.262(1): every person without PAN must apply if, among others, a resident non-individual enters financial transactions of Rs 2.5 lakh or mo = Rs 2,50,000 transaction trigger for resident non-individuals; return-filers must have PAN INR (IN, 2025; S1838eb)
+- **WS13-215** [A, unopened] ESIC coverage page: ESI Act applies to non-seasonal factories employing 10 or more persons; other establishments (shops, hotels, etc.) only as notified by appro = 10+ persons for factories; Rs 21,000 wage ceiling (Rs 25,000 PwD) text (IN, 2017; S24392e)
+- **WS13-216** [A] DPDP Act 2023 Schedule: maximum penalties - Rs 250 crore (failure of reasonable security safeguards, s.8(5)); Rs 200 crore (breach notification failure s.8(6);  = up to Rs 250 crore (s.8(5)); Rs 200 crore (s.8(6), s.9); Rs 50 crore residual INR (IN, 2023; S964462)
+- **WS13-217** [B, unopened] GHMC restructured to 300 wards, 12 zones, 60 circles after merging 27 urban local bodies; state notified extended GHMC about 25 Dec 2025 = 300 wards wards (TG, 2025; S367e0d)
+- **WS13-218** [B] GHMC delimitation gazetted 9 Dec 2025 dividing GHMC into 300 wards (from 150); 27 ULBs added to GHMC limits on 27 Nov 2025; objections till 17 Dec 2025 = 300 wards; gazette 9 Dec 2025 wards (TG, 2025; S107ef6)
+- **WS13-219** [B] Speaker of AP Assembly said LoP recognition needs one-tenth of House strength i.e. 18 MLAs; YSRCP has 11 of 175; demand rejected 5 Mar 2025 = 18 of 175 (one-tenth); YSRCP 11 seats (AP, 2025; Seaff38)
+- **WS13-301** [A] Telangana's allotment of seats in the Council of States (Rajya Sabha) under Fourth Schedule to the Constitution as amended by the AP Reorganisation Act 2014 = 7 seats (TG, 2014; S8dba4c)
+- **WS13-302** [A, unopened] Andhra Pradesh's allotment of seats in the Council of States (Rajya Sabha) after bifurcation (previously 18 for undivided AP) = 11 seats (AP, 2014; S8dba4c)
+- **WS13-303** [A] Symbols Order Para 6A(ii): party is eligible for State party recognition if at the last Lok Sabha general election from that State its candidates secured not le = 6% votes + 1 MP condition (IN, 2011; S7e9461)
+- **WS13-304** [A] Symbols Order Para 6A(iv)/(v) alternative routes: at least one Lok Sabha member for every 25 members (or fraction) allotted to the State; or not less than 8% of = 1 LS seat per 25 allotted or fraction; or 8% votes condition (IN, 2011; S7e9461)
+- **WS13-305** [A] Para 6C as substituted in 2016 (deemed in force from 1 Jan 2014): a recognised State/National party that fails the Para 6A/6B conditions at the next general ele = one-cycle grace then retest rule (IN, 2016; Sa3411d)
+- **WS13-306** [A] Rule 4A of the Conduct of Elections Rules 1961 requires the candidate to deliver, with the nomination paper under s.33(1) RP Act, an affidavit sworn before a fi = Form 26 affidavit rule (IN, 1961; S4dce2a)
+- **WS13-307** [A] Current Form 26 affidavit (Part A item 3) asks the candidate to state contact telephone number(s), e-mail id (if any) and social media account(s) (if any) = social media accounts (if any) form field (IN, 2026; S556aa6)
+- **WS13-308** [A, unopened] RP Act s.34(1): security deposit for nomination is Rs 25,000 (Rs 12,500 if SC/ST) for a Parliamentary constituency and Rs 10,000 (Rs 5,000 if SC/ST) for an Asse = 25000 LS / 10000 Assembly; half for SC/ST INR (IN, 2010; S5d4343)
+- **WS13-309** [A] RP Act s.158(4): deposit is forfeited where a poll is taken, the candidate is not elected and valid votes polled do not exceed one-sixth of total valid votes po = 1/6 of valid votes fraction (IN, 1951; S5d4343)
+- **WS13-310** [A] Income-tax Act 2025 s.12(1): income enumerated in Schedule VIII is not included in total income of a political party (or electoral trust), subject to the condit = exempt if Sch VIII conditions met rule (IN, 2025; S65631a)
+- **WS13-311** [A] Schedule VIII item 1 conditions for a s.29A-registered party: books kept, record of contributions above Rs 20,000 with donor name/address, audited accounts, no  = conditions (a)-(f) rule (IN, 2025; S65631a)
+- **WS13-312** [A, unopened] Noise Pollution (Regulation and Control) Rules 2000, Rule 5: a loudspeaker or public address system shall not be used except after obtaining written permission  = written permission; no use 10pm-6am rule (IN, 2000; Scf809d)
+- **WS13-313** [A] RBI KYC para 33A: to open an account of an unincorporated association or body of individuals the bank must obtain certified copies of managing-body resolution,  = resolution + PAN/Form 60 + POA + KYC of signatories document list (IN, 2025; S9faa41)
+- **WS13-314** [A] Code on Social Security 2020 First Schedule (see s.1(4)): Chapter III Employees' Provident Fund applies to every establishment in which twenty or more employees = 20 (EPF); 10 (ESI) employees (IN, 2020; Sf9fd3d)
+- **WS13-315** [A, unopened] Code on Social Security 2020 s.16(1)(a): statutory employer and employee EPF contribution is ten per cent of wages, with twelve per cent substituted for establi = 10% default; 12% by notification percent (IN, 2020; Sf9fd3d)
+- **WS13-316** [A] Code on Social Security 2020 s.128: on default in paying contribution under Chapter III/IV the CPF Commissioner or other authorised officer may levy damages not = damages up to 100% of arrears percent (IN, 2020; Sf9fd3d)
+- **WS13-317** [A] CGST Act s.22(1) and s.25(1): supplier liable to register if aggregate turnover in a financial year exceeds Rs 20 lakh (Rs 10 lakh in special category States);  = 20 lakh; 10 lakh special category; 30 days INR / days (IN, 2017; S3e4de4)
+- **WS13-318** [A] CGST Act s.24: notwithstanding s.22(1), certain persons must register irrespective of turnover, including persons making inter-State taxable supply and casual t = no turnover threshold for s.24 categories rule (IN, 2017; S3e4de4)
+- **WS13-319** [A] CGST Act s.122(1)(xi): a taxable person who is liable to be registered but fails to obtain registration is liable to a penalty of Rs 10,000 or the tax evaded, w = 10000 or tax evaded INR (IN, 2017; S3e4de4)
+- **WS13-320** [A] Telangana profession tax on salary: Rs 150 per month for monthly remuneration Rs 15,001-20,000 and Rs 200 per month above Rs 20,000 (nil up to Rs 15,000); maxim = 150 / 200 per month; cap 2500 per year INR (TG, 2015; S198c4d)
+- **WS13-321** [A] Telangana profession tax due dates: enrolled assessees pay before 30 June (or within one month of enrolment if enrolled after 31 May); collecting agent credits  = 30 Jun / 10th monthly; penalty 25-50% dates (TG, 2015; S198c4d)
+- **WS13-322** [A] AP Tax on Professions, Trades, Callings and Employments Act 1987 s.5(1): tax on persons earning salary or wage shall be deducted by the employer before payment, = employer deducts and remits rule (AP, 1987; S9a7b9c)
+- **WS13-323** [A] DPDP Act 2023 s.3(c): Act does not apply to personal data processed for personal/domestic purpose, nor to personal data made publicly available by the Data Prin = carve-outs s.3(c)(i)-(ii) rule (IN, 2023; S1db972)
+- **WS13-324** [A] DPDP Act 2023 s.17(1) exemptions (legal claims, courts/regulators, crime prevention, foreign data processed under foreign contracts, mergers, defaulter asset tr = no electoral-roll or political-party exemption rule (IN, 2023; S1db972)
+- **WS13-401** [A, unopened] ECI scrutiny guidance: blank column in Form 26 affidavit after RO notice means nomination is rejected; wrong information alone is not a substantial defect = blank column after notice = rejection text (IN, 2024; Sa91261)
+- **WS13-402** [A] CGST Act: s.22 registration threshold Rs 20 lakh aggregate turnover; s.23(1)(a) no registration for persons engaged exclusively in non-taxable or wholly exempt  = Rs 20 lakh; s.23(1)(a) exemption text (IN, 2020; S3e4de4)
+- **WS13-403** [A] DPDP Rules 2025 notified 14 Nov 2025 with 18-month phased compliance; penalties up to Rs 250 crore / 200 crore / 50 crore under the Act = 14 Nov 2025; 18 months; 250/200/50 crore text (IN, 2025; S07ac8c)
+- **WS13-404** [A] RP Act s.123(5): hiring or procuring of vehicle/vessel for free conveyance of electors is a corrupt practice = s.123(5) section (IN, 2023; S5d4343)
+- **WS13-405** [A] RP Act s.123(6) incurring/authorising expenditure in contravention of s.77 and s.123(8) booth capturing are corrupt practices = s.123(6),(8) section (IN, 2023; S5d4343)
+- **WS13-406** [A, unopened] RP Act s.33A requires candidate to disclose pending serious cases/convictions; s.125A penalises failing to furnish, false info or concealment in nomination pape = s.33A, s.125A, Rule 4A section (IN, 2026; S5d4343)
+- **WS13-407** [A, unopened] Telangana profession tax: Act is Tax on Professions, Trades, Callings and Employments Act 1987; Rs 150/month for Rs 15,001-20,000, Rs 200 above; employer remits = Rs 150 / Rs 200 per month; Act 1987 INR (TG, 2015; S198c4d)
+- **WS13-408** [A] ESI Scheme covers establishments with ten or more persons; wage ceiling Rs 21,000/month; contribution 3.25 percent employer plus 0.75 percent employee = 10+ employees; Rs 21,000; 3.25%+0.75% text (IN, 2026; Sc627b3)
+- **WS13-409** [A, unopened] MCC Part II(3): party/candidate must apply well in advance to the authority concerned for permission or licence for loudspeakers at meetings = apply well in advance text (IN, 2018; Sd582e9)
+- **WS13-410** [A] TSEC checklist para 3(4)(a)(i): processing fee Rs 10,000 demand draft in favour of Secretary, State Election Commission, Telangana; applications without it not  = Rs 10,000 DD; 25 members' roll extracts INR (TG, 2026; S185477)
+- **WS13-501** [A, unopened] State-party recognition route Para 6A(iii): at the last Legislative Assembly general election the party has won at least 3% of total Assembly seats (fraction ex = 3% of seats or 3 seats, whichever is more threshold (IN, 2011; S7e9461)
+- **WS13-502** [A, unopened] State-party recognition route Para 6A(v): at the last Lok Sabha or last Legislative Assembly general election the party's candidates secured not less than 8% of = 8 percent of valid votes (IN, 2011; S7e9461)
+- **WS13-503** [A, unopened] State-party recognition route Para 6A(ii): at the last Lok Sabha general election from the State the party's candidates secured not less than 6% of total valid  = 6% of valid votes plus 1 Lok Sabha seat threshold (IN, 2011; S7e9461)
 - **WS2-001** [A] Max election expenditure per candidate, Lok Sabha constituency, Andhra Pradesh = 9500000 INR (AP, 2022; S3833b5)
 - **WS2-002** [C] Max election expenditure per candidate, Assembly constituency, Andhra Pradesh = 4000000 INR (AP, 2022; S64b691)
 - **WS2-003** [C] Max election expenditure per candidate, Lok Sabha constituency, Telangana = 9500000 INR (TG, 2022; S64b691)

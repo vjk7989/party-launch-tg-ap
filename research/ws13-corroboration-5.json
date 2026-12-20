@@ -1,0 +1,59 @@
+[
+  {
+    "id": "WS13-501",
+    "section": "3-seat-math",
+    "claim": "State-party recognition route Para 6A(iii): at the last Legislative Assembly general election the party has won at least 3% of total Assembly seats (fraction exceeding half counted as one) or at least 3 seats, whichever is more",
+    "value": "3% of seats or 3 seats, whichever is more",
+    "unit": "threshold",
+    "state": "IN",
+    "year": 2011,
+    "source_title": "Election Symbols (Reservation and Allotment) Order, 1968 (ECI 'Political Parties and Election Symbols 2011' compilation), CEO Telangana copy",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+    "publisher": "Chief Electoral Officer Telangana (ceotelangana.nic.in) copy of ECI compilation",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Symbols Order 2011 compilation (ceotelangana GE_2023 copy), PDF p.4, para 6A(iii) (amended text substituted by Notification 56/2005/Judl.iii dated 14.05.2005). Confirms node numbering 6A(iii) and content. Text is the 2011 compilation; amendments after 2011 not opened.",
+    "supports": [
+      "thr:para6a-iii"
+    ]
+  },
+  {
+    "id": "WS13-502",
+    "section": "3-seat-math",
+    "claim": "State-party recognition route Para 6A(v): at the last Lok Sabha or last Legislative Assembly general election the party's candidates secured not less than 8% of total valid votes polled in the State",
+    "value": "8",
+    "unit": "percent of valid votes",
+    "state": "IN",
+    "year": 2011,
+    "source_title": "Election Symbols (Reservation and Allotment) Order, 1968 (ECI 'Political Parties and Election Symbols 2011' compilation), CEO Telangana copy",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+    "publisher": "Chief Electoral Officer Telangana (ceotelangana.nic.in) copy of ECI compilation",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Symbols Order 2011 compilation (ceotelangana GE_2023 copy), PDF p.4, para 6A(v) (inserted by Notification 56/2011/PPS-II dated 16.09.2011). Confirms node numbering and 8%. Post-2011 amendments not opened.",
+    "supports": [
+      "thr:para6a-v"
+    ]
+  },
+  {
+    "id": "WS13-503",
+    "section": "3-seat-math",
+    "claim": "State-party recognition route Para 6A(ii): at the last Lok Sabha general election from the State the party's candidates secured not less than 6% of total valid votes polled in the State and returned at least one member to the House of the People",
+    "value": "6% of valid votes plus 1 Lok Sabha seat",
+    "unit": "threshold",
+    "state": "IN",
+    "year": 2011,
+    "source_title": "Election Symbols (Reservation and Allotment) Order, 1968 (ECI 'Political Parties and Election Symbols 2011' compilation), CEO Telangana copy",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+    "publisher": "Chief Electoral Officer Telangana (ceotelangana.nic.in) copy of ECI compilation",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Symbols Order 2011 compilation (ceotelangana GE_2023 copy), PDF p.4, para 6A(ii). Consistent with node if node describes Lok Sabha 6%+1 seat (6A(i) is the Assembly 6%+2 seats analogue). Post-2011 amendments not opened.",
+    "supports": [
+      "thr:para6a-ii"
+    ]
+  }
+]

@@ -1,0 +1,461 @@
+[
+  {
+    "id": "WS13-101",
+    "section": "5-seat-math",
+    "claim": "Telangana Legislative Council strength fixed by statute",
+    "value": "40 seats (14 MLA quota + 14 local authorities + 3 graduates + 3 teachers + 6 nominated)",
+    "unit": "seats",
+    "state": "TG",
+    "year": 2014,
+    "source_title": "The Andhra Pradesh Reorganisation Act, 2014, s.23(1) and s.23(2)(i)(b) (Third Schedule entry 7A)",
+    "source_url": "https://prsindia.org/files/bills_acts/acts_parliament/2014/the-andhra-pradesh-reorganisation-act,-2014.pdf",
+    "publisher": "Parliament of India (PRS copy of Gazette text)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:AP Reorganisation Act 2014 s.23. s.23(1) text 'there shall be 50 seats in the Legislative Council of Andhra Pradesh and 40 seats in the Legislative Council of Telangana'; table row '7A. Telangana 40 14 3 3 14 6'. Confirms WS3-008 (Wikipedia) 40 = 34 elected + 6 nominated. Constitution Art 171 itself not opened (legislative.gov.in COI PDF blocked); Council has no 'majority' mark relevant to a new party.",
+    "supports": [
+      "body:council"
+    ]
+  },
+  {
+    "id": "WS13-102",
+    "section": "5-seat-math",
+    "claim": "Andhra Pradesh Legislative Council strength raised from 50 to 58 in 2015",
+    "value": "58 seats (20 MLA quota + 20 local authorities + 5 graduates + 5 teachers + 8 nominated)",
+    "unit": "seats",
+    "state": "AP",
+    "year": 2015,
+    "source_title": "The Andhra Pradesh Reorganisation (Amendment) Act, 2015 (No. 12 of 2015), s.3 amending s.23",
+    "source_url": "https://prsindia.org/files/bills_acts/acts_parliament/2015/the-andhra-pradesh-reorganisation-(amendment)-act,-2015.pdf",
+    "publisher": "Parliament of India (Gazette Extraordinary 30 Mar 2015, PRS copy)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Amendment Act 2015 s.3(i)-(ii): '58 seats in the Legislative Council of Andhra Pradesh'; table row '1. Andhra Pradesh 58 20 5 5 20 8'. Confirms WS3-009 (Wikipedia). Assent 30 Mar 2015.",
+    "supports": [
+      "body:council"
+    ]
+  },
+  {
+    "id": "WS13-103",
+    "section": "compliance",
+    "claim": "AP Panchayat Raj Act 1994: local-body elections run by the AP Election Commission for Local Bodies; Gram Panchayat polls cannot use recognised-party symbols, Mandal and Zilla Parishad polls can",
+    "value": "s.200 (Election Commission for Local Bodies); s.202 proviso: no recognised-party symbol at Gram Panchayat elections; party symbols allotted at Mandal Parishad/Zilla Parishad elections where candidate set up by the party",
+    "unit": "text",
+    "state": "AP",
+    "year": 2002,
+    "source_title": "The Andhra Pradesh Panchayat Raj Act, 1994 (as amended up to Act 22 of 2002), ss.200-202",
+    "source_url": "https://zpananthapuramu.ap.gov.in/assets/pdf/Panchayathraj_Act.pdf",
+    "publisher": "Zilla Parishad Ananthapuramu (AP Government), copy of Act 13 of 1994",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:Act 13 of 1994 s.200 and s.202 (text pp. ~77-78 of Panchayati Raj Acts compilation). Copy is 'as amended up to 22 of 2002' so later amendments (e.g. 2025 ordinance on electoral-roll dates; AP now has a State Election Commission under Art 243K) not checked; PRS copy of the principal Act is a scanned image with no text layer. corrects:law:ap-panchayat-raj-act-1994: current supporting fact WS9-422 is the TELANGANA TSEC registration item, not this AP Act; use this fact instead.",
+    "supports": [
+      "law:ap-panchayat-raj-act-1994"
+    ]
+  },
+  {
+    "id": "WS13-104",
+    "section": "compliance",
+    "claim": "Telangana Municipalities Act 2019: municipal elections under State Election Commission; party candidates get party symbols",
+    "value": "s.194 (SEC superintends electoral rolls and elections to all municipalities); s.197 (SEC notifies symbols; recognised or registered party symbols allotted where a candidate is set up by that party)",
+    "unit": "text",
+    "state": "TG",
+    "year": 2019,
+    "source_title": "The Telangana Municipalities Act, 2019 (Act 11 of 2019), ss.194-197",
+    "source_url": "https://prsindia.org/files/bills_acts/acts_states/telangana/2019/2019%20Telangana%2011.pdf",
+    "publisher": "Telangana Legislature (PRS copy of Gazette text)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:Act 11 of 2019 Chapter on State Election Commission and Conduct of Elections, s.194(1) and s.197 (OCR text partly garbled; the proviso reads that SEC 'shall allot symbols reserved for a recognized political party or a registered political party where any candidate is set up by such political party'). Act applies to municipalities and corporations other than Greater Hyderabad (long title). Later amendments (2025-26 bills) not checked.",
+    "supports": [
+      "law:tg-municipalities-act-2019"
+    ]
+  },
+  {
+    "id": "WS13-105",
+    "section": "compliance",
+    "claim": "Copyright Act 1957 s.45: author/owner may apply to Registrar of Copyrights, with prescribed fee, to enter a work in the Register of Copyrights; s.17 author is first owner subject to exceptions",
+    "value": "s.44 Register; s.45(1) application with prescribed fee; s.17 first owner",
+    "unit": "text",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Copyright Act, 1957, Chapter IV (s.17) and Chapter X (ss.44-45), Copyright Office website",
+    "source_url": "https://copyright.gov.in/Copyright_Act_1957/chapter_x.html",
+    "publisher": "Copyright Office, Government of India (DPIIT)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Chapter X ss.44-45 and Chapter IV s.17 on copyright.gov.in. s.45(1) proviso: for an artistic work usable in relation to goods/services the application must carry a Registrar of Trade Marks certificate (relevant to a party logo).",
+    "supports": [
+      "law:copyright-act-1957"
+    ]
+  },
+  {
+    "id": "WS13-106",
+    "section": "compliance",
+    "claim": "Copyright registration is optional; official fee Rs 500 per work (Rs 2,000 for work used in relation to goods or services)",
+    "value": "500 / 2000",
+    "unit": "INR per work",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "IP India: Basics of Copyright; Forms & Official Fees",
+    "source_url": "https://ipindia.gov.in/forms-official-fees",
+    "publisher": "Office of the Controller General of Patents, Designs and Trade Marks (IP India)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:ipindia.gov.in/basics-of-copyright (copyright arises automatically; registration optional, prima facie evidence) and ipindia.gov.in/forms-official-fees (Rs 500 per literary/dramatic/musical/artistic work; Rs 2,000 under s.45 for work used or capable of use with goods/services). Confirms the 'optional' character of the req node. | adv-verified:2026-12-20 fee page re-opened: Rs 500/work and Rs 2,000 (s.45, goods/services) confirmed; the fee page itself does not state that registration is optional (that rests on basics-of-copyright page).",
+    "supports": [
+      "law:copyright-act-1957",
+      "req:trademark-copyright-for-party-name-logo-song-optio"
+    ]
+  },
+  {
+    "id": "WS13-107",
+    "section": "compliance",
+    "claim": "Trade mark application TM-A official fee per class",
+    "value": "e-filing: Rs 4,500 (individual/startup/small enterprise) or Rs 9,000 (all others); physical filing: Rs 5,000 or Rs 10,000",
+    "unit": "INR per class per mark",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, Schedule I, entry 1, Form TM-A)",
+    "source_url": "https://ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees",
+    "publisher": "Office of the Controller General of Patents, Designs and Trade Marks (IP India)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:IP India fee page, TM-A row (e-filing 4,500 / 9,000; physical 5,000 / 10,000). corrects:req:trademark-copyright-for-party-name-logo-song-optio: the 'Rs 4,500-9,000 (general knowledge, unverified)' is now verified but is the e-filing range; Rs 4,500 applies only to individual/startup/small enterprise, so a political party applicant would normally pay Rs 9,000 e-filed (Rs 10,000 physical) per class. Page 100,000 of 127,039 chars read. | adv-verified:2026-12-20 TM-A row re-opened: 5,000/4,500 (individual/startup/small enterprise) and 10,000/9,000 (all other cases), per class per mark; correction (party pays 9,000 e-filed) holds.",
+    "supports": [
+      "req:trademark-copyright-for-party-name-logo-song-optio",
+      "law:trade-marks-act-1999"
+    ]
+  },
+  {
+    "id": "WS13-108",
+    "section": "compliance",
+    "claim": "Trade Marks Act 1999 s.18: any person claiming to be proprietor of a mark used or proposed to be used may apply to the Registrar; s.9 absolute grounds examined",
+    "value": "s.18(1) application; s.9 absolute grounds for refusal",
+    "unit": "text",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Manual of Trade Marks Practice and Procedure (Trade Marks Registry), ss.2.2.2 and 2.12",
+    "source_url": "https://ipindia.gov.in/storage/uploads/others/ZAyEj620WLCcGtFi4vdUIxKpI4vVJvUnbPwGcZOQ.pdf",
+    "publisher": "Office of the Controller General of Patents, Designs and Trade Marks (IP India)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:Registry manual 2.2.2 quoting s.18: 'any person claiming to be the proprietor of a trade mark used or proposed to be used by him'; manual lists applicants incl. Society, Trust, Company; 2.12 examination under s.9. Act text on indiacode.nic.in returned an HTML redirect and was not opened, so the Act is corroborated via the official Registry manual.",
+    "supports": [
+      "law:trade-marks-act-1999"
+    ]
+  },
+  {
+    "id": "WS13-109",
+    "section": "compliance",
+    "claim": "Four Labour Codes, including the Code on Social Security 2020, took effect on 21 November 2025",
+    "value": "21 November 2025",
+    "unit": "date",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "Government implements four new Labour Codes (Prasar Bharati / AIR News)",
+    "source_url": "https://www.newsonair.gov.in/government-implements-four-new-labour-codes/",
+    "publisher": "Prasar Bharati (All India Radio News)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:newsonair.gov.in article dated 21 Nov 2025: four codes effective that day; SS Code extends coverage to about 40 crore workers. Gazette S.O. notifications and PIB release PRID 2192463 returned HTTP 403, so a state-broadcaster report is the opened source. Corroborated by LiveLaw (not tier A/B).",
+    "supports": [
+      "law:epf-act-1952-code-on-social-security-2020-in-force-21-nov-20"
+    ]
+  },
+  {
+    "id": "WS13-110",
+    "section": "compliance",
+    "claim": "Code on Social Security 2020 extends EPF coverage to all establishments with 20 or more employees, regardless of industry",
+    "value": "20 or more employees",
+    "unit": "employees",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "Code on Social Security, 2020: Towards Universal and Inclusive Social Protection (explainer, 22 Nov 2025)",
+    "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
+    "publisher": "PIB / Ministry of Labour and Employment",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:section 3 'Universal Coverage under EPFO': EPF Act Schedule-1 restriction removed; 'applying to all establishments that have 20 or more employees, regardless of the type of industry'. 12 percent rate not re-checked here.",
+    "supports": [
+      "law:epf-act-1952-code-on-social-security-2020-in-force-21-nov-20"
+    ]
+  },
+  {
+    "id": "WS13-111",
+    "section": "10-illegal-spending",
+    "claim": "RP Act s.8(1) disqualification period: fine only = 6 years from conviction; imprisonment = from conviction plus 6 years after release",
+    "value": "6",
+    "unit": "years",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "The Representation of the People Act, 1951, s.8(1)-(3) (consolidated PDF)",
+    "source_url": "https://www.legislative.gov.in/static/uploads/2025/07/bc1af8cb87510787b60a5801af2c36a8.pdf",
+    "publisher": "Legislative Department, Ministry of Law and Justice",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:s.8(1)(a) lists IPC 153A, 171E (bribery), 171F (undue influence/personation); closing words '(i) only fine, for a period of six years from the date of such conviction; (ii) imprisonment, from the date of such conviction ... a further period of six years since his release'. Consolidated text still cites IPC sections (BNS 173/174 equivalents not substituted in text). s.8(3): 2+ years' imprisonment for other offences, same 6-year tail. s.8(4) deferral text appears in the PDF but is not reliable law after Lily Thomas (2013) (not opened here). | adv-verified:2026-12-20 s.8(1) closing words (fine only: 6 yrs from conviction; imprisonment: from conviction + 6 yrs after release) confirmed in legislative.gov.in 2025 PDF (byte-identical to CEO TG copy).",
+    "supports": [
+      "law:rp-act-8"
+    ]
+  },
+  {
+    "id": "WS13-112",
+    "section": "compliance",
+    "claim": "Supreme Court in PUCL v Union of India struck down s.33B RP Act (voter's right to know candidate information), as recorded in Brajesh Singh v Sunil Arora (2021)",
+    "value": "PUCL (three-judge bench) struck down s.33B",
+    "unit": "text",
+    "state": "IN",
+    "year": 2021,
+    "source_title": "Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 2020, judgment 10 Aug 2021, para 14",
+    "source_url": "https://api.sci.gov.in/supremecourt/2020/24482/24482_2020_32_1502_29152_Judgement_10-Aug-2021.pdf",
+    "publisher": "Supreme Court of India",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:judgment para 14: 'Section 33-B struck down by a Three-Judge Bench in People's Union for Civil Liberties (PUCL) v. Union of India'. PUCL judgment itself ((2003) 4 SCC 399) not opened; this is the Supreme Court's own account of it.",
+    "supports": [
+      "law:sc-pucl-pif"
+    ]
+  },
+  {
+    "id": "WS13-113",
+    "section": "compliance",
+    "claim": "Public Interest Foundation v Union of India (Constitution Bench, 25 Sep 2018): candidates must disclose pending criminal cases in bold; party must publish them on its website and in widely circulated newspapers",
+    "value": "parties and candidates must publish criminal antecedents (website, newspapers, electronic media)",
+    "unit": "text",
+    "state": "IN",
+    "year": 2018,
+    "source_title": "Public Interest Foundation & Ors v Union of India, WP (C) 536 of 2011, judgment 25 Sep 2018",
+    "source_url": "https://api.sci.gov.in/supremecourt/2011/36674/36674_2011_Judgement_25-Sep-2018.pdf",
+    "publisher": "Supreme Court of India",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:directions at pp. 97-98 (items (i)-(v)): form must state in bold letters criminal cases pending; party 'shall be obligated to put up on its website'; candidate and party to issue declaration in widely circulated local newspapers and electronic media. Contempt follow-up: Brajesh Singh (2021) para 16 cites PIF.",
+    "supports": [
+      "law:sc-pucl-pif",
+      "req:form-26-affidavit-assets-cases-education-social-me"
+    ]
+  },
+  {
+    "id": "WS13-114",
+    "section": "compliance",
+    "claim": "Symbols Order Para 13: candidate is 'set up' by a party only if Form B reaches the RO by 3 pm on the last date for nominations, signed by an authorised office-bearer whose specimen signature is sent in Form A by the same time; candidate must be on party membership rolls",
+    "value": "3 pm, last date for making nominations",
+    "unit": "deadline",
+    "state": "IN",
+    "year": 2011,
+    "source_title": "Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI 2011 compilation, CEO Telangana copy)",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+    "publisher": "Election Commission of India (hosted by CEO Telangana)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Para 13(a), (aa), (b), (c), (d): 'not later than 3 p.m. on the last date for making nominations'. Compilation dates from 2011; later amendments to Para 13 not checked.",
+    "supports": [
+      "law:symbols-order-1968-para-13"
+    ]
+  },
+  {
+    "id": "WS13-115",
+    "section": "5-seat-math",
+    "claim": "Para 6A(iv): state party recognition needs 1 Lok Sabha member for every 25 LS seats allotted to the State or any fraction thereof",
+    "value": "1 member per 25 seats or fraction (TG 17 seats -> 1; AP 25 seats -> 1)",
+    "unit": "condition",
+    "state": "TG+AP",
+    "year": 2011,
+    "source_title": "Election Symbols (Reservation and Allotment) Order, 1968, Para 6A(iv) (ECI 2011 compilation, CEO Telangana copy)",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+    "publisher": "Election Commission of India (hosted by CEO Telangana)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Para 6A(iv) 'returned at least one member to the House of the People for every 25 members or any fraction thereof allotted to that State'. Replaces casemine copy as primary text. Compilation is 2011; amendments after 2011 not checked, but the 2024 ECI training deck (WS1-049) shows no change to 6A. 1 seat suffices because 17 and 25 each round up to 1. | adv-verified:2026-12-20 6A(iv) text confirmed (CEO TG 2011 edition). Currency: 2026 amendment (O.N. 28 Mar 2026) touches Para 10B only per reports; 6A not shown changed.",
+    "supports": [
+      "thr:para6a-iv"
+    ]
+  },
+  {
+    "id": "WS13-116",
+    "section": "compliance",
+    "claim": "Conduct of Elections Rules 1961, Rule 4A: candidate delivers with nomination an affidavit in Form 26 sworn before a first-class Magistrate or Notary",
+    "value": "Form 26 affidavit with nomination paper",
+    "unit": "text",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy)",
+    "source_url": "https://ceoassam.nic.in/handbook/the-conduct-of-elections-rules-1961.pdf",
+    "publisher": "Election Commission of India (hosted by CEO Assam)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Rule 4A: 'affidavit sworn by the candidate before a Magistrate of the first class or a Notary in Form 26'. Form 26 itself (CEO Puducherry copy, print dated 4-2-2026) Note 2 also allows an Oath Commissioner; Note 1: file by 3 pm last day of nominations; item (3) asks for social media account(s). The 'fee Notary/stamp Rs 100-500' in the node is NOT in any opened official text (state stamp/notary rates not found) and stays an estimate.",
+    "supports": [
+      "req:form-26-affidavit-assets-cases-education-social-me"
+    ]
+  },
+  {
+    "id": "WS13-117",
+    "section": "compliance",
+    "claim": "RP Act s.125A: false or concealed information in nomination paper/affidavit punishable with up to 6 months imprisonment, or fine, or both",
+    "value": "up to 6 months, or fine, or both",
+    "unit": "penalty",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "The Representation of the People Act, 1951, s.125A",
+    "source_url": "https://www.legislative.gov.in/static/uploads/2025/07/bc1af8cb87510787b60a5801af2c36a8.pdf",
+    "publisher": "Legislative Department, Ministry of Law and Justice",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:s.125A(i)-(iii): fails to furnish s.33A(1) information, gives false information, or conceals information 'punishable with imprisonment for a term which may extend to six months, or with fine, or with both'. Matches node claim. Rejection of incomplete affidavit not re-verified. | adv-verified:2026-12-20 s.125A text confirmed verbatim: up to six months, or fine, or both.",
+    "supports": [
+      "req:form-26-affidavit-assets-cases-education-social-me"
+    ]
+  },
+  {
+    "id": "WS13-118",
+    "section": "compliance",
+    "claim": "MCC Part on Meetings: party/candidate must inform local police of venue and time well in time, check for prohibitory orders, and obtain loudspeaker permission",
+    "value": "inform police well in advance; follow prohibitory orders; apply for loudspeaker licence",
+    "unit": "text",
+    "state": "TG+AP",
+    "year": 2018,
+    "source_title": "Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Part I General conduct and Part II Meetings",
+    "source_url": "https://ceotelangana.nic.in/GE_2018/MCC/2306_4A_27.09.2018.pdf",
+    "publisher": "Election Commission of India (hosted by CEO Telangana)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Part II Meetings (1)-(3): 'inform the local police authorities of the venue and time of any proposed meeting well in time'; check restrictive/prohibitory orders; permission for loudspeakers 'well in advance'; Part (6) processions: contact police early. MCC applies only from election announcement; outside MCC the legal basis is local-law permission (see next fact). No fee mentioned in MCC (matches node).",
+    "supports": [
+      "req:police-permission-for-public-meetings-rallies"
+    ]
+  },
+  {
+    "id": "WS13-119",
+    "section": "compliance",
+    "claim": "BNSS 2023 s.163 lets a District/Sub-divisional/Executive Magistrate issue written (even ex parte) orders to prevent danger or disturbance of public tranquillity; basis of prohibitory orders affecting rallies",
+    "value": "s.163 (replaces CrPC s.144, no change per BPR&D table)",
+    "unit": "text",
+    "state": "IN",
+    "year": 2023,
+    "source_title": "Bharatiya Nagarik Suraksha Sanhita, 2023, s.163 (NCRB Sankalan Portal, MHA)",
+    "source_url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+    "publisher": "National Crime Records Bureau, Ministry of Home Affairs",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:BNSS2023.pdf p.111, s.163(1)-(2): order for cases where 'immediate prevention or speedy remedy is desirable'; s.163(2) ex parte in emergencies. Fills the node's 'BNSS provisions not opened' gap for prohibitory orders; the unlawful-assembly offence provisions (BNS Ch. VIII) were not opened.",
+    "supports": [
+      "req:police-permission-for-public-meetings-rallies"
+    ]
+  },
+  {
+    "id": "WS13-120",
+    "section": "9-case-studies",
+    "claim": "TVK (Tamilaga Vettri Kazhagam) announced by actor C. Joseph Vijay on 2 February 2024; ECI registration was still being initiated",
+    "value": "2 February 2024",
+    "unit": "date",
+    "state": "IN",
+    "year": 2024,
+    "source_title": "Actor Vijay launches political party named Tamilaga Vetri Kazhagam",
+    "source_url": "https://www.thenewsminute.com/amp/story/tamil-nadu/actor-vijay-launches-political-party-named-tamilaga-vetri-kazhagam",
+    "publisher": "The News Minute",
+    "source_type": "news",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:TNM article: Vijay announced party on Friday 2 Feb 2024; fan association functionaries met ECI officials in New Delhi 'to initiate the process' of registration. Confirms WS6-047 date. Date is announcement, not ECI registration date. Name spelled Tamilaga/Tamizhaga Vettri/Vetri variously. Replaces tier-X tnexplorer source. Further sources found by search (Scroll, Quint, Deccan Herald, ThePrint) agree on 2 Feb 2024 but were not all opened. | adv-verified:2026-12-20 TNM article dated 2024-02-02 re-opened: Friday 2 Feb statement; TVMI functionaries meeting ECI to initiate registration.",
+    "supports": [
+      "party:tvk"
+    ]
+  },
+  {
+    "id": "WS13-121",
+    "section": "9-case-studies",
+    "claim": "TVK won 108 of 234 seats (34.92% votes) in April-May 2026 Tamil Nadu election; Vijay sworn in Chief Minister 10 May 2026, backed by Congress and Left/VCK",
+    "value": "Vijay sworn in 10 May 2026; TVK 108 seats, short of majority (118)",
+    "unit": "date",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Joseph Vijay takes oath as Tamil Nadu CM, shattering decades of Dravidian duopoly",
+    "source_url": "https://www.thenewsminute.com/amp/story/tamil-nadu/joseph-vijay-takes-oath-as-tamil-nadu-cm-shattering-decades-of-dravidian-duopoly",
+    "publisher": "The News Minute",
+    "source_type": "news",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:TNM article: C Joseph Vijay sworn in as CM at Nehru Stadium, Chennai by Governor R.V. Arlekar with nine ministers on 10 May 2026; TVK 108 seats, 34.92% vote share, short of majority; support from Congress (which left the DMK-led alliance), CPI, CPI(M), VCK. Confirms WS6-049 (about 27 months after 2 Feb 2024; '10 short of majority' = 118-108). Congress's exact status (inside govt vs outside support) differs between reports; TNM says 'support'. ThePrint live-blog snippet gave 9 May for the oath; TNM and AIR give 10 May. | adv-verified:2026-12-20 TNM 10 May 2026 re-opened: 108 seats, 34.92%, short of majority, oath 10 May 2026, Congress shifted sides, CPI/CPI(M)/VCK support. Minor: article does not state the poll months (April-May) itself.",
+    "supports": [
+      "party:tvk"
+    ]
+  },
+  {
+    "id": "WS13-122",
+    "section": "9-case-studies",
+    "claim": "Governor appointed Vijay after he secured the support of 120 MLAs-elect in the 234-member House; oath on 10 May 2026",
+    "value": "120 MLAs-elect support; oath 10 May 2026",
+    "unit": "text",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "TVK founder C Joseph Vijay to take oath as Tamil Nadu Chief Minister today",
+    "source_url": "https://newsonair.gov.in/tvk-founder-c-joseph-vijay-to-take-oath-as-tamil-nadu-chief-minister-today/",
+    "publisher": "Prasar Bharati (All India Radio News)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:AIR News 10 May 2026: oath at 10 AM Nehru Indoor Stadium, Governor Rajendra Vishwanath Arlekar; Vijay 'secured the support of 120 MLAs-elect in the 234-member House'; Congress, CPI, CPI(M), VCK and IUML backing named. TVK seat count not stated in this article (108 per TNM). | adv-verified:2026-12-20 AIR (Prasar Bharati) 10 May 2026 re-opened: 120 MLAs-elect in 234-member House; backing of Congress, CPI, CPI(M), VCK, IUML; oath 10 AM. Official public broadcaster; confidence raised.",
+    "supports": [
+      "party:tvk"
+    ]
+  },
+  {
+    "id": "WS13-123",
+    "section": "3-recognition",
+    "claim": "ECI Press Note ECI/PN/02/2024 (4 Jan 2024): common-symbol concession under Para 10B given only to RUPPs that have furnished Contribution Reports and Audited Annual Accounts for the last three Financial Years",
+    "value": "last 3 financial years: contribution reports + audited annual accounts",
+    "unit": "text",
+    "state": "IN",
+    "year": 2024,
+    "source_title": "ECI Press Note No. ECI/PN/02/2024 dated 4 Jan 2024 (revised proforma for Common Symbol under Para 10B)",
+    "source_url": "https://election.rajasthan.gov.in/Publications/AllotmentofCommonSymbolRUPP.pdf",
+    "publisher": "Election Commission of India (hosted by CEO Rajasthan)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:Press Note paras 2-4: 'concession of Common Symbol Allotment to RUPPs which have furnished Contribution Reports and Audited Annual Accounts for the last three Financial Years'; applies to applications from 11 Jan 2024; notarised Annexure III declaration by authorised office-bearer, proof of service on the CEO of the HQ state. Filings are made under s.29C RP Act per ECI instructions of 29 Aug 2014 and 14 Oct 2014. Note: a party registered less than three years ago cannot show three years of filings; the Press Note does not say how new parties are treated (not found). | adv-verified:2026-12-20 Press Note ECI/PN/02/2024 para 3 and 4(ii) confirmed verbatim. Currency caveat: ECI amended Para 10B by Order dated 28 Mar 2026 (ceodelhi Amendment_in_Election_Symbols1april2026.pdf; press reports: 1% votes in one of last two elections suffices); press note filing conditions not shown superseded but not re-confirmed for 2026.",
+    "supports": [
+      "thr:para10b-contest"
+    ]
+  },
+  {
+    "id": "WS13-124",
+    "section": "3-recognition",
+    "claim": "Same ECI Press Note: RUPP must also have submitted Election Expenditure Statement(s) for the last two elections it contested, if any, and file declaration (Annexure III)",
+    "value": "election expenditure statements for last 2 elections contested (if any); declaration notarised; from 11 January 2024",
+    "unit": "text",
+    "state": "IN",
+    "year": 2024,
+    "source_title": "ECI Press Note No. ECI/PN/02/2024 dated 4 Jan 2024, para 4(iii)",
+    "source_url": "https://election.rajasthan.gov.in/Publications/AllotmentofCommonSymbolRUPP.pdf",
+    "publisher": "Election Commission of India (hosted by CEO Rajasthan)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:para 4(iii): 'Election Expenditure Statement(s) of the Party, for the last two elections the Party has contested (if any)', to CEO of HQ state with proof of service. Para 10B proforma itself at eci.gov.in/files/file/15571 (not opened). The CEO UK copy of the 3 Jan 2024 letter returned 404/HTML. | adv-verified:2026-12-20 Press Note para 3 and 4(iii) confirmed (expenditure statements for last two elections contested, if any; notarised Annexure III; from 11 Jan 2024). Same 2026 Para 10B amendment caveat as WS13-123.",
+    "supports": [
+      "thr:para10b-contest"
+    ]
+  }
+]

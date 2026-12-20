@@ -19,7 +19,10 @@ THEMES = [('alliance', r'allian|coalition|ally|allies|pact'), ('digital', r'digi
           ('money', r'fund|money|spend|financ|cost|donor|cash|expenditure|bond'), ('organisation', r'organi[sz]|cadre|booth|network|worker|structure|volunteer'),
           ('leadership', r'leader|charisma|personality|founder|celebrity|candidate')]
 STOP = {'the', 'and', 'for', 'with', 'act', 'form', 'law', 'due', 'date', 'only', 'not', 'any', 'under', 'party', 'rules', 'rule'}
-LAW_SKIP = re.compile(r'dossier|verify|flagged|to be confirmed|^see ', re.I)
+LAW_SKIP = re.compile(r'dossier|verify|flagged|to be confirmed|^see |general knowledge|optional|\bgap\b|not (re-?)?opened|redirect|later amendments|threshold|snippet|not recorded|not assumed|could be argued|'
+                      r'apply at local police|not confirmed|word it|numbers per|helicopter|helipad|applicability|social media field|exemption conditions|may still observe|unconfirmed|is_estimate', re.I)
+LAW_NAME = re.compile(r'\b(Acts?|Rules?|Orders?|Code|Articles?|Art\.|Sections?|judgment|directions?|guidelines?|instructions?|circulars?|MCC|Constitution|BNSS?|SC|PIF)\b|\bs\.\s?\d|\bsec\.?\s?\d|Para \d', re.I)
+def is_law(piece): return len(piece) <= 140 and not LAW_SKIP.search(piece) and bool(LAW_NAME.search(piece))
 OPENED_NO = re.compile(r'not opened|no page opened|page not opened|snippet|listing only|full text not read|video not watched|metadata only', re.I)
 MULT = {'lakh': 1e5, 'crore': 1e7, 'k': 1e3, None: 1}
 
@@ -88,6 +91,7 @@ def expand_ids(text, known):
 class Build:
     def __init__(self):
         self.nodes, self.edges, self.warn, self.err, self.info = {}, set(), defaultdict(list), [], {}
+        self.junk = defaultdict(list)   # slug id of a rejected legal-basis fragment -> requirements it came from
 
     def node(self, nid, typ, label, fact_ids=(), **kw):
         if nid in self.nodes: self.err.append(f'duplicate node id {nid}'); return self.nodes[nid]
@@ -111,7 +115,7 @@ class Build:
         for p in sorted(glob.glob(os.path.join(ROOT, 'research', 'ws*.json'))): raw += jload(p)
         self.raw = {f['id']: f for f in raw}
         self.base_ids = {f['id'] for f in jload(os.path.join(ROOT, 'research', 'ws9-compliance.json'))}
-        eligible = lambda f: (f.get('source_url') or f.get('is_estimate') or 'is_estimate:true' in f.get('notes', '')) and not f['claim'].startswith('UNVERIFIED:')
+        eligible = lambda f: (f.get('source_url') or f.get('is_estimate') or 'is_estimate:true' in f.get('notes', '')) and not f['claim'].startswith('UNVERIFIED:') and 'adv-refuted' not in f.get('notes', '')
         self.repl = defaultdict(list)   # superseded id -> superseding ids (live ones replace it in fact_ids lists)
         for f in raw:
             for s_ in f.get('supersedes', []): self.repl[s_].append(f['id'])
@@ -119,7 +123,7 @@ class Build:
         self.superseded = sorted(self.repl); self.dropped, self.F = {}, {}
         for f in raw:
             if f['id'] in self.repl: self.dropped[f['id']] = 'superseded by ' + ', '.join(self.repl[f['id']])
-            elif not eligible(f): self.dropped[f['id']] = 'UNVERIFIED (kept as note on requirement)' if f['claim'].startswith('UNVERIFIED:') else 'no URL and not an estimate'
+            elif not eligible(f): self.dropped[f['id']] = 'UNVERIFIED (kept as note on requirement)' if f['claim'].startswith('UNVERIFIED:') else 'adv-refuted' if 'adv-refuted' in f.get('notes', '') else 'no URL and not an estimate'
             else: self.F[f['id']] = f
         verdicts = {}
         for p in sorted(glob.glob(os.path.join(KG, 'trust', 'batch-*.json'))):
@@ -203,7 +207,7 @@ class Build:
         d = jload(os.path.join(KG, 'curated', 'thresholds.json'))
         for l in d['laws']: self.law(l)
         for t in d['thresholds']:
-            self.node(t['id'], 'Threshold', t['label'], t['fact_ids'], rule=t['rule'], value=t['value'], unit=t['unit'])
+            self.node(t['id'], 'Threshold', t['label'], t['fact_ids'], caveat=None, rule=t['rule'], value=t['value'], unit=t['unit'])
             for key, et in (('unlocks', 'UNLOCKS'), ('applies_to', 'APPLIES_TO'), ('law_ids', 'BASED_ON')):
                 for x in t[key]: self.edge(t['id'], x, et)
         for bd in jload(os.path.join(KG, 'curated', 'bodies.json')):
@@ -305,10 +309,13 @@ class Build:
                 auth[aid] = self.node(aid, 'Authority', an, [], name=an, level=lvl, portal_url=n['portal_url'])
             self.support(auth[aid], sup); self.edge(rid, aid, 'FILED_WITH')
             lf = [i for i in live if self.F[i]['claim'].startswith('Legal basis')] or live[:1]
-            for piece in [p.strip() for p in k.get('basis', '').split(';') if p.strip() and not LAW_SKIP.search(p)]:
+            notes = []
+            for piece in [p.strip() for p in k.get('basis', '').split(';') if p.strip() and not re.search(r'dossier|^see ', p, re.I)]:
                 lid = 'law:' + slug(piece)[:60]
+                if not is_law(piece): notes.append(piece); self.junk[lid].append(rid); continue
                 if lid not in self.nodes: self.node(lid, 'LegalProvision', piece, [], act=piece, section='', summary='', in_force_from='')
                 self.support(self.nodes[lid], lf); self.edge(rid, lid, 'BASED_ON')
+            n['notes'] = notes
             self.assign_roles(rid, cat, name)
         for ph in [n for n in self.nodes.values() if n['type'] == 'Phase' and n['kind'] == 'compliance']:
             reqs = [a for a, c, t in self.edges if t == 'IN_PHASE' and c == ph['id'] and a.startswith('req:')]
@@ -330,10 +337,31 @@ class Build:
             if r in self.nodes: self.edge(r, rid, 'RESPONSIBLE_FOR')
             else: self.err.append(f'RESPONSIBLE_FOR role {r} missing')
 
+    def overrides(self):
+        """kg/curated/overrides.json: {node_id: {field: value, 'fact_ids': [...], 'note': str, 'legal_basis': [labels]}} applied after merging."""
+        for nid, ov in jload(os.path.join(KG, 'curated', 'overrides.json'), {}).items():
+            n = self.nodes.get(nid)
+            if not n: self.err.append(f'override for unknown node {nid}'); continue
+            for key, v in ov.items():
+                if key == 'fact_ids': self.support(n, v)
+                elif key == 'note': n.setdefault('notes', []).append(v)
+                elif key == 'legal_basis':
+                    self.edges -= {e for e in self.edges if e[0] == nid and e[2] == 'BASED_ON'}
+                    for piece in v:
+                        lid = 'law:' + slug(piece)[:60]
+                        if lid not in self.nodes: self.node(lid, 'LegalProvision', piece, ov.get('fact_ids', []), act=piece, section='', summary='', in_force_from='')
+                        self.edge(nid, lid, 'BASED_ON')
+                else:
+                    n[key] = v
+                    if key == 'name': n['label'] = v
+                    if key == 'fee_inr': n['fee_text'] = v.get('note', '')
+
     def finish(self):
+        self.overrides()
         for f in self.F.values():   # corroboration facts (ws13) name the nodes they support
             for nid in f.get('supports', []):
-                if nid in self.nodes and self.nodes[nid]['type'] not in ('Fact', 'Source'): self.support(self.nodes[nid], [f['id']])
+                if nid in self.junk: [self.support(self.nodes[r], [f['id']]) for r in self.junk[nid]]
+                elif nid in self.nodes and self.nodes[nid]['type'] not in ('Fact', 'Source'): self.support(self.nodes[nid], [f['id']])
                 else: self.err.append(f"dangling supports id {nid} in {f['id']}")
         for n in self.nodes.values():
             if n['type'] not in ('Fact', 'Source'):

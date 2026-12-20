@@ -36,9 +36,9 @@ function Cases() {
           <h3 className="text-h3 font-semibold">Time to power, where it came</h3>
           <ul className="mt-3 space-y-2">
             {strip.map((c) => (
-              <li key={c.id} className="flex items-center gap-3 text-sm">
-                <span className="w-40 shrink-0 font-medium">{c.label}</span>
-                <div className="h-3 flex-1 rounded-full bg-muted" aria-hidden><div className="h-full rounded-full bg-primary" style={{ width: `${((c.time_to_power_months ?? 0) / maxMonths) * 100}%` }} /></div>
+              <li key={c.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+                <span className="w-full shrink-0 sm:w-40 font-medium">{c.label}</span>
+                <div className="h-3 min-w-16 flex-1 rounded-full bg-muted" aria-hidden><div className="h-full rounded-full bg-primary" style={{ width: `${((c.time_to_power_months ?? 0) / maxMonths) * 100}%` }} /></div>
                 <span className="w-24 shrink-0 text-right tabular-nums">{(c.time_to_power_months! / 12).toFixed(1)} years</span>
                 <FactChip ids={c.fact_ids} />
               </li>

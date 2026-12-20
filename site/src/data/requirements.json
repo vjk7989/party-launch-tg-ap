@@ -50,6 +50,7 @@
   "input_fact_ids": [
    "WS9-326"
   ],
+  "notes": [],
   "phase": "phase:c-election",
   "authority": "ECI",
   "authority_id": "auth:eci",
@@ -115,16 +116,17 @@
   "input_fact_ids": [
    "WS9-309"
   ],
+  "notes": [],
   "phase": "phase:c-annual",
   "authority": "CEO/ECI + IT Dept",
   "authority_id": "auth:ceo-eci-it-dept",
   "legal_basis": [
-   "ECI guideline 2014 on accounts",
-   "IT Act"
+   "IT Act",
+   "ECI guideline 2014 on accounts"
   ],
   "legal_basis_ids": [
-   "law:eci-guideline-2014-on-accounts",
-   "law:it-act"
+   "law:it-act",
+   "law:eci-guideline-2014-on-accounts"
   ],
   "filed_by": [
    "role:compliance-ca",
@@ -178,18 +180,18 @@
   "confidence": "low",
   "method": null,
   "input_fact_ids": null,
+  "notes": [
+   "Unrecognised parties may still observe rolls",
+   "not confirmed"
+  ],
   "phase": "phase:c-polling",
   "authority": "CEO/DEO/ERO",
   "authority_id": "auth:ceo-deo-ero",
   "legal_basis": [
-   "ECI SIR/roll revision instructions",
-   "Unrecognised parties may still observe rolls",
-   "not confirmed"
+   "ECI SIR/roll revision instructions"
   ],
   "legal_basis_ids": [
-   "law:eci-sir-roll-revision-instructions",
-   "law:unrecognised-parties-may-still-observe-rolls",
-   "law:not-confirmed"
+   "law:eci-sir-roll-revision-instructions"
   ],
   "filed_by": [
    "role:polling-agent"
@@ -250,6 +252,7 @@
   "input_fact_ids": [
    "WS9-321"
   ],
+  "notes": [],
   "phase": "phase:c-election",
   "authority": "DEO",
   "authority_id": "auth:deo",
@@ -275,7 +278,9 @@
    "WS9-057",
    "WS9-058",
    "WS9-059",
-   "WS9-060"
+   "WS9-060",
+   "WS13-201",
+   "WS13-202"
   ],
   "name": "Candidate nomination (Form 2B Assembly / 2A LS) + security deposit",
   "category": "Candidate",
@@ -320,16 +325,17 @@
   "input_fact_ids": [
    "WS9-317"
   ],
+  "notes": [
+   "Deposit amounts search snippet"
+  ],
   "phase": "phase:c-election",
   "authority": "Returning Officer",
   "authority_id": "auth:returning-officer",
   "legal_basis": [
-   "RP Act s.33, s.34, s.158(4)",
-   "Deposit amounts search snippet"
+   "RP Act s.33, s.34, s.158(4)"
   ],
   "legal_basis_ids": [
-   "law:rp-act-s-33-s-34-s-158-4",
-   "law:deposit-amounts-search-snippet"
+   "law:rp-act-s-33-s-34-s-158-4"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -387,20 +393,21 @@
   "input_fact_ids": [
    "WS9-323"
   ],
+  "notes": [
+   "sources word it slightly differently"
+  ],
   "phase": "phase:c-polling",
   "authority": "ECI/CEO",
   "authority_id": "auth:eci-ceo",
   "legal_basis": [
+   "PIF 2018",
    "RK 2020 order",
-   "sources word it slightly differently",
-   "SC Lok Prahari 2018",
-   "PIF 2018"
+   "SC Lok Prahari 2018"
   ],
   "legal_basis_ids": [
+   "law:pif-2018",
    "law:rk-2020-order",
-   "law:sources-word-it-slightly-differently",
-   "law:sc-lok-prahari-2018",
-   "law:pif-2018"
+   "law:sc-lok-prahari-2018"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -410,7 +417,10 @@
   "id": "req:dpdp-act-2023-rules-2025-for-member-voter-data",
   "label": "DPDP Act 2023 + Rules 2025 for member/voter data",
   "fact_ids": [
-   "WS9-421"
+   "WS9-421",
+   "WS13-216",
+   "WS13-323",
+   "WS13-324"
   ],
   "name": "DPDP Act 2023 + Rules 2025 for member/voter data",
   "category": "Office & staff",
@@ -452,18 +462,19 @@
   "input_fact_ids": [
    "WS9-421"
   ],
+  "notes": [
+   "Exemption for electoral rolls not assumed"
+  ],
   "phase": "phase:c-annual",
   "authority": "Data Protection Board of India",
   "authority_id": "auth:data-protection-board-of-india",
   "legal_basis": [
    "DPDP Rules 2025",
-   "DPDP Act 2023",
-   "Exemption for electoral rolls not assumed"
+   "DPDP Act 2023"
   ],
   "legal_basis_ids": [
    "law:dpdp-rules-2025",
-   "law:dpdp-act-2023",
-   "law:exemption-for-electoral-rolls-not-assumed"
+   "law:dpdp-act-2023"
   ],
   "filed_by": [
    "role:web-dev"
@@ -517,20 +528,20 @@
   "confidence": "low",
   "method": null,
   "input_fact_ids": null,
+  "notes": [
+   "Form numbers per task list",
+   "not opened"
+  ],
   "phase": "phase:c-polling",
   "authority": "Returning Officer / Presiding Officer",
   "authority_id": "auth:returning-officer-presiding-officer",
   "legal_basis": [
    "RP Act s.40/46",
-   "CE Rules 1961 Rules 12, 13, 51",
-   "not opened",
-   "Form numbers per task list"
+   "CE Rules 1961 Rules 12, 13, 51"
   ],
   "legal_basis_ids": [
    "law:rp-act-s-40-46",
-   "law:ce-rules-1961-rules-12-13-51",
-   "law:not-opened",
-   "law:form-numbers-per-task-list"
+   "law:ce-rules-1961-rules-12-13-51"
   ],
   "filed_by": [
    "role:counting-agent",
@@ -544,7 +555,10 @@
   "id": "req:epf-registration-20-employees",
   "label": "EPF registration (20+ employees)",
   "fact_ids": [
-   "WS9-414"
+   "WS9-414",
+   "WS13-314",
+   "WS13-315",
+   "WS13-316"
   ],
   "name": "EPF registration (20+ employees)",
   "category": "Office & staff",
@@ -582,15 +596,17 @@
   "input_fact_ids": [
    "WS9-414"
   ],
+  "notes": [
+   "Threshold not confirmed from page",
+   "Code s.16(1)(a) default 10%; 12% where notified (S.O. 3582(E) not verified)"
+  ],
   "phase": "phase:c-annual",
   "authority": "EPFO",
   "authority_id": "auth:epfo",
   "legal_basis": [
-   "Threshold not confirmed from page",
    "EPF Act 1952 / Code on Social Security 2020 (in force 21 Nov 2025)"
   ],
   "legal_basis_ids": [
-   "law:threshold-not-confirmed-from-page",
    "law:epf-act-1952-code-on-social-security-2020-in-force-21-nov-20"
   ],
   "filed_by": [],
@@ -601,7 +617,8 @@
   "id": "req:esi-registration-10-employees-wages-up-to-rs-21-00",
   "label": "ESI registration (10+ employees, wages up to Rs 21,000)",
   "fact_ids": [
-   "WS9-415"
+   "WS9-415",
+   "WS13-408"
   ],
   "name": "ESI registration (10+ employees, wages up to Rs 21,000)",
   "category": "Office & staff",
@@ -639,16 +656,18 @@
   "input_fact_ids": [
    "WS9-415"
   ],
+  "notes": [
+   "Threshold unconfirmed",
+   "applies to a party office only if the State notifies its class of establishment"
+  ],
   "phase": "phase:c-annual",
   "authority": "ESIC",
   "authority_id": "auth:esic",
   "legal_basis": [
-   "ESI Act 1948 / Code on Social Security 2020",
-   "Threshold unconfirmed"
+   "ESI Act 1948 / Code on Social Security 2020"
   ],
   "legal_basis_ids": [
-   "law:esi-act-1948-code-on-social-security-2020",
-   "law:threshold-unconfirmed"
+   "law:esi-act-1948-code-on-social-security-2020"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -706,15 +725,16 @@
   "input_fact_ids": [
    "WS9-311"
   ],
+  "notes": [
+   "Income-tax exemption conditions"
+  ],
   "phase": "phase:c-annual",
   "authority": "CEO of HQ state / ECI",
   "authority_id": "auth:ceo-of-hq-state-eci",
   "legal_basis": [
-   "Income-tax exemption conditions",
    "RP Act s.29C"
   ],
   "legal_basis_ids": [
-   "law:income-tax-exemption-conditions",
    "law:rp-act-s-29c"
   ],
   "filed_by": [
@@ -733,7 +753,12 @@
    "WS9-063",
    "WS9-064",
    "WS9-065",
-   "WS9-066"
+   "WS9-066",
+   "WS13-401",
+   "WS13-113",
+   "WS13-116",
+   "WS13-117",
+   "WS13-307"
   ],
   "name": "Form 26 affidavit (assets, cases, education, social media accounts)",
   "category": "Candidate",
@@ -777,22 +802,23 @@
   "input_fact_ids": [
    "WS9-319"
   ],
+  "notes": [
+   "Social media field is in Form 26",
+   "2016 ECI view that omission not a ground to reject (snippet) - check current",
+   "The 2016 ECI view (omission not a ground to reject) is outdated: current ECI guidance says a column left blank after notice means the nomination is rejected"
+  ],
   "phase": "phase:c-election",
   "authority": "Returning Officer",
   "authority_id": "auth:returning-officer",
   "legal_basis": [
-   "RP Act s.33A/125A",
    "SC PUCL/PIF",
-   "CE Rules 1961 Rule 4A",
-   "Social media field is in Form 26",
-   "2016 ECI view that omission not a ground to reject (snippet) - check current"
+   "RP Act s.33A/125A",
+   "CE Rules 1961 Rule 4A"
   ],
   "legal_basis_ids": [
-   "law:rp-act-s-33a-125a",
    "law:sc-pucl-pif",
-   "law:ce-rules-1961-rule-4a",
-   "law:social-media-field-is-in-form-26",
-   "law:2016-eci-view-that-omission-not-a-ground-to-reject-snippet-c"
+   "law:rp-act-s-33a-125a",
+   "law:ce-rules-1961-rule-4a"
   ],
   "filed_by": [
    "role:election-agent"
@@ -805,12 +831,13 @@
   "label": "Form A/B party authorisation of candidate to RO",
   "fact_ids": [
    "WS9-320",
-   "WS9-072"
+   "WS9-072",
+   "WS13-206"
   ],
   "name": "Form A/B party authorisation of candidate to RO",
   "category": "Candidate",
   "form": "Form A/B",
-  "due": "By 3 pm on last date for withdrawal",
+  "due": "By 3 pm on the last date for making nominations (Symbols Order Para 13)",
   "fee_inr": {
    "min": 0,
    "max": 0,
@@ -846,16 +873,18 @@
   "confidence": "low",
   "method": null,
   "input_fact_ids": null,
+  "notes": [
+   "General knowledge",
+   "verify"
+  ],
   "phase": "phase:c-election",
   "authority": "Returning Officer",
   "authority_id": "auth:returning-officer",
   "legal_basis": [
-   "Symbols Order 1968 Para 13",
-   "General knowledge"
+   "Symbols Order 1968 Para 13"
   ],
   "legal_basis_ids": [
-   "law:symbols-order-1968-para-13",
-   "law:general-knowledge"
+   "law:symbols-order-1968-para-13"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -865,7 +894,13 @@
   "id": "req:gst-registration-if-applicable",
   "label": "GST registration (if applicable)",
   "fact_ids": [
-   "WS9-416"
+   "WS9-416",
+   "WS13-402",
+   "WS13-212",
+   "WS13-213",
+   "WS13-317",
+   "WS13-318",
+   "WS13-319"
   ],
   "name": "GST registration (if applicable)",
   "category": "Party finance",
@@ -909,18 +944,26 @@
   "input_fact_ids": [
    "WS9-416"
   ],
+  "notes": [
+   "CGST Act s.22, s.23(1)(a) 'any person engaged exclusively in ... supplies that are not liable to tax or wholly exempt', s.2(17)(e) business includes 'provision by a club, association, society, or any such body (for a subscription or any other consideration) of the facilities or benefits to its members'. ANALYSIS (not a quoted rule): donations/voluntary contributions are not consideration for a supply, so a party with only donations has no taxable supply",
+   "membership subscriptions for member benefits could be argued 'business' under s.2(17)(e) but are likely below Rs 20 lakh and no CBIC circular specific to political parties was found. Opened statute is the 2020 consolidation",
+   "later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement)",
+   "Rs 20 lakh threshold; s.24 exceptions; no official ruling on political parties; donations are not consideration for a supply, membership subscriptions for member benefits could be argued as business under s.2(17)(e)"
+  ],
   "phase": "phase:c-annual",
   "authority": "GST Council/State GST",
   "authority_id": "auth:gst-council-state-gst",
   "legal_basis": [
-   "later amendments not checked. Penalty for unregistered taxable supply not opened. is_estimate:true (applicability judgement)",
-   "CGST Act s.22, s.23(1)(a) 'any person engaged exclusively in ... supplies that are not liable to tax or wholly exempt', s.2(17)(e) business includes 'provision by a club, association, society, or any such body (for a subscription or any other consideration) of the facilities or benefits to its members'. ANALYSIS (not a quoted rule): donations/voluntary contributions are not consideration for a supply, so a party with only donations has no taxable supply",
-   "membership subscriptions for member benefits could be argued 'business' under s.2(17)(e) but are likely below Rs 20 lakh and no CBIC circular specific to political parties was found. Opened statute is the 2020 consolidation"
+   "CGST Act s.22",
+   "CGST Act s.24",
+   "CGST Act s.23",
+   "CGST Act s.2(17)(e)"
   ],
   "legal_basis_ids": [
-   "law:later-amendments-not-checked-penalty-for-unregistered-taxabl",
-   "law:cgst-act-s-22-s-23-1-a-any-person-engaged-exclusively-in-sup",
-   "law:membership-subscriptions-for-member-benefits-could-be-argued"
+   "law:cgst-act-s-22",
+   "law:cgst-act-s-24",
+   "law:cgst-act-s-23",
+   "law:cgst-act-s-2-17-e"
   ],
   "filed_by": [
    "role:compliance-ca",
@@ -987,6 +1030,7 @@
   "input_fact_ids": [
    "WS9-308"
   ],
+  "notes": [],
   "phase": "phase:c-annual",
   "authority": "Income Tax Dept",
   "authority_id": "auth:income-tax-dept",
@@ -1007,7 +1051,8 @@
   "id": "req:loudspeaker-permission",
   "label": "Loudspeaker permission",
   "fact_ids": [
-   "WS9-405"
+   "WS9-405",
+   "WS13-409"
   ],
   "name": "Loudspeaker permission",
   "category": "Election campaign",
@@ -1043,16 +1088,17 @@
   "confidence": "low",
   "method": null,
   "input_fact_ids": null,
+  "notes": [
+   "general knowledge"
+  ],
   "phase": "phase:c-election",
   "authority": "police / authority concerned under local law",
   "authority_id": "auth:police-authority-concerned-under-local-law",
   "legal_basis": [
-   "Noise Pollution Rules 2000",
-   "General knowledge"
+   "Noise Pollution Rules 2000"
   ],
   "legal_basis_ids": [
-   "law:noise-pollution-rules-2000",
-   "law:general-knowledge"
+   "law:noise-pollution-rules-2000"
   ],
   "filed_by": [
    "role:event-manager"
@@ -1112,18 +1158,19 @@
   "input_fact_ids": [
    "WS9-325"
   ],
+  "notes": [
+   "Print ads covered by separate Apr 2026 directive (snippet)"
+  ],
   "phase": "phase:c-election",
   "authority": "State-level MCMC",
   "authority_id": "auth:state-level-mcmc",
   "legal_basis": [
-   "ECI directions Mar 2026 under Art.324",
-   "Print ads covered by separate Apr 2026 directive (snippet)",
-   "Cable TV Rules"
+   "Cable TV Rules",
+   "ECI directions Mar 2026 under Art.324"
   ],
   "legal_basis_ids": [
-   "law:eci-directions-mar-2026-under-art-324",
-   "law:print-ads-covered-by-separate-apr-2026-directive-snippet",
-   "law:cable-tv-rules"
+   "law:cable-tv-rules",
+   "law:eci-directions-mar-2026-under-art-324"
   ],
   "filed_by": [
    "role:social-media-manager"
@@ -1187,6 +1234,7 @@
   "input_fact_ids": [
    "WS9-314"
   ],
+  "notes": [],
   "phase": "phase:c-formation",
   "authority": "ECI",
   "authority_id": "auth:eci",
@@ -1251,16 +1299,17 @@
   "input_fact_ids": [
    "WS9-313"
   ],
+  "notes": [],
   "phase": "phase:c-election",
   "authority": "ECI/CEO",
   "authority_id": "auth:eci-ceo",
   "legal_basis": [
-   "RP Act s.77(1) proviso/Explanation",
-   "ECI order"
+   "ECI order",
+   "RP Act s.77(1) proviso/Explanation"
   ],
   "legal_basis_ids": [
-   "law:rp-act-s-77-1-proviso-explanation",
-   "law:eci-order"
+   "law:eci-order",
+   "law:rp-act-s-77-1-proviso-explanation"
   ],
   "filed_by": [
    "role:compliance-ca",
@@ -1271,7 +1320,7 @@
  },
  {
   "id": "req:party-pan-entity-pan-form-49a-is-for-individuals-e",
-  "label": "Party PAN (entity PAN; Form 49A is for individuals, entities use Form 93/94 per IT dept snippet) and party bank account",
+  "label": "Party PAN (Form 94 from 1 Apr 2026) and party bank account",
   "fact_ids": [
    "WS9-304",
    "WS9-305",
@@ -1279,11 +1328,12 @@
    "WS9-009",
    "WS9-010",
    "WS9-011",
-   "WS9-012"
+   "WS9-012",
+   "WS13-313"
   ],
-  "name": "Party PAN (entity PAN; Form 49A is for individuals, entities use Form 93/94 per IT dept snippet) and party bank account",
+  "name": "Party PAN (Form 94 from 1 Apr 2026) and party bank account",
   "category": "Formation",
-  "form": "Form 49A",
+  "form": "Form 94",
   "due": "At formation, before first donation",
   "fee_inr": {
    "min": 91.0,
@@ -1326,15 +1376,19 @@
   "input_fact_ids": [
    "WS9-304"
   ],
+  "notes": [
+   "RBI KYC",
+   "Form number to be confirmed on IT dept portal",
+   "flagged conflict",
+   "form mapping not confirmed on incometaxindia.gov.in (403)"
+  ],
   "phase": "phase:c-formation",
   "authority": "Income Tax Dept via Protean/UTIITSL",
   "authority_id": "auth:income-tax-dept-via-protean-utiitsl",
   "legal_basis": [
-   "RBI KYC",
    "Income-tax Act 2025 (PAN provisions)"
   ],
   "legal_basis_ids": [
-   "law:rbi-kyc",
    "law:income-tax-act-2025-pan-provisions"
   ],
   "filed_by": [
@@ -1348,7 +1402,11 @@
   "id": "req:police-permission-for-public-meetings-rallies",
   "label": "Police permission for public meetings/rallies",
   "fact_ids": [
-   "WS9-404"
+   "WS9-404",
+   "WS13-118",
+   "WS13-119",
+   "WS13-210",
+   "WS13-211"
   ],
   "name": "Police permission for public meetings/rallies",
   "category": "Election campaign",
@@ -1389,16 +1447,17 @@
   "confidence": "low",
   "method": null,
   "input_fact_ids": null,
+  "notes": [
+   "Outside election period apply at local police"
+  ],
   "phase": "phase:c-election",
   "authority": "local police / district authority",
   "authority_id": "auth:local-police-district-authority",
   "legal_basis": [
-   "Outside election period apply at local police",
    "State Police Acts",
    "BNSS"
   ],
   "legal_basis_ids": [
-   "law:outside-election-period-apply-at-local-police",
    "law:state-police-acts",
    "law:bnss"
   ],
@@ -1412,12 +1471,14 @@
   "id": "req:printer-publisher-details-on-pamphlets-sec-127a",
   "label": "Printer/publisher details on pamphlets (Sec 127A)",
   "fact_ids": [
-   "WS9-407"
+   "WS9-407",
+   "WS13-203",
+   "WS13-204"
   ],
   "name": "Printer/publisher details on pamphlets (Sec 127A)",
   "category": "Election campaign",
   "form": null,
-  "due": "declaration before printing; copies within 3 days of printing",
+  "due": "copies to the district magistrate / CEO within a reasonable time after printing (s.127A(2)(b))",
   "fee_inr": {
    "min": 0,
    "max": 0,
@@ -1454,18 +1515,18 @@
   "confidence": "low",
   "method": null,
   "input_fact_ids": null,
+  "notes": [
+   "Not re-opened",
+   "indiacode.gov.in redirect"
+  ],
   "phase": "phase:c-election",
   "authority": "Printer, publisher",
   "authority_id": "auth:printer-publisher",
   "legal_basis": [
-   "RP Act s.127A",
-   "Not re-opened",
-   "indiacode.gov.in redirect"
+   "RP Act s.127A"
   ],
   "legal_basis_ids": [
-   "law:rp-act-s-127a",
-   "law:not-re-opened",
-   "law:indiacode-gov-in-redirect"
+   "law:rp-act-s-127a"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -1475,7 +1536,10 @@
   "id": "req:professional-tax-registration-and-deduction-tg-ap",
   "label": "Professional tax registration and deduction (TG/AP)",
   "fact_ids": [
-   "WS9-412"
+   "WS9-412",
+   "WS13-320",
+   "WS13-321",
+   "WS13-322"
   ],
   "name": "Professional tax registration and deduction (TG/AP)",
   "category": "Office & staff",
@@ -1519,6 +1583,7 @@
   "input_fact_ids": [
    "WS9-412"
   ],
+  "notes": [],
   "phase": "phase:c-annual",
   "authority": "Commercial Taxes Dept Telangana",
   "authority_id": "auth:commercial-taxes-dept-telangana",
@@ -1617,16 +1682,17 @@
   "input_fact_ids": [
    "WS9-301"
   ],
+  "notes": [],
   "phase": "phase:c-formation",
   "authority": "ECI",
   "authority_id": "auth:eci",
   "legal_basis": [
-   "RP Act s.29A",
-   "ECI Guidelines 2 Dec 2019"
+   "ECI Guidelines 2 Dec 2019",
+   "RP Act s.29A"
   ],
   "legal_basis_ids": [
-   "law:rp-act-s-29a",
-   "law:eci-guidelines-2-dec-2019"
+   "law:eci-guidelines-2-dec-2019",
+   "law:rp-act-s-29a"
   ],
   "filed_by": [
    "role:general-secretary",
@@ -1684,15 +1750,16 @@
   "input_fact_ids": [
    "WS9-408"
   ],
+  "notes": [
+   "Applicability to a party office not confirmed (non-commercial)"
+  ],
   "phase": "phase:c-annual",
   "authority": "Telangana Labour Dept",
   "authority_id": "auth:telangana-labour-dept",
   "legal_basis": [
-   "Applicability to a party office not confirmed (non-commercial)",
    "Telangana Shops and Establishments Act 1988"
   ],
   "legal_basis_ids": [
-   "law:applicability-to-a-party-office-not-confirmed-non-commercial",
    "law:telangana-shops-and-establishments-act-1988"
   ],
   "filed_by": [],
@@ -1733,6 +1800,7 @@
   "confidence": "medium",
   "method": null,
   "input_fact_ids": null,
+  "notes": [],
   "phase": "phase:c-annual",
   "authority": "Unspecified",
   "authority_id": "auth:unspecified",
@@ -1792,6 +1860,7 @@
   "confidence": "medium",
   "method": null,
   "input_fact_ids": null,
+  "notes": [],
   "phase": "phase:c-election",
   "authority": "ECI/CEO",
   "authority_id": "auth:eci-ceo",
@@ -1809,7 +1878,10 @@
   "id": "req:state-election-commission-registration-symbol-for-",
   "label": "State Election Commission registration/symbol for local body polls (TG SEC / AP SEC)",
   "fact_ids": [
-   "WS9-422"
+   "WS9-422",
+   "WS13-207",
+   "WS13-208",
+   "WS13-410"
   ],
   "name": "State Election Commission registration/symbol for local body polls (TG SEC / AP SEC)",
   "category": "Local body",
@@ -1852,22 +1924,22 @@
   "input_fact_ids": [
    "WS9-422"
   ],
+  "notes": [
+   "SEC orders not opened",
+   "GAP"
+  ],
   "phase": "phase:c-local",
   "authority": "Telangana SEC",
   "authority_id": "auth:telangana-sec",
   "legal_basis": [
-   "SEC orders not opened",
    "TG Municipalities Act 2019",
    "TG Panchayat Raj Act 2018",
-   "AP Panchayat Raj Act 1994",
-   "GAP"
+   "AP Panchayat Raj Act 1994"
   ],
   "legal_basis_ids": [
-   "law:sec-orders-not-opened",
    "law:tg-municipalities-act-2019",
    "law:tg-panchayat-raj-act-2018",
-   "law:ap-panchayat-raj-act-1994",
-   "law:gap"
+   "law:ap-panchayat-raj-act-1994"
   ],
   "filed_by": [],
   "trust_floor": "A",
@@ -1920,21 +1992,21 @@
   "input_fact_ids": [
    "WS9-403"
   ],
+  "notes": [
+   "Helipad not named",
+   "helicopter permission is the category"
+  ],
   "phase": "phase:c-election",
   "authority": "DEO/RO",
   "authority_id": "auth:deo-ro",
   "legal_basis": [
-   "Helipad not named",
-   "Loudspeaker rules",
    "ECI instructions",
-   "helicopter permission is the category",
+   "Loudspeaker rules",
    "Police Acts"
   ],
   "legal_basis_ids": [
-   "law:helipad-not-named",
-   "law:loudspeaker-rules",
    "law:eci-instructions",
-   "law:helicopter-permission-is-the-category",
+   "law:loudspeaker-rules",
    "law:police-acts"
   ],
   "filed_by": [
@@ -1990,6 +2062,7 @@
   "input_fact_ids": [
    "WS9-307"
   ],
+  "notes": [],
   "phase": "phase:c-annual",
   "authority": "Income Tax Dept",
   "authority_id": "auth:income-tax-dept",
@@ -2010,18 +2083,20 @@
   "id": "req:trademark-copyright-for-party-name-logo-song-optio",
   "label": "Trademark/copyright for party name, logo, song (optional)",
   "fact_ids": [
-   "WS9-418"
+   "WS9-418",
+   "WS13-106",
+   "WS13-107"
   ],
   "name": "Trademark/copyright for party name, logo, song (optional)",
   "category": "Formation",
   "form": null,
   "due": "any time",
   "fee_inr": {
-   "min": 4500.0,
-   "max": 9000.0,
-   "note": "Rs 4,500-9,000 per class (general knowledge, unverified)"
+   "min": 9000,
+   "max": 10000,
+   "note": "Rs 9,000 per class e-filing for a party (Rs 4,500 only for individuals, startups and small enterprises); Rs 10,000 on paper"
   },
-  "fee_text": "Rs 4,500-9,000 per class (general knowledge, unverified)",
+  "fee_text": "Rs 9,000 per class e-filing for a party (Rs 4,500 only for individuals, startups and small enterprises); Rs 10,000 on paper",
   "pro_cost_inr": {
    "min": 10000.0,
    "max": 30000.0,
@@ -2052,18 +2127,19 @@
   "input_fact_ids": [
    "WS9-418"
   ],
+  "notes": [
+   "Optional"
+  ],
   "phase": "phase:c-formation",
   "authority": "Trade Marks Registry",
   "authority_id": "auth:trade-marks-registry",
   "legal_basis": [
-   "Trade Marks Act 1999",
    "Copyright Act 1957",
-   "Optional"
+   "Trade Marks Act 1999"
   ],
   "legal_basis_ids": [
-   "law:trade-marks-act-1999",
    "law:copyright-act-1957",
-   "law:optional"
+   "law:trade-marks-act-1999"
   ],
   "filed_by": [
    "role:general-secretary",
@@ -2113,6 +2189,7 @@
   "confidence": "low",
   "method": null,
   "input_fact_ids": null,
+  "notes": [],
   "phase": "phase:c-election",
   "authority": "RO/DEO",
   "authority_id": "auth:ro-deo",

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "WS13-401",
+    "section": "compliance",
+    "claim": "ECI scrutiny guidance: blank column in Form 26 affidavit after RO notice means nomination is rejected; wrong information alone is not a substantial defect",
+    "value": "blank column after notice = rejection",
+    "unit": "text",
+    "state": "IN",
+    "year": 2024,
+    "source_title": "Scrutiny of Nominations (ECI training material, as on 31/08/2024), CEO Delhi copy",
+    "source_url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Scrutiny_of_Nominations.pdf",
+    "publisher": "CEO Delhi (ECI instructions)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Scrutiny_of_Nominations.pdf p10 NB 3 'If any column is left blank in affidavit even after notice, nomination shall be rejected'. corrects:law:2016-eci-view-that-omission-not-a-ground-to-reject-snippet-c: the 'omission not a ground to reject' view is outdated/incomplete; current ECI guidance is notice first, then rejection if column still blank. 2016 ECI order itself not opened.",
+    "supports": [
+      "law:2016-eci-view-that-omission-not-a-ground-to-reject-snippet-c"
+    ]
+  },
+  {
+    "id": "WS13-402",
+    "section": "compliance",
+    "claim": "CGST Act: s.22 registration threshold Rs 20 lakh aggregate turnover; s.23(1)(a) no registration for persons engaged exclusively in non-taxable or wholly exempt supplies",
+    "value": "Rs 20 lakh; s.23(1)(a) exemption",
+    "unit": "text",
+    "state": "IN",
+    "year": 2020,
+    "source_title": "CGST Act 2017 (updated 30.09.2020)",
+    "source_url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf",
+    "publisher": "CBIC",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:CGST Act PDF pp49-51 (s.22(1) 'exceeds twenty lakh rupees'; s.23(1)(a) 'any person engaged exclusively in the business of supplying goods or services or both that are not liable to tax or wholly exempt'). s.2(17)(e) wording and the donations-are-not-consideration analysis not re-verified (analysis is the project's own).",
+    "supports": [
+      "law:cgst-act-s-22-s-23-1-a-any-person-engaged-exclusively-in-sup"
+    ]
+  },
+  {
+    "id": "WS13-403",
+    "section": "compliance",
+    "claim": "DPDP Rules 2025 notified 14 Nov 2025 with 18-month phased compliance; penalties up to Rs 250 crore / 200 crore / 50 crore under the Act",
+    "value": "14 Nov 2025; 18 months; 250/200/50 crore",
+    "unit": "text",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "DPDP Rules 2025 Notified (PIB explainer)",
+    "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
+    "publisher": "PIB / MeitY",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:PIB PDF p1 'DPDP Rules notified on 14 November 2025'; p2 penalty tiers Rs 250 crore (security safeguards), Rs 200 crore (breach notice, children), Rs 50 crore (others); p3 'eighteen-month period for phased compliance'.",
+    "supports": [
+      "law:dpdp-rules-2025"
+    ]
+  },
+  {
+    "id": "WS13-404",
+    "section": "legal",
+    "claim": "RP Act s.123(5): hiring or procuring of vehicle/vessel for free conveyance of electors is a corrupt practice",
+    "value": "s.123(5)",
+    "unit": "section",
+    "state": "IN",
+    "year": 2023,
+    "source_title": "Representation of the People Act 1951 (CEO Telangana copy)",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+    "publisher": "CEO Telangana (hosting Act)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:RP Act PDF p51 s.123(5) 'hiring or procuring, whether on payment or otherwise, of any vehicle or vessel'; s.133 (p57) penalises it with up to 3 months and fine.",
+    "supports": [
+      "law:rp-act-123"
+    ]
+  },
+  {
+    "id": "WS13-405",
+    "section": "legal",
+    "claim": "RP Act s.123(6) incurring/authorising expenditure in contravention of s.77 and s.123(8) booth capturing are corrupt practices",
+    "value": "s.123(6),(8)",
+    "unit": "section",
+    "state": "IN",
+    "year": 2023,
+    "source_title": "Representation of the People Act 1951 (CEO Telangana copy)",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+    "publisher": "CEO Telangana (hosting Act)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:RP Act PDF p52 '(6) The incurring or authorizing of expenditure in contravention of section 77'; '(8) booth capturing by a candidate or his agent or other person'. s.123(1) bribery clause text not separately read.",
+    "supports": [
+      "law:rp-act-123"
+    ]
+  },
+  {
+    "id": "WS13-406",
+    "section": "legal",
+    "claim": "RP Act s.33A requires candidate to disclose pending serious cases/convictions; s.125A penalises failing to furnish, false info or concealment in nomination paper/affidavit; Form 26 is prescribed under Rule 4A",
+    "value": "s.33A, s.125A, Rule 4A",
+    "unit": "section",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "RP Act 1951 (CEO Telangana copy); Form 26 (CEO Puducherry copy, GCPP 4-2-2026 print)",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+    "publisher": "CEO Telangana / CEO Puducherry",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:RP Act PDF p24 s.33A(1); p53 s.125A 'fails to furnish information ... give false information ... conceals any information'; Form 26 PDF p1 header 'FORM 26 (See rule 4A)' and field for social media accounts. PUCL/PIF case citations not opened.",
+    "supports": [
+      "law:rp-act-s-33a-125a"
+    ]
+  },
+  {
+    "id": "WS13-407",
+    "section": "compliance",
+    "claim": "Telangana profession tax: Act is Tax on Professions, Trades, Callings and Employments Act 1987; Rs 150/month for Rs 15,001-20,000, Rs 200 above; employer remits by 10th",
+    "value": "Rs 150 / Rs 200 per month; Act 1987",
+    "unit": "INR",
+    "state": "TG",
+    "year": 2015,
+    "source_title": "Telangana Commercial Taxes Dept FAQ - Profession Tax",
+    "source_url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
+    "publisher": "Commercial Taxes Dept, Telangana",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:FAQsProfessionTax.doc (WebFetch + antiword) 'Professions, Trades, Callings and Employments Act, 1987'; slabs 150/200; collecting agents by 10th. Doc is dated 2015 and text is garbled in places; Act itself not opened; slab currency in 2026 unverified.",
+    "supports": [
+      "law:telangana-tax-on-professions-trades-callings-and-employments"
+    ]
+  },
+  {
+    "id": "WS13-408",
+    "section": "compliance",
+    "claim": "ESI Scheme covers establishments with ten or more persons; wage ceiling Rs 21,000/month; contribution 3.25 percent employer plus 0.75 percent employee",
+    "value": "10+ employees; Rs 21,000; 3.25%+0.75%",
+    "unit": "text",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "ESIC Standard Note on ESI Scheme as on 01.01.2026",
+    "source_url": "https://roharyana.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
+    "publisher": "ESIC (Ministry of Labour)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:ESIC Standard Note p4 'covers every establishment ... ten or more persons'; p5 and p80 'wage ceiling ... remains Rs 21,000 per month'; p12 '3.25 percent being the employers share and 0.75 percent'. Penalty row (prosecution/damages): p43 shows prosecution statistics only; penalty section text not read. The node law:threshold-unconfirmed is a placeholder label; this fact resolves the ESI threshold. | adv-verified:2026-12-20 ESIC Standard Note as on 01.01.2026 re-opened: ten or more persons (non-seasonal, in notified areas), Rs 21,000 ceiling (Rs 25,000 PwD), 3.25% + 0.75% confirmed.",
+    "supports": [
+      "req:esi-registration-10-employees-wages-up-to-rs-21-00",
+      "law:threshold-unconfirmed"
+    ]
+  },
+  {
+    "id": "WS13-409",
+    "section": "compliance",
+    "claim": "MCC Part II(3): party/candidate must apply well in advance to the authority concerned for permission or licence for loudspeakers at meetings",
+    "value": "apply well in advance",
+    "unit": "text",
+    "state": "IN",
+    "year": 2018,
+    "source_title": "ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana copy)",
+    "source_url": "https://ceotelangana.nic.in/GE_2018/MCC/2306_4A_27.09.2018.pdf",
+    "publisher": "Election Commission of India (hosted by CEO Telangana)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:MCC PDF p5 Part II Meetings (3) 'apply to the authority concerned well in advance and obtain such permission or license'. Fee and penalty not stated in MCC text (fee nominal/penalty remain unsupported; depends on state loudspeaker rules, not opened). Also (1) police intimation of venue/time (relevant to law:state-police-acts), but State Police Acts themselves not opened.",
+    "supports": [
+      "req:loudspeaker-permission"
+    ]
+  },
+  {
+    "id": "WS13-410",
+    "section": "compliance",
+    "claim": "TSEC checklist para 3(4)(a)(i): processing fee Rs 10,000 demand draft in favour of Secretary, State Election Commission, Telangana; applications without it not scrutinised; electoral-roll extracts of at least 25 members",
+    "value": "Rs 10,000 DD; 25 members' roll extracts",
+    "unit": "INR",
+    "state": "TG",
+    "year": 2026,
+    "source_title": "TSEC application form and checklist for registration of political party (Symbols Order 2018)",
+    "source_url": "https://tsec.gov.in/download.do?fileName=L1VwbG9hZHMvVFNFQy9wZGYvYXBwbGljYXRpb25fZm9ybV9mb3JfcmVnaXN0cmF0aW9uX29mX3BvbGl0aWNhbF9wYXJ0eV8yNDcucGRm",
+    "publisher": "Telangana State Election Commission",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:tsec.pdf p3 item 3 para 3(4)(a)(i) 'Demand Draft of Rs.10,000/- ... processing fee ... in favour of the Secretary, State Election Commission, Telangana ... will not be taken up for scrutiny'; p4 para 3(4)(a)(v) 25 members. AP SEC counterpart not opened. | adv-verified:2026-12-20 TSEC checklist item 3, para 3(4)(a)(i): Rs 10,000 DD in favour of Secretary, SEC Telangana; not taken up for scrutiny without it - confirmed. Form is under the 2018 Registration of Political Parties and Allotment of Symbols Order; no date on form, so 2026 currency of fee not independently confirmed.",
+    "supports": [
+      "req:state-election-commission-registration-symbol-for-"
+    ]
+  },
+  {
+    "id": "WS13-411",
+    "section": "recognition",
+    "claim": "Symbols Order State-party test: at least 3 percent of Assembly seats (fraction over half counts as one) or 3 seats, whichever is more; alt 6 percent votes plus 2 MLAs",
+    "value": "3% or 3 seats",
+    "unit": "condition",
+    "state": "IN",
+    "year": 2024,
+    "source_title": "Election Symbols (Reservation and Allotment) Order 1968 (CEO Puducherry copy)",
+    "source_url": "https://ceopuducherry.py.gov.in/admin/actandrules/202401230012161846216189.pdf",
+    "publisher": "Election Commission of India (hosted by CEO Puducherry)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "low",
+    "notes": "opened:Symbols Order PDF p2 para 6B(A)(i)-(ii) and 6B(B) 'wins at least three per cent ... (any fraction exceeding one-half being counted as one), or at least three seats ... whichever is more'. corrects:thr:para6a-iii: in this copy the State-party test is para 6B (6A is the National-party test), so the label 'Para 6A(iii)' should read para 6B(B). This copy has no 8-percent-votes option, so it may predate later amendments; later-amendment text not obtained (ceodelhi copy download truncated). Arithmetic 3 percent of 119 = 3.57 -> 4; of 175 = 5.25 -> 5 is consistent with the rule. | adv-refuted:source is a superseded pre-2011 compilation (amendments to 2000 only) in which 6A=National and 6B=State; the current text (CEO Telangana 2011 edition, 6A(i)-(v)) puts the 3%-or-3-seats test at Para 6A(iii) and the 6%+2 MLAs test at 6A(i), and adds 6A(ii),(iv),(v). The note's 'corrects: label should read 6B(B)' is wrong; node label thr:para6a-iii is correct. Substance (3%/3 seats) is true but should be cited to the current text, not this source.",
+    "supports": []
+  }
+]

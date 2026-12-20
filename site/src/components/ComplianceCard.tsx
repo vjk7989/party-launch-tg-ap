@@ -19,12 +19,18 @@ export function SeverityBadge({ severity }: { severity: keyof typeof SEVERITY_LA
   )
 }
 
+const JUNK_NOTE = /^(optional|gap|general knowledge|not (re-)?opened|not recorded)$/i
+
 /** One requirement: form, authority, legal basis, due, fees, how to get it, penalty, sources. Tolerates empty fields. */
 export function ComplianceCard({ req }: { req: Requirement }) {
   const phase = getPhase(req.phase)
   const href = portalHref(req.portal_url)
   const authority = authorityGroup(req.authority) === 'Not specified' ? 'Authority not specified' : req.authority
   const steps = (req.how ?? []).filter((s) => s?.trim())
+  const allNotes = (req.notes ?? []).map((s) => s?.trim()).filter(Boolean)
+  const notes = allNotes.filter((s) => s.length >= 25 && !JUNK_NOTE.test(s))
+  const research = allNotes.filter((s) => !notes.includes(s))
+  const unverified = (req.unverified_notes ?? []).filter((s) => s?.trim())
   const filers = (req.filed_by ?? []).map((id) => ({ id, role: getRole(id) }))
   return (
     <article id={slug(req.id)} tabIndex={-1} className="flex flex-col gap-3 rounded-2xl border bg-card p-5 text-card-foreground shadow-card outline-none transition-shadow duration-150 hover:shadow-hover focus-visible:ring-2 focus-visible:ring-ring target:ring-2 target:ring-ring dark:shadow-none">
@@ -34,6 +40,7 @@ export function ComplianceCard({ req }: { req: Requirement }) {
           {phase && <Badge variant="outline" className="rounded-full">{phase.name}</Badge>}
           <Badge variant="outline" className="rounded-full capitalize">{req.applies_to}</Badge>
           <TrustBadge tier={req.trust_floor} compact />
+          {req.verified === false && <Badge variant="secondary" className="rounded-full border-warn/50 text-warn">Unverified</Badge>}
           {req.badge === 'reported' && <ConfidenceBadge kind="reported" />}
           {req.is_estimate && <ConfidenceBadge kind="estimate" />}
         </div>
@@ -48,11 +55,35 @@ export function ComplianceCard({ req }: { req: Requirement }) {
         <div className="col-span-2">
           <dt className="flex items-center gap-1 text-muted-foreground"><Scale className="size-3.5" aria-hidden />Legal basis</dt>
           <dd>{req.legal_basis?.length ? req.legal_basis.join('; ') : 'Not recorded'}</dd>
+          {notes.length > 0 && (
+            <div className="mt-1 text-xs text-muted-foreground">
+              <p className="font-semibold">Notes</p>
+              <ul className="list-disc space-y-0.5 pl-4">{notes.map((n, i) => <li key={i}>{n}</li>)}</ul>
+            </div>
+          )}
+          {research.length > 0 && (
+            <Collapsible className="mt-1 text-xs text-muted-foreground">
+              <CollapsibleTrigger className="group flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-ring">
+                Research notes ({research.length})
+                <ChevronDown className="size-3 transition-transform duration-250 group-data-[state=open]:rotate-180" aria-hidden />
+              </CollapsibleTrigger>
+              <CollapsibleContent>
+                <ul className="list-disc space-y-0.5 pl-4">{research.map((n, i) => <li key={i}>{n}</li>)}</ul>
+              </CollapsibleContent>
+            </Collapsible>
+          )}
         </div>
         <div className="col-span-2"><dt className="text-muted-foreground">Due / trigger</dt><dd>{req.due?.trim() || 'Not recorded'}</dd></div>
         <div><dt className="text-muted-foreground">Official fee</dt><dd className="font-medium tabular-nums">{moneyText(req.fee_inr, req.fee_text)}</dd></div>
         <div><dt className="text-muted-foreground">Professional cost</dt><dd className="font-medium tabular-nums">{moneyText(req.pro_cost_inr, req.pro_cost_text)}</dd></div>
       </dl>
+
+      {unverified.length > 0 && (
+        <div role="note" className="rounded-xl border border-warn/40 bg-warn/10 p-3 text-sm text-warn">
+          <p className="font-semibold">Unverified</p>
+          <ul className="list-disc space-y-1 pl-4">{unverified.map((n, i) => <li key={i}>{n}</li>)}</ul>
+        </div>
+      )}
 
       {hasPenalty(req) && (
         <div role="note" className="flex gap-2 rounded-xl border border-destructive/30 bg-destructive/10 p-3 text-sm text-destructive">

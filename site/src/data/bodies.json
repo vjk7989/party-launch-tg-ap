@@ -26,7 +26,9 @@
   "label": "Legislative Council",
   "fact_ids": [
    "WS3-008",
-   "WS3-009"
+   "WS3-009",
+   "WS13-101",
+   "WS13-102"
   ],
   "seats": {
    "TG": 40,
@@ -35,15 +37,17 @@
   "majority": null,
   "party_symbol": true,
   "note": "TG 34 elected + 6 nominated; AP 50 elected + 8 nominated",
-  "trust_floor": "C",
-  "badge": "reported"
+  "trust_floor": "A",
+  "badge": null
  },
  {
   "id": "body:ghmc",
   "label": "GHMC (Hyderabad)",
   "fact_ids": [
    "WS3-039",
-   "WS3-041"
+   "WS3-041",
+   "WS13-217",
+   "WS13-218"
   ],
   "seats": {
    "TG": 300,
@@ -52,8 +56,8 @@
   "majority": null,
   "party_symbol": true,
   "note": "300 wards after Dec 2025 merger; council term ended 10 Feb 2026, polls pending",
-  "trust_floor": "C",
-  "badge": "reported"
+  "trust_floor": "B",
+  "badge": null
  },
  {
   "id": "body:gram-panchayat",
@@ -115,7 +119,9 @@
   "label": "Rajya Sabha",
   "fact_ids": [
    "WS3-006",
-   "WS3-007"
+   "WS3-007",
+   "WS13-301",
+   "WS13-302"
   ],
   "seats": {
    "TG": 7,
@@ -124,8 +130,8 @@
   "majority": null,
   "party_symbol": true,
   "note": "Indirectly elected by MLAs",
-  "trust_floor": "C",
-  "badge": "reported"
+  "trust_floor": "A",
+  "badge": null
  },
  {
   "id": "body:zptc-mptc",

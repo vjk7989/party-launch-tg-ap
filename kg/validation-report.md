@@ -9,8 +9,8 @@ Generated 2026-12-20 by kg/build_kg.py.
 | Authority | 25 |
 | Body | 8 |
 | CostItem | 7 |
-| Fact | 636 |
-| LegalProvision | 82 |
+| Fact | 716 |
+| LegalProvision | 59 |
 | Lesson | 65 |
 | Party | 12 |
 | Phase | 10 |
@@ -18,24 +18,24 @@ Generated 2026-12-20 by kg/build_kg.py.
 | Risk | 4 |
 | Role | 47 |
 | RoleGroup | 4 |
-| Source | 316 |
+| Source | 348 |
 | Threshold | 9 |
 
 | Edge type | n |
 |---|---|
 | APPLIES_TO | 11 |
-| BASED_ON | 87 |
-| CITES | 636 |
+| BASED_ON | 63 |
+| CITES | 716 |
 | FILED_WITH | 32 |
 | ILLUSTRATES | 21 |
 | IN_PHASE | 39 |
 | MEMBER_OF | 47 |
 | REPORTS_TO | 46 |
 | RESPONSIBLE_FOR | 33 |
-| SUPPORTED_BY | 953 |
+| SUPPORTED_BY | 1034 |
 | UNLOCKS | 9 |
 
-Trust verdicts applied to 306 sources; 1 on default tier.
+Trust verdicts applied to 323 sources; 3 on default tier.
 
 ## Checks
 
@@ -46,104 +46,37 @@ Trust verdicts applied to 306 sources; 1 on default tier.
 | Rule 1: every node has SUPPORTED_BY (or estimate with method) | pass | 0 |
 | Rule 2: every Fact has exactly one CITES | pass | 0 |
 | Rule 3: every Source has tier A/B/C/X and reason | pass | 0 |
-| Rule 4: tier-C-only support on legal/fee/threshold/count nodes | warn | 11 |
-| Rule 4b: unopened-only support on requirement/threshold/body/law nodes | warn | 61 |
+| Rule 4: tier-C-only support on legal/fee/threshold/count nodes | pass | 0 |
+| Rule 4b: unopened-only support on requirement/threshold/body/law nodes | warn | 8 |
 | Rule 5: no node relies on a tier X source | pass | 0 |
 | Rule 6: role tree: one root role:president, no cycles, group set | pass | 0 |
 | Rule 7: ids stable vs previous graph.json | pass | 0 |
-| Facts excluded (no URL and not estimate / superseded / tier X) | info | 155 |
+| Facts excluded (no URL and not estimate / superseded / tier X) | info | 156 |
 | Facts superseded by hardening facts | info | 118 |
-| Facts marked opened=false | info | 93 |
-| Sources on default tier (no trust verdict yet) | info | 1 |
-| Sources tiered by government-domain rule (no debate verdict) | info | 9 |
+| Facts marked opened=false | info | 112 |
+| Sources on default tier (no trust verdict yet) | info | 3 |
+| Sources tiered by government-domain rule (no debate verdict) | info | 22 |
 | Roles without matching WS10 ROLE fact | info | 0 |
 | WS10 ROLE facts without matching role | info | 0 |
 | Requirements marked verified=false | info | 6 |
 | Requirements without a filed_by role | info | 11 |
 | Requirements with unparseable fee or pro cost (raw text kept) | info | 5 |
-| curated reference to excluded/superseded fact | warn | 3 |
 | requirement skipped: no live support fact | warn | 2 |
 
-### Rule 4: tier-C-only support on legal/fee/threshold/count nodes (11)
+### Rule 4b: unopened-only support on requirement/threshold/body/law nodes (8)
 
-- law:symbols-order-para-6a (only tier C: WS3-028, WS3-029, WS3-030, WS3-031, WS3-032)
-- law:symbols-order-para-6c (only tier C: WS3-033)
-- thr:para6a-ii (only tier C: WS3-029, WS3-038)
-- thr:para6a-iii (only tier C: WS3-030, WS3-034, WS3-035, WS1-041, WS1-042)
-- thr:para6a-iv (only tier C: WS3-031, WS3-038)
-- thr:lop (only tier C: WS3-026, WS3-027)
-- body:rajya-sabha (only tier C: WS3-006, WS3-007)
-- body:council (only tier C: WS3-008, WS3-009)
-- body:ghmc (only tier C: WS3-039, WS3-041)
-- law:rp-act-123 (only tier C: WS7-034, WS7-035)
-- law:rp-act-8 (only tier C: WS7-038)
-
-### Rule 4b: unopened-only support on requirement/threshold/body/law nodes (61)
-
-- law:symbols-order-para-6a (no opened tier A/B fact)
-- law:symbols-order-para-6c (no opened tier A/B fact)
-- thr:para6a-ii (no opened tier A/B fact)
 - thr:para6a-iii (no opened tier A/B fact)
-- thr:para6a-iv (no opened tier A/B fact)
-- thr:lop (no opened tier A/B fact)
-- body:rajya-sabha (no opened tier A/B fact)
-- body:council (no opened tier A/B fact)
-- body:ghmc (no opened tier A/B fact)
-- law:rp-act-123 (no opened tier A/B fact)
-- law:rp-act-8 (no opened tier A/B fact)
 - law:income-tax-act-2025-pan-provisions (no opened tier A/B fact)
-- law:rbi-kyc (no opened tier A/B fact)
-- law:income-tax-act-2025-sec-12-sch-viii-formerly-139-4b-13a (no opened tier A/B fact)
-- law:rp-act-s-33-s-34-s-158-4 (no opened tier A/B fact)
-- law:deposit-amounts-search-snippet (no opened tier A/B fact)
-- req:form-26-affidavit-assets-cases-education-social-me (no opened tier A/B fact)
 - law:rp-act-s-33a-125a (no opened tier A/B fact)
-- law:ce-rules-1961-rule-4a (no opened tier A/B fact)
-- law:sc-pucl-pif (no opened tier A/B fact)
-- law:social-media-field-is-in-form-26 (no opened tier A/B fact)
-- law:2016-eci-view-that-omission-not-a-ground-to-reject-snippet-c (no opened tier A/B fact)
-- req:form-a-b-party-authorisation-of-candidate-to-ro (no opened tier A/B fact)
-- law:symbols-order-1968-para-13 (no opened tier A/B fact)
-- law:general-knowledge (no opened tier A/B fact)
-- req:police-permission-for-public-meetings-rallies (no opened tier A/B fact)
 - law:state-police-acts (no opened tier A/B fact)
-- law:bnss (no opened tier A/B fact)
-- law:outside-election-period-apply-at-local-police (no opened tier A/B fact)
 - req:loudspeaker-permission (no opened tier A/B fact)
 - law:noise-pollution-rules-2000 (no opened tier A/B fact)
-- req:printer-publisher-details-on-pamphlets-sec-127a (no opened tier A/B fact)
-- law:rp-act-s-127a (no opened tier A/B fact)
-- law:not-re-opened (no opened tier A/B fact)
-- law:indiacode-gov-in-redirect (no opened tier A/B fact)
-- req:professional-tax-registration-and-deduction-tg-ap (no opened tier A/B fact)
 - law:telangana-tax-on-professions-trades-callings-and-employments (no opened tier A/B fact)
-- req:epf-registration-20-employees (no opened tier A/B fact)
-- law:epf-act-1952-code-on-social-security-2020-in-force-21-nov-20 (no opened tier A/B fact)
-- law:threshold-not-confirmed-from-page (no opened tier A/B fact)
-- req:esi-registration-10-employees-wages-up-to-rs-21-00 (no opened tier A/B fact)
 - law:esi-act-1948-code-on-social-security-2020 (no opened tier A/B fact)
-- law:threshold-unconfirmed (no opened tier A/B fact)
-- req:gst-registration-if-applicable (no opened tier A/B fact)
-- law:cgst-act-s-22-s-23-1-a-any-person-engaged-exclusively-in-sup (no opened tier A/B fact)
-- law:membership-subscriptions-for-member-benefits-could-be-argued (no opened tier A/B fact)
-- law:later-amendments-not-checked-penalty-for-unregistered-taxabl (no opened tier A/B fact)
-- req:trademark-copyright-for-party-name-logo-song-optio (no opened tier A/B fact)
-- law:trade-marks-act-1999 (no opened tier A/B fact)
-- law:copyright-act-1957 (no opened tier A/B fact)
-- law:optional (no opened tier A/B fact)
-- req:dpdp-act-2023-rules-2025-for-member-voter-data (no opened tier A/B fact)
-- law:dpdp-act-2023 (no opened tier A/B fact)
-- law:dpdp-rules-2025 (no opened tier A/B fact)
-- law:exemption-for-electoral-rolls-not-assumed (no opened tier A/B fact)
-- req:state-election-commission-registration-symbol-for- (no opened tier A/B fact)
-- law:tg-panchayat-raj-act-2018 (no opened tier A/B fact)
-- law:tg-municipalities-act-2019 (no opened tier A/B fact)
-- law:ap-panchayat-raj-act-1994 (no opened tier A/B fact)
-- law:sec-orders-not-opened (no opened tier A/B fact)
-- law:gap (no opened tier A/B fact)
 
-### Facts excluded (no URL and not estimate / superseded / tier X) (155)
+### Facts excluded (no URL and not estimate / superseded / tier X) (156)
 
+- WS13-411: adv-refuted
 - WS4-018: tier X source
 - WS4-025: tier X source
 - WS4-026: tier X source
@@ -421,21 +354,36 @@ Trust verdicts applied to 306 sources; 1 on default tier.
 - WS9-197
 - WS9-198
 
-### Sources on default tier (no trust verdict yet) (1)
+### Sources on default tier (no trust verdict yet) (3)
 
+- egazette.gov.in (gazette extra. part ii sec 1 no.35, 21 aug 2025; pdf saved locally as _pdf
 - khaitanco.com
+- rbi.org.in
 
-### Sources tiered by government-domain rule (no debate verdict) (9)
+### Sources tiered by government-domain rule (no debate verdict) (22)
 
 - api.sci.gov.in
+- api.sci.gov.in
 - cbic-gst.gov.in
+- copyright.gov.in
+- dpcc.delhi.gov.in
 - egazette.gov.in
+- egazette.gov.in
+- esic.gov.in
+- ipindia.gov.in
+- ipindia.gov.in
 - ipindia.gov.in
 - labour.telangana.gov.in
 - labour.telangana.gov.in
+- megpns.gov.in
+- meity.gov.in
 - roharyana.esic.gov.in
 - tgct.gov.in
+- thc.nic.in
+- thc.nic.in
+- trai.gov.in
 - tsec.gov.in
+- zpananthapuramu.ap.gov.in
 
 ### Requirements marked verified=false (6)
 
@@ -467,12 +415,6 @@ Trust verdicts applied to 306 sources; 1 on default tier.
 - req:epf-registration-20-employees fee="12 percent contribution each (S.O. 3582(E) dated 1 Jul 2026 under s.16(1)(a) first proviso, deemed in force from 21 Nov 2025, 'Employees Provident Funds Scheme, 2026')" pro='Rs 10,000-30,000 per year (estimate)'
 - req:esi-registration-10-employees-wages-up-to-rs-21-00 fee='3.25 percent employer contribution' pro='Rs 10,000-25,000 per year (estimate)'
 - req:social-media-online-campaign-content-is-subject-to fee='' pro=''
-
-### curated reference to excluded/superseded fact (3)
-
-- role:village-president -> WS4-018 (tier X source)
-- party:tvk -> WS6-047 (tier X source)
-- party:tvk -> WS6-049 (tier X source)
 
 ### requirement skipped: no live support fact (2)
 

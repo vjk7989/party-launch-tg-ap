@@ -150,7 +150,7 @@
  {
   "sid": "S07ac8c",
   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
-  "title": "DPDP Rules 2025 Notified (PIB explainer, 17 Nov 2025)",
+  "title": "DPDP Rules 2025 Notified (PIB explainer)",
   "publisher": "PIB / MeitY",
   "type": "official",
   "domain": "static.pib.gov.in",
@@ -158,6 +158,7 @@
   "trust_reason": "Official government file host for published PDFs; verify gazetted text on egazette when only a summary is hosted.",
   "trust_condition": "A for hosted official documents; confirm against e-Gazette for binding text.",
   "facts": [
+   "WS13-403",
    "WS9-421"
   ]
  },
@@ -258,6 +259,20 @@
   ]
  },
  {
+  "sid": "S0c03e9",
+  "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+  "title": "Bharatiya Nagarik Suraksha Sanhita, 2023, s.163 (NCRB Sankalan Portal, MHA)",
+  "publisher": "National Crime Records Bureau, Ministry of Home Affairs",
+  "type": "legal",
+  "domain": "ncrb.mha.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "It is an MHA government body, and the Sankalan portal hosts statute text, but the skeptic is right that India Code or the Gazette is the authoritative source for BNS section mapping.",
+  "trust_condition": "A for crime statistics; for BNS/IPC section text, verify against indiacode.nic.in.",
+  "facts": [
+   "WS13-119"
+  ]
+ },
+ {
   "sid": "S0cfd30",
   "url": "https://www.siasat.com/telangana-sir-final-voter-list-may-have-68-lakh-fewer-names-3602432/amp/",
   "title": "Telangana SIR: final voter list may have 68 lakh fewer names",
@@ -299,6 +314,34 @@
    "WS4-001",
    "WS4-002",
    "WS4-003"
+  ]
+ },
+ {
+  "sid": "S0e6aae",
+  "url": "https://ipindia.gov.in/storage/uploads/others/ZAyEj620WLCcGtFi4vdUIxKpI4vVJvUnbPwGcZOQ.pdf",
+  "title": "Manual of Trade Marks Practice and Procedure (Trade Marks Registry), ss.2.2.2 and 2.12",
+  "publisher": "Office of the Controller General of Patents, Designs and Trade Marks (IP India)",
+  "type": "official",
+  "domain": "ipindia.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-108"
+  ]
+ },
+ {
+  "sid": "S107ef6",
+  "url": "https://www.thenewsminute.com/telangana/lack-of-transparency-arbitrary-divisions-why-rwas-activists-oppose-ghmc-delimitation",
+  "title": "Lack of transparency, arbitrary divisions: Why RWAs, activists oppose GHMC delimitation",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS13-218"
   ]
  },
  {
@@ -495,6 +538,20 @@
   ]
  },
  {
+  "sid": "S1838eb",
+  "url": "https://egazette.gov.in (Gazette Extra. Part II Sec 1 No.35, 21 Aug 2025; PDF saved locally as _pdf/it_act_2025.pdf)",
+  "title": "Income-tax Act 2025 (Gazette of India Extraordinary, 21 Aug 2025), s.262",
+  "publisher": "Ministry of Law and Justice (Legislative Dept), Gazette of India",
+  "type": "legal",
+  "domain": "egazette.gov.in (gazette extra. part ii sec 1 no.35, 21 aug 2025; pdf saved locally as _pdf",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS13-214"
+  ]
+ },
+ {
   "sid": "S1851fe",
   "url": "https://users.ics.aalto.fi/kiran/content/WhatsApp_groups_misinfo__hate_Jharkand__ICWSM_2023_.pdf",
   "title": "WhatsApp groups misinfo hate Jharkhand (ICWSM 2023)",
@@ -511,7 +568,7 @@
  {
   "sid": "S185477",
   "url": "https://tsec.gov.in/download.do?fileName=L1VwbG9hZHMvVFNFQy9wZGYvYXBwbGljYXRpb25fZm9ybV9mb3JfcmVnaXN0cmF0aW9uX29mX3BvbGl0aWNhbF9wYXJ0eV8yNDcucGRm",
-  "title": "TSEC Annexure I/II - Application for registration as political party (Symbols Order 2018) and checklist",
+  "title": "TSEC application form and checklist for registration of political party (Symbols Order 2018)",
   "publisher": "Telangana State Election Commission",
   "type": "official",
   "domain": "tsec.gov.in",
@@ -519,6 +576,7 @@
   "trust_reason": "official government domain (rule-based; not debated)",
   "trust_condition": "",
   "facts": [
+   "WS13-410",
    "WS9-422"
   ]
  },
@@ -558,14 +616,17 @@
  {
   "sid": "S198c4d",
   "url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
-  "title": "Telangana Commercial Taxes Dept FAQ - Profession Tax",
-  "publisher": "Commercial Taxes Dept, Government of Telangana",
+  "title": "FAQs on Profession Tax, Commercial Taxes Department Telangana",
+  "publisher": "Commercial Taxes Department, Government of Telangana",
   "type": "official",
   "domain": "tgct.gov.in",
   "trust_tier": "A",
   "trust_reason": "official government domain (rule-based; not debated)",
   "trust_condition": "",
   "facts": [
+   "WS13-320",
+   "WS13-321",
+   "WS13-407",
    "WS9-412"
   ]
  },
@@ -598,6 +659,20 @@
   ]
  },
  {
+  "sid": "S1d3b5e",
+  "url": "https://zpananthapuramu.ap.gov.in/assets/pdf/Panchayathraj_Act.pdf",
+  "title": "The Andhra Pradesh Panchayat Raj Act, 1994 (as amended up to Act 22 of 2002), ss.200-202",
+  "publisher": "Zilla Parishad Ananthapuramu (AP Government), copy of Act 13 of 1994",
+  "type": "legal",
+  "domain": "zpananthapuramu.ap.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-103"
+  ]
+ },
+ {
   "sid": "S1db948",
   "url": "https://en.wikipedia.org/wiki/YSR_Congress_Party",
   "title": "YSR Congress Party",
@@ -610,6 +685,21 @@
   "facts": [
    "WS6-017",
    "WS6-018"
+  ]
+ },
+ {
+  "sid": "S1db972",
+  "url": "https://www.trai.gov.in/sites/default/files/2024-09/DPDT_11082024.pdf",
+  "title": "Digital Personal Data Protection Act, 2023 (Act 22 of 2023), Gazette of India copy (TRAI)",
+  "publisher": "Government of India (Gazette text hosted by TRAI)",
+  "type": "legal",
+  "domain": "trai.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-323",
+   "WS13-324"
   ]
  },
  {
@@ -654,6 +744,20 @@
   "trust_condition": "",
   "facts": [
    "WS1-036"
+  ]
+ },
+ {
+  "sid": "S24392e",
+  "url": "https://esic.gov.in/coverage",
+  "title": "ESIC - Coverage",
+  "publisher": "Employees' State Insurance Corporation (Ministry of Labour)",
+  "type": "official",
+  "domain": "esic.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-215"
   ]
  },
  {
@@ -755,6 +859,20 @@
   "trust_condition": "Cite indiacode.nic.in for A-level statute text.",
   "facts": [
    "WS7-041"
+  ]
+ },
+ {
+  "sid": "S2ace06",
+  "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/joseph-vijay-takes-oath-as-tamil-nadu-cm-shattering-decades-of-dravidian-duopoly",
+  "title": "Joseph Vijay takes oath as Tamil Nadu CM, shattering decades of Dravidian duopoly",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS13-121"
   ]
  },
  {
@@ -959,6 +1077,20 @@
   ]
  },
  {
+  "sid": "S367e0d",
+  "url": "https://www.deccanchronicle.com/southern-states/telangana/its-official-ghmc-is-now-indias-biggest-civic-body-1926338",
+  "title": "It's official: GHMC is now India's biggest civic body",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS13-217"
+  ]
+ },
+ {
   "sid": "S3833b5",
   "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Expenditure_Monitoring.pdf",
   "title": "ECI Election Expenditure Monitoring training deck (as on 31/08/2024)",
@@ -980,6 +1112,35 @@
    "WS2-038",
    "WS7-007",
    "WS7-014"
+  ]
+ },
+ {
+  "sid": "S389157",
+  "url": "https://prsindia.org/files/bills_acts/acts_parliament/2014/the-andhra-pradesh-reorganisation-act,-2014.pdf",
+  "title": "The Andhra Pradesh Reorganisation Act, 2014, s.23(1) and s.23(2)(i)(b) (Third Schedule entry 7A)",
+  "publisher": "Parliament of India (PRS copy of Gazette text)",
+  "type": "legal",
+  "domain": "prsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+  "trust_condition": "Use India Code/ECI for binding text.",
+  "facts": [
+   "WS13-101"
+  ]
+ },
+ {
+  "sid": "S38ffca",
+  "url": "https://www.thc.nic.in/Central%20Governmental%20Acts/Telangana%20Panchayat%20Raj%20Act,%202018..pdf",
+  "title": "Telangana Panchayat Raj Act 2018 (Act No.5 of 2018), s.200 (Telangana High Court site copy)",
+  "publisher": "Telangana Legislature / Telangana High Court (hosted Act text)",
+  "type": "legal",
+  "domain": "thc.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-207",
+   "WS13-208"
   ]
  },
  {
@@ -1104,7 +1265,7 @@
  {
   "sid": "S3e4de4",
   "url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf",
-  "title": "CGST Act 2017 (as on 30.09.2020) s.22, s.23(1)(a), s.2(17)",
+  "title": "CGST Act 2017 (as on 30.09.2020), s.2(17)",
   "publisher": "CBIC",
   "type": "legal",
   "domain": "cbic-gst.gov.in",
@@ -1112,6 +1273,12 @@
   "trust_reason": "official government domain (rule-based; not debated)",
   "trust_condition": "",
   "facts": [
+   "WS13-212",
+   "WS13-213",
+   "WS13-317",
+   "WS13-318",
+   "WS13-319",
+   "WS13-402",
    "WS9-416"
   ]
  },
@@ -1377,14 +1544,16 @@
  {
   "sid": "S4dce2a",
   "url": "https://ceoassam.nic.in/handbook/the-conduct-of-elections-rules-1961.pdf",
-  "title": "Form 26 (CEO Puducherry copy, printed 4-2-2026); CE Rules r.4A; RP Act s.125A",
-  "publisher": "CEO Puducherry; CEO Assam; CEO Telangana",
-  "type": "official",
+  "title": "Conduct of Elections Rules, 1961, Rule 4A (CEO Assam copy)",
+  "publisher": "Election Commission of India (hosted by CEO Assam)",
+  "type": "legal",
   "domain": "ceoassam.nic.in",
   "trust_tier": "A",
   "trust_reason": "Official state CEO government site hosting ECI rules; prefer eci.gov.in original.",
   "trust_condition": "Check against current ECI version.",
   "facts": [
+   "WS13-116",
+   "WS13-306",
    "WS9-319",
    "WS9-324"
   ]
@@ -1559,16 +1728,31 @@
   ]
  },
  {
+  "sid": "S5440a9",
+  "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/telangana-hc-nod-to-brs-rythu-maha-dharna-in-nalgonda-1855900",
+  "title": "Telangana HC nod to BRS Rythu Maha Dharna in Nalgonda",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS13-210"
+  ]
+ },
+ {
   "sid": "S556aa6",
   "url": "https://ceopuducherry.py.gov.in/admin/forms/form_26_english.pdf",
-  "title": "Form 26 (CEO Puducherry copy)",
-  "publisher": "CEO Puducherry",
+  "title": "Form 26 affidavit (English), CEO Puducherry",
+  "publisher": "CEO Puducherry (ECI form)",
   "type": "official",
   "domain": "ceopuducherry.py.gov.in",
   "trust_tier": "A",
   "trust_reason": "It is an official CEO site on a .gov.in domain; the skeptic notes that ECI-wide rules such as Form 26 should still be cited to the ECI or rules source.",
   "trust_condition": "For ECI-wide rules, cite eci.gov.in or the Conduct of Election Rules.",
   "facts": [
+   "WS13-307",
    "WS9-062",
    "WS9-063",
    "WS9-064",
@@ -1722,6 +1906,20 @@
   ]
  },
  {
+  "sid": "S5b3416",
+  "url": "https://api.sci.gov.in/supremecourt/2011/36674/36674_2011_Judgement_25-Sep-2018.pdf",
+  "title": "Public Interest Foundation & Ors v Union of India, WP (C) 536 of 2011, judgment 25 Sep 2018",
+  "publisher": "Supreme Court of India",
+  "type": "legal",
+  "domain": "api.sci.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-113"
+  ]
+ },
+ {
   "sid": "S5d4343",
   "url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
   "title": "Representation of the People Act 1951 (Sec 29A)",
@@ -1742,6 +1940,15 @@
    "WS1-045",
    "WS1-046",
    "WS1-047",
+   "WS13-201",
+   "WS13-202",
+   "WS13-203",
+   "WS13-204",
+   "WS13-308",
+   "WS13-309",
+   "WS13-404",
+   "WS13-405",
+   "WS13-406",
    "WS9-002",
    "WS9-003",
    "WS9-004",
@@ -1917,6 +2124,20 @@
   ]
  },
  {
+  "sid": "S64684b",
+  "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_x.html",
+  "title": "Copyright Act, 1957, Chapter IV (s.17) and Chapter X (ss.44-45), Copyright Office website",
+  "publisher": "Copyright Office, Government of India (DPIIT)",
+  "type": "legal",
+  "domain": "copyright.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-105"
+  ]
+ },
+ {
   "sid": "S64b3ab",
   "url": "https://newsmeter.in/top-stories/telangana-elections-rs-745-crores-worth-cash-valuables-liquor-drugs-freebies-seized-since-oct-9-721270",
   "title": "Telangana Elections: Rs 745 crores worth cash, valuables, liquor/drugs, freebies seized since Oct 9",
@@ -1950,14 +2171,16 @@
  {
   "sid": "S65631a",
   "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
-  "title": "Income-tax Act 2025 (Gazette) s.262, s.467",
-  "publisher": "Gazette of India (egazette.gov.in)",
+  "title": "Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary Sec.1 No.35 dated 21 Aug 2025",
+  "publisher": "Government of India eGazette",
   "type": "legal",
   "domain": "egazette.gov.in",
   "trust_tier": "A",
   "trust_reason": "official government domain (rule-based; not debated)",
   "trust_condition": "",
   "facts": [
+   "WS13-310",
+   "WS13-311",
    "WS9-305",
    "WS9-307",
    "WS9-308",
@@ -1995,6 +2218,20 @@
    "WS3-011",
    "WS3-012",
    "WS3-036"
+  ]
+ },
+ {
+  "sid": "S67141a",
+  "url": "https://ipindia.gov.in/forms-official-fees",
+  "title": "IP India: Basics of Copyright; Forms & Official Fees",
+  "publisher": "Office of the Controller General of Patents, Designs and Trade Marks (IP India)",
+  "type": "official",
+  "domain": "ipindia.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-106"
   ]
  },
  {
@@ -2222,6 +2459,20 @@
   ]
  },
  {
+  "sid": "S70b7e8",
+  "url": "https://prsindia.org/files/bills_acts/acts_parliament/2015/the-andhra-pradesh-reorganisation-(amendment)-act,-2015.pdf",
+  "title": "The Andhra Pradesh Reorganisation (Amendment) Act, 2015 (No. 12 of 2015), s.3 amending s.23",
+  "publisher": "Parliament of India (Gazette Extraordinary 30 Mar 2015, PRS copy)",
+  "type": "legal",
+  "domain": "prsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+  "trust_condition": "Use India Code/ECI for binding text.",
+  "facts": [
+   "WS13-102"
+  ]
+ },
+ {
   "sid": "S7117dc",
   "url": "https://ceoodisha.nic.in/docs/HandBooks/Handbook%20for%20Candidate-2023_Edition_2.pdf",
   "title": "Handbook for Candidate 2023 (Edition 2), para 14.8.1",
@@ -2424,6 +2675,35 @@
   ]
  },
  {
+  "sid": "S7b4391",
+  "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Bharatiya_Nagarik_Suraksha_Sanhita,_2023.pdf",
+  "title": "Bharatiya Nagarik Suraksha Sanhita 2023 (PRS copy, clause text), s.163",
+  "publisher": "PRS Legislative Research (copy of official text)",
+  "type": "legal",
+  "domain": "prsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+  "trust_condition": "Use India Code/ECI for binding text.",
+  "facts": [
+   "WS13-209"
+  ]
+ },
+ {
+  "sid": "S7c25f7",
+  "url": "https://election.rajasthan.gov.in/Publications/AllotmentofCommonSymbolRUPP.pdf",
+  "title": "ECI Press Note No. ECI/PN/02/2024 dated 4 Jan 2024 (revised proforma for Common Symbol under Para 10B)",
+  "publisher": "Election Commission of India (hosted by CEO Rajasthan)",
+  "type": "official",
+  "domain": "election.rajasthan.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "An official government CEO site republishing ECI orders is primary government text; the skeptic's worry about undated mirroring is handled by condition.",
+  "trust_condition": "A for ECI-originated orders it hosts; take RUPP delisting counts from the ECI press note when they differ or are undated.",
+  "facts": [
+   "WS13-123",
+   "WS13-124"
+  ]
+ },
+ {
   "sid": "S7c4d82",
   "url": "https://PRSINDIA.org/files/bills_acts/acts_parliament/2010/the-foreign-contribution-(regulation)-act,-2010.pdf",
   "title": "Foreign Contribution (Regulation) Act 2010 (PRS copy)",
@@ -2469,14 +2749,23 @@
  {
   "sid": "S7e9461",
   "url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
-  "title": "Election Symbols (Reservation & Allotment) Order 1968 - ECI 2011 compilation, Para 10B",
-  "publisher": "ECI compilation hosted by CEO Telangana",
-  "type": "legal",
+  "title": "Election Symbols (Reservation and Allotment) Order, 1968, Para 13 (ECI 2011 compilation, CEO Telangana copy)",
+  "publisher": "Election Commission of India (hosted by CEO Telangana)",
+  "type": "official",
   "domain": "ceotelangana.nic.in",
   "trust_tier": "A",
   "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
   "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
   "facts": [
+   "WS13-114",
+   "WS13-115",
+   "WS13-205",
+   "WS13-206",
+   "WS13-303",
+   "WS13-304",
+   "WS13-501",
+   "WS13-502",
+   "WS13-503",
    "WS9-314",
    "WS9-320"
   ]
@@ -2775,6 +3064,20 @@
   ]
  },
  {
+  "sid": "S8c07b2",
+  "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/actor-vijay-launches-political-party-named-tamilaga-vetri-kazhagam",
+  "title": "Actor Vijay launches political party named Tamilaga Vetri Kazhagam",
+  "publisher": "The News Minute",
+  "type": "news",
+  "domain": "thenewsminute.com",
+  "trust_tier": "B",
+  "trust_reason": "Both agree: it is a rubric-listed B outlet with a corrections policy; opinion and analysis are C.",
+  "trust_condition": "B for news reports; C for opinion and fan-base/organisation analysis; check circular details against ECI.",
+  "facts": [
+   "WS13-120"
+  ]
+ },
+ {
   "sid": "S8cb74d",
   "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/",
   "title": "Andhra Pradesh voter rolls shrink by 38.27 lakh after SIR",
@@ -2786,6 +3089,21 @@
   "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
   "facts": [
    "WS3-017"
+  ]
+ },
+ {
+  "sid": "S8dba4c",
+  "url": "https://thc.nic.in/Central%20Governmental%20Acts/Andhra%20Pradesh%20Reorganisation%20Act,%202014..pdf",
+  "title": "Andhra Pradesh Reorganisation Act, 2014 (Act 6 of 2014), Gazette of India Extraordinary copy",
+  "publisher": "Telangana High Court (thc.nic.in) copy of Gazette of India Extraordinary",
+  "type": "legal",
+  "domain": "thc.nic.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-301",
+   "WS13-302"
   ]
  },
  {
@@ -2815,6 +3133,20 @@
   "trust_condition": "B for reports, C for opinion; cross-check with ECI contribution reports.",
   "facts": [
    "WS2-052v"
+  ]
+ },
+ {
+  "sid": "S8ebc16",
+  "url": "https://www.newsonair.gov.in/government-implements-four-new-labour-codes/",
+  "title": "Government implements four new Labour Codes (Prasar Bharati / AIR News)",
+  "publisher": "Prasar Bharati (All India Radio News)",
+  "type": "official",
+  "domain": "newsonair.gov.in",
+  "trust_tier": "B",
+  "trust_reason": "Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing authority, so cite the ECI/PIB original for A-level backing.",
+  "trust_condition": "B when relaying official orders; corroboration only for non-official reporting.",
+  "facts": [
+   "WS13-109"
   ]
  },
  {
@@ -2937,6 +3269,20 @@
   ]
  },
  {
+  "sid": "S964462",
+  "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+  "title": "Digital Personal Data Protection Act 2023 (Gazette of India Extraordinary), Schedule",
+  "publisher": "MeitY / Gazette of India",
+  "type": "legal",
+  "domain": "meity.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-216"
+  ]
+ },
+ {
   "sid": "S977b72",
   "url": "https://www.compliancecalendar.in/learn/political-party-registration-fees-eligibility-timeline",
   "title": "Political Party Registration Fees, Eligibility and Timeline",
@@ -3000,6 +3346,20 @@
   ]
  },
  {
+  "sid": "S9a7b9c",
+  "url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1987/1987AP22.pdf",
+  "title": "Andhra Pradesh Tax on Professions, Trades, Callings and Employments Act, 1987 (Act 22 of 1987), PRS copy",
+  "publisher": "PRS Legislative Research (copy of Act)",
+  "type": "legal",
+  "domain": "prsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+  "trust_condition": "Use India Code/ECI for binding text.",
+  "facts": [
+   "WS13-322"
+  ]
+ },
+ {
   "sid": "S9e6f0c",
   "url": "",
   "title": "Synthesis (this workstream)",
@@ -3029,6 +3389,20 @@
   "trust_condition": "Use only for what the party said, labelled as an interested party's view; X for general facts.",
   "facts": [
    "WS11-022"
+  ]
+ },
+ {
+  "sid": "S9faa41",
+  "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+  "title": "RBI Master Direction - Know Your Customer (KYC) Direction, 2016 (updated to 14 Aug 2025)",
+  "publisher": "Reserve Bank of India",
+  "type": "official",
+  "domain": "rbi.org.in",
+  "trust_tier": "A",
+  "trust_reason": "default by source type - pending debate",
+  "trust_condition": "",
+  "facts": [
+   "WS13-313"
   ]
  },
  {
@@ -3072,6 +3446,20 @@
   "trust_condition": "Usable when it cites official data; verify against CEO/SEC documents.",
   "facts": [
    "WS3-051"
+  ]
+ },
+ {
+  "sid": "Sa3411d",
+  "url": "https://megpns.gov.in/gazette/2016/08/31-08-16-X.pdf",
+  "title": "ECI Notification No.56/Symbol/2016/PPS-II dated 22 Aug 2016, as published in Gazette of Meghalaya (Extraordinary) 31 Aug 2016",
+  "publisher": "Election Commission of India (via Government of Meghalaya Printing & Stationery)",
+  "type": "official",
+  "domain": "megpns.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-305"
   ]
  },
  {
@@ -3174,6 +3562,20 @@
   "trust_condition": "Signal only; corroborate with text sources.",
   "facts": [
    "WS8-022"
+  ]
+ },
+ {
+  "sid": "Sa91261",
+  "url": "https://ceodelhi.gov.in/PDFFolders/TrgMaterial/Scrutiny_of_Nominations.pdf",
+  "title": "Scrutiny of Nominations (ECI training material, as on 31/08/2024), CEO Delhi copy",
+  "publisher": "CEO Delhi (ECI instructions)",
+  "type": "official",
+  "domain": "ceodelhi.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "Official state CEO (ECI arm) government site, so its orders are primary; the skeptic's point that training decks are derivative is handled by condition.",
+  "trust_condition": "A for CEO/ECI orders and notices; hosted training decks are B, so verify para 10B thresholds against the Symbols Order text.",
+  "facts": [
+   "WS13-401"
   ]
  },
  {
@@ -3570,7 +3972,7 @@
  {
   "sid": "Sc627b3",
   "url": "https://roharyana.esic.gov.in/attachments/publicationfile/Standard_Note_on_ESI_Scheme_as_on_01_01_2026_1791271940.pdf",
-  "title": "ESIC Standard Note on ESI Scheme as on 01.01.2026; ESIC contribution page; PIB explainer",
+  "title": "ESIC Standard Note on ESI Scheme as on 01.01.2026",
   "publisher": "ESIC (Ministry of Labour)",
   "type": "official",
   "domain": "roharyana.esic.gov.in",
@@ -3578,6 +3980,7 @@
   "trust_reason": "official government domain (rule-based; not debated)",
   "trust_condition": "",
   "facts": [
+   "WS13-408",
    "WS9-415"
   ]
  },
@@ -3654,7 +4057,7 @@
  {
   "sid": "Scabd3d",
   "url": "https://api.sci.gov.in/supremecourt/2020/24482/24482_2020_32_1502_29152_Judgement_10-Aug-2021.pdf",
-  "title": "Supreme Court, Brajesh Singh v Sunil Arora (10 Aug 2021) modifying Rambabu Singh Thakur order 13 Feb 2020",
+  "title": "Brajesh Singh v Sunil Arora, Contempt Petition (C) 656 of 2020, judgment 10 Aug 2021, para 14",
   "publisher": "Supreme Court of India",
   "type": "legal",
   "domain": "api.sci.gov.in",
@@ -3662,6 +4065,7 @@
   "trust_reason": "official government domain (rule-based; not debated)",
   "trust_condition": "",
   "facts": [
+   "WS13-112",
    "WS9-323"
   ]
  },
@@ -3682,14 +4086,16 @@
  {
   "sid": "Scb2b37",
   "url": "https://www.legislative.gov.in/static/uploads/2025/07/bc1af8cb87510787b60a5801af2c36a8.pdf",
-  "title": "The Representation of the People Act, 1951 (consolidated PDF; s.10A, s.123)",
-  "publisher": "Legislative Department, MoLJ",
+  "title": "The Representation of the People Act, 1951, s.8(1)-(3) (consolidated PDF)",
+  "publisher": "Legislative Department, Ministry of Law and Justice",
   "type": "legal",
   "domain": "legislative.gov.in",
   "trust_tier": "A",
   "trust_reason": "Both agree: the official Legislative Department publishing enacted Acts.",
   "trust_condition": "Check the consolidated text against India Code for later amendments.",
   "facts": [
+   "WS13-111",
+   "WS13-117",
    "WS7-037"
   ]
  },
@@ -3802,6 +4208,20 @@
   ]
  },
  {
+  "sid": "Scf809d",
+  "url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/generic_multiple_files/noisef.pdf",
+  "title": "In Re: Noise Pollution (Implementation of laws for restricting use of loudspeakers...), AIR 2005 SC 3136 (Supreme Court, 18.07.2005), DPCC copy",
+  "publisher": "Supreme Court of India (copy hosted by Delhi Pollution Control Committee)",
+  "type": "legal",
+  "domain": "dpcc.delhi.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-312"
+  ]
+ },
+ {
   "sid": "Scf9a9c",
   "url": "https://carnegieendowment.org/posts/2017/01/why-money-and-muscle-still-rule-in-indian-politics",
   "title": "Why money and muscle still rule in Indian politics (Vaishnav)",
@@ -3909,7 +4329,7 @@
  {
   "sid": "Sd582e9",
   "url": "https://ceotelangana.nic.in/GE_2018/MCC/2306_4A_27.09.2018.pdf",
-  "title": "ECI letter 27 Sep 2018 enclosing Model Code of Conduct (CEO Telangana copy)",
+  "title": "Model Code of Conduct (ECI letter 27 Sep 2018, CEO Telangana copy), Part I General conduct and Part II Meetings",
   "publisher": "Election Commission of India (hosted by CEO Telangana)",
   "type": "official",
   "domain": "ceotelangana.nic.in",
@@ -3917,6 +4337,8 @@
   "trust_reason": "Both sides agree it is the official CEO Telangana site and primary for procedural material; the skeptic's lag risk only means law text should be checked against ECI or India Code.",
   "trust_condition": "For statute or rule text, prefer eci.gov.in or indiacode.nic.in if they differ.",
   "facts": [
+   "WS13-118",
+   "WS13-409",
    "WS9-404",
    "WS9-405"
   ]
@@ -3947,6 +4369,20 @@
   "trust_condition": "Use as a pointer to official notices.",
   "facts": [
    "WS7-048"
+  ]
+ },
+ {
+  "sid": "Sd77a3d",
+  "url": "https://prsindia.org/files/bills_acts/acts_states/telangana/2019/2019%20Telangana%2011.pdf",
+  "title": "The Telangana Municipalities Act, 2019 (Act 11 of 2019), ss.194-197",
+  "publisher": "Telangana Legislature (PRS copy of Gazette text)",
+  "type": "legal",
+  "domain": "prsindia.org",
+  "trust_tier": "A",
+  "trust_reason": "Rubric-named non-partisan legislative research org with strong primary-source fidelity.",
+  "trust_condition": "Use India Code/ECI for binding text.",
+  "facts": [
+   "WS13-104"
   ]
  },
  {
@@ -4022,6 +4458,20 @@
   "facts": [
    "WS4-033",
    "WS4-046"
+  ]
+ },
+ {
+  "sid": "Sdadc27",
+  "url": "https://deccanchronicle.com/southern-states/telangana/hc-tells-cops-to-permit-dharma-raksha-sabha-at-balapur-on-jan-24-with-riders-1931904",
+  "title": "HC tells cops to permit Dharma Raksha Sabha at Balapur on Jan 24 with riders",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS13-211"
   ]
  },
  {
@@ -4122,14 +4572,15 @@
  {
   "sid": "Sded3b0",
   "url": "https://ipindia.gov.in/pages/trade-marks/learn/forms-and-official-fees",
-  "title": "Trade Marks - Forms and Official Fees (IP India)",
-  "publisher": "Office of the Controller General of Patents, Designs and Trade Marks",
+  "title": "IP India: Trade Marks Forms and Official Fees (Trade Marks Rules 2017, Schedule I, entry 1, Form TM-A)",
+  "publisher": "Office of the Controller General of Patents, Designs and Trade Marks (IP India)",
   "type": "official",
   "domain": "ipindia.gov.in",
   "trust_tier": "A",
   "trust_reason": "official government domain (rule-based; not debated)",
   "trust_condition": "",
   "facts": [
+   "WS13-107",
    "WS9-418"
   ]
  },
@@ -4164,14 +4615,15 @@
  {
   "sid": "Se7d882",
   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
-  "title": "Code on Social Security 2020 explainer (PIB, 22 Nov 2025) and S.O. 3582(E) (Gazette, 1 Jul 2026)",
-  "publisher": "PIB Ministry of Labour and Employment; e-Gazette",
+  "title": "Code on Social Security, 2020: Towards Universal and Inclusive Social Protection (explainer, 22 Nov 2025)",
+  "publisher": "PIB / Ministry of Labour and Employment",
   "type": "official",
   "domain": "static.pib.gov.in",
   "trust_tier": "A",
   "trust_reason": "Official government file host for published PDFs; verify gazetted text on egazette when only a summary is hosted.",
   "trust_condition": "A for hosted official documents; confirm against e-Gazette for binding text.",
   "facts": [
+   "WS13-110",
    "WS9-414"
   ]
  },
@@ -4217,6 +4669,20 @@
   "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
   "facts": [
    "WS4-016"
+  ]
+ },
+ {
+  "sid": "Seaff38",
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-assembly-speaker-rejects-jagans-demand-for-lop-status-1865031",
+  "title": "Andhra Assembly Speaker rejects Jagan's demand for LoP status",
+  "publisher": "Deccan Chronicle",
+  "type": "news",
+  "domain": "deccanchronicle.com",
+  "trust_tier": "B",
+  "trust_reason": "The rubric lists it at B; the skeptic's ownership-tilt concern supports C for political analysis but not for news reports.",
+  "trust_condition": "B for news reports; C for political analysis; prefer TSEC notifications for spending caps.",
+  "facts": [
+   "WS13-219"
   ]
  },
  {
@@ -4273,6 +4739,20 @@
   "trust_condition": "B for news and PTI reports; C for analyst-view and opinion pieces.",
   "facts": [
    "WS7-015"
+  ]
+ },
+ {
+  "sid": "Sebf70d",
+  "url": "https://newsonair.gov.in/tvk-founder-c-joseph-vijay-to-take-oath-as-tamil-nadu-chief-minister-today/",
+  "title": "TVK founder C Joseph Vijay to take oath as Tamil Nadu Chief Minister today",
+  "publisher": "Prasar Bharati (All India Radio News)",
+  "type": "official",
+  "domain": "newsonair.gov.in",
+  "trust_tier": "B",
+  "trust_reason": "Skeptic wins: it is a state broadcaster relaying ECI/PIB, not the issuing authority, so cite the ECI/PIB original for A-level backing.",
+  "trust_condition": "B when relaying official orders; corroboration only for non-official reporting.",
+  "facts": [
+   "WS13-122"
   ]
  },
  {
@@ -4642,6 +5122,22 @@
   "facts": [
    "WS9-401",
    "WS9-419"
+  ]
+ },
+ {
+  "sid": "Sf9fd3d",
+  "url": "https://egazette.gov.in/WriteReadData/2020/222111.pdf",
+  "title": "Code on Social Security, 2020 (Act 36 of 2020), Gazette of India Extraordinary",
+  "publisher": "Government of India eGazette",
+  "type": "legal",
+  "domain": "egazette.gov.in",
+  "trust_tier": "A",
+  "trust_reason": "official government domain (rule-based; not debated)",
+  "trust_condition": "",
+  "facts": [
+   "WS13-314",
+   "WS13-315",
+   "WS13-316"
   ]
  },
  {

@@ -1,0 +1,460 @@
+[
+  {
+    "id": "WS13-301",
+    "section": "3-seat-math",
+    "claim": "Telangana's allotment of seats in the Council of States (Rajya Sabha) under Fourth Schedule to the Constitution as amended by the AP Reorganisation Act 2014",
+    "value": "7",
+    "unit": "seats",
+    "state": "TG",
+    "year": 2014,
+    "source_title": "Andhra Pradesh Reorganisation Act, 2014 (Act 6 of 2014), Gazette of India Extraordinary copy",
+    "source_url": "https://thc.nic.in/Central%20Governmental%20Acts/Andhra%20Pradesh%20Reorganisation%20Act,%202014..pdf",
+    "publisher": "Telangana High Court (thc.nic.in) copy of Gazette of India Extraordinary",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:AP Reorganisation Act 2014 s.12 (PDF p.4): 'entry 1, for the figures 18, the figures 11 shall be substituted'; new entry '2. Telangana ... 7'. Also First Schedule p.28 'seven seats allotted to the State of Telangana'. Replaces Wikipedia-only support. majority None in node is not a Rajya Sabha concept (half-yearly/biennial rotation, not a fixed majority) - not addressed by Act.",
+    "supports": [
+      "body:rajya-sabha"
+    ]
+  },
+  {
+    "id": "WS13-302",
+    "section": "3-seat-math",
+    "claim": "Andhra Pradesh's allotment of seats in the Council of States (Rajya Sabha) after bifurcation (previously 18 for undivided AP)",
+    "value": "11",
+    "unit": "seats",
+    "state": "AP",
+    "year": 2014,
+    "source_title": "Andhra Pradesh Reorganisation Act, 2014 (Act 6 of 2014), Gazette of India Extraordinary copy",
+    "source_url": "https://thc.nic.in/Central%20Governmental%20Acts/Andhra%20Pradesh%20Reorganisation%20Act,%202014..pdf",
+    "publisher": "Telangana High Court (thc.nic.in) copy of Gazette of India Extraordinary",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:AP Reorganisation Act 2014 s.12(a) PDF p.4 ('18' substituted by '11'); s.13 and First Schedule PDF p.28 'three of the eleven seats allotted to the State of Andhra Pradesh'. Confirms WS3-007 value 11, now from primary text (WS3-007 said derived, AP page not opened).",
+    "supports": [
+      "body:rajya-sabha"
+    ]
+  },
+  {
+    "id": "WS13-303",
+    "section": "3-seat-math",
+    "claim": "Symbols Order Para 6A(ii): party is eligible for State party recognition if at the last Lok Sabha general election from that State its candidates secured not less than 6% of total valid votes polled in the State and it returned at least one Lok Sabha member from that State",
+    "value": "6% votes + 1 MP",
+    "unit": "condition",
+    "state": "IN",
+    "year": 2011,
+    "source_title": "Political Parties and Election Symbols 2011 (ECI publication of the Election Symbols (Reservation and Allotment) Order, 1968), CEO Telangana copy",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+    "publisher": "Election Commission of India (CEO Telangana copy)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Symbols Order text PDF p.4 para 6A(ii); 2011 ECI edition, 6A(i)-(v) listed incl. (v) 8% alone inserted 16.09.2011. Checked ECI Order O.N.14(E) dated 28 Mar 2026 (ceodelhi.gov.in, opened): it amends only Explanation (ii) to Para 10B, not 6A. Corroborates WS3-029 and WS3-038 routes (6A(i) 6%+2 MLAs; 6A(iv) 1 LS seat per 25; 6A(v) 8%). | adv-verified:2026-12-20 6A(ii) text confirmed (6% votes at last LS election + at least one LS member).",
+    "supports": [
+      "thr:para6a-ii"
+    ]
+  },
+  {
+    "id": "WS13-304",
+    "section": "3-seat-math",
+    "claim": "Symbols Order Para 6A(iv)/(v) alternative routes: at least one Lok Sabha member for every 25 members (or fraction) allotted to the State; or not less than 8% of total valid votes polled in the State at last LS or Assembly general election",
+    "value": "1 LS seat per 25 allotted or fraction; or 8% votes",
+    "unit": "condition",
+    "state": "IN",
+    "year": 2011,
+    "source_title": "Political Parties and Election Symbols 2011 (ECI publication of the Election Symbols (Reservation and Allotment) Order, 1968), CEO Telangana copy",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/The%20Election%20Symbols%20(Reservation%20and%20Allotment)Order,%201968.pdf",
+    "publisher": "Election Commission of India (CEO Telangana copy)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Symbols Order PDF p.4 para 6A(iv) and 6A(v); supports quickest-route claim WS3-038 (1 MP; or 8%). 6A(i) text: 6% of votes AND at least two Assembly members. | adv-verified:2026-12-20 6A(iv) and 6A(v) (8% at last LS or Assembly election, inserted 16.09.2011) confirmed. Removed thr:para6a-ii: this fact is about 6A(iv)/(v), not 6A(ii) (covered by WS13-303); relink to thr:para6a-iv if desired.",
+    "supports": []
+  },
+  {
+    "id": "WS13-305",
+    "section": "3-seat-math",
+    "claim": "Para 6C as substituted in 2016 (deemed in force from 1 Jan 2014): a recognised State/National party that fails the Para 6A/6B conditions at the next general election after the one on which it was recognised continues to be treated as recognised; any later general election requires it to satisfy 6A/6B",
+    "value": "one-cycle grace then retest",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2016,
+    "source_title": "ECI Notification No.56/Symbol/2016/PPS-II dated 22 Aug 2016, as published in Gazette of Meghalaya (Extraordinary) 31 Aug 2016",
+    "source_url": "https://megpns.gov.in/gazette/2016/08/31-08-16-X.pdf",
+    "publisher": "Election Commission of India (via Government of Meghalaya Printing & Stationery)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Gazette of Meghalaya p.604 para 2 new 6C(1)-(2). Confirms WS3-033. NB the 2011 ECI booklet (CEO Telangana copy, opened) has the OLD 6C with no such grace (continued recognition depends on results of every subsequent general election); the grace exists only after the 2016 substitution. Use 2016 text.",
+    "supports": [
+      "law:symbols-order-para-6c"
+    ]
+  },
+  {
+    "id": "WS13-306",
+    "section": "9-compliance",
+    "claim": "Rule 4A of the Conduct of Elections Rules 1961 requires the candidate to deliver, with the nomination paper under s.33(1) RP Act, an affidavit sworn before a first-class Magistrate or Notary in Form 26",
+    "value": "Form 26 affidavit",
+    "unit": "rule",
+    "state": "IN",
+    "year": 1961,
+    "source_title": "The Conduct of Elections Rules, 1961 (handbook copy)",
+    "source_url": "https://ceoassam.nic.in/handbook/the-conduct-of-elections-rules-1961.pdf",
+    "publisher": "CEO Assam (copy of statutory rules)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:CE Rules 1961 PDF p.2 rule 4A (inserted by amendment, footnote 2) and Form 26 heading 'See rule 4A'. Note: this copy's Form 26 text lacks a social-media field; the newer Form 26 (CEO Puducherry copy) has it - see separate fact.",
+    "supports": [
+      "law:ce-rules-1961-rule-4a"
+    ]
+  },
+  {
+    "id": "WS13-307",
+    "section": "9-compliance",
+    "claim": "Current Form 26 affidavit (Part A item 3) asks the candidate to state contact telephone number(s), e-mail id (if any) and social media account(s) (if any)",
+    "value": "social media accounts (if any)",
+    "unit": "form field",
+    "state": "IN",
+    "year": 2026,
+    "source_title": "Form 26 affidavit (English), CEO Puducherry",
+    "source_url": "https://ceopuducherry.py.gov.in/admin/forms/form_26_english.pdf",
+    "publisher": "CEO Puducherry (ECI form)",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:Form 26 PDF p.1 item (3): 'my e-mail id (if any) is ... and my social media account(s) (if any) is/are (i)(ii)(iii)'. Older Form 26 copy in CE Rules handbook (CEO Assam) lacks this field - form was revised; use current ECI form.",
+    "supports": [
+      "law:social-media-field-is-in-form-26",
+      "law:ce-rules-1961-rule-4a"
+    ]
+  },
+  {
+    "id": "WS13-308",
+    "section": "9-compliance",
+    "claim": "RP Act s.34(1): security deposit for nomination is Rs 25,000 (Rs 12,500 if SC/ST) for a Parliamentary constituency and Rs 10,000 (Rs 5,000 if SC/ST) for an Assembly constituency",
+    "value": "25000 LS / 10000 Assembly; half for SC/ST",
+    "unit": "INR",
+    "state": "IN",
+    "year": 2010,
+    "source_title": "Representation of the People Act, 1951 (CEO Telangana copy)",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+    "publisher": "CEO Telangana (statutory text)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:RP Act PDF pp.24-25 s.34(1)(a),(b) (amounts per Act 41 of 2009 w.e.f. 1-2-2010). Also s.33 (presentation of nomination paper) PDF p.22. Replaces WS9-056 snippet-only support.",
+    "supports": [
+      "law:rp-act-s-33-s-34-s-158-4"
+    ]
+  },
+  {
+    "id": "WS13-309",
+    "section": "9-compliance",
+    "claim": "RP Act s.158(4): deposit is forfeited where a poll is taken, the candidate is not elected and valid votes polled do not exceed one-sixth of total valid votes polled by all candidates",
+    "value": "1/6 of valid votes",
+    "unit": "fraction",
+    "state": "IN",
+    "year": 1951,
+    "source_title": "Representation of the People Act, 1951 (CEO Telangana copy)",
+    "source_url": "https://ceotelangana.nic.in/GE_2023/Representation%20of%20the%20people%20act,%201951.pdf",
+    "publisher": "CEO Telangana (statutory text)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:RP Act PDF p.63 s.158(4) (substituted by Act 58 of 1958 s.39); s.158(5)(a) multiple constituencies: only one deposit returned.",
+    "supports": [
+      "law:rp-act-s-33-s-34-s-158-4"
+    ]
+  },
+  {
+    "id": "WS13-310",
+    "section": "2-finance-law",
+    "claim": "Income-tax Act 2025 s.12(1): income enumerated in Schedule VIII is not included in total income of a political party (or electoral trust), subject to the conditions in that Schedule; s.12(2): if conditions fail, such income is taxed",
+    "value": "exempt if Sch VIII conditions met",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary Sec.1 No.35 dated 21 Aug 2025",
+    "source_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+    "publisher": "Government of India eGazette",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:eGazette 265620 PDF p.36 heading 'B.-Incomes not to be included in total income of political parties and electoral trusts' s.12(1)-(3). Replaces old s.13A/139(4B).",
+    "supports": [
+      "law:income-tax-act-2025-sec-12-sch-viii-formerly-139-4b-13a"
+    ]
+  },
+  {
+    "id": "WS13-311",
+    "section": "2-finance-law",
+    "claim": "Schedule VIII item 1 conditions for a s.29A-registered party: books kept, record of contributions above Rs 20,000 with donor name/address, audited accounts, no donation above Rs 2,000 except by account-payee/electronic mode (or electoral bond text), treasurer's s.29C(3) report, and return of income filed on time under s.263(1)(a)(iii) and 263(2) by due date in s.263(1)(c)",
+    "value": "conditions (a)-(f)",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "Income-tax Act, 2025 (Act 30 of 2025), Gazette of India Extraordinary Sec.1 No.35 dated 21 Aug 2025",
+    "source_url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+    "publisher": "Government of India eGazette",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:eGazette 265620 PDF p.539 Schedule VIII Table Sl.1 col D (a)-(f). Electoral-bond limb remains in text although electoral bond scheme was struck down by SC (2024) - treat as dead letter.",
+    "supports": [
+      "law:income-tax-act-2025-sec-12-sch-viii-formerly-139-4b-13a"
+    ]
+  },
+  {
+    "id": "WS13-312",
+    "section": "9-compliance",
+    "claim": "Noise Pollution (Regulation and Control) Rules 2000, Rule 5: a loudspeaker or public address system shall not be used except after obtaining written permission from the authority, and not at night (10.00 p.m. to 6.00 a.m.)",
+    "value": "written permission; no use 10pm-6am",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2000,
+    "source_title": "In Re: Noise Pollution (Implementation of laws for restricting use of loudspeakers...), AIR 2005 SC 3136 (Supreme Court, 18.07.2005), DPCC copy",
+    "source_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/generic_multiple_files/noisef.pdf",
+    "publisher": "Supreme Court of India (copy hosted by Delhi Pollution Control Committee)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:SC judgment PDF p.21 para 100 item 5 summarising the 2000 Rules ('written permission from the authority ... not ... at night i.e. between 10.00p.m. and 6.00 a.m.'). Rules text itself (MoEF gazette) not opened; later amendments (2002 state relaxation up to midnight on 15 festive days; 2010 night-time definition) not opened.",
+    "supports": [
+      "law:noise-pollution-rules-2000"
+    ]
+  },
+  {
+    "id": "WS13-313",
+    "section": "9-compliance",
+    "claim": "RBI KYC para 33A: to open an account of an unincorporated association or body of individuals the bank must obtain certified copies of managing-body resolution, PAN (or Form 60) of the association, power of attorney, KYC documents of authorised persons/beneficial owners, and documents establishing legal existence",
+    "value": "resolution + PAN/Form 60 + POA + KYC of signatories",
+    "unit": "document list",
+    "state": "IN",
+    "year": 2025,
+    "source_title": "RBI Master Direction - Know Your Customer (KYC) Direction, 2016 (updated to 14 Aug 2025)",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/MD18KYCF6E92C82E1E1419D87323E3869BC9F13.pdf",
+    "publisher": "Reserve Bank of India",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:RBI KYC MD PDF p.37 paras 33A and 33B (33B covers juridical persons not otherwise covered, e.g. societies: authorised-person document + legal-existence documents). A registered political party is not named in the MD; which of 33A/33B a bank applies is the bank's call - not stated in text.",
+    "supports": [
+      "law:rbi-kyc"
+    ]
+  },
+  {
+    "id": "WS13-314",
+    "section": "9-compliance",
+    "claim": "Code on Social Security 2020 First Schedule (see s.1(4)): Chapter III Employees' Provident Fund applies to every establishment in which twenty or more employees are employed; Chapter IV ESI to every establishment with ten or more persons (other than seasonal factory)",
+    "value": "20 (EPF); 10 (ESI)",
+    "unit": "employees",
+    "state": "IN",
+    "year": 2020,
+    "source_title": "Code on Social Security, 2020 (Act 36 of 2020), Gazette of India Extraordinary",
+    "source_url": "https://egazette.gov.in/WriteReadData/2020/222111.pdf",
+    "publisher": "Government of India eGazette",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:eGazette 222111 PDF p.99 First Schedule Applicability table. s.2 Explanation (PDF p.7): for Chapter III branches/departments are parts of one establishment; proviso (PDF p.6): employees above wage ceiling are also counted for coverage. This confirms the 20-employee threshold from the Act text itself (earlier support was a PIB explainer).",
+    "supports": [
+      "req:epf-registration-20-employees",
+      "law:threshold-not-confirmed-from-page"
+    ]
+  },
+  {
+    "id": "WS13-315",
+    "section": "9-compliance",
+    "claim": "Code on Social Security 2020 s.16(1)(a): statutory employer and employee EPF contribution is ten per cent of wages, with twelve per cent substituted for establishments or classes the Central Government specifies by notification",
+    "value": "10% default; 12% by notification",
+    "unit": "percent",
+    "state": "IN",
+    "year": 2020,
+    "source_title": "Code on Social Security, 2020 (Act 36 of 2020), Gazette of India Extraordinary",
+    "source_url": "https://egazette.gov.in/WriteReadData/2020/222111.pdf",
+    "publisher": "Government of India eGazette",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:eGazette 222111 PDF p.24 s.16(1)(a) and first proviso. corrects:req:epf-registration-20-employees: Act default is 10 percent, 12 percent applies only where notified; the node's S.O. 3582(E) dated 1 Jul 2026 (12 percent) was not opened/verified by me.",
+    "supports": [
+      "req:epf-registration-20-employees"
+    ]
+  },
+  {
+    "id": "WS13-316",
+    "section": "9-compliance",
+    "claim": "Code on Social Security 2020 s.128: on default in paying contribution under Chapter III/IV the CPF Commissioner or other authorised officer may levy damages not exceeding the amount of arrears, after giving the employer a hearing",
+    "value": "damages up to 100% of arrears",
+    "unit": "percent",
+    "state": "IN",
+    "year": 2020,
+    "source_title": "Code on Social Security, 2020 (Act 36 of 2020), Gazette of India Extraordinary",
+    "source_url": "https://egazette.gov.in/WriteReadData/2020/222111.pdf",
+    "publisher": "Government of India eGazette",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:eGazette 222111 PDF p.77 s.128 and provisos; appeal under s.23 requires 25% pre-deposit (PDF p.26). Confirms 'damages up to 100 percent of arrears' ceiling.",
+    "supports": [
+      "req:epf-registration-20-employees"
+    ]
+  },
+  {
+    "id": "WS13-317",
+    "section": "9-compliance",
+    "claim": "CGST Act s.22(1) and s.25(1): supplier liable to register if aggregate turnover in a financial year exceeds Rs 20 lakh (Rs 10 lakh in special category States); must apply within 30 days of becoming liable",
+    "value": "20 lakh; 10 lakh special category; 30 days",
+    "unit": "INR / days",
+    "state": "IN",
+    "year": 2017,
+    "source_title": "Central Goods and Services Tax Act, 2017 (updated up to 30.09.2020), CBIC copy",
+    "source_url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf",
+    "publisher": "CBIC, Government of India",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:CGST Act PDF p.48-49 s.22(1) and provisos (Govt may raise to Rs 40 lakh for exclusive goods suppliers, by notification); p.52 s.25(1) 'within thirty days from the date on which he becomes liable'; s.23(1)(a) p.50: persons supplying exclusively non-taxable/wholly exempt supplies not liable. Copy is dated 30.09.2020; later amendments not checked.",
+    "supports": [
+      "req:gst-registration-if-applicable"
+    ]
+  },
+  {
+    "id": "WS13-318",
+    "section": "9-compliance",
+    "claim": "CGST Act s.24: notwithstanding s.22(1), certain persons must register irrespective of turnover, including persons making inter-State taxable supply and casual taxable persons",
+    "value": "no turnover threshold for s.24 categories",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2017,
+    "source_title": "Central Goods and Services Tax Act, 2017 (updated up to 30.09.2020), CBIC copy",
+    "source_url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf",
+    "publisher": "CBIC, Government of India",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:CGST Act PDF p.51 s.24(i)-(ii). corrects:req:gst-registration-if-applicable (partial): the Rs 20 lakh threshold is not universal - s.24 categories (e.g. inter-State taxable supply) must register regardless; Act text is pre-2023 and notifications exempting some inter-State service suppliers were not checked.",
+    "supports": [
+      "req:gst-registration-if-applicable"
+    ]
+  },
+  {
+    "id": "WS13-319",
+    "section": "9-compliance",
+    "claim": "CGST Act s.122(1)(xi): a taxable person who is liable to be registered but fails to obtain registration is liable to a penalty of Rs 10,000 or the tax evaded, whichever is higher",
+    "value": "10000 or tax evaded",
+    "unit": "INR",
+    "state": "IN",
+    "year": 2017,
+    "source_title": "Central Goods and Services Tax Act, 2017 (updated up to 30.09.2020), CBIC copy",
+    "source_url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf",
+    "publisher": "CBIC, Government of India",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:CGST Act PDF p.153 s.122(1)(xi) and closing penalty clause 'ten thousand rupees or an amount equivalent to the tax evaded ... whichever is higher' (clause text as read from extract; confirm exact limb on PDF). | adv-verified:2026-12-20 s.122(1)(xi) and closing clause (ten thousand rupees or tax evaded ..., whichever is higher) confirmed on PDF p.153-154. Source is CBIC consolidation as of 30.09.2020; later Finance Act changes to s.122 not checked.",
+    "supports": [
+      "req:gst-registration-if-applicable"
+    ]
+  },
+  {
+    "id": "WS13-320",
+    "section": "9-compliance",
+    "claim": "Telangana profession tax on salary: Rs 150 per month for monthly remuneration Rs 15,001-20,000 and Rs 200 per month above Rs 20,000 (nil up to Rs 15,000); maximum Rs 2,500 per individual per year; deducted by employer",
+    "value": "150 / 200 per month; cap 2500 per year",
+    "unit": "INR",
+    "state": "TG",
+    "year": 2015,
+    "source_title": "FAQs on Profession Tax, Commercial Taxes Department Telangana",
+    "source_url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
+    "publisher": "Commercial Taxes Department, Government of Telangana",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:tgct.gov.in FAQ .doc (Q 'Who has to pay profession tax'). Doc metadata created 2015; Telangana Act 1987 First Schedule not opened. Nil-up-to-15,000 inferred from slab start at 15,001 in same answer. Employer is 'collecting agent' remitting by 10th monthly. | adv-verified:2026-12-20 FAQ .doc re-opened: 15001-20,000 Rs 150; 20,001+ Rs 200 per month; max Rs 2,500 per individual; collecting agent credits by 10th; pay before 30 June. Caveats: doc created 22 Jul 2015 and points to apct.gov.in (AP-era text); nil band up to 15,000 is inferred, not stated; 2026 currency not confirmed.",
+    "supports": [
+      "req:professional-tax-registration-and-deduction-tg-ap"
+    ]
+  },
+  {
+    "id": "WS13-321",
+    "section": "9-compliance",
+    "claim": "Telangana profession tax due dates: enrolled assessees pay before 30 June (or within one month of enrolment if enrolled after 31 May); collecting agent credits tax to treasury by 10th of each month; late-payment penalty 25-50 percent of tax due and interest Rs 1.25 per month",
+    "value": "30 Jun / 10th monthly; penalty 25-50%",
+    "unit": "dates",
+    "state": "TG",
+    "year": 2015,
+    "source_title": "FAQs on Profession Tax, Commercial Taxes Department Telangana",
+    "source_url": "https://www.tgct.gov.in/tgportal/faqs/FAQsProfessionTax.doc",
+    "publisher": "Commercial Taxes Department, Government of Telangana",
+    "source_type": "official",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:tgct.gov.in FAQ .doc (last-date and penalty/interest answers). Confirms the 'due' and 'penalty' text in the node for TG.",
+    "supports": [
+      "req:professional-tax-registration-and-deduction-tg-ap"
+    ]
+  },
+  {
+    "id": "WS13-322",
+    "section": "9-compliance",
+    "claim": "AP Tax on Professions, Trades, Callings and Employments Act 1987 s.5(1): tax on persons earning salary or wage shall be deducted by the employer before payment, and the employer is liable to pay it whether or not deducted",
+    "value": "employer deducts and remits",
+    "unit": "rule",
+    "state": "AP",
+    "year": 1987,
+    "source_title": "Andhra Pradesh Tax on Professions, Trades, Callings and Employments Act, 1987 (Act 22 of 1987), PRS copy",
+    "source_url": "https://prsindia.org/files/bills_acts/acts_states/andhra-pradesh/1987/1987AP22.pdf",
+    "publisher": "PRS Legislative Research (copy of Act)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "medium",
+    "notes": "opened:PRS PDF p.6 s.4(2) and s.5(1) (scanned/OCR text, garbled). First Schedule slab amounts for AP NOT corroborated: the 1987 text pre-dates later notified revisions; no official AP slab page opened. Node's AP slab (150/200) stays unconfirmed for AP.",
+    "supports": [
+      "req:professional-tax-registration-and-deduction-tg-ap"
+    ]
+  },
+  {
+    "id": "WS13-323",
+    "section": "9-compliance",
+    "claim": "DPDP Act 2023 s.3(c): Act does not apply to personal data processed for personal/domestic purpose, nor to personal data made publicly available by the Data Principal or by a person under a legal obligation to publish it",
+    "value": "carve-outs s.3(c)(i)-(ii)",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2023,
+    "source_title": "Digital Personal Data Protection Act, 2023 (Act 22 of 2023), Gazette of India copy (TRAI)",
+    "source_url": "https://www.trai.gov.in/sites/default/files/2024-09/DPDT_11082024.pdf",
+    "publisher": "Government of India (Gazette text hosted by TRAI)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:DPDP Act PDF pp.3-4 s.3(c). Whether a party's use of published electoral rolls falls under s.3(c)(ii)(B) is a legal-interpretation question not decided by the text.",
+    "supports": [
+      "law:dpdp-act-2023",
+      "law:exemption-for-electoral-rolls-not-assumed"
+    ]
+  },
+  {
+    "id": "WS13-324",
+    "section": "9-compliance",
+    "claim": "DPDP Act 2023 s.17(1) exemptions (legal claims, courts/regulators, crime prevention, foreign data processed under foreign contracts, mergers, defaulter asset tracing) and s.17(2) State/research carve-outs contain no exemption for political parties or electoral-roll data; the word 'electoral' appears only in s.10 (Significant Data Fiduciary factors)",
+    "value": "no electoral-roll or political-party exemption",
+    "unit": "rule",
+    "state": "IN",
+    "year": 2023,
+    "source_title": "Digital Personal Data Protection Act, 2023 (Act 22 of 2023), Gazette of India copy (TRAI)",
+    "source_url": "https://www.trai.gov.in/sites/default/files/2024-09/DPDT_11082024.pdf",
+    "publisher": "Government of India (Gazette text hosted by TRAI)",
+    "source_type": "legal",
+    "accessed": "2026-12-20",
+    "confidence": "high",
+    "notes": "opened:DPDP Act PDF p.11 s.17(1)(a)-(f), (2); text search for 'electoral'/'political' returns only s.10 p.9. Supports node 'exemption for electoral rolls not assumed' (no express exemption; only the s.3(c)(ii)(B) publicly-available carve-out could arguably apply).",
+    "supports": [
+      "law:exemption-for-electoral-rolls-not-assumed",
+      "law:dpdp-act-2023"
+    ]
+  }
+]

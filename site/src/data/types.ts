@@ -65,6 +65,9 @@ export interface Requirement extends Node {
   applies_to: 'party' | 'candidate' | 'office'
   states: StateCode[]
   verified: boolean
+  notes: string[]
+  unverified_notes: string[]
+  updates: string[]
   is_estimate: boolean
   portal_url: string | null
   confidence: string
@@ -134,6 +137,7 @@ export interface Threshold extends Node {
   unlocks: string[] // phase ids
   applies_to: string[] // body ids
   law_ids: string[]
+  caveat: string | null
 }
 
 export interface Body extends Node {

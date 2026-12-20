@@ -42,10 +42,10 @@
   "party": "AAP (Delhi)",
   "lessons": [
    "lesson:ws11-027",
-   "lesson:ws12-014",
-   "lesson:ws11-028",
    "lesson:ws11-026",
-   "lesson:ws12-007"
+   "lesson:ws11-028",
+   "lesson:ws12-007",
+   "lesson:ws12-014"
   ],
   "trust_floor": "C",
   "badge": "reported"
@@ -86,9 +86,9 @@
   ],
   "party": "Jan Suraaj (Bihar)",
   "lessons": [
+   "lesson:ws12-014",
    "lesson:ws12-012",
-   "lesson:ws12-013",
-   "lesson:ws12-014"
+   "lesson:ws12-013"
   ],
   "trust_floor": "B",
   "badge": null
@@ -132,9 +132,9 @@
   "party": "Jana Sena Party",
   "lessons": [
    "lesson:ws11-023",
-   "lesson:ws11-025",
+   "lesson:ws11-024",
    "lesson:ws11-045",
-   "lesson:ws11-024"
+   "lesson:ws11-025"
   ],
   "trust_floor": "C",
   "badge": "reported"
@@ -209,10 +209,10 @@
   ],
   "party": "Lok Satta",
   "lessons": [
-   "lesson:ws11-022",
    "lesson:ws11-046",
+   "lesson:ws11-044",
    "lesson:ws11-021",
-   "lesson:ws11-044"
+   "lesson:ws11-022"
   ],
   "trust_floor": "C",
   "badge": "reported"
@@ -371,16 +371,19 @@
   "label": "TVK (Tamil Nadu)",
   "fact_ids": [
    "WS6-048",
-   "WS6-051"
+   "WS6-051",
+   "WS13-120",
+   "WS13-121",
+   "WS13-122"
   ],
   "state": "Tamil Nadu",
   "founded": "2024-02-02",
   "first_election": "Apr 2026",
   "results": [
-   "108 of 234, 34.92%"
+   "108 of 234 seats, 34.92% of votes (April-May 2026)"
   ],
   "outcome": "power",
-  "outcome_text": "Recognised Sep 2026; reported to lead government (verify)",
+  "outcome_text": "Vijay sworn in as Chief Minister on 10 May 2026; TVK won 108 seats (majority 118) with Congress and Left/VCK support",
   "time_to_power_months": 27,
   "takeaways": [
    "A fan-club network was the pre-existing mass network",
@@ -389,7 +392,7 @@
   "timeline": [
    {
     "year": 2024,
-    "event": "Founded"
+    "event": "Announced 2 Feb 2024"
    },
    {
     "year": 2026,
@@ -397,7 +400,7 @@
    },
    {
     "year": 2026,
-    "event": "Recognised as state party"
+    "event": "Vijay sworn in as CM on 10 May 2026"
    }
   ],
   "party": "TVK (Tamil Nadu)",

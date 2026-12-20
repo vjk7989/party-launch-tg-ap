@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState, useSyncExternalStore, type KeyboardEvent } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type KeyboardEvent } from 'react'
 import { Search } from 'lucide-react'
 import { RoleNode, GROUP_META } from '@/components/RoleNode'
 import { RolePanel } from '@/components/RolePanel'
@@ -176,6 +176,17 @@ export function OrgTree() {
     if (go) focusNode(go)
   }
 
+  const scrollRef = useRef<HTMLDivElement>(null)
+  const rootKey = flat.length === 0 ? '' : `${desktop}|${filter}|${q}`
+  useLayoutEffect(() => {
+    const sc = scrollRef.current
+    const el = sc?.querySelector<HTMLElement>(`[data-role-id="${root.role.id}"]`)
+    if (!sc || !el) return
+    const sr = sc.getBoundingClientRect()
+    const er = el.getBoundingClientRect()
+    sc.scrollLeft = Math.max(0, sc.scrollLeft + er.left - sr.left - (sr.width - er.width) / 2)
+  }, [rootKey, root])
+
   const role = selected ? getRole(selected) ?? null : null
 
   const renderNode = (n: RoleNodeTree, level: number) => (
@@ -286,7 +297,7 @@ export function OrgTree() {
           {flat.length === 0 ? (
             <p className="text-sm text-muted-foreground">No role matches.</p>
           ) : desktop ? (
-            <div className="overflow-x-auto pb-6">
+            <div ref={scrollRef} className="overflow-x-auto pb-6">
               <style>{CSS}</style>
               <div className="otree mx-auto w-max min-w-full">
                 <ul role="tree" aria-label="Party organisation chart">

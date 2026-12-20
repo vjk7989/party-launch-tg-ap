@@ -1,8 +1,10 @@
 import { useState } from 'react'
+import { TriangleAlert } from 'lucide-react'
 import { FactChip } from '@/components/FactChip'
 import { HeroSlot } from '@/components/HeroSlot'
 import { PhaseLadder, phaseHighlight } from '@/components/PhaseLadder'
 import { SeatField, StateToggle, type SeatMark } from '@/components/SeatField'
+import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import { useAppState } from '@/hooks/useAppState'
 import { assembly, getThreshold, growthPhases, thresholdValue, type StateCode } from '@/lib/data'
 
@@ -21,10 +23,11 @@ export default function Hero() {
   const contest = mark('thr:para10b-contest', 'seats to contest: common symbol', state)
   const phase = growthPhases.find((p) => p.id === selected)
   const alt = getThreshold('thr:para6a-i')
+  const contestCaveat = getThreshold('thr:para10b-contest')?.caveat ?? null
 
   const chips = [
     { label: 'State-party recognition', big: `${rec.seats} MLAs`, sub: alt ? `or ${thresholdValue(alt, state)}` : '', ids: ['WS3-030', 'WS3-028'] },
-    { label: 'Common symbol', big: `${contest.seats} seats`, sub: 'contested (5% of the House), no win needed', ids: getThreshold('thr:para10b-contest')?.fact_ids ?? [] },
+    { label: 'Common symbol', big: `${contest.seats} seats`, sub: 'contested (5% of the House), no win needed', ids: getThreshold('thr:para10b-contest')?.fact_ids ?? [], caveat: contestCaveat },
     { label: 'Leader of Opposition', big: `${lop.seats} MLAs`, sub: '10% of the House, by convention', ids: getThreshold('thr:lop')?.fact_ids ?? [] },
     { label: 'Majority', big: `${maj.seats} of ${total}`, sub: 'form the government', ids: getThreshold('thr:majority')?.fact_ids ?? [] },
   ]
@@ -47,6 +50,16 @@ export default function Hero() {
                     <dt className="text-sm text-muted-foreground">{c.label}</dt>
                     <dd className="text-2xl font-extrabold tabular-nums">{c.big}</dd>
                     {c.sub && <dd className="text-sm text-muted-foreground">{c.sub}</dd>}
+                    {c.caveat && (
+                      <dd className="mt-1">
+                        <Tooltip>
+                          <TooltipTrigger className="inline-flex items-center gap-1 rounded-md text-left text-sm font-medium text-warn focus-visible:outline-2 focus-visible:outline-ring">
+                            <TriangleAlert className="size-3.5 shrink-0" aria-hidden />New parties: not available until ~3 years of filings
+                          </TooltipTrigger>
+                          <TooltipContent className="max-w-xs">{c.caveat}</TooltipContent>
+                        </Tooltip>
+                      </dd>
+                    )}
                   </div>
                   <div className="flex justify-end"><FactChip ids={c.ids} /></div>
                 </div>

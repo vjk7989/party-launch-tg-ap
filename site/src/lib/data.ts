@@ -53,17 +53,29 @@ export const getCase = (id: string) => caseMap.get(id)
 export const getLesson = (id: string) => lessonMap.get(id)
 export const factsBySection = (section: string) => facts.filter((f) => f.section === section)
 
-/** "WS1-049..051" -> ["WS1-049","WS1-050","WS1-051"]; plain ids pass through. */
+/** "WS1-049..051" (or "WS1-049..WS1-051", or reversed) -> ascending ids; plain ids pass through; cross-workstream ranges give the two endpoints. */
 export function expandIds(input: string | string[]): FactId[] {
   const out: FactId[] = []
+  const add = (id: FactId) => {
+    if (!out.includes(id)) out.push(id)
+  }
   for (const part of Array.isArray(input) ? input : [input]) {
-    const m = /^(WS\d+-)(\d+)\.\.(\d+)$/.exec(part.trim())
+    const p = part.trim()
+    const m = /^(WS\d+)-(\d+)\.\.(?:(WS\d+)-)?(\d+)$/.exec(p)
     if (!m) {
-      out.push(part.trim())
+      add(p)
       continue
     }
-    const width = m[2].length
-    for (let n = Number(m[2]); n <= Number(m[3]); n++) out.push(m[1] + String(n).padStart(width, '0'))
+    const [, ws, from, ws2, to] = m
+    if (ws2 && ws2 !== ws) {
+      add(`${ws}-${from}`)
+      add(`${ws2}-${to}`)
+      continue
+    }
+    const lo = Math.min(Number(from), Number(to))
+    const hi = Math.max(Number(from), Number(to))
+    const w = Number(from) <= Number(to) ? from.length : to.length
+    for (let n = lo; n <= hi; n++) add(`${ws}-${String(n).padStart(w, '0')}`)
   }
   return out
 }
@@ -81,7 +93,11 @@ export function roleTree(rootId: string = rootRole.id): RoleNodeTree {
 export const rolesByGroup = (group: Role['group']) => roles.filter((r) => r.group === group)
 export const rolePath = (id: string): Role[] => {
   const path: Role[] = []
-  for (let r = roleMap.get(id); r; r = r.reports_to ? roleMap.get(r.reports_to) : undefined) path.unshift(r)
+  const seen = new Set<string>()
+  for (let r = roleMap.get(id); r && !seen.has(r.id); r = r.reports_to ? roleMap.get(r.reports_to) : undefined) {
+    seen.add(r.id)
+    path.unshift(r)
+  }
   return path
 }
 export const requirementsForRole = (id: string) => requirements.filter((q) => q.filed_by.includes(id))
@@ -107,22 +123,28 @@ export const tierCounts = (xs: { trust_tier: Tier }[]) =>
   xs.reduce((a, x) => ({ ...a, [x.trust_tier]: a[x.trust_tier] + 1 }), { A: 0, B: 0, C: 0 } as Record<Tier, number>)
 
 // ---- money (rupees) ----
-export function formatINR(n: number): string {
+const r2 = (x: number) => Number(x.toFixed(2))
+// Unit is chosen after rounding, so 99,99,999 reads "Rs 1 crore", not "Rs 100 lakh".
+function scaled(n: number): { v: number; unit: 0 | 1e5 | 1e7 } {
   const a = Math.abs(n)
-  const trim = (x: number) => String(Number(x.toFixed(2)))
-  if (a >= 1e7) return `Rs ${trim(n / 1e7)} crore`
-  if (a >= 1e5) return `Rs ${trim(n / 1e5)} lakh`
-  return `Rs ${n.toLocaleString('en-IN')}`
+  if (a >= 1e7) return { v: r2(n / 1e7), unit: 1e7 }
+  if (a >= 1e5) {
+    const v = r2(n / 1e5)
+    return Math.abs(v) >= 100 ? { v: r2(n / 1e7), unit: 1e7 } : { v, unit: 1e5 }
+  }
+  return { v: n, unit: 0 }
+}
+const UNIT_NAME = { 1e5: 'lakh', 1e7: 'crore' } as const
+export function formatINR(n: number): string {
+  const { v, unit } = scaled(n)
+  return unit ? `Rs ${v} ${UNIT_NAME[unit]}` : `Rs ${n.toLocaleString('en-IN')}`
 }
 export function formatINRRange(min: number, max: number): string {
   if (min === max) return formatINR(min)
-  const unit = (x: number) => (x >= 1e7 ? 1e7 : x >= 1e5 ? 1e5 : 0)
-  const u = unit(max)
-  if (u && unit(min) === u) {
-    const name = u === 1e7 ? 'crore' : 'lakh'
-    const trim = (x: number) => String(Number((x / u).toFixed(2)))
-    return `Rs ${trim(min)}-${trim(max)} ${name}`
-  }
+  const lo = scaled(min)
+  const hi = scaled(max)
+  if (formatINR(min) === formatINR(max)) return formatINR(min)
+  if (hi.unit && lo.unit === hi.unit) return `Rs ${lo.v}-${hi.v} ${UNIT_NAME[hi.unit]}`
   return `${formatINR(min)} - ${formatINR(max)}`
 }
 export const formatMoney = (m: Money) => (m ? formatINRRange(m.min, m.max) : 'n/a')

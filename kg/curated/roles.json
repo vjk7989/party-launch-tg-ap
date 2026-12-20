@@ -46,7 +46,7 @@
     {"id": "role:mandal-president", "name": "Mandal president", "group": "grp:field", "reports_to": "role:ac-incharge",
      "responsibilities": ["Runs the mandal or municipal division committee", "Contests or manages MPTC/ZPTC and ward polls"], "fact_ids": ["WS4-009", "WS3-046"]},
     {"id": "role:village-president", "name": "Village/ward president", "group": "grp:field", "reports_to": "role:mandal-president",
-     "responsibilities": ["Runs the village or ward committee", "Local issue campaigns and membership enrolment"], "fact_ids": ["WS4-018", "WS4-009"]},
+     "responsibilities": ["Runs the village or ward committee", "Local issue campaigns and membership enrolment"], "fact_ids": ["WS4-009"]},
     {"id": "role:cluster-incharge", "name": "Cluster in-charge", "group": "grp:field", "reports_to": "role:village-president",
      "responsibilities": ["Supervises a cluster of 4-8 booths", "Checks booth committee formation and turnout plans"], "fact_ids": ["WS4-009"]},
     {"id": "role:booth-president", "name": "Booth committee president", "group": "grp:field", "reports_to": "role:cluster-incharge",

@@ -4,8 +4,10 @@
   "label": "Leader of Opposition by convention: 10% of the House",
   "fact_ids": [
    "WS3-026",
-   "WS3-027"
+   "WS3-027",
+   "WS13-219"
   ],
+  "caveat": null,
   "rule": "Mavalankar direction (convention)",
   "value": {
    "TG": 12,
@@ -19,8 +21,8 @@
    "body:assembly"
   ],
   "law_ids": [],
-  "trust_floor": "C",
-  "badge": "reported"
+  "trust_floor": "B",
+  "badge": null
  },
  {
   "id": "thr:majority",
@@ -29,6 +31,7 @@
    "WS3-024",
    "WS3-025"
   ],
+  "caveat": null,
   "rule": "Simple majority",
   "value": {
    "TG": 60,
@@ -51,8 +54,13 @@
   "fact_ids": [
    "WS1-049",
    "WS1-050",
-   "WS1-051"
+   "WS1-051",
+   "WS9-314",
+   "WS9-315",
+   "WS13-123",
+   "WS13-124"
   ],
+  "caveat": "A newly registered party cannot use the common-symbol concession at first. From 11 Jan 2024 ECI requires contribution reports and audited accounts for the last 3 financial years and expenditure statements for the last 2 elections contested (ECI Press Note ECI/PN/02/2024). Para 10B was amended on 28 Mar 2026; the filing condition is not shown to be replaced.",
   "rule": "Para 10B",
   "value": {
    "TG": 6,
@@ -78,6 +86,7 @@
    "WS1-052",
    "WS1-053"
   ],
+  "caveat": null,
   "rule": "Para 10B",
   "value": {
    "TG": 2,
@@ -106,6 +115,7 @@
    "WS3-037",
    "WS3-038"
   ],
+  "caveat": null,
   "rule": "Para 6A(i)",
   "value": {
    "TG": "2 MLAs + 13.96 lakh votes",
@@ -129,8 +139,11 @@
   "label": "State party: 1 Lok Sabha member and 6% of valid LS votes in the State",
   "fact_ids": [
    "WS3-029",
-   "WS3-038"
+   "WS3-038",
+   "WS13-303",
+   "WS13-503"
   ],
+  "caveat": null,
   "rule": "Para 6A(ii)",
   "value": {
    "TG": "1 MP + 6% votes",
@@ -146,8 +159,8 @@
   "law_ids": [
    "law:symbols-order-para-6a"
   ],
-  "trust_floor": "C",
-  "badge": "reported"
+  "trust_floor": "A",
+  "badge": null
  },
  {
   "id": "thr:para6a-iii",
@@ -157,8 +170,10 @@
    "WS3-034",
    "WS3-035",
    "WS1-041",
-   "WS1-042"
+   "WS1-042",
+   "WS13-501"
   ],
+  "caveat": null,
   "rule": "Para 6A(iii)",
   "value": {
    "TG": 4,
@@ -174,16 +189,19 @@
   "law_ids": [
    "law:symbols-order-para-6a"
   ],
-  "trust_floor": "C",
-  "badge": "reported"
+  "trust_floor": "A",
+  "badge": null
  },
  {
   "id": "thr:para6a-iv",
   "label": "State party: 1 Lok Sabha member per 25 LS seats of the State",
   "fact_ids": [
    "WS3-031",
-   "WS3-038"
+   "WS3-038",
+   "WS13-304",
+   "WS13-115"
   ],
+  "caveat": null,
   "rule": "Para 6A(iv)",
   "value": {
    "TG": 1,
@@ -199,8 +217,8 @@
   "law_ids": [
    "law:symbols-order-para-6a"
   ],
-  "trust_floor": "C",
-  "badge": "reported"
+  "trust_floor": "A",
+  "badge": null
  },
  {
   "id": "thr:para6a-v",
@@ -209,8 +227,10 @@
    "WS3-032",
    "WS3-036",
    "WS3-037",
-   "WS3-038"
+   "WS3-038",
+   "WS13-502"
   ],
+  "caveat": null,
   "rule": "Para 6A(v)",
   "value": {
    "TG": "18.61 lakh votes",

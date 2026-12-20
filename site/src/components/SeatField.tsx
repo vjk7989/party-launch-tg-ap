@@ -78,7 +78,7 @@ export function SeatField({ total, state, thresholds, highlight, legend, classNa
   }
 
   return (
-    <div className={cn('flex h-full w-full flex-col items-center justify-center gap-3', className)}>
+    <div className={cn('relative flex h-full w-full flex-col items-center justify-center gap-3 overflow-hidden', className)}>
       <svg viewBox="0 0 400 214" role="img" aria-label={summary} className="h-auto w-full max-w-xl">
         {seats.map((s, i) => {
           const ring = active && highlight?.contest !== undefined && i < highlight.contest && i >= highlight.won

@@ -39,6 +39,20 @@ for (const r of D.roles) {
   for (const q of r.requirement_ids ?? []) need(reqIds, q, `role ${r.id} requirement_ids`)
 }
 if (D.roles.filter((r) => !r.reports_to).length !== 1) errors.push('roles: expected exactly one root')
+{
+  const byRole = new Map(D.roles.map((r) => [r.id, r]))
+  const stuck = []
+  for (const r of D.roles) {
+    const seen = new Set()
+    let cur = r
+    while (cur && cur.id !== 'role:president' && !seen.has(cur.id)) {
+      seen.add(cur.id)
+      cur = cur.reports_to ? byRole.get(cur.reports_to) : undefined
+    }
+    if (!cur || cur.id !== 'role:president') stuck.push(r.id)
+  }
+  if (stuck.length) errors.push(`roles: do not reach role:president via reports_to: ${stuck.join(', ')}`)
+}
 for (const q of D.requirements) {
   need(phaseIds, q.phase, `req ${q.id} phase`)
   for (const r of q.filed_by ?? []) need(roleIds, r, `req ${q.id} filed_by`)

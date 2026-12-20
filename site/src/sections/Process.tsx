@@ -104,6 +104,11 @@ function Recognition() {
             <h3 className="mt-1 text-h3 font-semibold">Common symbol</h3>
             {b && <p className="mt-3 text-4xl font-extrabold tabular-nums">{String(thresholdValue(b, state))}<span className="ml-2 text-base font-medium opacity-80">{b.unit}</span></p>}
             <p className="mt-2 text-sm opacity-90">{b?.label}. {lim && <>Limited to {String(thresholdValue(lim, state))} {lim.unit}.</>}</p>
+            {b?.caveat && (
+              <p role="note" className="mt-4 rounded-xl border border-primary-foreground/30 bg-primary-foreground/10 p-3 text-sm">
+                <span className="font-semibold">Caveat: </span>{b.caveat}
+              </p>
+            )}
             <div className="mt-4 flex justify-end [&_*]:text-primary-foreground">{b && <FactChip ids={[...b.fact_ids, ...(lim?.fact_ids ?? [])]} />}</div>
           </div>
           <div className="rounded-3xl border bg-card p-6 shadow-card dark:shadow-none lg:col-span-2">

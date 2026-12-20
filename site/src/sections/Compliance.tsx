@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Search } from 'lucide-react'
 import { SectionHeader } from '@/components/SectionHeader'
 import { ComplianceCard } from '@/components/ComplianceCard'
@@ -11,7 +11,7 @@ import { Switch } from '@/components/ui/switch'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
 import { useAppState } from '@/hooks/useAppState'
-import { costs, formatINRRange, getPhase, requirements } from '@/lib/data'
+import { costs, formatINRRange, getPhase, requirements, slug } from '@/lib/data'
 import {
   AUTHORITY_GROUPS, PHASE_ORDER, authorityGroup, categoryOf, dedupe, filterRequirements, groupBy, rollupCosts, sortRequirements, totals,
   type AppliesTo, type SortKey,
@@ -24,7 +24,7 @@ const Grid = ({ children }: { children: React.ReactNode }) => <div className="gr
 const Empty = () => <p className="rounded-2xl border border-dashed p-6 text-center text-muted-foreground">No requirements match these filters.</p>
 
 export default function Compliance() {
-  const [appState] = useAppState()
+  const [appState, setAppState] = useAppState()
   const [category, setCategory] = useState(ALL)
   const [appliesTo, setAppliesTo] = useState<AppliesTo | ''>('')
   const [penaltyOnly, setPenaltyOnly] = useState(false)
@@ -44,17 +44,21 @@ export default function Compliance() {
   const rollup = rollupCosts(unphased)
   const sum = totals(items)
 
+  const stateRef = useRef(appState)
+  stateRef.current = appState
   // Deep link to a card hidden by filters: clear them so the card renders.
   useEffect(() => {
     const run = () => {
       const h = decodeURIComponent(location.hash.slice(1))
       if (!h.startsWith('req-') || document.getElementById(h)) return
       setCategory(ALL); setAppliesTo(''); setPenaltyOnly(false); setQuery(''); setPhases([])
+      const req = all.find((r) => slug(r.id) === h)
+      if (req?.states?.length && !req.states.includes(stateRef.current)) setAppState(req.states[0])
     }
     run()
     window.addEventListener('hashchange', run)
     return () => window.removeEventListener('hashchange', run)
-  }, [])
+  }, [all, setAppState])
 
   const onSort = (k: SortKey) => {
     if (k === sort) setDir(dir === 'asc' ? 'desc' : 'asc')

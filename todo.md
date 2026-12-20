@@ -70,10 +70,11 @@
 - Dossier bar: minimum 2.5% slice width, distinct blues for small lines, note [x]
 - Dossier light theme only: white, bright blue #0B5CFF, Space Grotesk + Inter, cover page [x]
 - Dossier diagrams (6, SVG from KG): path to power, registration flow, recognition routes, budget flow, field structure, compliance timeline [x]
-- Tests for bar widths, diagrams, light theme; gates; rebuild PDF; sync + deploy site [.] test writer running
-- TG vs AP side-by-side pitch PDF (compare + full-slate slides, clickable sources per slide, sources slide), bright blue, download on site [.] developer running
-- Show the live site; update hand-off, ADR, dossier + deck artifacts [ ]
-- Pavii design system from the Hyper-Gen investor deck (warm off-white, orange gradient, espresso cards) [ ]
-- Pavii proposal deck, max 12 slides, plain wording (ASD-STE100 style): private AI engine on the client's own server + blockchain-secured chat, calls, documents, knowledge graph; icons, flow diagrams; PDF [ ]
-- Chit fund research: ROSCA names by country, India Chit Funds Act 1982 (foreman commission, registration), how insider fraud happens, sourced [ ]
-- Buckleson tokenized chit fund deck, max 12 slides, same system in bright blue: franchise model, 1–2% platform fee, organiser commission by smart contract, fraud controls, flows; PDF [ ]
+- Tests for bar widths, diagrams, light theme; gates; rebuild PDF; sync + deploy site [x] 169 scripts, 553 site, commits d79a6a6 + light-theme commit
+- TG vs AP side-by-side pitch PDF (compare + full-slate slides, clickable sources per slide, sources slide), bright blue, download on site [x] 17 slides, 83 links
+- Show the live site; update hand-off, ADR-013, dossier artifact [x] (deck artifact not refreshed; PDF is the deliverable)
+- Site: light by default, bright-blue palette, "<1%" for tiny shares [x]
+- Pavii design system from the Hyper-Gen investor deck (warm off-white, orange gradient, espresso cards) [x]
+- Pavii proposal deck, max 12 slides, plain wording (ASD-STE100 style): private AI engine on the client's own server + blockchain-secured chat, calls, documents, knowledge graph; icons, flow diagrams; PDF [x]
+- Chit fund research: ROSCA names by country, India Chit Funds Act 1982 (foreman commission, registration), how insider fraud happens, sourced [x]
+- Buckleson tokenized chit fund deck, max 12 slides, same system in bright blue: franchise model, 1–2% platform fee, organiser commission by smart contract, fraud controls, flows; PDF [x]

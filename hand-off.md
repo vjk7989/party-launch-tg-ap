@@ -31,7 +31,7 @@
 
 
 ## State 2026-12-20 (latest)
-- Live: https://vjk7989.github.io/party-launch-tg-ap/ (GitHub Pages, public; the old Vercel project party-launch-tg-ap still exists but is no longer updated). Repo: https://github.com/vjk7989/party-launch-tg-ap (main).
+- Live: https://vjk7989.github.io/party-launch-tg-ap/ (GitHub Pages, public). The Vercel project was deleted on 2026-12-20 at the user's request.. Repo: https://github.com/vjk7989/party-launch-tg-ap (main).
 - Redeploy: `git push` to main; .github/workflows/pages.yml runs site tests, builds and deploys to Pages (or run it by hand: `gh workflow run pages.yml`).
 - In flight: corroboration workflow (research/ws13-corroboration-*.json, verify-ws13.md). Then: rebuild KG, run kg tests, fix stale requirement fields, rebuild site, redeploy.
 - Site build gotcha: never build while build_kg.py is writing exports (check-data fails on half-written JSON).

@@ -9,12 +9,13 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { useAppState } from '@/hooks/useAppState'
 import {
-  budget, bufferPct, croreRange, croreText, lineRange, mid, money, moneyRange, pctText, SEG_COLORS, totalRange,
+  budget, croreRange, croreText, lineRange, mid, money, moneyRange, plain, pctText, SEG_COLORS, totalRange,
   type BenchmarkItem, type BudgetLine, type OfWhich,
 } from '@/lib/budget'
 import { cn } from '@/lib/utils'
 
 const STATE_NAME = { TG: 'Telangana', AP: 'Andhra Pradesh' } as const
+const CONTINGENCY = 'Figures include a contingency above the sourced estimates.'
 const INDICATIVE = 'indicative split, from all-party 2024 ECI data'
 const focusRing = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
 
@@ -41,15 +42,15 @@ function MiniBars({ items, unit = '' }: { items: { label: string; value: number;
   )
 }
 
-function LineDetail({ line, sc, st, base }: { line: BudgetLine; sc: string; st: string; base: boolean }) {
+function LineDetail({ line, sc, st }: { line: BudgetLine; sc: string; st: string }) {
   const cats = line.of_which.filter((o) => o.id.startsWith('cat-'))
-  const catTotal = cats.reduce((a, o) => a + mid(lineRange(o, sc, st, base)!), 0)
+  const catTotal = cats.reduce((a, o) => a + mid(lineRange(o, sc, st)!), 0)
   return (
     <>
       {cats.length > 0 && (
         <section>
           <h4 className="mb-1.5 text-sm font-semibold">Campaign split (midpoints)</h4>
-          <MiniBars items={cats.map((o) => ({ label: sub(o).replace(/\s*\(.*\)$/, ''), value: mid(lineRange(o, sc, st, base)!), text: `${pctText(mid(lineRange(o, sc, st, base)!), catTotal)}` }))} />
+          <MiniBars items={cats.map((o) => ({ label: sub(o).replace(/\s*\(.*\)$/, ''), value: mid(lineRange(o, sc, st)!), text: `${pctText(mid(lineRange(o, sc, st)!), catTotal)}` }))} />
           <p className="mt-1.5 text-xs text-muted-foreground">Categories overlap; shown as shares of the split, not added to the total.</p>
         </section>
       )}
@@ -61,7 +62,7 @@ function LineDetail({ line, sc, st, base }: { line: BudgetLine; sc: string; st: 
               return (
                 <li key={o.id} className="rounded-xl border p-3">
                   <span className="font-medium text-foreground">{o.label}</span>
-                  <p className="font-semibold tabular-nums text-foreground">{bothText(o, sc, st)}</p>
+                  <p className="font-semibold tabular-nums text-foreground">{amountText(o, sc, st)}</p>
                   {o.indicative && <Badge variant="outline" className="mt-1.5 rounded-full">{INDICATIVE}</Badge>}
                   <p className="mt-1.5 text-xs">Formula: {o.formula_text}</p>
                   <div className="mt-1.5 flex flex-wrap gap-1"><FactChip ids={o.fact_ids.filter((x, i, a) => a.indexOf(x) === i)} /></div>
@@ -75,19 +76,16 @@ function LineDetail({ line, sc, st, base }: { line: BudgetLine; sc: string; st: 
   )
 }
 
-/** "Sourced estimate Rs X–Y → with 65% buffer Rs A–B" */
-function bothText(x: BudgetLine | OfWhich, sc: string, st: string) {
-  const b = lineRange(x, sc, st, true)
+function amountText(x: BudgetLine | OfWhich, sc: string, st: string) {
   const u = lineRange(x, sc, st)
-  if (!b || !u) return ''
-  return `Sourced estimate ${moneyRange(b.min, b.max)} \u2192 with ${bufferPct} buffer ${moneyRange(u.min, u.max)}`
+  return u ? moneyRange(u.min, u.max) : ''
 }
 
 function lineSections(l: BudgetLine) {
   return [
     { heading: 'What it covers', body: l.description },
     { heading: 'Formula', body: <code className="break-words text-xs">{l.formula_text}</code> },
-    { heading: 'Assumption', body: l.assumption },
+    { heading: 'Assumption', body: plain(l.assumption) },
   ]
 }
 
@@ -98,10 +96,9 @@ export default function BudgetSummary() {
   const [lineOpen, setLineOpen] = useState(false)
   const setOpenLine = (id: string) => { setLine(id); setLineOpen(true) }
   const [how, setHow] = useState(false)
-  const [base, setBase] = useState(false)
   const scenario = budget.scenarios.find((s) => s.id === sc)!
-  const total = totalRange(sc, state, base)
-  const lines = budget.lines.map((l, i) => ({ l, r: lineRange(l, sc, state, base)!, color: SEG_COLORS[i % SEG_COLORS.length] })).filter((x) => x.r)
+  const total = totalRange(sc, state)
+  const lines = budget.lines.map((l, i) => ({ l, r: lineRange(l, sc, state)!, color: SEG_COLORS[i % SEG_COLORS.length] })).filter((x) => x.r)
   const midTotal = lines.reduce((a, x) => a + mid(x.r), 0)
   const active = budget.lines.find((l) => l.id === openLine)
   const ctx = budget.context
@@ -188,9 +185,8 @@ export default function BudgetSummary() {
             <p className="pr-10 text-[clamp(2rem,6vw,3.5rem)] font-extrabold leading-none tabular-nums" aria-live="polite">
               Rs {croreRange(total.min, total.max)} crore
             </p>
-            <p className="text-muted-foreground">Register, run the party for two years and run its first Assembly campaign: lawful, declared spending, with a {bufferPct} planning buffer</p>
+            <p className="text-muted-foreground">Register, run the party for two years and run its first Assembly campaign: lawful, declared spending</p>
             <div className="flex flex-wrap items-center gap-2">
-              <Badge variant="outline" className="rounded-full">{base ? 'Sourced base, no buffer' : `Includes ${bufferPct} buffer`}</Badge>
               <Badge variant="outline" className="rounded-full border-warn/50 bg-warn/10 text-warn"><TriangleAlert aria-hidden />Estimate · weakest source tier {budget.trust_floor}</Badge>
             </div>
             <div role="radiogroup" aria-label="Scenario" className="inline-flex w-full max-w-md rounded-xl border bg-background p-1">
@@ -206,10 +202,10 @@ export default function BudgetSummary() {
               <strong>Not part of the operational budget:</strong> the reported cost to win power is {moneyRange(wp.min, wp.max)}. This budget is not the full cost of winning.
             </p>
             <div className="mt-auto flex flex-wrap items-center gap-3">
-              <Button variant="outline" aria-pressed={base} className="min-h-11 rounded-xl" onClick={() => setBase((b) => !b)}>{base ? `Show with ${bufferPct} buffer` : 'Show sourced base'}</Button>
               <Button variant="outline" className="min-h-11 rounded-xl" onClick={() => setHow(true)}><Calculator aria-hidden />How this is calculated</Button>
               {mode === 'full' && <p className="text-sm text-muted-foreground">{budget.horizon_text}</p>}
             </div>
+            <p className="text-xs text-muted-foreground">{CONTINGENCY}</p>
           </div>
         )} />
         <div className="min-w-0 rounded-2xl border bg-card shadow-sm">
@@ -227,7 +223,7 @@ export default function BudgetSummary() {
         }}>
           <p className="text-sm text-muted-foreground">Reported cost to win power</p>
           <p className="text-2xl font-extrabold tabular-nums">Rs {crore(wp.min / 1e7).replace(/\.0+$/, '')}–{crore(wp.max / 1e7)} crore</p>
-          <p className="text-sm text-muted-foreground">reported, a scenario and not a plan; unbuffered</p>
+          <p className="text-sm text-muted-foreground">reported, a scenario and not a plan</p>
           <div className="mt-auto flex justify-end"><FactChip ids={wp.fact_ids} /></div>
         </DetailCard>
         <DetailCard className="rounded-2xl border border-warn/50 bg-warn/10 p-4 shadow-sm" detail={{
@@ -257,14 +253,14 @@ export default function BudgetSummary() {
 
       {active && (
         <DetailDialog open={lineOpen} onOpenChange={setLineOpen} title={active.label} eyebrow={`${STATE_NAME[state]} · ${scenario.label}`}
-          summary={bothText(active, sc, state)}
+          summary={amountText(active, sc, state)}
           sections={lineSections(active)} factIds={active.fact_ids}>
           <div className="flex gap-2"><TrustBadge tier={active.trust_floor} />{active.is_estimate && <Badge variant="outline" className="rounded-full">Estimate</Badge>}</div>
-          <LineDetail line={active} sc={sc} st={state} base={base} />
+          <LineDetail line={active} sc={sc} st={state} />
         </DetailDialog>
       )}
       <DetailDialog open={how} onOpenChange={setHow} title="How this is calculated" eyebrow={`${STATE_NAME[state]} · ${scenario.label}`}
-        summary={`Sourced estimate ${moneyRange(totalRange(sc, state, true).min, totalRange(sc, state, true).max)} \u2192 with ${bufferPct} buffer ${moneyRange(totalRange(sc, state).min, totalRange(sc, state).max)}. Each is the sum of the lines below (minimums and maximums added separately). Weakest source tier: ${budget.trust_floor}.`}>
+        summary={`${moneyRange(total.min, total.max)}. This is the sum of the lines below (minimums and maximums added separately). Weakest source tier: ${budget.trust_floor}.`}>
         <ol className="space-y-3">
           {budget.lines.map((l) => {
             return (
@@ -272,15 +268,15 @@ export default function BudgetSummary() {
                 <div className="flex flex-wrap items-baseline justify-between gap-x-3">
                   <span className="font-semibold">{l.label}</span>
                 </div>
-                <p className="font-semibold tabular-nums">{bothText(l, sc, state)}</p>
+                <p className="font-semibold tabular-nums">{amountText(l, sc, state)}</p>
                 <p className="mt-1 text-xs"><strong>Formula:</strong> <code className="break-words">{l.formula_text}</code></p>
-                <p className="mt-1 text-xs text-muted-foreground"><strong className="text-foreground">Assumption:</strong> {l.assumption}</p>
+                <p className="mt-1 text-xs text-muted-foreground"><strong className="text-foreground">Assumption:</strong> {plain(l.assumption)}</p>
                 <div className="mt-2 flex flex-wrap items-center gap-1"><TrustBadge tier={l.trust_floor} compact /><FactChip ids={l.fact_ids.filter((x, i, a) => a.indexOf(x) === i)} /></div>
               </li>
             )
           })}
         </ol>
-        <p className="text-xs text-muted-foreground"><strong className="text-foreground">Planning buffer:</strong> {budget.uplift.assumption}</p>
+        <p className="text-xs text-muted-foreground">{CONTINGENCY}</p>
         <p className="text-xs text-muted-foreground">Total shown: min {money(total.min)}, max {money(total.max)}.</p>
       </DetailDialog>
     </div>

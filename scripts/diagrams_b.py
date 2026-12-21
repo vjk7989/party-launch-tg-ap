@@ -60,7 +60,6 @@ def _mid(x): return (x["min"] + x["max"]) / 2
 def budget_flow(bud, state):
     rec = "recognition"
     L = bud["lines"]
-    pct = int(round(bud["uplift"]["rate"] * 100))
     base = {"campaign": BRIGHT, "running": DEEP, "candidates": NAVY}
     small = ["#6F93D1", "#9DB4DA", "#C3D3EC", "#5B7BB5"]
     tint = {"campaign": "#9DBBFF", "running": "#A9BEEB", "candidates": "#B3BED6"}
@@ -113,9 +112,9 @@ def budget_flow(bud, state):
     tl = wrap(tot_t.replace("Rs ", "Rs\u00a0"), 22, lw - 24, True)
     body.append(txt(lx + lw / 2, cy - 52, "Operational budget", 15, "#fff", 700, "middle", family=HFONT))
     body.append(txt(lx + lw / 2, cy - 14, tl, 22, "#fff", 700, "middle", lh=27, family=HFONT))
-    body.append(txt(lx + lw / 2, cy - 14 + 27 * len(tl) + 6, f"{state}, with {pct}% buffer", 13, TINT, 400, "middle"))
+    body.append(txt(lx + lw / 2, cy - 14 + 27 * len(tl) + 6, state, 13, TINT, 400, "middle"))
     body += blocks
-    cap = f"Recognition path, {esc(state)}. Includes the {pct}% planning buffer."
+    cap = f"Recognition path, {esc(state)}."
     return fig("".join(body), H, f"Flow of the recognition-path operational budget in {state} into its cost lines", cap, "Where the operational budget goes")
 
 

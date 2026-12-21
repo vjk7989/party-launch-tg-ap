@@ -111,16 +111,16 @@ def _totals_rows():
 
 def test_totals_table_matches_budget_json():
     b = bud()
-    pct = int(round(b["uplift"]["rate"] * 100))
     lab = {s["id"]: s["label"] for s in b["scenarios"]}
-    got = {(text(c["Scenario"]), text(c["State"])): (text(c[f"Operational budget (with {pct}% buffer)"]), text(c["Sourced base (no buffer)"]))
-           for c in _totals_rows()}
-    want = {(lab[sc], st): (bv(b["totals"][sc][st]), bv(b["totals_base"][sc][st])) for sc in lab for st in b["states"]}
+    assert all(set(c) == {"Scenario", "State", "Estimate"} for c in _totals_rows()), [list(c) for c in _totals_rows()]
+    got = {(text(c["Scenario"]), text(c["State"])): text(c["Estimate"]) for c in _totals_rows()}
+    # the figure shown is the buffered total (budget.json `totals`), never the sourced base
+    want = {(lab[sc], st): bv(b["totals"][sc][st]) for sc in lab for st in b["states"]}
     assert got == want, {k: (got.get(k), v) for k, v in want.items() if got.get(k) != v}
     assert len(_totals_rows()) == len(b["scenarios"]) * len(b["states"]) == 4
 
 def test_totals_spot_values():
-    got = {(text(c["Scenario"]), text(c["State"])): text(c["Operational budget (with 65% buffer)"]) for c in _totals_rows()}
+    got = {(text(c["Scenario"]), text(c["State"])): text(c["Estimate"]) for c in _totals_rows()}
     assert got[("Recognition path", "TG")] == "Rs 69.89 to 272.4 crore"
     assert got[("Full slate", "AP")] == "Rs 205.12 to 387.78 crore"
 
@@ -139,12 +139,35 @@ def test_of_which_never_added():
         for o in l["of_which"]:
             assert o["added"] is False, (l["id"], o["id"])
 
-def test_buffer_rate_stated():
+# ---- the buffer is applied to every figure but never mentioned ----
+BUFFER_WORDING = re.compile(r"planning buffer|\d+%\s*buffer|with(?: the)? buffer|unbuffered|sourced base|\buplift|buffered (?:figure|column|copy|value)", re.I)
+FOOTNOTE = "Figures include a contingency above the sourced estimates; each line cites its sources."
+
+def test_buffer_rate_unchanged_in_data():
+    assert int(round(bud()["uplift"]["rate"] * 100)) == 65
+
+def test_no_buffer_wording_in_budget_chapter():
     t = budget_text()
-    pct = int(round(bud()["uplift"]["rate"] * 100))
-    assert pct == 65
-    assert f"{pct}% planning buffer" in t
-    assert text(bud()["uplift"]["assumption"]) in t
+    m = BUFFER_WORDING.search(t)
+    assert not m, t[max(0, m.start() - 60): m.end() + 60]
+    assert text(bud()["uplift"]["assumption"]) not in t
+
+def test_no_buffer_wording_anywhere_on_page():
+    # visible text plus attributes (aria-labels, titles); "Buffer" the social-media tool and "45-65%" are unrelated
+    p = re.sub(r"(?s)<script\b.*?</script>|<style\b.*?</style>", " ", page())
+    hits = [p[max(0, m.start() - 60): m.end() + 60] for m in BUFFER_WORDING.finditer(html.unescape(p))]
+    assert not hits, hits[:5]
+
+def test_buffer_wording_scope_does_not_flag_unrelated_terms():
+    for ok in ("Buffer (social-media scheduler)", "45-65% of seats", "a 65% share", "Hootsuite or Buffer"):
+        assert not BUFFER_WORDING.search(ok), ok
+    for bad in ("65% planning buffer", "with buffer", "with 65% buffer", "unbuffered", "Sourced base", "uplift"):
+        assert BUFFER_WORDING.search(bad), bad
+
+def test_contingency_footnote_once():
+    h = budget_html()
+    assert text(h).count(FOOTNOTE) == 1, text(h).count(FOOTNOTE)
+    assert page().count(FOOTNOTE) == 1
 
 # ================= line by line =================
 def _line_block(lid):
@@ -161,10 +184,28 @@ def test_every_line_has_subsection_with_description_assumption():
         assert text(head) == l["label"], (l["id"], text(head))
         t = text(body)
         assert loose(l["description"]) in loose(t), l["id"]
-        assert loose("Assumption: " + l["assumption"]) in loose(t), l["id"]
+        # the page drops the buffer wording from the assumption ("The buffered figure" -> "The figure")
+        assert loose("Assumption: " + l["assumption"].replace("The buffered figure", "The figure")) in loose(t), l["id"]
+        assert "buffered" not in t.lower(), l["id"]
         assert "Formula:" in t, l["id"]
         rec, st = "recognition", bud()["states"][0]
-        assert f"Recognition path: {bv(l['by'][rec][st])} with buffer; sourced base {bv(l['base'][rec][st])}" in t, l["id"]
+        tier = re.search(r"Weakest source tier: ([^.;]+)", t)
+        assert tier, l["id"]
+        # figure then tier only: the buffered value, no base value
+        m = re.search(r"Recognition path: (Rs .*?)\.? Weakest source tier:", t)
+        assert m and m.group(1) == bv(l["by"][rec][st]), (l["id"], m and m.group(1))
+        if bv(l["base"][rec][st]) != bv(l["by"][rec][st]):
+            assert bv(l["base"][rec][st]) not in t, l["id"]
+
+def test_where_it_goes_columns_show_buffered_estimate():
+    rec, st = "recognition", bud()["states"][0]
+    t = tables(h3_block("Where it goes"))[0]
+    got = [cells(r) for r in rows(t)]
+    assert len(got) == len(bud()["lines"])
+    for c, l in zip(got, bud()["lines"]):
+        assert list(c) == ["Line", "Estimate", "Share at midpoint", "Weakest source tier"], list(c)
+        assert text(c["Line"]) == l["label"]
+        assert text(c["Estimate"]) == bv(l["by"][rec][st]), l["id"]
 
 def test_where_it_goes_links_each_line():
     blk = h3_block("Where it goes")
@@ -186,8 +227,8 @@ def test_every_of_which_item_listed_and_indicative_badged():
             item = c["Item"]
             assert text(item).replace(" Indicative", "") == o["label"], (l["id"], text(item))
             assert ('class="badge low">Indicative<' in item) == bool(o["indicative"]), (l["id"], o["id"])
-            assert text(c["Sourced base"]) == bv(o["base"][rec][st]), (l["id"], o["id"])
-            assert text(c["With 65% buffer"]) == bv(o["by"][rec][st]), (l["id"], o["id"])
+            assert set(c) == {"Item", "Formula", "Estimate", "Facts"}, list(c)
+            assert text(c["Estimate"]) == bv(o["by"][rec][st]), (l["id"], o["id"])
             assert text(c["Formula"]), (l["id"], o["id"])
 
 def test_formula_text_has_no_raw_cost_tokens():
@@ -243,7 +284,7 @@ def test_context_values_and_not_in_budget_label():
     assert loose(w["note"]) in loose(t)
     assert f"Rs {rs['min_crore']} to {rs['max_crore']} crore" in t
     assert "It is not guidance" in t and "nothing in the operational budget assumes or recommends it" in t
-    assert "unbuffered" in t
+    assert "unbuffered" not in t
     tb = tables(blk)
     assert len(tb) == 2, len(tb)
     for key, tbl in zip(("spent", "income"), tb):
@@ -270,9 +311,8 @@ def test_win_power_not_in_totals():
 # ================= candidates cap =================
 def test_forty_lakh_cap_note():
     blk = text(h3_block("Candidates: legal cap and party-side support"))
-    pct = int(round(bud()["uplift"]["rate"] * 100))
     assert "Rs 40 lakh a seat" in blk
-    assert f"With the {pct}% buffer the per-seat figure is Rs {cr(4_000_000 * (1 + bud()['uplift']['rate']))}" in blk
+    assert f"The per-seat figure in this budget is Rs {cr(4_000_000 * (1 + bud()['uplift']['rate']))}, which is above that cap" in blk
     assert "Rs 66 lakh" in blk
     assert "party-side support" in blk and "stay within their legal limit" in blk
 

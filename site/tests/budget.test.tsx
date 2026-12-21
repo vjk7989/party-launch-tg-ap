@@ -7,7 +7,7 @@ import BudgetSummary from '@/components/BudgetSummary'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { setAppState } from '@/hooks/useAppState'
 import {
-  budget, bufferPct, croreRange, croreText, lineRange, mid, money, moneyRange, pct, pctText, totalRange, type BudgetLine, type OfWhich,
+  budget, croreRange, croreText, lineRange, mid, money, moneyRange, pct, pctText, totalRange, type BudgetLine, type OfWhich,
 } from '@/lib/budget'
 import { getFact } from '@/lib/data'
 import Hero from '@/sections/Hero'
@@ -25,8 +25,8 @@ async function mount(ui: React.ReactElement = <BudgetSummary />) {
 }
 const root = () => document.querySelector('[aria-labelledby="budget-h"]') as HTMLElement
 const headline = () => [...root().querySelectorAll('p[aria-live="polite"]')].find((p) => /^Rs /.test(p.textContent ?? ''))!.textContent
-const expectedHeadline = (sc: string, st: string, base = false) => {
-  const t = (base ? budget.totals_base : budget.totals)[sc][st]
+const expectedHeadline = (sc: string, st: string) => {
+  const t = budget.totals[sc][st]
   const f = (n: number) => Number((n / 1e7).toFixed(2)).toLocaleString('en-IN', { maximumFractionDigits: 2 })
   return `Rs ${f(t.min)}${DASH}${f(t.max)} crore`
 }
@@ -45,10 +45,9 @@ const click = async (el: Element) => {
 const pickScenario = async (label: string) => click(within(root()).getByRole('radio', { name: label }))
 const pickState = async (st: 'TG' | 'AP') => click(within(root()).getByRole('radio', { name: st === 'TG' ? 'Telangana' : 'Andhra Pradesh' }))
 const linesFor = (sc: string, st: string) => budget.lines.filter((l) => lineRange(l, sc, st))
-/** Mirrors the "Sourced estimate X -> with 65% buffer Y" text, recomputed from json. */
-const both = (x: BudgetLine | OfWhich, sc: string, st: string) =>
-  `Sourced estimate ${moneyRange(x.base[sc][st].min, x.base[sc][st].max)} \u2192 with ${bufferPct} buffer ${moneyRange(x.by[sc][st].min, x.by[sc][st].max)}`
-const baseToggle = () => within(root()).getByRole('button', { name: /^Show (sourced base|with \d+% buffer)$/ })
+/** The amount text shown for a line, recomputed from json. */
+const both = (x: BudgetLine | OfWhich, sc: string, st: string) => moneyRange(x.by[sc][st].min, x.by[sc][st].max)
+const FOOTNOTE = 'Figures include a contingency above the sourced estimates.'
 const noBroken = (el: HTMLElement) => {
   const t = el.textContent ?? ''
   expect(t).not.toMatch(/\bNaN\b/)
@@ -141,8 +140,6 @@ describe('lib/budget helpers', () => {
 
   it('totalRange returns budget.totals; lineRange is undefined for a missing scenario/state', () => {
     expect(totalRange('recognition', 'TG')).toEqual(budget.totals.recognition.TG)
-    expect(totalRange('recognition', 'TG', true)).toEqual(budget.totals_base.recognition.TG)
-    expect(lineRange(budget.lines[0], 'recognition', 'TG', true)).toEqual(budget.lines[0].base.recognition.TG)
     expect(lineRange(budget.lines[0], 'nope', 'TG')).toBeUndefined()
     expect(lineRange(budget.lines[0], 'recognition', 'XX')).toBeUndefined()
   })
@@ -163,33 +160,6 @@ describe('budget.json shape (kg/SCHEMA.md)', () => {
         expect(ls.every((r) => Number.isFinite(r.min) && Number.isFinite(r.max) && r.min <= r.max)).toBe(true)
         expect(budget.totals[sc][st].min).toBeCloseTo(ls.reduce((a, r) => a + r.min, 0), 0)
         expect(budget.totals[sc][st].max).toBeCloseTo(ls.reduce((a, r) => a + r.max, 0), 0)
-      }
-    }
-  })
-
-  it('totals_base[scenario][state] = sum of line base min and max', () => {
-    for (const sc of SCENARIOS) {
-      for (const st of STATES) {
-        const ls = budget.lines.map((l) => l.base[sc][st])
-        expect(budget.totals_base[sc][st].min).toBeCloseTo(ls.reduce((a, r) => a + r.min, 0), 0)
-        expect(budget.totals_base[sc][st].max).toBeCloseTo(ls.reduce((a, r) => a + r.max, 0), 0)
-      }
-    }
-  })
-
-  it('uplift is 65%; every line, of_which and total is base x 1.65 (to the rupee)', () => {
-    expect(budget.uplift.rate).toBe(0.65)
-    expect(bufferPct).toBe('65%')
-    const k = 1 + budget.uplift.rate
-    const pairs: [Record<string, Record<string, { min: number; max: number }>>, Record<string, Record<string, { min: number; max: number }>>][] = [
-      [budget.totals, budget.totals_base],
-      ...budget.lines.map((l) => [l.by, l.base] as [typeof l.by, typeof l.base]),
-      ...budget.lines.flatMap((l) => l.of_which.map((o) => [o.by, o.base] as [typeof o.by, typeof o.base])),
-    ]
-    for (const [by, base] of pairs) {
-      for (const sc of Object.keys(base)) for (const st of Object.keys(base[sc])) {
-        expect(Math.abs(by[sc][st].min - base[sc][st].min * k)).toBeLessThanOrEqual(1)
-        expect(Math.abs(by[sc][st].max - base[sc][st].max * k)).toBeLessThanOrEqual(1)
       }
     }
   })
@@ -257,7 +227,7 @@ describe('BudgetSummary headline', () => {
     expect(root().querySelector('#budget-h')!.textContent).toBe('Operational budget')
     expect(headline()).toBe(`Rs 69.89${DASH}272.4 crore`)
     expect(headline()).toBe(expectedHeadline('recognition', 'TG'))
-    expect(root().textContent).toContain('Includes 65% buffer')
+    expect(root().textContent).toContain(FOOTNOTE)
   })
 
   it('Full slate TG -> 155.5–338.15; AP -> 205.12–387.78; back to TG', async () => {
@@ -406,10 +376,10 @@ function checkLineDialog(d: HTMLElement, l: BudgetLine, sc: string, st: string) 
   expect(text).toContain(both(l, sc, st))
   expect(text).toContain(l.description)
   expect(text).toContain(l.formula_text)
-  expect(text).toContain(l.assumption)
+  expect(text).toContain(l.assumption.replace(/buffered figure/gi, 'figure'))
   for (const o of l.of_which) {
     expect(text).toContain(o.label)
-    if (o.base[sc]?.[st]) expect(text).toContain(both(o, sc, st))
+    if (o.by[sc]?.[st]) expect(text).toContain(both(o, sc, st))
     expect(text).toContain(o.formula_text)
   }
   const indicative = [...d.querySelectorAll('*')].filter((e) => e.children.length === 0 && /indicative split/.test(e.textContent ?? ''))
@@ -514,13 +484,11 @@ describe('How this is calculated', () => {
       expect(items[i].textContent).toContain(l.label)
       expect(items[i].textContent).toContain(both(l, 'recognition', 'TG'))
       expect(items[i].textContent).toContain(l.formula_text)
-      expect(items[i].textContent).toContain(l.assumption)
+      expect(items[i].textContent).toContain(l.assumption.replace(/buffered figure/gi, 'figure'))
     })
     const t = budget.totals.recognition.TG
-    const b = budget.totals_base.recognition.TG
-    expect(d.textContent).toContain(`Sourced estimate ${moneyRange(b.min, b.max)} \u2192 with 65% buffer ${moneyRange(t.min, t.max)}`)
+    expect(d.textContent).toContain(FOOTNOTE)
     expect(d.textContent).toContain(`Total shown: min ${money(t.min)}, max ${money(t.max)}.`)
-    expect(d.textContent).toContain(budget.uplift.assumption)
     expect(brokenChips(d)).toEqual([])
     noBroken(d)
   })
@@ -588,71 +556,22 @@ describe('Context cards (not added to the total)', () => {
   })
 })
 
-// ---------------------------------------------------------------- planning buffer / sourced base toggle
-describe('Planning buffer and "Show sourced base" toggle', () => {
-  it('starts buffered: aria-pressed false, "Includes 65% buffer" badge', async () => {
+// ---------------------------------------------------------------- no buffer wording
+describe('No buffer wording', () => {
+  it('no buffer, 65% or sourced-base text or control anywhere in the budget, its line dialogs or the method dialog', async () => {
     await mount()
-    const t = baseToggle()
-    expect(t.textContent).toBe('Show sourced base')
-    expect(t.getAttribute('aria-pressed')).toBe('false')
-    expect(root().textContent).toContain('Includes 65% buffer')
-    expect(root().textContent).not.toContain('Sourced base, no buffer')
-  })
-
-  it('toggle swaps headline, badge, bar and legend to the sourced base, and back', async () => {
-    await mount()
-    await click(baseToggle())
-    expect(baseToggle().getAttribute('aria-pressed')).toBe('true')
-    expect(baseToggle().textContent).toBe('Show with 65% buffer')
-    expect(headline()).toBe(`Rs 42.36${DASH}165.09 crore`)
-    expect(headline()).toBe(expectedHeadline('recognition', 'TG', true))
-    expect(root().textContent).toContain('Sourced base, no buffer')
-    const ls = linesFor('recognition', 'TG')
-    segments().forEach((b, i) => {
-      const r = ls[i].base.recognition.TG
-      expect(b.getAttribute('aria-label')).toContain(moneyRange(r.min, r.max))
-    })
-    legendRows().forEach((tr, i) => {
-      const r = ls[i].base.recognition.TG
-      expect(tr.cells[1].textContent).toBe(moneyRange(r.min, r.max))
-    })
-    await click(baseToggle())
-    expect(baseToggle().getAttribute('aria-pressed')).toBe('false')
-    expect(headline()).toBe(expectedHeadline('recognition', 'TG'))
-  })
-
-  it('base mode follows scenario and state (full slate TG 94.24–204.94, AP 124.32–235.02)', async () => {
-    await mount()
-    await click(baseToggle())
-    await pickScenario('Full slate')
-    expect(headline()).toBe(`Rs 94.24${DASH}204.94 crore`)
-    await pickState('AP')
-    expect(headline()).toBe(`Rs 124.32${DASH}235.02 crore`)
-    expect(headline()).toBe(expectedHeadline('full-slate', 'AP', true))
-  })
-
-  it('segment widths are the same share in base and buffered mode (uniform uplift)', async () => {
-    await mount()
-    const w1 = segments().map((b) => parseFloat(b.style.width))
-    await click(baseToggle())
-    const w2 = segments().map((b) => parseFloat(b.style.width))
-    w1.forEach((w, i) => expect(w2[i]).toBeCloseTo(w, 3))
-  })
-
-  it('in base mode a line dialog still shows both the sourced and the buffered figure', async () => {
-    await mount()
-    await click(baseToggle())
-    const ls = linesFor('recognition', 'TG')
-    await click(segments()[0])
-    expect(lastDialog().textContent).toContain(both(ls[0], 'recognition', 'TG'))
-  })
-
-  it('"How this is calculated" Total shown follows the toggle', async () => {
-    await mount()
-    await click(baseToggle())
+    const bad = /buffer|65%|uplift|sourced base|sourced estimate Rs/i
+    expect(root().textContent).not.toMatch(bad)
+    expect(within(root()).queryByRole('button', { name: /sourced base/i })).toBeNull()
+    expect(root().textContent).toContain(FOOTNOTE)
+    for (let i = 0; i < segments().length; i++) {
+      await click(segments()[i])
+      expect(lastDialog().textContent).not.toMatch(bad)
+      await act(async () => { fireEvent.keyDown(lastDialog(), { key: 'Escape' }) })
+    }
     await click(within(root()).getByRole('button', { name: /How this is calculated/ }))
-    const b = budget.totals_base.recognition.TG
-    expect(lastDialog().textContent).toContain(`Total shown: min ${money(b.min)}, max ${money(b.max)}.`)
+    expect(lastDialog().textContent).not.toMatch(bad)
+    expect(lastDialog().textContent).toContain(FOOTNOTE)
   })
 
   it('answer card warns that the cost to win power is not part of the operational budget', async () => {

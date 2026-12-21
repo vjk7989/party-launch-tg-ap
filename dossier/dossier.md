@@ -32,7 +32,7 @@ The two big celebrity-led AP launches ended in merger: Praja Rajyam [WS6-007] an
 2. **ECI is pruning inactive parties.** It delisted **808 registered unrecognised parties in Aug–Sep 2025**, including 26 from AP and TG [WS1-031, WS1-032, WS1-036]. A party that does not contest within 6 years, or does not file its accounts, is removed.
 3. **The maps and rolls have moved.** Hyderabad's GHMC grew from 150 to **300 wards** in Dec 2025 [WS3-039]. The Special Intensive Revision has cut AP's roll to 3.78 crore electors [WS3-017], and Telangana's final roll is due 22 Dec 2026 [WS3-016].
 
-**What it costs to run.** Chapter {{BUDGET_CH}} sets out an operational budget for registering, running the party for two years and fighting its first Assembly campaign, built from the sourced figures with a planning buffer. It does not price winning power.
+**What it costs to run.** Chapter {{BUDGET_CH}} sets out an operational budget for registering, running the party for two years and fighting its first Assembly campaign, built from the sourced figures. It does not price winning power.
 
 ---
 

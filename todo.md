@@ -78,3 +78,7 @@
 - Pavii proposal deck, max 12 slides, plain wording (ASD-STE100 style): private AI engine on the client's own server + blockchain-secured chat, calls, documents, knowledge graph; icons, flow diagrams; PDF [x]
 - Chit fund research: ROSCA names by country, India Chit Funds Act 1982 (foreman commission, registration), how insider fraud happens, sourced [x]
 - Buckleson tokenized chit fund deck, max 12 slides, same system in bright blue: franchise model, 1–2% platform fee, organiser commission by smart contract, fraud controls, flows; PDF [x]
+
+## Phase 10 — Hide the planning-buffer wording (client decision 2026-12-21)
+- Keep all figures at +65%; remove "65% planning buffer" labels, sourced-base toggles/columns; one footnote "Figures include a contingency above the sourced estimates" [x]
+  - Site [x] · Dossier [x] · Pitch deck PDF + artifact [x] · tests, deploy [x]

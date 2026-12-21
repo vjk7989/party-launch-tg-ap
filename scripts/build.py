@@ -327,15 +327,14 @@ def readable(l):
     f = re.sub(r"\(per year\) x (\d+) years", r"per year × \1 years", f)
     return re.sub(r" x (\d+)\b", r" × \1", f)
 def ch_budget(n):
-    L, T, TB = BUD["lines"], BUD["totals"], BUD["totals_base"]
-    pct = int(round(UP * 100))
+    L, T = BUD["lines"], BUD["totals"]
     out = [f"<h2>{n}. Operational budget</h2>", "<h3>The answer</h3>"]
-    rows = [[esc(SC[sc]), st, f"<b>{bv(T[sc][st])}</b>", bv(TB[sc][st])] for sc in SC for st in BUD["states"]]
-    out.append(table(["Scenario", "State", f"Operational budget (with {pct}% buffer)", "Sourced base (no buffer)"], rows, "btab"))
+    rows = [[esc(SC[sc]), st, f"<b>{bv(T[sc][st])}</b>"] for sc in SC for st in BUD["states"]]
+    out.append(table(["Scenario", "State", "Estimate"], rows, "btab"))
     ctx = BUD["context"]
     sd = lambda i: (lambda d: d[:1].lower() + d[1:])(next(x["description"] for x in BUD["scenarios"] if x["id"] == i).rstrip("."))
-    out.append(f"<p>The operational budget is the cost of registering the party, running it for two years and fighting its first Assembly campaign. It counts lawful, declared spending only. Every sourced estimate carries a {pct}% planning buffer, set by the client, because real spending runs far above the figures sources give. The budget is <b>not</b> the cost of winning power, which is reported at {brng(ctx['win_power']['min'], ctx['win_power']['max'])} and sits outside it (see the context section below). The two scenarios are the recognition path ({esc(sd('recognition'))}) and a full slate ({esc(sd('full-slate'))}).</p>")
-    out.append(f'<aside class="callout"><b>How to read the buffer.</b> {esc(BUD["uplift"]["assumption"])} The base column shows what the sources support; the buffered column is the planning figure. The buffer is applied to every line, every "of which" item and the totals; the context figures further down are not buffered.</aside>')
+    out.append(f"<p>The operational budget is the cost of registering the party, running it for two years and fighting its first Assembly campaign. It counts lawful, declared spending only. The budget is <b>not</b> the cost of winning power, which is reported at {brng(ctx['win_power']['min'], ctx['win_power']['max'])} and sits outside it (see the context section below). The two scenarios are the recognition path ({esc(sd('recognition'))}) and a full slate ({esc(sd('full-slate'))}).</p>")
+    out.append('<p class="grey">Figures include a contingency above the sourced estimates; each line cites its sources.</p>')
 
     out.append("<h3>Where it goes</h3>")
     out.append(dgm(budget_flow(BUD, BUD["states"][0])))
@@ -344,9 +343,9 @@ def ch_budget(n):
     def shr(l):
         v = 100 * mid(l["by"][rec][ref]) / tot_mid
         return f"{v:.0f}%" if v >= 1 else "under 1%"
-    rows = [[f'<a href="#bl-{l["id"]}">{esc(l["label"])}</a>', bv(l["base"][rec][ref]), f"<b>{bv(l['by'][rec][ref])}</b>",
+    rows = [[f'<a href="#bl-{l["id"]}">{esc(l["label"])}</a>', f"<b>{bv(l['by'][rec][ref])}</b>",
              shr(l), esc(TF.get(l["trust_floor"], l["trust_floor"]))] for l in L]
-    out.append(f"<p>Recognition path. Telangana and Andhra Pradesh share these values. Shares are of the midpoint of each range.</p>" + table(["Line", "Sourced base", f"With {pct}% buffer", "Share at midpoint", "Weakest source tier"], rows, "btab"))
+    out.append(f"<p>Recognition path. Telangana and Andhra Pradesh share these values. Shares are of the midpoint of each range.</p>" + table(["Line", "Estimate", "Share at midpoint", "Weakest source tier"], rows, "btab"))
     COL = {"campaign": "#0B5CFF", "running": "#0A3BB0", "candidates": "#0A2463"}
     SMALL = ["#6F93D1", "#9DB4DA", "#C3D3EC", "#5B7BB5", "#8FA9D6"]
     minor = [l["id"] for l in L if l["id"] not in COL]
@@ -365,19 +364,19 @@ def ch_budget(n):
     out.append("<h3>Line by line</h3>")
     for l in L:
         out.append(f'<h4 id="bl-{l["id"]}">{esc(l["label"])}</h4><p>{esc(l["description"])} {chips(l["fact_ids"])}</p>'
-                   f'<p><b>Formula:</b> {esc(readable(l))}.<br><b>Assumption:</b> {bare(esc(l["assumption"]))}<br>'
-                   f'<b>Recognition path:</b> {bv(l["by"][rec][ref])} with buffer; sourced base {bv(l["base"][rec][ref])}. Weakest source tier: {esc(TF.get(l["trust_floor"], l["trust_floor"]))}{"; includes our own estimates" if l["is_estimate"] else ""}.</p>')
+                   f'<p><b>Formula:</b> {esc(readable(l))}.<br><b>Assumption:</b> {bare(esc(l["assumption"].replace("The buffered figure", "The figure")))}<br>'
+                   f'<b>Recognition path:</b> {bv(l["by"][rec][ref])}. Weakest source tier: {esc(TF.get(l["trust_floor"], l["trust_floor"]))}{"; includes our own estimates" if l["is_estimate"] else ""}.</p>')
         if l["of_which"]:
-            rows = [[esc(o["label"]) + (' <span class="badge low">Indicative</span>' if o["indicative"] else ""), esc(readable(o)), bv(o["base"][rec][ref]), bv(o["by"][rec][ref]), chips(o["fact_ids"])] for o in l["of_which"]]
-            out.append('<p class="grey">Of which (explains the line; never added on top).</p>' + table(["Item", "Formula", "Sourced base", f"With {pct}% buffer", "Facts"], rows, "btab"))
+            rows = [[esc(o["label"]) + (' <span class="badge low">Indicative</span>' if o["indicative"] else ""), esc(readable(o)), bv(o["by"][rec][ref]), chips(o["fact_ids"])] for o in l["of_which"]]
+            out.append('<p class="grey">Of which (explains the line; never added on top).</p>' + table(["Item", "Formula", "Estimate", "Facts"], rows, "btab"))
     cap = 4_000_000
-    out.append(f'<h3>Candidates: legal cap and party-side support</h3><p>The legal cap on declared Assembly candidate spending is Rs 40 lakh a seat (Chapter 5). With the {pct}% buffer the per-seat figure is Rs {cr(cap * (1 + UP))}, which is above that cap. The excess is not candidates declaring more. It stands for party-side support for candidates, which has no cap, and candidates are still expected to stay within their legal limit.</p>')
+    out.append(f'<h3>Candidates: legal cap and party-side support</h3><p>The legal cap on declared Assembly candidate spending is Rs 40 lakh a seat (Chapter 5). The per-seat figure in this budget is Rs {cr(cap * (1 + UP))}, which is above that cap. The difference is not candidates declaring more. It stands for party-side support for candidates, which has no cap, and candidates are still expected to stay within their legal limit.</p>')
 
     out.append("<h3>Context: not in the budget</h3>")
     w, rs, bm = ctx["win_power"], ctx["reported_spend_per_candidate"], ctx["benchmarks"]
     out.append(f'<aside class="callout"><b>Winning power is a different number.</b> Reported all-in spend to win power (60 to 88 seats) is {brng(w["min"], w["max"])}. {esc(w["note"])} {chips(w["fact_ids"])}</aside>')
     out.append(f'<aside class="callout"><b>Risk, documented only.</b> Reported real spend per competitive Telangana Assembly candidate is Rs {rs["min_crore"]} to {rs["max_crore"]} crore, far above the legal cap. This is a documented risk of the environment a new party enters. It is not guidance, and nothing in the operational budget assumes or recommends it. {chips(rs["fact_ids"])}</aside>')
-    for key, title in (("spent", "What parties reported spending (benchmarks, unbuffered)"), ("income", "What parties reported earning (benchmarks, unbuffered)")):
+    for key, title in (("spent", "What parties reported spending (benchmarks)"), ("income", "What parties reported earning (benchmarks)")):
         out.append(f"<p><b>{title}</b></p>" + table(["Party and period", "Amount", "Fact"], [[esc(b["label"]), f"Rs {round(b['crore'], 2):g} crore", chips([b["fact_id"]])] for b in bm[key]], "btab"))
 
     out.append("<h3>Not costed yet</h3><p>These items have no sourced figure, so they are not in the budget. Treat the totals as excluding them.</p><ul>" + "".join(f"<li>{esc(g)}</li>" for g in BUD["gaps"]) + "</ul>")

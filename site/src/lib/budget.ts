@@ -10,7 +10,6 @@ export interface OfWhich {
   formula_text: string
   fact_ids: string[]
   by: ByScenario
-  base: ByScenario
   indicative?: boolean
   added?: boolean
 }
@@ -24,7 +23,6 @@ export interface BudgetLine {
   trust_floor: Tier
   is_estimate: boolean
   by: ByScenario
-  base: ByScenario
   of_which: OfWhich[]
 }
 export interface BenchmarkItem { label: string; crore: number; fact_id: string }
@@ -34,8 +32,6 @@ export interface Budget {
   scenarios: { id: string; label: string; description: string }[]
   lines: BudgetLine[]
   totals: ByScenario
-  totals_base: ByScenario
-  uplift: { rate: number; assumption: string; applies_to: string }
   trust_floor: Tier
   context: {
     win_power: Range & { note: string; fact_ids: string[] }
@@ -48,10 +44,10 @@ export interface Budget {
 export const budget = raw as unknown as Budget
 
 export const mid = (r: Range) => (r.min + r.max) / 2
-/** Buffered figure by default; `base` gives the sourced figure before the planning buffer. */
-export const lineRange = (l: BudgetLine | OfWhich, sc: string, st: string, base = false): Range | undefined => (base ? l.base : l.by)[sc]?.[st]
-export const totalRange = (sc: string, st: string, base = false): Range => (base ? budget.totals_base : budget.totals)[sc][st]
-export const bufferPct = `${Math.round(budget.uplift.rate * 100)}%`
+export const lineRange = (l: BudgetLine | OfWhich, sc: string, st: string): Range | undefined => l.by[sc]?.[st]
+export const totalRange = (sc: string, st: string): Range => budget.totals[sc][st]
+/** Drops the planning-buffer wording that the data files carry; figures themselves stay as they are. */
+export const plain = (t: string) => t.replace(/buffered figure/gi, 'figure')
 
 const r2 = (x: number) => Number(x.toFixed(2))
 function scaled(n: number): { v: number; unit: 'crore' | 'lakh' | '' } {

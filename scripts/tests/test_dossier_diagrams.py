@@ -324,10 +324,13 @@ def test_budget_flow_total_is_buffered_recognition_total(state):
     tot = b["totals"]["recognition"][state]
     # the total shown must be the buffered one: the sum of the buffered lines, not of the base
     assert tot["min"] == pytest.approx(sum(l["by"]["recognition"][state]["min"] for l in b["lines"]), rel=1e-6)
-    svg, _ = split(budget_flow(b, state))
+    svg, cap = split(budget_flow(b, state))
+    assert cap == f"Recognition path, {state}."
     t = re.sub(r"\s+", " ", svg_text(svg).replace("\u00a0", " "))
     assert _rng(tot) in t
-    assert f"{state}, with {round(b['uplift']['rate'] * 100)}% buffer" in t
+    assert re.search(r"\bbuffer\b|uplift", t, re.I) is None, t
+    sub = [" ".join(e.itertext()) for e in parse(svg).iter(SVGNS + "text") if e.get("font-size") == "13" and e.get("text-anchor") == "middle"]
+    assert state in sub, sub
 
 # ---- recognition_routes uses exactly the para6a items ----
 def test_recognition_routes_exactly_para6a():

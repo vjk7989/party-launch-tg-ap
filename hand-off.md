@@ -24,6 +24,11 @@
   - chitfund/Buckleson-Tokenized-Chit-Funds.pdf, 12 slides; research.md holds the sourced facts.
 - Generators for the proposals sit in the session scratchpad (pavii/, chit/); copy them into proposals/ if they need to survive.
 
+## Phase 10 — Buffer wording hidden (2026-12-21)
+- Figures unchanged (+65%). Wording, toggles and base columns are removed from the site, the dossier and the pitch deck; one contingency footnote stays (ADR-014).
+- Gates: scripts 174, kg 385 + 2 xfail, site 546, build OK.
+- Proposals (git-excluded) restyled to the Tiger Analytics reference: proposals/pavii and proposals/chitfund. Render script: scratchpad ox_render.sh.
+
 ## Open items
 - AP household count unsourced, so household leaders are not counted in either state (role note says TG alone would need ~92k at launch).
 - 5 verified-open requirements: candidate bank account timing, GST on donations, ITR-7 form number, PAN fee, Sec 29A fee/payee.

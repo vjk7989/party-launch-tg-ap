@@ -82,3 +82,12 @@
 ## Phase 10 — Hide the planning-buffer wording (client decision 2026-12-21)
 - Keep all figures at +65%; remove "65% planning buffer" labels, sourced-base toggles/columns; one footnote "Figures include a contingency above the sourced estimates" [x]
   - Site [x] · Dossier [x] · Pitch deck PDF + artifact [x] · tests, deploy [x]
+
+## Phase 11 — Website redesign (parked 2026-12-22)
+- Full redesign paused by the client ("site already looks clean"); work kept on local branch redesign/hallmark, not released [ ]
+
+## Phase 12 — Website polish, same look (2026-12-22)
+- First screen: gap closed, total on one line, short bar labels, one state switch, balanced cards, stacked cost list on phones [x]
+- Phones: no sideways scroll from 320 px, long lists open in batches with "Show all" [x]
+- Details: sentence-case labels, 3:1 field borders, exact transitions, themed selection and scrollbar [x]
+- Tests (batch, ui-polish, budget-layout, nav-scroll), full gate, deploy [x] 644 site tests

@@ -29,6 +29,11 @@
 - Gates: scripts 174, kg 385 + 2 xfail, site 546, build OK.
 - Proposals (git-excluded) restyled to the Tiger Analytics reference: proposals/pavii and proposals/chitfund. Render script: scratchpad ox_render.sh.
 
+## Phase 12 — Website polish (2026-12-22)
+- Branch site-polish: small improvements, same look (ADR-015). The parked redesign is on local branch redesign/hallmark.
+- Videos and client files are outside the public repo (git-excluded): Party-Launch-Package/ and proposals/videos/ (sources in proposals/videos/source).
+- Preview for checks: .claude/launch.json "site-dev" (port 5199). In the app's browser pane, theme fades run slowly; reload before judging dark mode.
+
 ## Open items
 - AP household count unsourced, so household leaders are not counted in either state (role note says TG alone would need ~92k at launch).
 - 5 verified-open requirements: candidate bank account timing, GST on donations, ITR-7 form number, PAN fee, Sec 29A fee/payee.

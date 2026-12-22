@@ -78,7 +78,7 @@ export default function Organisation() {
               <TabsTrigger value="teams" className="min-h-11 px-4">Teams</TabsTrigger>
               <TabsTrigger value="hierarchy" className="min-h-11 px-4">Hierarchy</TabsTrigger>
             </TabsList>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <span id="stage-label" className="text-sm font-medium">Staffing stage</span>
               <ToggleGroup
                 type="single"

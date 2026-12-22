@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
+import { flushSync } from 'react-dom'
 import { Search, SlidersHorizontal } from 'lucide-react'
 import { SectionHeader } from '@/components/SectionHeader'
 import { ComplianceCard } from '@/components/ComplianceCard'
@@ -19,7 +20,7 @@ import {
   AUTHORITY_GROUPS, PHASE_ORDER, authorityGroup, categoryOf, dedupe, filterRequirements, groupBy, rollupCosts, sortRequirements, totals,
   type AppliesTo, type SortKey,
 } from '@/lib/compliance'
-import { cn } from '@/lib/utils'
+import { cn, focusItem } from '@/lib/utils'
 
 const ALL = 'all'
 const FIRST = 9
@@ -32,7 +33,7 @@ const subscribe = (cb: () => void) => {
 }
 const useDesktop = () => useSyncExternalStore(subscribe, () => typeof matchMedia !== 'function' || matchMedia(DESKTOP).matches, () => true)
 const money = (r: { min: number; max: number }, n: number) => (n === 0 ? 'n/a' : formatINRRange(r.min, r.max))
-const Grid = ({ children }: { children: React.ReactNode }) => <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">{children}</div>
+const Grid = ({ children }: { children: React.ReactNode }) => <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">{children}</div>
 const Empty = () => <p className="rounded-2xl border border-dashed p-6 text-center text-muted-foreground">No requirements match these filters.</p>
 
 export default function Compliance() {
@@ -110,7 +111,12 @@ export default function Compliance() {
   )
   const showMore = capped && (
     <div className="mt-4 flex justify-center">
-      <Button variant="outline" className="h-11 rounded-xl px-6" onClick={() => setShowAll(true)}>Show all {items.length}</Button>
+      <Button variant="outline" className="h-11 rounded-xl px-6" onClick={(e) => {
+        const section = e.currentTarget.closest('section')!
+        const before = new Set(section.querySelectorAll('article'))
+        flushSync(() => setShowAll(true))
+        focusItem([...section.querySelectorAll('article')].find((a) => !before.has(a)))
+      }}>Show all {items.length}</Button>
     </div>
   )
 

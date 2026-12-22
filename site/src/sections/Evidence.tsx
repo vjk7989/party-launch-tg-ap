@@ -1,3 +1,4 @@
+import { Batch } from '@/components/Batch'
 import { useMemo, useRef, useState } from 'react'
 import { BookOpen, Quote } from 'lucide-react'
 import { CaseStudyCard, OUTCOME, OutcomeBadge } from '@/components/CaseStudyCard'
@@ -10,7 +11,9 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/compone
 import { Expandable } from '@/components/Expandable'
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group'
 import { cases, facts, formatFactValue, getFact, getSourceOfFact, lessons, type CaseStudy, type Lesson, type Tier } from '@/lib/data'
+import { cn } from '@/lib/utils'
 
+const LONE = 'lg:[&>*:last-child:nth-child(3n+1)]:col-span-3'
 const container = 'mx-auto max-w-7xl px-4 md:px-8'
 const sec = 'scroll-mt-16 py-16 md:py-24'
 
@@ -32,9 +35,9 @@ function Cases() {
         </ToggleGroup>
         <p className="sr-only" aria-live="polite">{shown.length} cases shown</p>
         <Expandable title="Comparable launches" description={`${shown.length} case studies, full detail`} placement="above" className="mt-12" render={(mode) => (
-          <div className={mode === 'full' ? 'grid gap-4 md:grid-cols-2 xl:grid-cols-3' : 'grid gap-4 md:grid-cols-2 lg:grid-cols-3'}>
+          <Batch full={mode === 'full'} className={mode === 'full' ? 'grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3' : 'grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3'}>
             {shown.map((c) => <CaseStudyCard key={c.id} study={c} maxMonths={maxMonths} />)}
-          </div>
+          </Batch>
         )} />
         <Expandable title="Time to power, where it came" className="mt-8" render={() => (
         <div className="rounded-2xl border bg-card p-5 shadow-card dark:shadow-none">
@@ -49,7 +52,7 @@ function Cases() {
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-xs text-muted-foreground">Cases without power are not on this strip: <span className="inline-flex gap-1 align-middle">{(['merged', 'zero-seats', 'ongoing', 'junior-ally'] as const).map((o) => <OutcomeBadge key={o} outcome={o} />)}</span></p>
+          <p className="mt-3 text-xs text-muted-foreground">Cases without power are not on this strip: <span className="inline-flex flex-wrap gap-1 align-middle">{(['merged', 'zero-seats', 'ongoing', 'junior-ally'] as const).map((o) => <OutcomeBadge key={o} outcome={o} />)}</span></p>
         </div>
         )} />
       </div>
@@ -137,11 +140,11 @@ function ThemeGroup({ label, items }: { label: string; items: Lesson[] }) {
     <Expandable title={`Lessons: ${label}`} description={`${items.length} lessons on ${label.toLowerCase()}`} className="mb-10" render={(mode) => (
       <div>
         <h3 className="mb-3 pr-10 text-h3 font-semibold">{label} <span className="text-sm font-normal text-muted-foreground">({items.length})</span></h3>
-        <div className={mode === 'full' ? 'grid gap-4 md:grid-cols-2 xl:grid-cols-3' : 'grid gap-4 md:grid-cols-2 lg:grid-cols-3'}>
+        <div className={mode === 'full' ? 'grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3' : cn('grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3', !all && 'max-md:[&>*:nth-child(n+4)]:hidden')}>
           {(mode === 'full' ? items : shown).map((l) => <LessonCard key={l.id} lesson={l} />)}
         </div>
-        {mode === 'inline' && items.length > 6 && (
-          <Button variant="ghost" className="mt-3 min-h-11 rounded-xl" aria-expanded={all} onClick={() => setAll(!all)}>
+        {mode === 'inline' && items.length > 3 && (
+          <Button variant="ghost" className={cn('mt-3 min-h-11 rounded-xl', items.length <= 6 && 'md:hidden')} aria-expanded={all} onClick={() => setAll(!all)}>
             {all ? 'Show fewer' : `Show all ${items.length}`}
           </Button>
         )}
@@ -228,9 +231,9 @@ function Sentiment() {
           <Expandable key={theme} title={`Sentiment: ${sentence(theme)}`} description={`${items.length} signals`} className="mb-10" render={(mode) => (
             <div>
               <h3 className="mb-3 pr-10 text-h3 font-semibold">{sentence(theme)} <span className="text-sm font-normal text-muted-foreground">({items.length})</span></h3>
-              <ul className={mode === 'full' ? 'grid gap-4 md:grid-cols-2 xl:grid-cols-3' : 'grid gap-4 md:grid-cols-2 lg:grid-cols-3'}>
+              <Batch as="ul" full={mode === 'full'} className={cn('grid grid-cols-1 gap-4 md:grid-cols-2', mode === 'full' ? 'xl:grid-cols-3' : `lg:grid-cols-3 ${LONE}`)}>
                 {items.map((f) => <SentimentItem key={f.id} f={f} />)}
-              </ul>
+              </Batch>
             </div>
           )} />
         ))}

@@ -86,7 +86,7 @@ export function DetailDialog({ open, onOpenChange, title, eyebrow, summary, sect
         onCloseAutoFocus={(e) => { e.preventDefault(); opener.current?.focus() }}
         className="max-h-[90vh] grid-rows-[auto_minmax(0,1fr)_auto] gap-4 overflow-hidden p-4 sm:max-w-2xl sm:p-6">
         <DialogHeader className="pr-8">
-          {eyebrow && <p className="text-xs font-semibold uppercase tracking-widest text-primary">{eyebrow}</p>}
+          {eyebrow && <p className="text-sm font-semibold text-primary">{eyebrow}</p>}
           <DialogTitle className="text-xl font-extrabold leading-snug">{title}</DialogTitle>
           <DialogDescription className={summary ? undefined : 'sr-only'}>{summary ?? `Details for ${title}`}</DialogDescription>
         </DialogHeader>

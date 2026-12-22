@@ -7,6 +7,16 @@ import { useAppState } from '@/hooks/useAppState'
 import { SECTIONS } from '@/lib/sections'
 import { cn } from '@/lib/utils'
 
+/** Keeps the active link clear of the row edges and the 2rem fade (horizontal only, never scrolls the page). */
+function reveal(ul: HTMLUListElement) {
+  const a = ul.querySelector<HTMLElement>('[aria-current="true"]')
+  if (!a || ul.clientWidth === 0) return
+  const left = a.offsetLeft - ul.offsetLeft
+  if (left < ul.scrollLeft || left + a.offsetWidth > ul.scrollLeft + ul.clientWidth - 32) {
+    ul.scrollTo({ left: left - 16, behavior: 'smooth' })
+  }
+}
+
 /**
  * Sticky nav at every width. <900px: compact bar (current section, Sections sheet, state + theme toggles).
  * >=900px: row of section links with scroll-spy. Publishes its real height as --nav-h on :root.
@@ -58,7 +68,10 @@ export function Nav() {
     if (!ul) return
     const update = () => setFade(ul.scrollWidth > ul.clientWidth + 1 && ul.scrollLeft + ul.clientWidth < ul.scrollWidth - 1)
     update()
-    const ro = new ResizeObserver(update)
+    const ro = new ResizeObserver(() => {
+      reveal(ul)
+      update()
+    })
     ro.observe(ul)
     ul.addEventListener('scroll', update, { passive: true })
     return () => {
@@ -67,15 +80,8 @@ export function Nav() {
     }
   }, [])
 
-  // Keep the active link visible in the row (horizontal only, never scrolls the page).
   useEffect(() => {
-    const ul = listRef.current
-    const a = ul?.querySelector<HTMLElement>('[aria-current="true"]')
-    if (!ul || !a || ul.clientWidth === 0) return
-    const left = a.offsetLeft - ul.offsetLeft
-    if (left < ul.scrollLeft || left + a.offsetWidth > ul.scrollLeft + ul.clientWidth) {
-      ul.scrollTo({ left: left - 16, behavior: 'smooth' })
-    }
+    if (listRef.current) reveal(listRef.current)
   }, [active])
 
   const mask = 'linear-gradient(to right, #000 calc(100% - 2rem), transparent)'
@@ -112,7 +118,7 @@ export function Nav() {
                           aria-current={active === s.id ? 'true' : undefined}
                           className={cn(
                             'flex min-h-11 items-center rounded-xl px-3 text-base font-medium text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring',
-                            active === s.id && 'bg-accent text-primary',
+                            active === s.id && 'bg-accent text-accent-foreground',
                           )}
                         >
                           {s.label}
@@ -137,7 +143,7 @@ export function Nav() {
                   aria-current={active === s.id ? 'true' : undefined}
                   className={cn(
                     'inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-medium text-muted-foreground transition-colors duration-150 hover:bg-muted hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring',
-                    active === s.id && 'bg-accent text-primary',
+                    active === s.id && 'bg-accent text-accent-foreground',
                   )}
                 >
                   {s.label}

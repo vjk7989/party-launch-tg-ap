@@ -15,6 +15,7 @@ import {
 import { cn } from '@/lib/utils'
 
 const STATE_NAME = { TG: 'Telangana', AP: 'Andhra Pradesh' } as const
+const SHORT: Record<string, string> = { setup: 'Registration', running: 'Running', campaign: 'Campaign', candidates: 'Candidates', deposits: 'Deposits', 'election-compliance': 'Compliance' }
 const CONTINGENCY = 'Figures include a contingency above the sourced estimates.'
 const INDICATIVE = 'indicative split, from all-party 2024 ECI data'
 const focusRing = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring'
@@ -105,9 +106,15 @@ export default function BudgetSummary() {
   const wp = ctx.win_power
   const rs = ctx.reported_spend_per_candidate
 
+  const note = (
+    <p className="rounded-xl border border-warn/50 bg-warn/10 p-3 text-sm">
+      <strong>Not part of the operational budget:</strong> the reported cost to win power is {moneyRange(wp.min, wp.max)}. This budget is not the full cost of winning.
+    </p>
+  )
+
   const bar = (mode: ExpandMode) => (
-    <div className={cn('p-4 md:p-5', mode === 'inline' && 'pr-12')}>
-      <div className="flex w-full gap-0.5 overflow-hidden rounded-xl" role="group" aria-label={`Share of the total by line, ${STATE_NAME[state]}, ${scenario.label}`}>
+    <div className={cn('p-4 md:p-5', mode === 'inline' && 'sm:pr-12')}>
+      <div className={cn('flex w-full gap-0.5 overflow-hidden rounded-xl', mode === 'inline' && 'max-sm:mr-8 max-sm:w-auto')} role="group" aria-label={`Share of the total by line, ${STATE_NAME[state]}, ${scenario.label}`}>
         {lines.map(({ l, r, color }) => {
           const share = mid(r) / midTotal
           return (
@@ -119,40 +126,39 @@ export default function BudgetSummary() {
               title={`${l.label}: ${moneyRange(r.min, r.max)}`}
               onClick={() => setOpenLine(l.id)}
               style={{ width: `${share * 100}%`, background: color, minWidth: 6 }}
-              className={cn('grid h-14 min-w-0 place-items-center overflow-hidden transition-opacity hover:opacity-85 motion-reduce:transition-none', mode === 'full' && 'h-24', focusRing)}
+              className={cn('@container grid h-14 min-w-0 place-items-center overflow-hidden transition-opacity hover:opacity-85 motion-reduce:transition-none', mode === 'full' && 'h-24', focusRing)}
             >
-              {share > 0.1 && (
-                <span className="hidden max-w-full truncate rounded-md bg-background/90 px-1.5 py-0.5 text-xs font-semibold text-foreground sm:block">
-                  {mode === 'full' ? l.label : l.label.split(' ').slice(0, 2).join(' ')} {pctText(mid(r), midTotal)}
-                </span>
-              )}
+              <span className={cn('hidden rounded-md bg-background/90 px-1.5 py-0.5 text-xs font-semibold text-foreground @[6.5rem]:block', mode === 'inline' && 'whitespace-nowrap')}>
+                {mode === 'full' ? l.label : SHORT[l.id]} {pctText(mid(r), midTotal)}
+              </span>
             </button>
           )
         })}
       </div>
       <div className="mt-4 overflow-x-auto">
-        <table className="w-full text-sm">
+        {/* Below sm each row is two lines; the explicit roles keep table semantics despite the display change. */}
+        <table role="table" className="w-full text-sm max-sm:block">
           <caption className="sr-only">Budget lines for {STATE_NAME[state]}, {scenario.label}</caption>
-          <thead>
-            <tr className="border-b text-left text-xs text-muted-foreground">
-              <th className="py-2 pr-2 font-medium">Line</th>
-              <th className="px-2 py-2 text-right font-medium">Amount</th>
-              <th className="px-2 py-2 text-right font-medium">Share</th>
-              <th className="py-2 pl-2 font-medium">Tier</th>
+          <thead role="rowgroup" className="max-sm:sr-only">
+            <tr role="row" className="border-b text-left text-xs text-muted-foreground">
+              <th role="columnheader" className="py-2 pr-2 font-medium">Line</th>
+              <th role="columnheader" className="px-2 py-2 text-right font-medium">Amount</th>
+              <th role="columnheader" className="px-2 py-2 text-right font-medium">Share</th>
+              <th role="columnheader" className="py-2 pl-2 font-medium">Tier</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody role="rowgroup" className="max-sm:block">
             {lines.map(({ l, r, color }) => (
-              <tr key={l.id} className="border-b last:border-0">
-                <td className="py-1 pr-2">
+              <tr key={l.id} role="row" className="border-b last:border-0 max-sm:grid max-sm:grid-cols-[minmax(0,1fr)_auto] max-sm:items-center max-sm:gap-x-2 max-sm:pb-2">
+                <td role="cell" className="py-1 pr-2 max-sm:pr-0">
                   <button type="button" aria-haspopup="dialog" aria-label={`${l.label}: ${moneyRange(r.min, r.max)}. Open details`} onClick={() => setOpenLine(l.id)} className={cn('flex min-h-11 w-full items-center gap-2 rounded-lg text-left hover:bg-muted', focusRing)}>
                     <span aria-hidden className="size-3 shrink-0 rounded-sm" style={{ background: color }} />
-                    <span className={cn('font-medium', mode === 'inline' && 'line-clamp-2')}>{l.label}</span>
+                    <span className={cn('font-medium', mode === 'inline' && 'sm:line-clamp-2')}>{l.label}</span>
                   </button>
                 </td>
-                <td className="px-2 py-1 text-right tabular-nums">{moneyRange(r.min, r.max)}</td>
-                <td className="px-2 py-1 text-right font-semibold tabular-nums">{pctText(mid(r), midTotal)}</td>
-                <td className="py-1 pl-2"><TrustBadge tier={l.trust_floor} compact /></td>
+                <td role="cell" className="px-2 py-1 text-right tabular-nums max-sm:col-start-1 max-sm:row-start-2 max-sm:whitespace-nowrap max-sm:p-0 max-sm:text-left">{moneyRange(r.min, r.max)}</td>
+                <td role="cell" className="px-2 py-1 text-right font-semibold tabular-nums max-sm:col-start-2 max-sm:row-start-1 max-sm:p-0">{pctText(mid(r), midTotal)}</td>
+                <td role="cell" className="py-1 pl-2 max-sm:col-start-2 max-sm:row-start-2 max-sm:justify-self-end max-sm:p-0"><TrustBadge tier={l.trust_floor} compact /></td>
               </tr>
             ))}
           </tbody>
@@ -177,12 +183,13 @@ export default function BudgetSummary() {
     <div className="mb-12 md:mb-16" aria-labelledby="budget-h">
       <div className="grid gap-4 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         <Expandable title="Total cost" description={`${scenario.label}, ${STATE_NAME[state]}`} className="min-w-0" render={(mode) => (
-          <div className="flex h-full flex-col gap-3 rounded-2xl border bg-card p-5 shadow-sm md:p-6">
+          <div className="@container flex h-full flex-col gap-3 rounded-2xl border bg-card p-5 shadow-sm md:p-6">
             <div className="flex flex-wrap items-center justify-between gap-2 pr-10">
-              <p id={mode === 'inline' ? 'budget-h' : undefined} className="text-xs font-semibold uppercase tracking-widest text-primary">Operational budget</p>
-              <StateToggle state={state} onChange={setState} />
+              <p id={mode === 'inline' ? 'budget-h' : undefined} className="text-sm font-semibold text-primary">Operational budget</p>
+              {/* The sticky nav already has this switch; the full-screen view covers the nav, so it keeps its own. */}
+              <div className={mode === 'inline' ? 'hidden' : undefined}><StateToggle state={state} onChange={setState} /></div>
             </div>
-            <p className="pr-10 text-[clamp(2rem,6vw,3.5rem)] font-extrabold leading-none tabular-nums" aria-live="polite">
+            <p className="whitespace-nowrap text-[clamp(1.125rem,7.8cqi,3.5rem)] font-extrabold leading-none tabular-nums" aria-live="polite">
               Rs {croreRange(total.min, total.max)} crore
             </p>
             <p className="text-muted-foreground">Register, run the party for two years and run its first Assembly campaign: lawful, declared spending</p>
@@ -198,9 +205,7 @@ export default function BudgetSummary() {
               ))}
             </div>
             <p className="text-sm text-muted-foreground">{scenario.description}</p>
-            <p className="rounded-xl border border-warn/50 bg-warn/10 p-3 text-sm">
-              <strong>Not part of the operational budget:</strong> the reported cost to win power is {moneyRange(wp.min, wp.max)}. This budget is not the full cost of winning.
-            </p>
+            {note}
             <div className="mt-auto flex flex-wrap items-center gap-3">
               <Button variant="outline" className="min-h-11 rounded-xl" onClick={() => setHow(true)}><Calculator aria-hidden />How this is calculated</Button>
               {mode === 'full' && <p className="text-sm text-muted-foreground">{budget.horizon_text}</p>}
@@ -215,7 +220,7 @@ export default function BudgetSummary() {
         </div>
       </div>
 
-      <h3 className="mb-3 mt-8 text-sm font-semibold uppercase tracking-widest text-muted-foreground">Not part of the operational budget</h3>
+      <h3 className="mb-3 mt-8 text-sm font-semibold text-muted-foreground">Not part of the operational budget</h3>
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
         <DetailCard className="rounded-2xl border bg-card p-4 shadow-sm" detail={{
           title: 'Reported cost to win power', eyebrow: 'Not part of the operational budget',

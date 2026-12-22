@@ -1,5 +1,6 @@
 import { CalendarClock, ClipboardCheck, FileSignature, Landmark, Newspaper, ScrollText, Search, Stamp } from 'lucide-react'
 import type { ComponentType } from 'react'
+import { Batch } from '@/components/Batch'
 import { BentoGrid, SPAN } from '@/components/BentoGrid'
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
 import { DetailCard, factDetail, type DetailContent } from '@/components/DetailDialog'
@@ -86,7 +87,7 @@ function Register() {
           <StatTile label="Realistic time to certificate" value={val('WS1-028')} unit="months" factIds="WS1-028" size="md" tone="feature">Filing to certificate</StatTile>
         </BentoGrid>
         <Expandable title="Registration steps" description="The seven steps of registering under Sec 29A." className="pt-10">
-        <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4" aria-label="Registration steps">
+        <ol className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4" aria-label="Registration steps">
           {STEPS.map((s, i) => (
             <DetailCard as="li" key={s.title} className={CARD} detail={factDetail(s.title, s.ids, s.body, `Step ${i + 1}`)}>
               <div className="flex items-center gap-3">
@@ -102,18 +103,18 @@ function Register() {
         </Expandable>
         <h3 className="mb-3 mt-12 text-h3 font-semibold">Document checklist</h3>
         <Expandable title="Document checklist" description="Everything the application must include." className="pt-10">
-        <BentoGrid>
-          {CHECKLIST.map((c) => {
+        <Batch as={BentoGrid}>
+          {CHECKLIST.map((c, i) => {
             const f = getFact(c.ids[0])
             return (
-              <DetailCard key={c.title} className={TILE} detail={factDetail(c.title, c.ids, f?.claim, 'Document checklist')}>
+              <DetailCard key={c.title} className={cn(TILE, i === CHECKLIST.length - 1 && 'md:col-span-12 lg:col-span-12')} detail={factDetail(c.title, c.ids, f?.claim, 'Document checklist')}>
                 <h4 className="font-semibold">{c.title}</h4>
                 <p className="text-sm text-muted-foreground">{f?.claim}</p>
                 <div className="mt-auto flex justify-end"><FactChip ids={c.ids} /></div>
               </DetailCard>
             )
           })}
-        </BentoGrid>
+        </Batch>
         </Expandable>
         <p className="mt-4 max-w-[68ch] text-sm text-muted-foreground">
           Observed delays are longer than the guideline: some applications were still pending after six to twenty-one months, in one case until a High Court order. <FactChip ids={['WS1-023', 'WS1-024', 'WS1-027']} />
@@ -133,9 +134,9 @@ function Recognition() {
         <SectionHeader id="recognition" eyebrow="Recognition" title="Symbol and state-party thresholds" lede="Registration gives a party legal existence. A common symbol and state-party status are separate steps with their own tests." />
         <div className="mb-4 flex items-center gap-2 text-sm text-muted-foreground" aria-live="polite">Showing values for <StateTag state={state} /> (change with the TG | AP toggle)</div>
         <Expandable title="Symbol and state-party thresholds" description="Step 1: common symbol. Step 2: five routes to state-party status." className="pt-10">
-        <div className="grid gap-4 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
           <DetailCard className="rounded-3xl bg-primary p-6 text-primary-foreground lg:col-span-1" bodyClassName="gap-0" detail={b ? thresholdDetail(b, state) : { title: 'Common symbol' }}>
-            <p className="text-xs font-semibold uppercase tracking-widest opacity-80">Step 1 · Para 10B</p>
+            <p className="text-sm font-semibold opacity-80">Step 1 · Para 10B</p>
             <h3 className="mt-1 text-h3 font-semibold">Common symbol</h3>
             {b && <p className="mt-3 text-4xl font-extrabold tabular-nums">{String(thresholdValue(b, state))}<span className="ml-2 text-base font-medium opacity-80">{b.unit}</span></p>}
             <p className="mt-2 text-sm opacity-90">{b?.label}. {lim && <>Limited to {String(thresholdValue(lim, state))} {lim.unit}.</>}</p>
@@ -147,9 +148,9 @@ function Recognition() {
             <div className="mt-4 flex justify-end [&_*]:text-primary-foreground">{b && <FactChip ids={[...b.fact_ids, ...(lim?.fact_ids ?? [])]} />}</div>
           </DetailCard>
           <div className="rounded-3xl border bg-card p-6 shadow-card dark:shadow-none lg:col-span-2">
-            <p className="text-xs font-semibold uppercase tracking-widest text-primary">Step 2 · Para 6A</p>
+            <p className="text-sm font-semibold text-primary">Step 2 · Para 6A</p>
             <h3 className="mt-1 text-h3 font-semibold">State party: any one of five routes</h3>
-            <ul className="mt-4 grid gap-3 sm:grid-cols-2" aria-label="Para 6A routes">
+            <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2" aria-label="Para 6A routes">
               {ROUTES.map((id) => {
                 const t = getThreshold(id)
                 if (!t) return null

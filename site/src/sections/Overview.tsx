@@ -66,7 +66,7 @@ export default function Overview() {
               bodyClassName="justify-between gap-3"
             >
               <div>
-                <p className="text-xs font-semibold uppercase tracking-widest text-primary">What changed</p>
+                <p className="text-sm font-semibold text-primary">What changed</p>
                 <h3 className="mt-1 text-xl font-semibold">{c.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{c.body}</p>
               </div>

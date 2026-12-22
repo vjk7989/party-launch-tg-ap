@@ -94,7 +94,7 @@ export function PhaseLadder({ phases, state, selected, onSelect, className }: Pr
 
   return (
     <>
-    <ol aria-label="Five growth phases" className={cn('grid gap-3 md:grid-cols-2 lg:grid-cols-5', className)}>
+    <ol aria-label="Five growth phases" className={cn('grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-5', className)}>
       {phases.map((p, i) => {
         const on = p.id === selected
         const elected = p.elected?.[state] ?? '0'
@@ -102,7 +102,7 @@ export function PhaseLadder({ phases, state, selected, onSelect, className }: Pr
           <li key={p.id} className="flex">
             <div
               className={cn(
-                'relative flex w-full flex-col gap-2 rounded-2xl border bg-card p-4 text-left shadow-card transition-all duration-150 ease-out dark:shadow-none',
+                'relative flex w-full flex-col gap-2 rounded-2xl border bg-card p-4 text-left shadow-card transition-[border-color,box-shadow] duration-150 ease-out dark:shadow-none',
                 on && 'border-primary ring-2 ring-primary',
               )}
             >

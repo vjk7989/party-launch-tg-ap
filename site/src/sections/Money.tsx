@@ -43,7 +43,7 @@ function CostBars({ mode = 'inline' }: { mode?: 'inline' | 'full' }) {
       <div className="mt-5">
         <div className="relative mb-1 h-5 text-[10px] text-muted-foreground sm:text-xs md:ml-[13.75rem] md:mr-[7.75rem]" aria-hidden>
           {TICKS.map((t) => (
-            <span key={t} className="absolute whitespace-nowrap tabular-nums" style={{ left: `${pos(t)}%`, transform: `translateX(-${pos(t)}%)` }}>
+            <span key={t} className="absolute whitespace-nowrap tabular-nums" style={{ left: `${pos(t)}%`, translate: `-${pos(t)}% 0` }}>
               {full ? tickFull(t) : <><span className="sm:hidden">{tickShort(t)}</span><span className="hidden sm:inline">{tickLabel(t)}</span></>}
             </span>
           ))}
@@ -246,7 +246,7 @@ function Risk() {
         <h3 className="mb-1 mt-12 text-h3 font-semibold">Cash-per-vote and spending claims</h3>
         <p className="mb-4 max-w-[68ch] text-sm text-muted-foreground">Each item is a press report or a claim by an interested party. None is a court finding.</p>
         <Expandable title="Cash-per-vote and spending claims" description="Press reports and claims by interested parties. None is a court finding." className="pt-10">
-        <ul className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
           {CLAIMS.map(({ id, kind }) => {
             const f = getFact(id)
             if (!f) return null

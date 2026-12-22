@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { ChevronDown, ChevronRight, ExternalLink, Search } from 'lucide-react'
+import { Batch } from '@/components/Batch'
 import { ConfidenceBadge } from '@/components/ConfidenceBadge'
 import { Expandable } from '@/components/Expandable'
 import { FactChip } from '@/components/FactChip'
@@ -12,7 +13,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { facts, formatFactValue, getFact, sources, tierCounts, type Source, type Tier } from '@/lib/data'
 
 const PAGE = 25
-const sel = 'min-h-11 rounded-xl border bg-background px-3 text-sm focus-visible:outline-2 focus-visible:outline-ring'
+const sel = 'min-h-11 w-full min-w-0 rounded-xl border border-input bg-background px-3 text-sm focus-visible:outline-2 focus-visible:outline-ring'
 
 type Src = Source & { archive_url?: string; link_status?: string }
 interface Row { s: Src; sections: string[]; opened: boolean; text: string }
@@ -147,7 +148,7 @@ export default function SourceRegister() {
             <span key={t} className="inline-flex items-center gap-2"><TrustBadge tier={t} /><span className="text-sm font-semibold tabular-nums">{counts[t]}</span></span>
           ))}
         </div>
-        <div className="mb-4 grid gap-3 md:grid-cols-2 lg:grid-cols-6">
+        <div className="mb-4 grid grid-cols-1 gap-3 md:grid-cols-2 lg:grid-cols-6">
           <label className="relative lg:col-span-2">
             <span className="sr-only">Search sources and facts</span>
             <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden />
@@ -209,7 +210,7 @@ export default function SourceRegister() {
           </div>
         ) : (
           <>
-        <ul className="space-y-3 md:hidden">
+        <Batch as="ul" key={cur} suffix="on this page" className="space-y-3 md:hidden">
           {visible.map(({ s, opened: o }) => {
             const isOpen = open === s.sid
             return (
@@ -230,7 +231,7 @@ export default function SourceRegister() {
             )
           })}
           {visible.length === 0 && <li className="rounded-2xl border bg-card py-8 text-center text-sm text-muted-foreground">No sources match. Clear a filter or shorten the search.</li>}
-        </ul>
+        </Batch>
         <div className="hidden overflow-x-auto rounded-2xl border bg-card md:block">
           <Table id="sources-table">
             <TableHeader>

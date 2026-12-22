@@ -37,12 +37,12 @@ export default function Hero() {
   ]
 
   return (
-    <section id="top" className="scroll-mt-16 py-16 md:py-24">
+    <section id="top" className="scroll-mt-16 pt-5 pb-16 md:pt-8 md:pb-24">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <BudgetSummary />
         <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
           <div>
-            <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-primary">The answer</p>
+            <p className="mb-3 text-sm font-semibold text-primary">The answer</p>
             <h1 className="text-display">Starting a party in Telangana and Andhra Pradesh</h1>
             <p className="mt-4 max-w-[68ch] text-muted-foreground">
               Five growth phases, from an ECI registration to a majority. Pick a state, then pick a phase to see how many seats it takes.
